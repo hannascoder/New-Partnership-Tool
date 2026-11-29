@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-11-28T13:53:50Z  |  items in the site data: 8602
+Fetched: 2026-11-29T14:03:32Z  |  items in the site data: 8741
 
 ## Google Fact Check Tools API
-- {'items': 268, 'requests': 1980, 'errors': [], 'max_age_days': 14}
+- {'items': 279, 'requests': 1999, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,7 +13,7 @@ Fetched: 2026-11-28T13:53:50Z  |  items in the site data: 8602
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
+| Aos Fatos | yes | 20 |  |
 | BOOM | yes | 9 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
@@ -26,14 +26,14 @@ Fetched: 2026-11-28T13:53:50Z  |  items in the site data: 8602
 | PesaCheck | NO |  | failed after 2 tries: https://pesacheck.org/feed (HTTP Error 403: Forbidden) |
 | Dubawa | NO |  | failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type) |
 | Fatabyyano | yes | 10 |  |
-| Colombiacheck | NO |  | failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden) |
+| Colombiacheck | yes | 20 |  |
 | Chequeado | yes | 50 |  |
 | Cekfakta / Mafindo | yes | 10 |  |
 
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-11-28T13:59:29Z | UN articles in the last 12 months: 2246
+Fetched: 2026-11-29T14:09:41Z | UN articles in the last 12 months: 2266
 
 | Source | Works | Items | Note |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Fetched: 2026-11-28T13:59:29Z | UN articles in the last 12 months: 2246
 | WHO (es) | yes | 25 |  |
 | WHO (fr) | yes | 25 |  |
 | UNICEF (en) | NO | 0 | failed after 2 tries: https://www.unicef.org/press-releases/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-17, next search later) |
-| UNHCR (en) | NO | 0 | failed after 2 tries: https://www.unhcr.org/rss/news.xml (HTTP Error 403: Forbidden) (searched on 2026-11-17, next search later) |
+| UNHCR (en) | NO | 0 | failed after 2 tries: https://www.unhcr.org/rss/news.xml (HTTP Error 404: Not Found) (searched on 2026-11-17, next search later) |
 | FAO (en) | NO | 0 | failed after 2 tries: https://www.fao.org/newsroom/rss-feed/en/ (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
 | WFP (en) | NO | 0 | failed after 2 tries: https://www.wfp.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
 | UNEP (en) | NO | 0 | failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
