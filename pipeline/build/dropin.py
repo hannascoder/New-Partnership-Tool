@@ -46,8 +46,9 @@ def build():
     for tid, t in kw.items():
         target = merged.get(tid, tid)
         entry = topics.setdefault(target, {"strong": [], "context": []})
-        for sub in t.get("subtopics") or []:
-            entry["strong"] += [w for w in words(sub.get("strong")) if w not in entry["strong"]]
+        # topics with sub-topics keep their words there; 16 topics (technology, sports ...) have them at the top
+        for src in [t] + list(t.get("subtopics") or []):
+            entry["strong"] += [w for w in words(src.get("strong")) if w not in entry["strong"]]
         entry["context"] += [w for w in words(t.get("context")) if w not in entry["context"]]
         ex = t.get("exclude")
         exclude += [w for w in (words(ex) if isinstance(ex, dict) else (ex or [])) if w not in exclude]
@@ -94,6 +95,8 @@ def build():
         "skip_lines": rules.get("skip_lines") or [],
         "technical_markers": rules.get("technical_markers") or [],
         "ignore_phrases": rules.get("ignore_phrases") or [],
+        "text_fixes": rules.get("text_fixes") or [],
+        "weak_places": [str(w) for w in rules.get("weak_places") or []],
         "formats": rules.get("formats") or {},
         "shapes": [str(s) for s in rules.get("shapes") or []],
         "language_words": rules.get("language_words") or [],
