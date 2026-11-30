@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-30: "Start from a UN mail or text" tuned with 11 more real texts
+- **Bug fixed:** 16 topics (e.g. Technology, Children & youth, Sports, Elections, Agriculture, Culture) were never
+  recognised in a pasted text, because their words are stored differently in `config/topic_keywords.yaml`.
+- Plural forms are found ("justice systems" = "justice system"); a headline that wraps onto a second short line
+  is read as one headline; "Al" typed instead of "AI" is repaired (`text_fixes`).
+- A country that is only found through a place where the UN meets (Nairobi, Vienna, Geneva ...) is left out
+  (`weak_places`): "experts met in Nairobi" is not a Kenya story. "United Nations" and "British Medical Journal"
+  are ignored (they gave "partnerships" and "United Kingdom").
+- A topic now needs 2 different words (or 1 in the headline); the best topic is always kept. A topic whose
+  words are all used by a better topic is dropped ("returnees" no longer adds "Diaspora" to "Migration").
+- New words: AI, housing, widows, displacement camp/site.
+
 ## 2026-11-24 (evening)
 - "Reach & size" moved directly under "Organisation type" on both pages (owner); it is open when the page is first opened.
 

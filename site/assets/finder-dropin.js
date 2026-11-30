@@ -56,7 +56,10 @@
     const toks = t.split(" "), out = [];
     for (let i = 0; i < toks.length; i++) {
       for (let L = Math.min(D._maxlen, toks.length - i); L > 0; L--) {
-        const key = toks.slice(i, i + L).join(" "), v = table.get(key);
+        const key = toks.slice(i, i + L).join(" ");
+        let v = table.get(key);
+        // English plural: "justice systems" finds "justice system" (only the last word, only Latin letters)
+        if (!v && /[a-z]{4}s$/.test(key)) v = table.get(key.slice(0, -1));
         if (v) { out.push([key, v]); if (consume) { i += L - 1; break; } }
       }
     }
@@ -66,6 +69,7 @@
 
   function analyse(text, D) {
     prepare(D);
+    text = (D.text_fixes || []).reduce((t, [re, rep]) => t.replace(new RegExp(re, "g"), rep.replace(/\\(\d)/g, "$$$1")), String(text || ""));
     const lines = String(text || "").split(/\r?\n/).map((l) => l.trim());
     let cut = lines.findIndex((l) => has(l, D.technical_markers));
     if (cut < 0) cut = lines.length;
@@ -73,8 +77,13 @@
     const tech = lines.slice(cut).join("\n");
     const strip = (s) => D.ignore_phrases.reduce((a, p) => a.replace(new RegExp(reEsc(p), "gi"), " "), s);
     const clean = (s) => { let t = " " + norm(strip(s)) + " "; D._exclude.forEach((e) => { t = t.split(" " + e + " ").join(" "); }); return t.trim(); };
-    const headline = body.find((l) => l.length <= 220) || "";
-    const parts = [[headline, true], [body.filter((l) => l !== headline).join("\n"), false]];
+    // headline = first short line; a very short second line without a full stop belongs to it
+    // ("Gaza's Widows Rebuild at Dedicated" / "Displacement Camp")
+    const hi = body.findIndex((l) => l.length <= 220), used = new Set(hi >= 0 ? [hi] : []);
+    let headline = hi >= 0 ? body[hi] : "";
+    const next = hi >= 0 ? body[hi + 1] : "", ends = /[.!?:"”']$/;
+    if (next && next.length <= 45 && !ends.test(headline) && !ends.test(next)) { headline += " " + next; used.add(hi + 1); }
+    const parts = [[headline, true], [body.filter((_, i) => !used.has(i)).join("\n"), false]];
 
     // countries: 3 points in the headline, 1 point for every other mention
     const cs = {};
@@ -84,7 +93,8 @@
       const r = strip(raw);
       D._caps.forEach(([re, c, n]) => (r.match(re) || []).forEach(() => cHit(c, n, head)));
     });
-    let countries = Object.values(cs).sort((a, b) => b.score - a.score);
+    const weak = new Set((D.weak_places || []).map(norm));
+    let countries = Object.values(cs).filter((c) => [...c.found].some((w) => !weak.has(norm(w)))).sort((a, b) => b.score - a.score);
     if (countries.length) countries = countries.filter((c) => c.score >= countries[0].score * D.limits.country_share).slice(0, D.limits.max_countries);
 
     // topics: every different strong word 2 points (4 in the headline); context words 1 point, only next to a strong word
@@ -101,7 +111,9 @@
       const words = [...e.strong.keys()], own = words.filter((w) => !words.some((x) => x !== w && (" " + x + " ").includes(" " + w + " ")));
       return { id: e.id, score: own.reduce((n, w) => n + e.strong.get(w), 0) + e.context.size, found: own.concat([...e.context].filter((w) => !e.strong.has(w))) };
     }).sort((a, b) => b.score - a.score);
-    if (topics.length) topics = topics.filter((t) => t.score >= D.limits.min_topic_score && t.score >= topics[0].score * D.limits.topic_share).slice(0, D.limits.max_topics);
+    // a topic whose words are all already used by a better topic adds nothing ("returnees" = migration AND diaspora)
+    topics = topics.filter((t, i) => !topics.slice(0, i).some((k) => t.found.every((w) => k.found.includes(w))));
+    if (topics.length) topics = topics.filter((t, i) => (i === 0 || t.score >= D.limits.min_topic_score) && t.score >= topics[0].score * D.limits.topic_share).slice(0, D.limits.max_topics);
 
     // format: the kind of material named most often (letterhead and technical lines count here)
     const whole = " " + norm(text) + " ";

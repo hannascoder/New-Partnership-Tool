@@ -296,6 +296,10 @@ pasting text is enough; media and NGOs stay on their two pages.
   language found but not switched on; Jerusalem is not assigned to a country.
 - Tested in the browser with the owner's sample mail and 5 invented texts. **Open:** the owner sends
   3-5 more real mails -> tune `skip_lines`, `places`, `extra_topic_words`.
+- **30.11.2026: tuned with 11 more real texts (a UN video newsletter)**, see CHANGELOG. Test texts are not
+  in the repo (only in the session). **Open question to the owner:** does the owner paste ONE story at a time,
+  or a whole newsletter? A whole newsletter pasted at once gives a mixed result (3 countries, 2 topics of
+  different stories); splitting it into stories (one result per story) is possible but not built.
 - **Stage 2 (next, after the owner's test):** mark outlets that reported on the subject in the last days
   (GDELT, open, no key; first test whether it answers reliably from the page / from a workflow).
 - Ideas noted: use headline / contact of the pasted mail in the "Send mail" template.

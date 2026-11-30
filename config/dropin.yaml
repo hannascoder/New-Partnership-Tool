@@ -15,8 +15,10 @@
 
 # ---- how many suggestions -------------------------------------------------
 max_topics: 3          # at most this many topic buttons are switched on
-min_topic_score: 2     # a strong word = 2 points, a context word = 1, in the headline = double
-topic_share: 0.4       # a topic needs at least this share of the best topic's points
+min_topic_score: 4     # a strong word = 2 points, a context word = 1, in the headline = double.
+                       # So a topic needs 2 different words or 1 in the headline - except the best topic,
+                       # which is always kept (one passing word such as "culture" must not add a topic)
+topic_share: 0.45      # a topic needs at least this share of the best topic's points
 max_countries: 3
 country_share: 0.34    # a country needs at least this share of the best country's points
                        # (so "funded by Germany" in a story about Lebanon does not add Germany)
@@ -63,6 +65,21 @@ ignore_phrases:
   - "Lake Chad"
   - "Panama Canal"
   - "Turkey meat"
+  - "United Nations"        # every UN text says it; it is not about "partnerships"
+  - "British Medical Journal"
+  - "British Medical Association"
+
+# Typing slips in pasted mails, repaired before reading: [regular expression, replacement].
+# ("Al" for "AI" is common when text is copied from a layout programme; "Al Jazeera" is not touched.)
+text_fixes:
+  - ["\\bAl (?=(weapons|systems|tools|models|chatbots|technology|technologies|and|in|is|are)\\b)", "AI "]
+  - ["\\b(of|and|by|with|using|on) Al\\b(?! [A-Z])", "\\1 AI"]
+  - ["\\bAl\\.", "AI."]
+
+# Places where the UN meets or has an office. A country that is found ONLY through such a place is
+# left out ("experts met in Nairobi" is not a Kenya story). With a country name or another place of the
+# same country in the text, they count as usual.
+weak_places: [Nairobi, Vienna, Bonn, Rome, Paris, Brussels, London, Washington, Addis Ababa, Bangkok, Dubai, Abu Dhabi, Doha, Sharm el-Sheikh, Belém, Baku, Geneva, Santiago]
 
 # ---- format -----------------------------------------------------------------
 # button under "Format & channel" -> words that show the material is of this kind
@@ -83,7 +100,7 @@ language_words: [subtitles, subtitled, subtitle, version, narration, voice-over,
 # (topic_keywords.yaml) but clear in a UN mail. They count like strong words.
 extra_topic_words:
   conflict_security: [peacekeeper, peace operation, peace operations, peacekeeping mission, unifil, minusca, undof, unficyp, hostilities, shelling, cessation of hostilities, blue line]
-  humanitarian: [humanitarian response, aid convoy, aid convoys, life-saving, lifesaving]
+  humanitarian: [displacement camp, displacement site, displacement sites, humanitarian response, aid convoy, aid convoys, life-saving, lifesaving]
   migration: [returnees, displaced, forcibly displaced]
   climate: [cop30, cop31, cop32, unfccc, climate summit]
   health: [who chief, world health organization, outbreak, vaccination campaign]
@@ -91,6 +108,9 @@ extra_topic_words:
   children_youth: [unicef, schoolchildren]
   gender_equality: [un women, women and girls]
   human_rights: [ohchr, human rights council, high commissioner for human rights, rights office]
+  technology: [ai, ai systems, ai weapons, algorithm, algorithms, chatbot, chatbots, deepfake, deepfakes]
+  cities: [housing, adequate housing, homes for all]
+  gender_equality: [widows, widowed, widow]
   disasters: [earthquake, cyclone, hurricane, floods, flooding, typhoon, drought]
 
 # ---- places -------------------------------------------------------------------
