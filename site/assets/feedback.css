@@ -17,3 +17,7 @@
 .fb-bar { position: sticky; bottom: 0; background: var(--surface); border-top: 1px solid var(--border); padding: 10px 16px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .fb-table-wrap { overflow-x: auto; }
 .mail-queue { font-size: 0.85rem; margin: 0 0 8px; }
+
+.fb-steps textarea { width: 100%; padding: 7px 8px; border: 1px solid var(--border); border-radius: 6px; font: inherit; margin-bottom: 6px; }
+.fb-steps button { margin: 0 6px 6px 0; }
+.fb-steps input[type=file] { padding: 4px; }

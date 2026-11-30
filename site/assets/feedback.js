@@ -21,20 +21,82 @@
     return { to: all[0] || "", bcc: all.slice(1) };
   }
 
+  /* ---------- contact list: lives ONLY in this browser (localStorage), never on a server or in the repository ---------- */
+  const KEY = "fb.contacts.v1";
+  const readStore = () => { try { const j = JSON.parse(localStorage.getItem(KEY) || "[]"); return Array.isArray(j) ? j : []; } catch (e) { return []; } };
+  const writeStore = (rows) => { try { localStorage.setItem(KEY, JSON.stringify(rows)); return true; } catch (e) { return false; } };
+  // CSV / pasted table parser: quotes, line breaks inside quotes, delimiter = tab (paste from Sheets), semicolon or comma
+  function parseTable(text) {
+    text = String(text || "").replace(/^﻿/, "");
+    const first = text.split(/\r?\n/, 1)[0] || "";
+    const count = (c) => first.split(c).length - 1;
+    const d = count("\t") > 0 ? "\t" : count(";") > count(",") ? ";" : ",";
+    const rows = []; let row = [], cell = "", q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === d) { row.push(cell); cell = ""; }
+      else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); cell = ""; if (row.some((x) => x.trim())) rows.push(row); row = []; }
+      else cell += c;
+    }
+    row.push(cell); if (row.some((x) => x.trim())) rows.push(row);
+    if (rows.length < 2) return [];
+    const head = rows[0].map((h) => h.trim().toLowerCase().replace(/[\s-]+/g, "_"));
+    return rows.slice(1).map((r) => { const o = {}; head.forEach((h, i) => { if (h) o[h] = String(r[i] ?? "").trim(); }); return o; }).filter((o) => o.name);
+  }
+  const keyOf = (r) => (r.group_code || r.name || "").toLowerCase();
+  function addRows(newRows, replace) {
+    const have = replace ? [] : readStore(), idx = new Map(have.map((r, i) => [keyOf(r), i]));
+    let added = 0, updated = 0;
+    newRows.forEach((r) => { const k = keyOf(r); if (idx.has(k)) { have[idx.get(k)] = r; updated++; } else { idx.set(k, have.length); have.push(r); added++; } });
+    if (!writeStore(have)) { $("fbImportMsg").textContent = "Your browser does not allow saving here (private window?). The list works until you close the page."; }
+    ROWS = have; resetView();
+    return { added, updated, total: have.length };
+  }
+  function resetView() { selected.clear(); Object.keys(modeOverride).forEach((k) => delete modeOverride[k]); drawFilters(); apply(); banner(); }
+  function banner() {
+    $("fbBanner").innerHTML = ROWS.length && ROWS.demo ? '<div class="fb-banner"><b>Demo data.</b> Made-up entries with example.org addresses. Import your own list below (or load the Model UN starter list).</div>' : "";
+    $("fbListInfo").textContent = ROWS.demo ? "No list saved yet (showing demo data)." : `${ROWS.length} groups saved in this browser only.`;
+  }
+  async function showDemoIfEmpty() {
+    const st = readStore();
+    if (st.length) { ROWS = st; return; }
+    ROWS = (await (await fetch("data/feedback-demo.json")).json()).contacts || []; ROWS.demo = true;
+  }
+  async function fetchPublic(path) { return parseTable(await (await fetch(path)).text()); }
+  function wireImport() {
+    const msg = (t) => { $("fbImportMsg").textContent = t; };
+    const done = (res, what) => msg(`${what}: ${res.added} added, ${res.updated} updated, ${res.total} groups in total.`);
+    $("fbFile").onchange = async (e) => {
+      const f = e.target.files[0]; if (!f) return;
+      const rows = parseTable(await f.text());
+      if (!rows.length) { msg("No rows found. The first row must contain the column names (see the template)."); return; }
+      done(addRows(rows, $("fbReplace").checked), "File imported"); e.target.value = "";
+    };
+    $("fbPasteBtn").onclick = () => {
+      const rows = parseTable($("fbPaste").value);
+      if (!rows.length) { msg("Nothing found. In Google Sheets select all cells (including the first row with the column names), copy, and paste here."); return; }
+      done(addRows(rows, $("fbReplace").checked), "Pasted list imported"); $("fbPaste").value = "";
+    };
+    $("fbStarter").onclick = async () => done(addRows(await fetchPublic("data/feedback-modelun.csv"), false), "Model UN starter list added");
+    $("fbBackup").onclick = () => {
+      const cols = CFG.columns, esc2 = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+      const csv = [cols.join(","), ...readStore().map((r) => cols.map((c) => esc2(r[c])).join(","))].join("\r\n");
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" }));
+      a.download = "feedback-contacts-backup.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    $("fbClear").onclick = async () => {
+      if (!confirm("Remove the saved contact list from this browser? (Download a backup first if you need it.)")) return;
+      try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
+      await showDemoIfEmpty(); resetView(); msg("List removed.");
+    };
+  }
+
   async function load() {
     CFG = await (await fetch("data/feedback-config.json")).json();
-    let data;
-    try {
-      const r = await fetch("/api/contacts", { cache: "no-store" });
-      if (!r.ok) throw new Error(String(r.status));
-      data = await r.json();
-      $("fbBanner").innerHTML = "";
-    } catch (e) {
-      data = await (await fetch("data/feedback-demo.json")).json();
-      $("fbBanner").innerHTML = '<div class="fb-banner"><b>Demo data.</b> The private Google Sheet is not connected yet (or you are viewing this page locally). The entries below are made up and use example.org addresses. See docs/FEEDBACK_PLAN.md, step F1b.</div>';
-    }
-    ROWS = data.contacts || [];
-    init();
+    await showDemoIfEmpty();
+    wireImport(); init(); banner();
   }
 
   function init() {

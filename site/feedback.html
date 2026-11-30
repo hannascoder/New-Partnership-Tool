@@ -27,10 +27,25 @@
 
 <main class="fb-wrap">
   <h2 style="margin-top:0">Get feedback on a UN product</h2>
-  <p class="hint">Choose the groups you want to ask, choose the product, and the tool prepares the mail with the survey link. You send the mail yourself. Contacts come from your private Google Sheet.</p>
+  <p class="hint">Choose the groups you want to ask, choose the product, and the tool prepares the mail with the survey link. You send the mail yourself. Contacts stay in this browser.</p>
   <div id="fbBanner"></div>
 
-  <h2>1. Product and survey</h2>
+  <h2>1. Your contact list</h2>
+  <div class="fb-steps">
+    <div><label>Import from a file</label><input id="fbFile" type="file" accept=".csv,.tsv,.txt,text/csv">
+      <p class="hint"><a href="data/feedback-template.csv" download>Download the template (CSV)</a> with the column names.</p></div>
+    <div><label for="fbPaste">Or paste from Google Sheets</label><textarea id="fbPaste" rows="3" placeholder="Select all cells in your Sheet (with the first row), copy, paste here"></textarea>
+      <button class="btn-quiet" id="fbPasteBtn" type="button">Import pasted list</button></div>
+    <div><label>More</label>
+      <button class="btn-quiet" id="fbStarter" type="button">Add the Model UN starter list</button>
+      <button class="btn-quiet" id="fbBackup" type="button">Download backup</button>
+      <button class="btn-quiet" id="fbClear" type="button">Remove saved list</button>
+      <label class="hint" style="font-weight:400"><input type="checkbox" id="fbReplace"> Replace the saved list instead of adding to it</label></div>
+  </div>
+  <p class="hint" id="fbListInfo"></p><p class="hint" id="fbImportMsg" role="status"></p>
+  <p class="hint">Your contacts are saved <b>only in this browser</b> (not on a server, not in the public repository). Keep your master list in Google Sheets and import it again after changes; same group code or name = updated. Use "Download backup" to move the list to another computer.</p>
+
+  <h2>2. Product and survey</h2>
   <div class="fb-steps">
     <div><label for="fbProduct">UN product</label><select id="fbProduct"></select></div>
     <div><label for="fbLink">Survey link (Google Forms)</label><input id="fbLink" type="url" placeholder="https://forms.gle/…  (add {group} where the group code goes)">
@@ -38,7 +53,7 @@
     <div><label for="fbDays">Days to answer</label><input id="fbDays" type="number" min="1" max="60"><p class="hint" id="fbDeadline"></p></div>
   </div>
 
-  <h2>2. Who do you want to ask?</h2>
+  <h2>3. Who do you want to ask?</h2>
   <div class="fb-filters" id="fbFilters"></div>
   <p class="hint" id="fbCount"></p>
   <div class="fb-table-wrap"><table class="fb-table" id="fbTable"></table></div>

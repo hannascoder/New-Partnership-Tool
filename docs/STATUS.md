@@ -3,7 +3,7 @@
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
 ## Next feature (24.11.2026): Get feedback
-Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built 24.11.2026 (demo data), waiting for the owner's check; then F1b.
+Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built; since 30.11.2026 contacts are imported on the page and kept in the browser (no Worker). Next: F2 (survey).
 
 ## Live
 https://new-partnership-tool.hannacstevens.workers.dev (Cloudflare Access login). Every merge to `main`

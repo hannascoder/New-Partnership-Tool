@@ -76,3 +76,15 @@ FEEDBACK_SHEET_ID) and the Model UN suggestion list into the Sheet.
 from the group websites for Zeppelin (mun@zeppelin-university.net), FU Berlin (programme office) and Münster (MUIMUN).
 Bamberg, LMU, Jena: only university-wide addresses -> not copied. Erfurt, CBS: page not reachable. Rest: no address yet.
 Note: the cloud session's network allow-list (environment "New-Partnership-Tool") got the German university hosts added.
+
+## CHANGE 30.11.2026: no Worker, no service account
+The Google service account + Cloudflare Worker route (F1b) was tried and dropped (setup too fiddly: sheet_404 after several rounds).
+New design, simpler and still private and free:
+- The contact list is imported on the page (CSV file, or paste from Google Sheets) and saved ONLY in the owner's browser
+  (localStorage). Same group code / name = updated. "Download backup" moves it to another computer. The master list can stay in
+  Google Sheets (copy or export, import again after changes). Colleagues do not share the list (known limit).
+- `worker/` removed, `wrangler.jsonc` back to static assets only. The owner can delete the service account key in Google Cloud
+  (IAM & Admin > Service Accounts > feedback-reader > Keys) and the two Cloudflare secrets.
+- F1b is obsolete. F3 (evaluation): the answers of the Google Form (anonymous) are read in the browser too: upload the CSV of the
+  responses, or paste the link of the response Sheet "Publish to web > CSV".
+- Public starter list `site/data/feedback-modelun.csv` (button "Add the Model UN starter list"); template `site/data/feedback-template.csv`.
