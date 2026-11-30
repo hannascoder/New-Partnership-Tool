@@ -52,10 +52,14 @@ size_tier:
     description: "Few sources and no Wikipedia presence: typically local or niche outlets."
   - id: mini
     label: Mini
-    description: "Only one source and nothing else known (no Wikipedia, no recent articles): typically a very small local or community outlet."
+    description: "Only one source and nothing else verified (no Wikipedia, no working website check, no contact), but a website address is known: it can be looked up by hand."
+  - id: micro
+    label: Micro (name only)
+    description: "Only a name in one source: no website, no contact. Hard to reach; shown so that nothing is hidden."
 size_tier_note: >-
   An estimate from public signals (Wikipedia language versions, number of independent sources, working website,
-  recent articles), not a measured audience. Use it to find outlets that are not yet well-known.
+  recent articles), not a measured audience. Use it to find outlets that are not yet well-known. "Mini" and "Micro"
+  are the least documented: nearly all have only one source and no verified website or contact.
 
 # Why an outlet counts as reaching a country (field audience_basis).
 audience_basis:
