@@ -1,39 +1,39 @@
 {
   "source": "ngo",
-  "fetched_at": "2026-11-11T18:55:35Z",
+  "fetched_at": "2026-11-30T19:37:38Z",
   "records": 0,
   "pages": {
     "ecosoc_status_general": {
-      "ok": true,
-      "bytes": 45703
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/withOutLogin.do?method=getOrgsByConsultativeCode&orgByConsCode=1&orgByConsName=General (HTTP Error 404: Not Found)"
     },
     "ecosoc_status_special": {
-      "ok": true,
-      "bytes": 46190
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/withOutLogin.do?method=getOrgsByConsultativeCode&orgByConsCode=2&orgByConsName=Special (HTTP Error 404: Not Found)"
     },
     "ecosoc_status_roster": {
-      "ok": true,
-      "bytes": 45988
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/withOutLogin.do?method=getOrgsByConsultativeCode&orgByConsCode=3&orgByConsName=Roster (Remote end closed connection without response)"
     },
     "ecosoc_field_gender": {
-      "ok": true,
-      "bytes": 45057
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/withOutLogin.do?method=getFieldsOfActivityCode&orgByFieldOfActivityCode=3&orgByFieldOfActivityName=Gender%20Issues%20and%20Advancement%20of%20Women (HTTP Error 404: Not Found)"
     },
     "ecosoc_type_media": {
-      "ok": true,
-      "bytes": 43062
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/withOutLogin.do?method=getOrgsByTypesCode&orgTypeCode=7&orgTypName=Media (HTTP Error 404: Not Found)"
     },
     "ecosoc_aow_search": {
-      "ok": true,
-      "bytes": 25920
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/displayAowSearch.do?method=search&sessionCheck=false (Remote end closed connection without response)"
     },
     "ecosoc_advanced_search": {
-      "ok": true,
-      "bytes": 249322
+      "ok": false,
+      "error": "failed after 4 tries: https://esango.un.org/civilsociety/displayAdvancedSearch.do?method=search&sessionCheck=false (HTTP Error 404: Not Found)"
     },
     "un_geneva_ngo_list": {
       "ok": true,
-      "bytes": 1008806
+      "bytes": 1010457
     },
     "desa_cosp_list": {
       "ok": false,
