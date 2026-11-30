@@ -504,6 +504,7 @@ def main():
                        "freedom": atlas.get(c["iso3"])}
                       for c in countries],
         "regions": {k: sorted(v) for k, v in sorted(regions.items())},
+        "extra_regions": yaml.safe_load((CFG / "regions_extra.yaml").read_text(encoding="utf-8")) or {},
         "language_buttons": sorted(({"code": r["code"], "name": r["name"], "order": int(r["button"])}
                                     for r in langs_all.values() if r["button"]), key=lambda x: x["order"]),
         "languages": sorted(({"code": c, "name": langs_all[c]["name"]} for c in used_langs if c in langs_all),
