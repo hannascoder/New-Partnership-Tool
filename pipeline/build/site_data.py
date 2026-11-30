@@ -229,16 +229,18 @@ def main():
         for i, o in enumerate(lst, 1):
             o["_rank"] = i
 
-    # size tier ("Well-known / Mid-size / Small"): config/rules.yaml size_tier; 1 well-known / 2 mid / 3 small / 4 mini in the data (sz)
+    # size tier ("Well-known / Mid-size / Small"): config/rules.yaml size_tier; 1 well-known / 2 mid / 3 small / 4 mini / 5 micro in the data (sz)
     st = rules.get("size_tier") or {}
-    def tier_of(score, rank):
+    def tier_of(score, rank, has_site=True):
         if score >= st.get("well_known_score", 15) or (rank <= st.get("well_known_rank", 10) and score >= st.get("well_known_rank_min_score", 5)):
             return 1
         if score >= st.get("mid_score", 6) or rank <= st.get("mid_rank", 50):
             return 2
-        return 4 if score < st.get("mini_score", 0) else 3
+        if score < st.get("mini_score", 0):
+            return 4 if has_site else 5  # 5 = micro: only a name
+        return 3
     for o in outlets:
-        o["_tier"] = tier_of(o["_score"], o["_rank"])
+        o["_tier"] = tier_of(o["_score"], o["_rank"], bool(o.get("website")))
 
     # a name in another script than the outlet's languages -> a name in Latin letters (rules.yaml name_scripts)
     SCRIPT_RX = {"Arabic": r"[\u0600-\u06FF]", "Cyrillic": r"[\u0400-\u04FF]", "CJK": r"[\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
@@ -363,10 +365,24 @@ def main():
         lst.sort(key=lambda o: (-o["_prom"], (o["name"] or "").lower()))
         for i, o in enumerate(lst, 1):
             o["_rank"] = i
+    nst = ngo_cfg.get("size_tier") or {}
+
+    def ngo_tier(o):  # config/ngo.yaml size_tier
+        us, wl, ai, ns = set(o["ngo"]["un_status"]), o.get("wikipedia_languages") or 0, len(o.get("active_in") or []), len(o["sources"])
+        wk, md = nst.get("well_known") or {}, nst.get("mid") or {}
+        if "ecosoc_general" in us or wl >= wk.get("wikipedia_languages", 99) or ai >= wk.get("countries", 99):
+            return 1
+        if wl >= md.get("wikipedia_languages", 99) or ai >= md.get("countries", 99) or ns >= md.get("sources", 99) \
+                or (us & {"ecosoc_special", "ecosoc_roster"} and (ns >= 2 or ai >= 2 or wl >= 1)):
+            return 2
+        if (us - {"ecosoc_registered"}) or ns >= 2 or wl >= 1 or ai >= 1:
+            return 3
+        return 4 if (o.get("website") or o.get("email")) else 5
     ngo_out = []
     for o in ngos:
         o.setdefault("alt_names", [])
         o.setdefault("_score", o["_prom"])
+        o["_tier"] = ngo_tier(o)
         e = build_entry(o)
         e["ng"] = 1
         e["us"] = o["ngo"]["un_status"]
@@ -457,7 +473,7 @@ def main():
                     if (oc.get("so") or {}).get(k) and not u.startswith("http"):
                         e["so"][k] = oc["so"][k].replace("{}", u)
                 e["ms"] = 1  # not found in the sources at the last update
-                e.setdefault("sz", tier_of(e["p"], e["r"]))  # outlets kept from the last update
+                e.setdefault("sz", tier_of(e["p"], e["r"], bool(e.get("w"))))  # outlets kept from the last update
                 out.append(e)
                 carried.append(e)
         with open(mf, "w", encoding="utf-8") as fh:  # one outlet per line
@@ -512,7 +528,7 @@ def main():
         "email_templates": yaml.safe_load(open(CFG / "email_templates.yaml", encoding="utf-8")),  # "Send mail"
         "ngo": {k: ngo_cfg[k] for k in ("un_status", "only_ecosoc_label", "hide_registered_label", "hq_only_label",
                                         "geo_scope", "page_hint", "page_title", "all_status_label", "un_partner", "org_kind",
-                                        "optional_types_label", "optional_types_hint")}
+                                        "optional_types_label", "optional_types_hint", "size_tier_note")}
                | {"gc_status_note": yaml.safe_load(open(CFG / "sources" / "global_compact.yaml", encoding="utf-8"))["status_note"]}
                | {"type_of_work": [{"id": t["id"], "label": t["label"]} for t in ngo_cfg["type_of_work"]],
                   "count": len(ngo_out)},

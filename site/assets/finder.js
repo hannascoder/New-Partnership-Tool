@@ -74,7 +74,7 @@
   const SOFT = ["tp", "sub", "au", "un"];
   const countsNow = (e) => S.weak || e[1] < 3 || e[0] === "general_news";
   /* a button that is not offered on this page (categories.yaml hide_on: the same list as another filter) */
-  const TIERS = [null, "well_known", "mid", "small", "mini"];  // outlet field sz (pipeline/build/site_data.py)
+  const TIERS = [null, "well_known", "mid", "small", "mini", "micro"];  // outlet field sz (pipeline/build/site_data.py)
   const TIER_LABEL = {}; // filled from config in init
   const scopeKnown = (o) => !!(o.sc && o.sc[0] !== "unknown");
   const scopeEstimated = (o) => scopeKnown(o) && /^Estimate/.test(CFG.why[o.sc[1]] || "");
@@ -422,7 +422,7 @@
     $("f-scope").append(chip(counted("scope", "unknown", "Unknown"), false, fu, { title: "No information on the reach in the sources. Some of these are estimated from other hints (see the card)." }));
     if ($("f-tier")) {
       C.size_tier.forEach((t) => $("f-tier").append(chip(counted("tier", t.id, esc(t.label)), false, toggle(S.tier, t.id), { title: t.description || "" })));
-      $("tierNote").textContent = C.size_tier_note || "";
+      $("tierNote").textContent = (MODE === "ngo" && (CFG.ngo || {}).size_tier_note) || C.size_tier_note || "";
     }
   }
 
@@ -687,7 +687,7 @@
       ${o.o && !o.ng ? `<p class="row"><b>Type:</b> ${esc((C.org_type.find((x) => x.id === o.o[0]) || {}).label || o.o[0])} ${reason(CFG.why[o.o[1]])}</p>` : ""}
       ${o.oa ? row("Also listed as", esc(o.oa.map((t) => (C.org_type.find((x) => x.id === t) || {}).label || t).join(", "))) : ""}
       ${ownRow}
-      ${o.sc && o.sc[0] !== "unknown" ? `<p class="row"><b>Scope:</b> ${esc(scopeText(o))} ${reason(CFG.why[o.sc[1]])}</p>` : ""}${!o.ng && o.sz ? `<p class="row"><b>Size:</b> ${esc(TIER_LABEL[TIERS[o.sz]] || "")} <span class="why">(estimate from public signals)</span></p>` : ""}
+      ${o.sc && o.sc[0] !== "unknown" ? `<p class="row"><b>Scope:</b> ${esc(scopeText(o))} ${reason(CFG.why[o.sc[1]])}</p>` : ""}${o.sz ? `<p class="row"><b>Size:</b> ${esc(TIER_LABEL[TIERS[o.sz]] || "")} <span class="why">(estimate from public signals)</span></p>` : ""}
       ${o.ng && o.pu ? `<p class="row"><b>ECOSOC:</b> <a href="${esc(o.pu)}" target="_blank" rel="noopener">ECOSOC profile ↗</a></p>` : ""}
       ${gcRow}
       ${o.ng && o.nt ? `<p class="row"><b>Type of work:</b></p><ul class="reasons">${o.nt.map((t) => `<li><b>${esc(lab(N.type_of_work || [], t[0]))}</b> ${reason(CFG.why[t[1]] || "")}</li>`).join("")}</ul>` : ""}
@@ -867,7 +867,7 @@
         type: [o.up ? (N.un_partner || {}).label || "Existing UN partner" : ""].concat((o.us || []).map((u) => lab(N.un_status || [], u) + (u === "un_global_compact" && o.gc && o.gc[0] ? " since " + o.gc[0] : ""))).filter(Boolean).join(", "),
         country: k.name || o.c,
         reaches: (o.ca || []).map((c) => (K[c] || {}).name || c).join(", "),
-        scope: scopeKnown(o) ? scopeText(o) : "",
+        scope: scopeKnown(o) ? scopeText(o) : "", size: TIER_LABEL[TIERS[o.sz]] || "",
         languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "),
         channels: (o.nt || []).map((t) => lab(N.type_of_work || [], t[0])).join(", "),
         ownership: o.ds || "",
@@ -925,11 +925,11 @@
     file: "partner-finder-ngos",
     note: "Orientation only. Please confirm that an NGO is active before contacting it.",
     cols: [["name", "Name", 24], ["type", "UN status", 18], ["country", "Based in", 14], ["reaches", "Also active in", 20],
-      ["scope", "Geographic scope", 13], ["languages", "Languages", 16], ["channels", "Type of work", 16], ["ownership", "Description", 34],
+      ["scope", "Geographic scope", 13], ["size", "Size", 14], ["languages", "Languages", 16], ["channels", "Type of work", 16], ["ownership", "Description", 34],
       ["topic", "Topic", 16], ["audience", "Target audience", 14], ["unProfile", "UN profile pages", 16], ["website", "Website", 20],
       ["contact", "Contact", 19], ["social", "Social media", 16], ["notes", "Notes", 18]],
     groups: {
-      outlet: [["name", ""], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["channels", "Type of work"]],
+      outlet: [["name", ""], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["size", "Size"], ["channels", "Type of work"]],
       reach: [["ownership", ""], ["reaches", "Also active in"], ["languages", "Languages"], ["topic", "Topic"], ["audience", "Target audience"]],
       more: [["unProfile", "UN profile pages"], ["social", "Social media"], ["notes", "Notes"]] },
     portrait: [["outlet", "NGO", 50], ["reach", "Description & work", 66], ["website", "Website", 26], ["contact", "Contact", 26], ["more", "ECOSOC, social media & notes", 26]],
