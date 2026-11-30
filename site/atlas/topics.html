@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Live topic intelligence for UN communications: what the world is looking up, tracked daily across 22 language editions of Wikipedia and the GDELT news monitor.">
+<link rel="icon" href="assets/un_emblem.png" type="image/png">
+<link rel="stylesheet" href="assets/atlas.css">
+<link rel="alternate" type="application/rss+xml" title="Topic movers · Audience Intelligence Atlas" href="data/trends/movers_feed.xml">
+<title>Topic Explorer · Audience Intelligence Atlas</title>
+<style>
+    * { margin: 0; padding: 0; }
+
+  .layout { display: grid; grid-template-columns: 320px 1fr; gap: 16px;
+            max-width: 1200px; margin: 16px auto; padding: 0 16px; }
+  @media (max-width: 820px) { .layout { grid-template-columns: 1fr; } }
+
+  .card { background: var(--surface); border: 1px solid var(--border);
+          border-radius: var(--radius); box-shadow: var(--shadow); }
+
+  /* left: topic list */
+  .list { padding: 10px; max-height: calc(100vh - 130px); overflow-y: auto; }
+  .list input { width: 100%; padding: 8px 10px; border: 1px solid var(--border);
+    border-radius: var(--r-sm); font-size: 16px; margin-bottom: 8px; font-family: inherit; }
+  .cat { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--muted-2);
+         text-transform: uppercase; margin: 12px 6px 4px; }
+  .topic-row { display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 8px; border-radius: var(--r-sm); cursor: pointer; font-size: 13px; }
+  .topic-row:hover { background: var(--accent-soft); }
+  .topic-row.active { background: var(--accent-soft); font-weight: 600; }
+  .topic-row.unscored { cursor: default; color: var(--muted-2); }
+  .topic-row.unscored:hover { background: none; }
+  .drive-note { font-size: 11px; color: var(--muted-2); white-space: nowrap; }
+
+  /* right: detail */
+  .detail { padding: 20px; }
+  .detail h1 { font-size: 22px; margin-bottom: 2px; }
+  .detail .sub { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+  .kpis { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .kpi { background: var(--bg); border: 1px solid var(--border-soft); border-radius: var(--r-sm);
+         padding: 10px 14px; min-width: 130px; }
+  .kpi .v { font-size: 20px; font-weight: 700; }
+  .kpi .l { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  h3.sect { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--muted-2);
+            text-transform: uppercase; margin: 18px 0 8px; }
+  svg.spark { width: 100%; height: 130px; display: block; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border-soft); }
+  th { font-size: 11px; color: var(--muted-2); text-transform: uppercase; letter-spacing: 0.5px; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .up { color: var(--positive); } .down { color: var(--danger); }
+  .note { font-size: 11px; color: var(--muted-2); margin-top: 14px; line-height: 1.5; }
+  .detail-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .range-bar { padding: 10px 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .range-bar .rb-label { font-size: 11px; font-weight: 700; letter-spacing: 0.8px;
+    color: var(--muted-2); text-transform: uppercase; margin-right: 2px; }
+  .range-bar .rb-chip { border: 1px solid var(--border); background: var(--surface);
+    color: var(--muted); font: inherit; font-size: 12px; padding: 4px 12px;
+    border-radius: var(--r-pill); cursor: pointer; }
+  .range-bar .rb-chip:hover { color: var(--un-blue-dark); border-color: var(--un-blue); }
+  .range-bar .rb-chip[aria-pressed="true"] { background: var(--accent-soft);
+    color: var(--un-blue-dark); border-color: var(--un-blue); font-weight: 600; }
+  .range-bar input[type="date"] { font: inherit; font-size: 12px; padding: 3px 6px;
+    border: 1px solid var(--border); border-radius: var(--r-sm); color: var(--ink);
+    background: var(--surface); }
+  .range-bar .rb-note { font-size: 11px; color: var(--muted-2); flex-basis: 100%; }
+  .range-banner { background: var(--accent-soft); border: 1px solid #CBE8F8;
+    border-radius: var(--r-sm); padding: 7px 10px; font-size: 12px; margin-bottom: 12px; }
+  .movers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  @media (max-width: 600px) { .movers { grid-template-columns: 1fr; } }
+  .movers .topic-row { border: 1px solid var(--border-soft); }
+  .empty { color: var(--muted-2); font-size: 13px; padding: 8px; }
+
+  /* section heading with an action on its right (the CSV download) */
+  .sect-head { display: flex; align-items: baseline; justify-content: space-between;
+               gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+  .sect-head h3.sect { margin: 0; }
+  a.btn-quiet { text-decoration: none; display: inline-block; }
+  .mover-tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+                 margin: 10px 0 2px; }
+
+  /* topic-comparison overlay (2026-08-18) */
+  .cmp-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 8px; }
+  .cmp-bar .cmp-label { font-size: 11px; font-weight: 700; letter-spacing: 0.8px;
+    color: var(--muted-2); text-transform: uppercase; }
+  .cmp-bar select { font: inherit; font-size: 12px; padding: 4px 6px;
+    border: 1px solid var(--border); border-radius: var(--r-sm);
+    color: var(--ink); background: var(--surface); max-width: 220px; }
+  .cmp-bar .btn-quiet[aria-pressed="true"] { background: var(--accent-soft);
+    color: var(--un-blue-dark); border-color: var(--un-blue); font-weight: 600; }
+  .cmp-chip { display: inline-flex; align-items: center; gap: 6px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    font-size: 12px; padding: 3px 10px; border-radius: var(--r-pill); }
+  .cmp-chip button { border: 0; background: none; font: inherit; cursor: pointer;
+    color: var(--muted); padding: 0 2px; line-height: 1; }
+  .cmp-chip button:hover { color: var(--danger); }
+  .cmp-legend { display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+    font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .cmp-legend .key { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* Print / save-as-PDF (2026-08-18): the current pane prints as a clean
+     document; every control (topic list, range bar, buttons, selects)
+     stays on screen only. The chart legend prints - it explains the lines.
+     The hidden footer carries the page's provenance and its decision-support
+     disclaimer, so a ::before header restores both on paper (same pattern as
+     finder.html), and .screen-only marks sentences that point at on-screen
+     controls, which would dangle in a document. Link URLs are expanded in
+     the printed Sources list because paper cannot be clicked. */
+  @media print {
+    header.site, footer.site, .list, .range-bar, .mover-tools, .cmp-bar,
+    .sect-head .btn-quiet, #te-range-slot, .screen-only { display: none !important; }
+    .layout { display: block; max-width: none; margin: 0; padding: 0; }
+    .card { border: 0; box-shadow: none; border-radius: 0; }
+    .detail { padding: 0; }
+    .detail::before { content: "Audience Intelligence Atlas · United Nations · Attention trends are decision support, not a measure of media coverage or public opinion";
+      display: block; font-size: 11px; color: #555;
+      border-bottom: 1px solid #ccc; padding-bottom: 6px; margin-bottom: 10px; }
+    .sources a::after { content: " (" attr(href) ")"; }
+    body { background: #fff; }
+    svg.spark { break-inside: avoid; }
+  }
+
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#detail">Skip to topic detail</a>
+<header class="site">
+  <div class="brand">
+    <a href="index.html" aria-label="United Nations emblem, back to the map" style="display:block; line-height:0;">
+      <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    </a>
+    <div>
+      <div class="title">Topic Explorer</div>
+      <div class="subtitle">Live topic intelligence · UN-relevant topics tracked daily · 22 languages</div>
+    </div>
+  </div>
+  <nav aria-label="Atlas pages">
+    <a href="../">Partner Finder</a>
+    <a href="index.html">Map</a>
+    <a href="topics.html" aria-current="page">Topic Explorer</a>
+    <a href="finder.html">Market Finder</a>
+    <a href="compare.html">Compare</a>
+    <a href="ask.html">AI Analyst</a>
+  </nav>
+</header>
+
+<div class="layout" role="main">
+  <div class="card list" id="topic-list">
+    <input id="search" type="search" placeholder="Search topics…" aria-label="Search topics">
+    <div id="list-body"><div class="empty">Loading topics…</div></div>
+  </div>
+
+  <div class="detail-col">
+    <div class="card range-bar" id="range-bar" role="group" aria-label="Trend window"></div>
+    <div class="card detail" id="detail">
+      <div class="empty">Loading…</div>
+    </div>
+  </div>
+</div>
+
+<footer class="site">
+  <div>© 2026 · United Nations · Audience Intelligence Atlas</div>
+  <div>Attention trends are decision support, not a measure of media coverage or public opinion.</div>
+  <div><a href="https://github.com/Shakcoder/UN-Media-Consumption-Map-/issues/new" target="_blank" rel="noopener">Report an error</a></div>
+</footer>
+
+<script src="assets/date-range.js"></script>
+<script src="assets/atlas-csv.js"></script>
+<script>
+let COUNTRY_NAMES = {};   // iso3 -> display name, loaded from static_countries.json
+fetch("data/static_countries.json").then(r => r.ok ? r.json() : {}).then(d => {
+  for (const [iso, c] of Object.entries(d))
+    if (c && typeof c === "object" && c.name) COUNTRY_NAMES[iso] = c.name_full || c.name;
+}).catch(() => {});
+// GDELT attributes some outlets to territories outside the Atlas's 195
+// UN members — name them for display, but never link them to the analyst
+// (it has no data for them and would answer something else)
+const TERRITORY_NAMES = { GUM: "Guam", HKG: "Hong Kong", MYT: "Mayotte", TWN: "Taiwan" };
+const countryLabel = (iso3) => COUNTRY_NAMES[iso3] ? `${COUNTRY_NAMES[iso3]} (${iso3})`
+  : TERRITORY_NAMES[iso3] ? `${TERRITORY_NAMES[iso3]} (${iso3}, territory — outside the Atlas's 195)` : iso3;
+
+const LANG_NAMES = {en:"English", fr:"French", es:"Spanish", ar:"Arabic", pt:"Portuguese",
+  ru:"Russian", zh:"Chinese", hi:"Hindi", bn:"Bengali", id:"Indonesian", sw:"Swahili",
+  ha:"Hausa", am:"Amharic", ur:"Urdu", fa:"Persian", tr:"Turkish", vi:"Vietnamese",
+  th:"Thai", ja:"Japanese", de:"German", uk:"Ukrainian", ko:"Korean"};
+const CAT_LABELS = {climate:"Climate & environment", health:"Health",
+  humanitarian:"Humanitarian & migration", peace:"Peace & security",
+  rights:"Rights & governance", development:"Development & economy",
+  education:"Education & children", technology:"Technology & digital",
+  infrastructure:"Energy, food, water & urban", institutions:"UN & institutions"};
+
+let DATA = null, activeQid = null;
+
+/* Every string below comes from data/trends/*.json and is injected via
+   innerHTML. Those files are machine-generated from Wikidata labels and
+   GDELT country names, so a stray "<" or "&" would break the markup — and
+   any future source that carried markup would execute it. Escaped at the
+   point of interpolation, matching ask.html and finder.html. */
+const esc = (s) => String(s == null ? "" : s)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+  .replace(/"/g, "&quot;");
+
+
+/* ==========================================================================
+   RANGE VIEW (2026-08-18). A custom trend window computed IN THE BROWSER
+   from the same raw daily series the pipeline reads, under the same rules.
+
+   Consistency contract (owner requirement): the DEFAULT view renders the
+   pipeline's published figures VERBATIM — selecting "Daily view" never
+   recomputes anything, so what you saw before this feature exists is what
+   you see now, bit for bit. Custom windows are computed by a line-for-line
+   port of scripts/compute_topic_intelligence.py (same floors, same
+   symmetric basis, same quarantine exclusions, SAME ROUNDING order), and
+   __rangeGoldenTest() proves the port: it recomputes the pipeline's own
+   7-day window and diffs every topic against the published velocity.
+   Keep this block in lockstep with the Python when either changes.
+
+   ARCHIVE TIER (2026-08-18). A window whose start predates the live
+   120-day store is computed from data/trends/attention_archive.json:
+   one GLOBAL daily total per topic (tracked language editions summed),
+   back to 2024. Loaded only when such a window is actually requested.
+   Its own contract: per-language detail, the "driven by" cue and the
+   access-method quarantine screen exist ONLY inside the live window —
+   archive figures before August 2026 were never screened, and history
+   is attention to each topic's CURRENT article titles (the file's _meta
+   says the same). For every day both files cover, the archive equals
+   the live file's non-quarantined per-day sums cell for cell: the daily
+   engine re-derives that section (scripts/update_attention_archive.py),
+   validate_atlas.py enforces it, and __archiveGoldenTest() proves it
+   from the browser. Window scoring reuses seriesWindowStats() verbatim,
+   with the INCLUDE_FLOOR applied to the global total (the per-language
+   floors need per-language data, which the archive deliberately lacks).
+   ========================================================================== */
+const RANGE_RULES = {
+  INCLUDE_FLOOR: 25, RISING_FLOOR: 150, RISING: 0.30, FALLING: -0.25,
+  BASE_DAYS: 30, MIN_BASE_DAYS: 15,
+  // the pipeline requires 4 of 7 recent days; shorter windows require the
+  // same fraction, and a 1-day window requires that day
+  minWindowDays: (n) => Math.max(1, Math.ceil(n * 4 / 7)),
+};
+let RANGE = null;        // {start:"YYYY-MM-DD", end:"YYYY-MM-DD"} | null = daily view
+let RANGE_VM = null;     // computed view-model for RANGE
+let RAW = null, GDELT_RAW = null, RAW_LOADING = null;
+let ARCH = null, ARCH_LOADING = null;   // long-term global archive, loaded on demand
+// The archive's axis starts 2024-01-01 (its _meta.start, checked when it
+// loads); the earliest selectable window start leaves the 30 baseline days
+// before it in-store — the same rule the live clamp applies.
+const ARCHIVE_MIN_START = "2024-01-31";
+
+const dAdd = (iso, days) => {
+  const d = new Date(iso + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+};
+const dDiff = (a, b) => Math.round((new Date(b + "T00:00:00Z") - new Date(a + "T00:00:00Z")) / 86400000);
+// Python's round() is half-to-even; Math.round is half-up. The golden test
+// caught the difference at 0.002 on boundary values, so the port rounds the
+// way the pipeline does.
+const bankers = (x, dp) => {
+  const m = Math.pow(10, dp), y = x * m, f = Math.floor(y), diff = y - f;
+  const r = diff > 0.5 ? f + 1 : diff < 0.5 ? f : (f % 2 === 0 ? f : f + 1);
+  return r / m;
+};
+const r1 = (x) => bankers(x, 1);
+const r3 = (x) => bankers(x, 3);
+
+async function loadRaw() {
+  if (RAW && GDELT_RAW) return;
+  if (!RAW_LOADING) RAW_LOADING = Promise.all([
+    fetch("data/trends/wiki_pageviews.json", { cache: "no-cache" }).then(r => r.json()),
+    fetch("data/trends/gdelt_coverage.json", { cache: "no-cache" }).then(r => r.json()).catch(() => null),
+  ]).then(([w, g]) => { RAW = w; GDELT_RAW = g; });
+  return RAW_LOADING;
+}
+
+/* The ~1 MB archive is fetched only when a pre-live-window range is actually
+   requested — the daily view and live-window ranges never pay for it. On any
+   failure ARCH stays null and setRange falls back to the live-window clamp. */
+async function loadArchive() {
+  if (ARCH) return;
+  if (!ARCH_LOADING) ARCH_LOADING =
+    fetch("data/trends/attention_archive.json", { cache: "no-cache" })
+      .then(r => r.ok ? r.json() : null)
+      .then(a => { ARCH = (a && a._meta && a._meta.start && a._meta.end && a.topics) ? a : null; })
+      .catch(() => { ARCH = null; });
+  return ARCH_LOADING;
+}
+
+/* Port of series_stats(): calendar-anchored window vs the preceding 30
+   days, with the pipeline's exact minimum-day rules and rounding. */
+function seriesWindowStats(series, startISO, endISO) {
+  const sStart = series.start;
+  const vals = series.values;
+  const winDays = dDiff(startISO, endISO) + 1;
+  let recSum = 0, recN = 0, baseSum = 0, baseN = 0;
+  const i0 = dDiff(sStart, startISO);
+  for (let k = 0; k < winDays; k++) {
+    const v = vals[i0 + k];
+    if (v != null) { recSum += v; recN++; }
+  }
+  const b0 = dDiff(sStart, dAdd(startISO, -RANGE_RULES.BASE_DAYS));
+  for (let k = 0; k < RANGE_RULES.BASE_DAYS; k++) {
+    const v = vals[b0 + k];
+    if (v != null) { baseSum += v; baseN++; }
+  }
+  if (recN < RANGE_RULES.minWindowDays(winDays) || baseN < RANGE_RULES.MIN_BASE_DAYS) return null;
+  const recent = recSum / recN, base = baseSum / baseN;
+  if (!(base > 0)) return null;
+  return { m7: r1(recent), m30: r1(base), velocity: r3((recent - base) / base), days: recN };
+}
+
+/* Port of the per-topic aggregation: INCLUDE_FLOOR admission, symmetric
+   RISING_FLOOR basis weighted by the larger mean, quarantine exclusion. */
+function rangeCompute() {
+  const startISO = RANGE.start, endISO = RANGE.end;
+  const topics = {};
+  let excluded = 0;
+  const daily = DATA.topics;
+  const tracked = Object.keys(RAW.series);
+  for (const qid of tracked) {
+    const meta = daily[qid] || (DATA.topics_unscored || []).find(u => u.qid === qid);
+    if (!meta) continue;
+    const q = (RAW.quarantine || {})[qid] || {};
+    const langStats = {};
+    for (const [lang, s] of Object.entries(RAW.series[qid])) {
+      if (q[lang]) continue;                       // same exclusion as the pipeline
+      const st = seriesWindowStats(s, startISO, endISO);
+      if (st && st.m7 >= RANGE_RULES.INCLUDE_FLOOR) langStats[lang] = st;
+    }
+    const langs = Object.keys(langStats);
+    if (!langs.length) { excluded++; continue; }
+    const big = langs.filter(l => langStats[l].m7 >= RANGE_RULES.RISING_FLOOR
+                               || langStats[l].m30 >= RANGE_RULES.RISING_FLOOR);
+    const basis = big.length ? big : langs;
+    let wsum = 0, vsum = 0, topLang = basis[0], topW = 0;
+    for (const l of basis) {
+      const w = Math.max(langStats[l].m7, langStats[l].m30);
+      wsum += w; vsum += langStats[l].velocity * w;
+      if (w > topW) { topW = w; topLang = l; }
+    }
+    const gv = r3(vsum / wsum);
+    topics[qid] = {
+      label_en: meta.label_en, category: meta.category,
+      global_velocity: gv,
+      momentum: gv > RANGE_RULES.RISING ? "rising" : gv < RANGE_RULES.FALLING ? "falling" : "steady",
+      top_edition: { lang: topLang, share: Math.round((topW / wsum) * 100) / 100 },
+      demand: langs.sort((a, b) => langStats[b].m7 - langStats[a].m7).slice(0, 8)
+        .map(l => ({ lang: l, mean: langStats[l].m7, velocity: langStats[l].velocity })),
+    };
+  }
+  return { topics, excluded, measured: Object.keys(topics).length };
+}
+
+/* Archive windows: same window machinery (seriesWindowStats, so the same
+   minimum-day rules and banker's rounding), applied to the ONE global series
+   the archive stores per topic. No per-language floors, no symmetric basis,
+   no quarantine screen — none of those exist without per-language data, and
+   every archive banner says so instead of pretending otherwise. */
+function archiveCompute() {
+  const topics = {};
+  let excluded = 0;
+  const a0 = ARCH._meta.start;
+  for (const [qid, arr] of Object.entries(ARCH.topics)) {
+    const meta = DATA.topics[qid] || (DATA.topics_unscored || []).find(u => u.qid === qid);
+    if (!meta) continue;
+    const st = seriesWindowStats({ start: a0, values: arr }, RANGE.start, RANGE.end);
+    if (!st || st.m7 < RANGE_RULES.INCLUDE_FLOOR) { excluded++; continue; }
+    const gv = st.velocity;
+    topics[qid] = {
+      label_en: meta.label_en, category: meta.category,
+      global_velocity: gv,
+      momentum: gv > RANGE_RULES.RISING ? "rising" : gv < RANGE_RULES.FALLING ? "falling" : "steady",
+      window_mean: st.m7, days_measured: st.days,
+      demand: [],           // per-language detail exists only in the live file
+    };
+  }
+  return { topics, excluded, measured: Object.keys(topics).length, archive: true };
+}
+
+/* Chart for an archive window: the topic's global series across the window
+   plus its 30 baseline days, band on the window itself. */
+function archiveSpark(qid) {
+  const arr = ARCH && ARCH.topics[qid];
+  if (!arr) return "";
+  const a0 = ARCH._meta.start;
+  const from = dAdd(RANGE.start, -RANGE_RULES.BASE_DAYS);
+  const i0 = Math.max(0, dDiff(a0, from));
+  const h0 = dDiff(a0, RANGE.start) - i0;
+  return sparkline(arr.slice(i0, dDiff(a0, RANGE.end) + 1),
+    h0, h0 + dDiff(RANGE.start, RANGE.end),
+    `${dAdd(a0, i0)} to ${RANGE.end}, long-term archive`);
+}
+
+/* Proof of the archive contract, from the browser: for every day both files
+   cover, the archive cell must equal the live file's non-quarantined per-day
+   sum. Run __archiveGoldenTest() from the console; mismatches: [] = holds. */
+async function __archiveGoldenTest() {
+  await loadRaw(); await loadArchive();
+  if (!ARCH) return { error: "archive not loadable" };
+  const a0 = ARCH._meta.start;
+  const liveStart = dAdd(RAW.updated, -(RAW.window_days - 1));
+  const lo = a0 > liveStart ? a0 : liveStart;
+  const hi = ARCH._meta.end < RAW.updated ? ARCH._meta.end : RAW.updated;
+  let cells = 0;
+  const mismatches = [];
+  for (const [qid, arr] of Object.entries(ARCH.topics)) {
+    if (!RAW.series[qid]) { mismatches.push(`${qid}: in archive, not in live file`); continue; }
+    const q = (RAW.quarantine || {})[qid] || {};
+    const sums = {};
+    for (const [lang, s] of Object.entries(RAW.series[qid])) {
+      if (q[lang]) continue;
+      s.values.forEach((v, i) => {
+        if (v != null) { const d = dAdd(s.start, i); sums[d] = (sums[d] || 0) + v; }
+      });
+    }
+    for (let d = lo; d <= hi; d = dAdd(d, 1)) {
+      cells++;
+      const have = arr[dDiff(a0, d)] == null ? null : arr[dDiff(a0, d)];
+      const want = d in sums ? sums[d] : null;
+      if (have !== want) {
+        mismatches.push(`${qid} ${d}: archive ${have} != live sum ${want}`);
+        if (mismatches.length > 20) return { window: `${lo}..${hi}`, cells_compared: cells, mismatches };
+      }
+    }
+  }
+  return { window: `${lo}..${hi}`, cells_compared: cells, mismatches };
+}
+
+/* News-article count for the window — only when GDELT's timeline covers
+   EVERY day of it (same discipline as the pipeline's news_articles_7d). */
+function rangeGdeltCount(qid) {
+  const g = GDELT_RAW && GDELT_RAW.topics && GDELT_RAW.topics[qid];
+  if (!g || g.volume_stale) return null;
+  const byDay = {};
+  for (const p of g.volume_daily || []) byDay[p.date] = p.articles || 0;
+  const n = dDiff(RANGE.start, RANGE.end) + 1;
+  let sum = 0;
+  for (let k = 0; k < n; k++) {
+    const d = dAdd(RANGE.start, k);
+    if (!(d in byDay)) return null;
+    sum += byDay[d];
+  }
+  return sum;
+}
+
+/* Bluesky open-social names seen inside the window (its archive holds the
+   last 7 days only; days outside it are honestly absent). */
+function bskyWindowNames() {
+  const h = (BSKY && BSKY.history) || {};
+  const names = new Set();
+  const n = dDiff(RANGE.start, RANGE.end) + 1;
+  for (let k = 0; k < n; k++) (h[dAdd(RANGE.start, k)] || []).forEach(x => names.add(x));
+  return [...names];
+}
+
+async function setRange(startISO, endISO) {
+  if (!startISO) {
+    RANGE = null; RANGE_VM = null;
+    renderRangeBar(); renderList(document.getElementById("search").value); renderDetail();
+    return;
+  }
+  const el = document.getElementById("range-bar");
+  el.setAttribute("aria-busy", "true");
+  await loadRaw();
+  const minStart = dAdd(RAW.updated, -(RAW.window_days - 1 - RANGE_RULES.BASE_DAYS));
+  if (endISO > RAW.updated) endISO = RAW.updated;
+  if (startISO < minStart) {
+    // A start before the live store reaches for the long-term archive
+    // instead of clamping (ARCHIVE TIER — see the block comment above).
+    await loadArchive();
+    if (ARCH) {
+      const aMin = dAdd(ARCH._meta.start, RANGE_RULES.BASE_DAYS);
+      if (startISO < aMin) startISO = aMin;       // baseline needs 30 prior archive days
+      if (endISO > ARCH._meta.end) endISO = ARCH._meta.end;
+      if (endISO < startISO) endISO = startISO;
+      if (startISO < minStart) {
+        RANGE = { start: startISO, end: endISO };
+        RANGE_VM = archiveCompute();
+        el.removeAttribute("aria-busy");
+        renderRangeBar(); renderList(document.getElementById("search").value); renderDetail();
+        return;
+      }
+      // (clamping pushed the start into the live store — fall through)
+    } else {
+      // Archive unavailable (fetch failed / file absent): snap the window
+      // into the live store rather than leaving a dead pre-2026 sliver.
+      startISO = minStart;
+      if (endISO < startISO) endISO = startISO;
+    }
+  }
+  if (startISO > endISO) startISO = endISO;
+  RANGE = { start: startISO, end: endISO };
+  // CONSISTENCY SNAP: when the selected window IS the pipeline's own window
+  // (the last 7 days), the published figures are used verbatim; the port
+  // only ever computes windows for which no published figure exists, so the
+  // two can never disagree on the same question.
+  if (endISO === RAW.updated && dDiff(startISO, endISO) === 6) {
+    RANGE_VM = {
+      topics: DATA.topics,
+      excluded: (DATA.coverage || {}).topics_stale_excluded + (DATA.coverage || {}).topics_below_floor || 0,
+      measured: Object.keys(DATA.topics).length,
+      published: true,
+    };
+  } else {
+    RANGE_VM = rangeCompute();
+  }
+  el.removeAttribute("aria-busy");
+  renderRangeBar(); renderList(document.getElementById("search").value); renderDetail();
+}
+
+function viewTopics() { return RANGE_VM ? RANGE_VM.topics : DATA.topics; }
+
+function renderRangeBar() {
+  const el = document.getElementById("range-bar");
+  if (!DATA) { el.innerHTML = ""; return; }
+  const upd = DATA.measured_as_of || DATA.generated;
+  const chip = (label, pressed, title) =>
+    `<button type="button" class="rb-chip" aria-pressed="${pressed}" title="${esc(title)}" data-r="${esc(label)}">${esc(label)}</button>`;
+  const isPreset = (n) => RANGE && RANGE.end === upd && dDiff(RANGE.start, RANGE.end) + 1 === n;
+  el.innerHTML = `<span class="rb-label">Trend window</span>
+    ${chip("Daily view", !RANGE, "The pipeline's published figures, exactly as computed by the daily engine")}
+    ${chip("1 day", isPreset(1), "Yesterday's attention vs the prior 30 days")}
+    ${chip("7 days", isPreset(7), "The last week vs the prior 30 days, recomputed in your browser")}
+    ${chip("30 days", isPreset(30), "The last month vs the prior 30 days")}
+    <label style="font-size:12px;color:var(--muted-2);">from
+      <input type="date" id="rb-start" value="${RANGE ? esc(RANGE.start) : ""}"></label>
+    <label style="font-size:12px;color:var(--muted-2);">to
+      <input type="date" id="rb-end" value="${RANGE ? esc(RANGE.end) : ""}"></label>
+    <button type="button" class="rb-chip" id="rb-apply">Apply</button>
+    ${RANGE ? (RANGE_VM && RANGE_VM.archive
+      ? `<span class="rb-note">Window ${esc(RANGE.start)} to ${esc(RANGE.end)} from the long-term archive, measured against the 30 days before it.
+      Global daily totals only: per-language detail and the non-organic-traffic screen exist just for the last 120 days, and archive data before August 2026 was never screened.</span>`
+      : `<span class="rb-note">Window ${esc(RANGE.start)} to ${esc(RANGE.end)}, measured against the 30 days before it.
+      Computed in your browser from the same daily series and rules as the daily engine; the daily view is unchanged.
+      Per-language data goes back to ${esc(dAdd(upd, -(119 - RANGE_RULES.BASE_DAYS)))}; earlier dates (back to ${esc(ARCHIVE_MIN_START)}) use the long-term archive, global totals only.</span>`) : ""}`;
+  const min = ARCHIVE_MIN_START, max = upd;
+  for (const id of ["rb-start", "rb-end"]) {
+    const inp = document.getElementById(id);
+    inp.min = min; inp.max = max;
+  }
+  el.querySelectorAll(".rb-chip[data-r]").forEach(b => b.addEventListener("click", () => {
+    const r = b.dataset.r;
+    if (r === "Daily view") return setRange(null);
+    const n = parseInt(r, 10);
+    setRange(dAdd(upd, -(n - 1)), upd);
+  }));
+  document.getElementById("rb-apply").addEventListener("click", () => {
+    const a = document.getElementById("rb-start").value, b = document.getElementById("rb-end").value;
+    if (a && b) setRange(a <= b ? a : b, a <= b ? b : a);
+  });
+}
+
+/* Proof of the port: recompute the pipeline's own window and diff every
+   scored topic against the published number. Run from the console. */
+async function __rangeGoldenTest() {
+  await loadRaw();
+  const upd = RAW.updated;
+  const saved = RANGE;
+  RANGE = { start: dAdd(upd, -6), end: upd };
+  const vm = rangeCompute();
+  RANGE = saved;
+  let worst = 0, worstQ = null, n = 0, missing = [];
+  for (const [qid, t] of Object.entries(DATA.topics)) {
+    if (!(qid in vm.topics)) { missing.push(t.label_en); continue; }
+    const d = Math.abs(vm.topics[qid].global_velocity - t.global_velocity);
+    n++; if (d > worst) { worst = d; worstQ = t.label_en; }
+  }
+  return { compared: n, max_abs_delta: worst, worst_topic: worstQ, missing_from_port: missing };
+}
+
+function sparkline(series, hi0, hi1, spanLabel) {
+  const w = 600, h = 130, pad = 4;
+  const vals = series.filter(v => v != null);
+  if (vals.length < 2 || series.length < 2) return "";
+  const mx = Math.max(...vals), mn = Math.min(...vals);
+  const range = (mx - mn) || 1;
+  const px = (i) => pad + i * (w - 2 * pad) / (series.length - 1);
+  const band = (hi0 != null && hi1 != null && hi1 >= 0 && hi0 < series.length)
+    ? `<rect x="${px(Math.max(0, hi0)).toFixed(1)}" y="0" width="${Math.max(2, px(Math.min(series.length - 1, hi1)) - px(Math.max(0, hi0))).toFixed(1)}" height="${h}" fill="var(--accent-soft)"/>`
+    : "";
+  const pts = series.map((v, i) => {
+    const x = pad + i * (w - 2 * pad) / (series.length - 1);
+    const y = v == null ? null : h - pad - ((v - mn) / range) * (h - 2 * pad);
+    return y == null ? null : `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).filter(Boolean);
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img"
+    aria-label="Line chart: global attention over ${esc(spanLabel || "the last 120 days")}, from ${Math.round(mn).toLocaleString()} to ${Math.round(mx).toLocaleString()} Wikipedia views per day${hi0 != null ? ", selected window shaded" : ""}">
+    ${band}<polyline points="${pts.join(" ")}" fill="none" stroke="var(--un-blue)" stroke-width="2"/>
+  </svg>`;
+}
+
+function momentumBadge(m) {
+  // Only the three momentum values the pipeline emits may reach the class
+  // attribute — anything else (a future label, a malformed file) would be
+  // injected into markup unescaped, and would not match a style anyway.
+  const known = m === "rising" || m === "falling" ? m : "steady";
+  const sym = known === "rising" ? "▲ rising" : known === "falling" ? "▼ falling" : "— steady";
+  return `<span class="badge ${known}">${sym}</span>`;
+}
+
+/* ==========================================================================
+   COMPARISON OVERLAY (2026-08-18). Up to two extra topics drawn on the
+   attention chart, from the SAME published daily series the single-topic
+   chart uses — no new data, no recomputation of any published figure.
+
+   Honesty rules:
+   - series are aligned by calendar date, never by array position (editions'
+     stored history does not all start on the same day);
+   - each line's style differs (solid / dashed / dotted), so color is never
+     the only cue — and the legend carries each topic's real views/day, so
+     the indexed view can never hide how different the volumes are;
+   - the indexed scale (100 = a topic's own average over the shown days) is
+     labeled on the chart, in the heading and in the CSV, which always
+     exports the real values;
+   - a day the pipeline withheld (too little of the topic's usual traffic
+     reporting) stays a GAP in the line, never a bridge or a zero.
+   ========================================================================== */
+const CMP_STYLES = [
+  { color: "var(--un-blue)", dash: "", word: "solid" },
+  { color: "var(--series-2)", dash: "6 4", word: "dashed" },
+  { color: "var(--series-3)", dash: "2 3", word: "dotted" },
+];
+let COMPARE = [];          // qids overlaid on the chart (max 2)
+let CMP_SCALE = "indexed"; // "indexed" | "absolute"
+let CMP_DRAWN = false;     // whether the LAST buildChartSection call actually
+                           // drew comparison lines (footnote renders only then)
+
+const seriesEnd = (t) => dAdd(t.series_start, (t.global_series || []).length - 1);
+
+/* The topic's daily values for the `days` calendar days ending endISO —
+   date-aligned, null where the series has no data. */
+function seriesByDate(t, endISO, days) {
+  const out = [];
+  for (let k = days - 1; k >= 0; k--) {
+    const d = dAdd(endISO, -k);
+    const idx = dDiff(t.series_start, d);
+    out.push(idx >= 0 && idx < t.global_series.length ? t.global_series[idx] : null);
+  }
+  return out;
+}
+
+function winMean(vals) {
+  const xs = vals.filter(v => v != null);
+  return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+}
+
+/* Multi-line chart. Unlike the single-topic sparkline, a null day splits the
+   line into separate segments — with several lines on one chart, a bridge
+   across missing days would read as a real trajectory. */
+function overlayChart(defs, hi0, hi1) {
+  const w = 600, h = 130, pad = 4;
+  const n = Math.max(...defs.map(d => d.vals.length), 0);
+  const all = [];
+  for (const d of defs) for (const v of d.vals) if (v != null) all.push(v);
+  if (all.length < 2 || n < 2) return "";
+  const mx = Math.max(...all), mn = Math.min(...all);
+  const range = (mx - mn) || 1;
+  const px = (i) => pad + i * (w - 2 * pad) / (n - 1);
+  const py = (v) => h - pad - ((v - mn) / range) * (h - 2 * pad);
+  const band = (hi0 != null && hi1 != null && hi1 >= 0 && hi0 < n)
+    ? `<rect x="${px(Math.max(0, hi0)).toFixed(1)}" y="0" width="${Math.max(2, px(Math.min(n - 1, hi1)) - px(Math.max(0, hi0))).toFixed(1)}" height="${h}" fill="var(--accent-soft)"/>`
+    : "";
+  let lines = "";
+  for (const d of defs) {
+    let seg = [];
+    const flush = () => {
+      if (seg.length > 1) {
+        lines += `<polyline points="${seg.join(" ")}" fill="none" stroke="${d.style.color}" stroke-width="2"${d.style.dash ? ` stroke-dasharray="${d.style.dash}"` : ""}/>`;
+      } else if (seg.length === 1) {
+        const [x, y] = seg[0].split(",");
+        lines += `<circle cx="${x}" cy="${y}" r="2" fill="${d.style.color}"/>`;
+      }
+      seg = [];
+    };
+    d.vals.forEach((v, i) => { if (v == null) flush(); else seg.push(`${px(i).toFixed(1)},${py(v).toFixed(1)}`); });
+    flush();
+  }
+  const names = defs.map(d => d.label).join(", ");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img"
+    aria-label="Line chart comparing daily Wikipedia attention for ${esc(names)}${CMP_SCALE === "indexed" ? ", each indexed to its own average (100 = its usual level)" : ", on one shared views-per-day scale"}${hi0 != null ? ", selected window shaded" : ""}">
+    ${band}${lines}</svg>`;
+}
+
+const legendKey = (style, width) =>
+  `<svg width="${width}" height="8" aria-hidden="true"><line x1="1" y1="4" x2="${width - 1}" y2="4" stroke="${style.color}" stroke-width="2"${style.dash ? ` stroke-dasharray="${style.dash}"` : ""}/></svg>`;
+
+function cmpBar() {
+  const opts = Object.entries(DATA.topics)
+    .filter(([q, tt]) => q !== activeQid && !COMPARE.includes(q)
+                         && (tt.global_series || []).some(v => v != null))
+    .sort((a, b) => a[1].label_en.localeCompare(b[1].label_en));
+  const chips = COMPARE.map((q, i) => {
+    const tt = DATA.topics[q];
+    return `<span class="cmp-chip">${legendKey(CMP_STYLES[i + 1], 18)}${esc(tt.label_en)}
+      <button type="button" data-cmp-del="${esc(q)}" aria-label="Remove ${esc(tt.label_en)} from the comparison">✕</button></span>`;
+  }).join("");
+  const add = COMPARE.length < 2 && opts.length
+    ? `<select id="cmp-add" aria-label="Topic to compare on this chart">
+        <option value="">Compare with…</option>
+        ${opts.map(([q, tt]) => `<option value="${esc(q)}">${esc(tt.label_en)}</option>`).join("")}</select>
+      <button type="button" class="btn-quiet" id="cmp-add-go" title="Add the selected topic to the chart">Add</button>`
+    : "";
+  const scale = COMPARE.length
+    ? `<button type="button" class="btn-quiet" id="cmp-scale" aria-pressed="${CMP_SCALE === "indexed"}"
+        title="On: 100 = each topic's own average over its measured days in the shown window, so shapes are comparable across very different volumes. Off: one shared views-per-day scale.">Indexed scale</button>`
+    : "";
+  return `<div class="cmp-bar"><span class="cmp-label">Compare</span>${chips}${add}${scale}</div>`;
+}
+
+/* The chart section of the detail pane: heading + compare bar + chart (+
+   legend and scale note when comparing). With no comparison topics chosen
+   this renders EXACTLY the chart the page always drew — the overlay is
+   strictly additive. */
+function buildChartSection(t, daily) {
+  const anchor = daily || t;
+  const have = (anchor.global_series || []).some(v => v != null);
+  COMPARE = COMPARE.filter(q => q !== activeQid && DATA.topics[q]
+                                && (DATA.topics[q].global_series || []).some(v => v != null));
+  const cmpActive = have && COMPARE.length > 0;
+  CMP_DRAWN = cmpActive;
+  const units = cmpActive && CMP_SCALE === "indexed"
+    ? "indexed: 100 = each topic's own average over its measured days"
+    : "Wikipedia views/day, all tracked languages";
+  const heading = `<div class="sect-head"><h3 class="sect">Global attention: last ${RANGE_VM ? 120 : TE_RANGE_DAYS} days (${units})</h3>
+    ${have ? `<button type="button" class="btn-quiet" data-csv="series" title="Download this chart's daily values${COMPARE.length ? " and the comparison topics" : ""} as a spreadsheet (always real views/day)">Download CSV</button>` : ""}</div>`;
+  // the bar also renders when no chart can be drawn but a comparison is
+  // active, so the selected topics stay visible and removable there too
+  const bar = have || COMPARE.length ? cmpBar() : "";
+  let chart, legend = "", scaleNote = "";
+  if (!cmpActive) {
+    chart = RANGE_VM && daily
+      ? sparkline(daily.global_series || [],
+          dDiff(daily.series_start, RANGE.start), dDiff(daily.series_start, RANGE.end))
+      : sparkline(((daily || t).global_series || []).slice(-TE_RANGE_DAYS));
+  } else {
+    const endISO = seriesEnd(anchor);
+    const days = RANGE_VM ? anchor.global_series.length
+                          : Math.min(TE_RANGE_DAYS, anchor.global_series.length);
+    const sel = [[activeQid, anchor], ...COMPARE.map(q => [q, DATA.topics[q]])];
+    const defs = [], legends = [];
+    sel.forEach(([, tt], i) => {
+      const vals = seriesByDate(tt, endISO, days);
+      const mean = winMean(vals);
+      const style = CMP_STYLES[i];
+      if (mean == null) { legends.push({ label: tt.label_en, style, missing: true }); return; }
+      defs.push({
+        label: tt.label_en, style,
+        vals: CMP_SCALE === "indexed" ? vals.map(v => v == null ? null : v * 100 / mean) : vals,
+      });
+      legends.push({ label: tt.label_en, style, mean });
+    });
+    const hi0 = RANGE_VM ? days - 1 - dDiff(RANGE.start, endISO) : null;
+    const hi1 = RANGE_VM ? days - 1 - dDiff(RANGE.end, endISO) : null;
+    chart = overlayChart(defs, hi0, hi1);
+    legend = `<div class="cmp-legend">` + legends.map(l =>
+      `<span class="key">${legendKey(l.style, 26)}${esc(l.label)}${l.missing
+        ? " (no data in these days)"
+        : ` · avg ${Math.round(l.mean).toLocaleString()} views/day (measured days)`}</span>`).join("") + `</div>`;
+    scaleNote = `<div class="note" style="margin-top:2px">${CMP_SCALE === "indexed"
+      ? "Indexed scale: 100 = each topic's own average over its measured days in this window (days the pipeline withheld stay gaps and are not averaged), so differently sized topics can be compared by shape. The legend keeps each topic's real level; the CSV always carries real values."
+      : "One shared scale (views/day): a lower-traffic topic can look flat next to a high-traffic one. The Indexed view compares shapes instead."}</div>`;
+  }
+  const noDaily = RANGE_VM && !daily ? `<div class="note">No daily chart: this topic is not scored in today's
+      daily view, so no published series exists to draw. The window figures above are computed
+      from its raw per-language series.</div>` : "";
+  return heading + bar + `<div id="te-range-slot"></div>` + chart + legend + scaleNote + noDaily;
+}
+
+/* Archive windows draw from the long-term archive's one global total per
+   topic, not the live per-language series the comparison overlay is built
+   on — so archive mode keeps its own chart and offers no overlay. */
+function archiveChartSection() {
+  CMP_DRAWN = false;
+  return `<h3 class="sect">Global attention: ${esc(dAdd(RANGE.start, -RANGE_RULES.BASE_DAYS))} to ${esc(RANGE.end)} (Wikipedia views/day, tracked languages summed)</h3>
+    <div id="te-range-slot"></div>
+    ${archiveSpark(activeQid)}`;
+}
+
+/* ---------- CSV downloads (shared helper: assets/atlas-csv.js) ---------- */
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-")
+  .replace(/^-+|-+$/g, "") || "topic";
+
+/* One extraction for both the on-screen table and the CSV, so the two can
+   never drift apart. */
+function detailDemandRows(t) {
+  return RANGE_VM && !RANGE_VM.published
+    ? (t.demand || []).map(d => [d.lang, d.mean, d.velocity])
+    : Object.entries(t.demand_by_language || {}).map(([l, st]) => [l, st.weekly_daily_avg_views, st.velocity]);
+}
+
+function csvMovers() {
+  const sorted = Object.entries(viewTopics()).sort((a, b) => b[1].global_velocity - a[1].global_velocity);
+  const asOf = DATA.measured_as_of || DATA.generated;
+  const windowLine = RANGE_VM
+    ? `${RANGE.start} to ${RANGE.end} vs the 30 days before it` + (RANGE_VM.published
+        ? " (the daily engine's own window; published figures verbatim)"
+        : RANGE_VM.archive
+        ? " (computed in the browser from the long-term archive's global daily totals; per-language detail and the non-organic-traffic screen exist only inside the live 120-day window)"
+        : " (recomputed in the browser under the daily engine's rules)")
+    : `7 days to ${asOf} vs the prior 30 days (published daily figures)`;
+  const withNews = !RANGE_VM || RANGE_VM.published;
+  const head = ["topic", "category", "velocity", "velocity_pct_as_shown", "momentum",
+                "top_edition", "top_edition_share", "single_edition_note"];
+  if (withNews) head.push("news_articles_7d");
+  head.push("qid");
+  const rows = [
+    ["Audience Intelligence Atlas · topic movers (decision support, not a measure of media coverage or public opinion)"],
+    ["Window", windowLine],
+    ["Method", RANGE_VM && RANGE_VM.archive
+      ? "Velocity = attention in the window vs the 30 days before it, measured from the archive's one global daily total per topic (Wikipedia views per day, tracked language editions summed); topics averaging under the include floor in the window are not scored. Every scored topic is listed, not only the top five."
+      : "Velocity = attention in the window vs the 30 days before it, from Wikipedia reading patterns per language edition, volume-weighted, with the daily engine's floors and quarantine exclusions. Every scored topic is listed, not only the top five."],
+    [],
+    head,
+  ];
+  for (const [qid, t] of sorted) {
+    const te = t.top_edition || {};
+    const row = [
+      t.label_en, CAT_LABELS[t.category] || t.category, t.global_velocity,
+      Math.round(t.global_velocity * 100), t.momentum,
+      LANG_NAMES[te.lang] || te.lang || "", te.share != null ? te.share : "",
+      te.share >= 0.7 ? `driven by ${LANG_NAMES[te.lang] || te.lang} Wikipedia` : "",
+    ];
+    if (withNews) row.push(t.news_articles_7d != null ? t.news_articles_7d : "");
+    row.push(qid);
+    rows.push(row);
+  }
+  // The exclusions travel WITH the figures — a spreadsheet without them
+  // would silently look like the whole tracked universe. The 7-day preset
+  // snaps to the published figures, so it carries the same appendix as the
+  // daily view.
+  if ((!RANGE_VM || RANGE_VM.published) && (DATA.topics_unscored || []).length) {
+    rows.push([]);
+    rows.push(["Tracked but not scored today (excluded rather than scored from stale or too-thin data)"]);
+    rows.push(["topic", "category", "reason", "qid"]);
+    for (const u of DATA.topics_unscored) {
+      rows.push([u.label_en, CAT_LABELS[u.category] || u.category, u.reason, u.qid]);
+    }
+  } else if (RANGE_VM && !RANGE_VM.published && RANGE_VM.excluded) {
+    rows.push([]);
+    rows.push([`${RANGE_VM.excluded} tracked topics had too little data in this window to measure (excluded, not scored low)`]);
+  }
+  const name = RANGE_VM ? `atlas-topic-movers-${RANGE.start}_${RANGE.end}.csv`
+                        : `atlas-topic-movers-${asOf}.csv`;
+  AtlasCSV.download(name, rows);
+}
+
+function csvSeries(t, daily) {
+  const anchor = daily || t;
+  if (!(anchor.global_series || []).length) return;
+  const endISO = seriesEnd(anchor);
+  const days = RANGE_VM ? anchor.global_series.length
+                        : Math.min(TE_RANGE_DAYS, anchor.global_series.length);
+  const cols = [[activeQid, anchor], ...COMPARE.map(q => [q, DATA.topics[q]])];
+  const rows = [
+    ["Audience Intelligence Atlas · daily global attention (Wikipedia views/day, summed across all tracked language editions)"],
+    ["Note", "An empty cell is a day the pipeline withheld: the editions reporting that day carried too little of the topic's usual traffic to state a global figure. Missing data, never zero attention."],
+  ];
+  if (COMPARE.length) {
+    rows.push(["Scale", "This file always carries real views/day; the chart's indexed view is a display device only."]);
+  }
+  rows.push([]);
+  rows.push(["date", ...cols.map(([, tt]) => `${tt.label_en} views/day`)]);
+  const series = cols.map(([, tt]) => seriesByDate(tt, endISO, days));
+  for (let k = 0; k < days; k++) {
+    rows.push([dAdd(endISO, -(days - 1 - k)), ...series.map(s => (s[k] != null ? s[k] : ""))]);
+  }
+  AtlasCSV.download(`atlas-${slug(t.label_en)}-attention-${endISO}.csv`, rows);
+}
+
+function csvDemand(t) {
+  const win = RANGE_VM && !RANGE_VM.published
+    ? `${RANGE.start} to ${RANGE.end}`
+    : `7 days to ${DATA.measured_as_of || DATA.generated}`;
+  const rows = [
+    [`Audience Intelligence Atlas · demand by language: ${t.label_en}`],
+    ["Window", `${win}: daily average views of this topic's article, per Wikipedia language edition; velocity compares the window with the 30 days before it`],
+    [],
+    ["language", "code", "views_per_day", "velocity", "velocity_pct_as_shown"],
+  ];
+  for (const [lang, mean, vel] of detailDemandRows(t)) {
+    rows.push([LANG_NAMES[lang] || lang, lang, mean, vel, Math.round(vel * 100)]);
+  }
+  AtlasCSV.download(`atlas-${slug(t.label_en)}-demand.csv`, rows);
+}
+
+function csvMedia(t) {
+  const list = t.media_intensity_by_country || [];
+  if (!list.length) return;
+  const rows = [
+    [`Audience Intelligence Atlas · media coverage intensity: ${t.label_en} (GDELT, 14 days)`],
+    ["Note", "pct_of_country_news_volume is the share of THAT COUNTRY'S OWN monitored news output matching this topic; read it as editorial focus, not a share of world coverage. A small media market covering the topic heavily ranks above a large one publishing more articles in absolute terms. Full list; the page shows the top 8."],
+    [],
+    ["outlet_country_iso3", "pct_of_country_news_volume"],
+  ];
+  for (const c of list) rows.push([c.iso3, c.pct_of_country_news_volume]);
+  AtlasCSV.download(`atlas-${slug(t.label_en)}-media-intensity.csv`, rows);
+}
+
+function bindCsvButtons(scope) {
+  // Print / save-as-PDF: the print stylesheet at the top of this page turns
+  // the current pane into a clean document; "Save as PDF" in the browser's
+  // print window is the download. No library could match the browser's own
+  // rendering of the 22 scripts this page can contain.
+  scope.querySelectorAll("[data-print]").forEach(b =>
+    b.addEventListener("click", () => window.print()));
+  scope.querySelectorAll("[data-csv]").forEach(b => b.addEventListener("click", () => {
+    if (!window.AtlasCSV) { console.error("atlas-csv.js did not load"); return; }
+    const kind = b.dataset.csv;
+    if (kind === "movers") return csvMovers();
+    if (kind === "wow") return csvWow();
+    const t = viewTopics()[activeQid];
+    if (!t) return;
+    if (kind === "series") csvSeries(t, DATA.topics[activeQid]);
+    else if (kind === "demand") csvDemand(t);
+    else if (kind === "media") csvMedia(t);
+  }));
+}
+
+function renderList(filter) {
+  if (!DATA) return;                    // typing before the data arrives
+  const body = document.getElementById("list-body");
+  const q = (filter || "").toLowerCase();
+  const byCat = {};
+  for (const [qid, t] of Object.entries(viewTopics())) {
+    if (q && !t.label_en.toLowerCase().includes(q)) continue;
+    (byCat[t.category] = byCat[t.category] || []).push([qid, t]);
+  }
+  // Tracked topics that could not be scored today still appear, dimmed with
+  // the reason — a tracked topic must never silently vanish from this list.
+  const unscoredByCat = {};
+  // range mode measures its own universe; the daily unscored list applies
+  // only to the daily view (the range banner carries the window's count)
+  for (const u of RANGE_VM ? [] : (DATA.topics_unscored || [])) {
+    if (q && !u.label_en.toLowerCase().includes(q)) continue;
+    (unscoredByCat[u.category] = unscoredByCat[u.category] || []).push(u);
+  }
+  let html = "";
+  for (const cat of Object.keys(CAT_LABELS)) {
+    const rows = (byCat[cat] || []).sort((a, b) => b[1].global_velocity - a[1].global_velocity);
+    const unscored = unscoredByCat[cat] || [];
+    if (!rows.length && !unscored.length) continue;
+    html += `<div class="cat">${esc(CAT_LABELS[cat])}</div>`;
+    for (const [qid, t] of rows) {
+      html += `<div class="topic-row ${qid === activeQid ? "active" : ""}" data-qid="${esc(qid)}"
+        role="button" tabindex="0" aria-label="${esc(t.label_en)}, ${esc(t.momentum)}">
+        <span>${esc(t.label_en)}</span>${momentumBadge(t.momentum)}</div>`;
+    }
+    for (const u of unscored) {
+      const why = u.reason === "stale"
+        ? "no current data today"
+        : u.reason === "quarantined"
+        ? "its traffic is currently flagged as non-organic"
+        : "too little traffic to measure today";
+      html += `<div class="topic-row unscored" aria-label="${esc(u.label_en)}: tracked, ${esc(why)}"
+        title="Tracked daily, but ${esc(why)}. It returns to the list when its data does.">
+        <span>${esc(u.label_en)}</span><span class="drive-note">${esc(why)}</span></div>`;
+    }
+  }
+  body.innerHTML = html || `<div class="empty">No topics match.</div>`;
+  const activate = (r) => {
+    activeQid = r.dataset.qid; renderDetail(); renderList(document.getElementById("search").value);
+    // renderList rebuilds the whole list with innerHTML, so the row that held
+    // keyboard focus has just been thrown away and focus would drop back to the
+    // top of the page on every single selection. Hand it to the row that
+    // replaced it — same topic, same position. preventScroll leaves the phone
+    // scroll below in charge of what the user actually sees.
+    const restored = document.querySelector("#list-body .topic-row.active");
+    if (restored) restored.focus({ preventScroll: true });
+    // on phones the detail pane sits below the list — bring it into view
+    if (window.innerWidth <= 820) document.getElementById("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  body.querySelectorAll(".topic-row").forEach(r => {
+    r.addEventListener("click", () => activate(r));
+    r.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(r); } });
+  });
+}
+
+function renderGlobalMovers() {
+  const sorted = Object.entries(viewTopics()).sort((a, b) => b[1].global_velocity - a[1].global_velocity);
+  // only genuinely rising/falling topics qualify — in a quiet week the
+  // bottom five might still be positive (and vice versa)
+  const risers = sorted.filter(([, t]) => t.global_velocity > 0).slice(0, 5);
+  const fallers = sorted.filter(([, t]) => t.global_velocity < 0).slice(-5).reverse();
+  const row = ([qid, t]) => {
+    // a velocity that rounds to zero renders flat, never "+0%" in green:
+    // Math.round of a small negative is -0, and -0 >= 0 would color a
+    // genuine decline as a rise (2026-08-18 review finding, fixed at every
+    // percentage site on this page)
+    const pct = Math.round(t.global_velocity * 100);
+    const flat = pct === 0;
+    const cls = flat ? "" : pct > 0 ? "up" : "down";
+    const sym = !flat && pct > 0 ? "+" : "";
+    // A "global" mover carried >=70% by one language edition is a regional
+    // or single-community wave — say so in the row itself (a ja-only burst
+    // once headlined this list at +1121% with no cue).
+    const te = t.top_edition;
+    const drive = te && te.share >= 0.7 && LANG_NAMES[te.lang]
+      ? `<span class="drive-note">driven by ${esc(LANG_NAMES[te.lang])} Wikipedia</span>`
+      : "";
+    return `<div class="topic-row" data-qid="${esc(qid)}" role="button" tabindex="0"
+      aria-label="${esc(t.label_en)}, ${sym}${pct}%"><span>${esc(t.label_en)} ${drive}</span>
+      <span class="${cls}">${sym}${pct}%</span></div>`;
+  };
+  // Coverage honesty: the file reports how much of the tracked universe was
+  // current enough to measure. Saying "across N tracked topics" when N is
+  // only the scorable subset would overstate coverage on exactly the days
+  // the fetch is behind, so both numbers are shown and the measurement date
+  // is the series' own, not the day the file happened to be written.
+  if (RANGE_VM) {
+    const n = dDiff(RANGE.start, RANGE.end) + 1;
+    const bskyNames = bskyWindowNames();
+    const winWord = `${n === 1 ? "1-day" : n + "-day"} window`;
+    const banner = RANGE_VM.archive
+      ? `<b>Archive view.</b> This window reaches beyond the 120 days of per-language data the
+      Atlas keeps live, so it is computed from the long-term archive: one global daily total per
+      topic (all tracked language editions summed). ${RANGE_VM.measured} topics measurable in this
+      ${winWord} (${RANGE_VM.excluded} had too little data in it); attention in the window is
+      compared with the 30 days before it. Plainly: per-language detail, the "driven by" cue and
+      the non-organic-traffic screen exist only inside the live 120-day window. Archive figures
+      before August 2026 were never screened by that gate, and history is measured against each
+      topic's current article titles. <span class="screen-only">Select "Daily view" to return to the published figures.</span>`
+      : `<b>Range view.</b>${RANGE_VM.published ? " This window is the daily engine's own; the published figures are shown verbatim." : ""} ${RANGE_VM.measured} topics measurable in this
+      ${winWord} (${RANGE_VM.excluded} tracked topics had too little
+      data in it); attention in the window is compared with the 30 days before it, under the same
+      floors and exclusions as the daily engine. <span class="screen-only">Select "Daily view" to return to the published figures.</span>`;
+    const method = RANGE_VM.archive
+      ? `Velocity = attention in the selected window vs. the 30 days before it, measured from the
+      archive's global daily totals (Wikipedia views per day, tracked language editions summed).
+      Topics averaging under ${RANGE_RULES.INCLUDE_FLOOR} global views per day in the window are
+      not scored. <span class="screen-only">Select any topic on the left for detail.</span>`
+      : `Velocity = attention in the selected window vs. the 30 days before it,
+      measured from Wikipedia reading patterns per language edition, volume-weighted, with the
+      daily engine's floors and quarantine exclusions. <span class="screen-only">Select any topic on the left for detail.</span>`;
+    return `<h1 tabindex="-1">Topic movers, ${esc(RANGE.start)} to ${esc(RANGE.end)}</h1>
+      <div class="range-banner">${banner}</div>
+      <div class="mover-tools"><button type="button" class="btn-quiet" data-csv="movers" title="Download every topic scored in this window as a spreadsheet: velocity, momentum, and how many tracked topics the window could not measure">Download CSV</button>
+      <button type="button" class="btn-quiet" data-print="1" title="Prints this movers view as a clean document; choose 'Save as PDF' in the print window to download it">Print / save PDF</button></div>
+      <h3 class="sect">Rising in this window</h3><div class="movers">${sorted.filter(([, t]) => t.global_velocity > 0).slice(0, 5).map(row).join("") || '<div class="empty">Nothing rising sharply in this window.</div>'}</div>
+      <h3 class="sect">Falling in this window</h3><div class="movers">${sorted.filter(([, t]) => t.global_velocity < 0).slice(-5).reverse().map(row).join("") || '<div class="empty">Nothing falling sharply in this window.</div>'}</div>
+      ${bskyNames.length ? `<h3 class="sect">Open social web during this window (Bluesky, global)</h3>
+      <div class="note" style="margin-top:0">${bskyNames.slice(0, 14).map(esc).join(" · ")}</div>
+      <div class="note">Bluesky's archive holds the last 7 days only; days outside it are not shown rather than estimated.</div>` : ""}
+      <div class="note">${method}</div>`;
+  }
+  const cov = DATA.coverage || {};
+  const scored = Object.keys(DATA.topics).length;
+  const unscorable = (cov.topics_stale_excluded || 0) + (cov.topics_below_floor || 0)
+    + (cov.topics_quarantined || 0);
+  const asOf = DATA.measured_as_of || DATA.generated;
+  const coverageNote = unscorable
+    ? ` · ${unscorable} more tracked ${unscorable === 1 ? "topic is" : "topics are"} not scored today (no current data, or too little traffic to measure)<span class="screen-only">; these appear dimmed in the list</span>`
+    : "";
+  // tabindex="-1" on the heading: it is never in the tab order, but it can be
+  // given focus by script when the pane is replaced (see bindMoverClicks)
+  return `<h1 tabindex="-1">Global topic movers</h1>
+    <div class="sub">${scored} topics measured in 22 languages · attention data through ${esc(asOf)}${coverageNote}</div>
+    <div class="mover-tools">
+      <a class="btn-quiet" href="data/trends/movers_feed.xml" title="An RSS feed of this movers list, updated once a day by the trend engine. Paste the address into Outlook, Teams or any feed reader to get each day's risers and fallers delivered instead of having to visit this page.">Subscribe (RSS)</a>
+      <button type="button" class="btn-quiet" data-csv="movers" title="Download every scored topic (velocity, momentum, and the tracked-but-unscored list) as a spreadsheet, not only the top five below">Download CSV</button>
+      <button type="button" class="btn-quiet" data-print="1" title="Prints this movers view as a clean document; choose 'Save as PDF' in the print window to download it">Print / save PDF</button>
+    </div>
+    <h3 class="sect">Rising this week</h3><div class="movers">${risers.map(row).join("") || '<div class="empty">No topics rising sharply this week.</div>'}</div>
+    <h3 class="sect">Falling this week</h3><div class="movers">${fallers.map(row).join("") || '<div class="empty">No topics falling sharply this week.</div>'}</div>
+    ${weekDiffSection()}
+    ${bskyPulse()}
+    <div class="note">Velocity = attention in the 7 days to ${esc(asOf)} vs. the prior 30 days, measured from
+    Wikipedia reading patterns (Wikimedia Pageviews API: a measure of what people <em>look up</em>,
+    not what media publish). Topics whose series hold no data in that window are left out rather than
+    scored from older figures. <span class="screen-only">Select any topic on the left for detail.</span></div>`;
+}
+
+/* ==========================================================================
+   WEEK-OVER-WEEK (2026-08-18, shortlist item 6). "What changed since last
+   week": each scored topic's average daily attention over the 7 days to
+   measured_as_of vs the 7 days before that, computed from the SAME
+   published global_series the charts draw. No new data and no recomputation
+   of any published figure: both weeks sit inside the 120-day series the
+   pipeline already ships, and a day it withheld stays missing, never zero.
+
+   This answers a DIFFERENT question from velocity. Velocity compares the
+   week with the topic's own prior month (is it above its usual level?);
+   this compares it with last week alone (did it move since last week?).
+   A topic that spiked twelve days ago can be "rising" on velocity while
+   firmly down on last week - both are true, and the notes say which
+   question each number answers.
+
+   Comparison rules mirror the pipeline's own discipline: at least 4
+   measured days in EACH week (the 4-of-7 rule), and the 25-views/day
+   global include floor in at least one week; a last week measured at zero
+   cannot honestly yield a percentage, so such topics are excluded and
+   counted rather than shown as infinite.
+   ========================================================================== */
+function wowStats(t) {
+  const s = t.global_series || [];
+  const thisW = s.slice(-7).filter(v => v != null);
+  const lastW = s.slice(-14, -7).filter(v => v != null);
+  if (thisW.length < 4 || lastW.length < 4) return null;
+  const a = thisW.reduce((x, y) => x + y, 0) / thisW.length;
+  const b = lastW.reduce((x, y) => x + y, 0) / lastW.length;
+  if (Math.max(a, b) < RANGE_RULES.INCLUDE_FLOOR) return null;
+  if (!(b > 0)) return null;
+  return { thisMean: a, lastMean: b, chg: (a - b) / b,
+           thisDays: thisW.length, lastDays: lastW.length };
+}
+
+function weekOverWeek() {
+  const rows = [];
+  let excluded = 0;
+  for (const [qid, t] of Object.entries(DATA.topics)) {
+    const st = wowStats(t);
+    if (!st) { excluded++; continue; }
+    rows.push({ qid, label: t.label_en, category: t.category, ...st });
+  }
+  rows.sort((x, y) => y.chg - x.chg);
+  return { rows, excluded };
+}
+
+function weekDiffSection() {
+  if (RANGE_VM) return "";
+  const asOf = DATA.measured_as_of || DATA.generated;
+  const { rows, excluded } = weekOverWeek();
+  if (!rows.length) return "";
+  const up = rows.filter(r => r.chg > 0).slice(0, 5);
+  const down = rows.filter(r => r.chg < 0).slice(-5).reverse();
+  const fmt = (v) => Math.round(v).toLocaleString();
+  const row = (r) => {
+    // a change that rounds to zero is shown as flat, never as "+0%" in
+    // green: Math.round(-0.4) is -0, and -0 >= 0 would color a genuine
+    // decline as a rise (2026-08-18 review finding)
+    const pct = Math.round(r.chg * 100);
+    const flat = pct === 0;
+    const cls = flat ? "" : pct > 0 ? "up" : "down";
+    const sym = !flat && pct > 0 ? "+" : "";
+    return `<div class="topic-row" data-qid="${esc(r.qid)}" role="button" tabindex="0"
+      aria-label="${esc(r.label)}, ${sym}${pct}% on last week, from ${fmt(r.lastMean)} to ${fmt(r.thisMean)} views per day">
+      <span>${esc(r.label)} <span class="drive-note">${fmt(r.lastMean)} → ${fmt(r.thisMean)}/day</span></span>
+      <span class="${cls}">${sym}${pct}%</span></div>`;
+  };
+  const body = [...up, ...down].map(row).join("")
+    || '<div class="empty">Little changed since last week.</div>';
+  return `<div class="sect-head"><h3 class="sect">Changed since last week (average views/day)</h3>
+    <button type="button" class="btn-quiet" data-csv="wow" title="Download every comparable topic's week-over-week change as a spreadsheet, not only the largest moves below">Download CSV</button></div>
+    <div class="movers">${body}</div>
+    <div class="note">Average daily attention, ${esc(dAdd(asOf, -6))} to ${esc(asOf)} vs ${esc(dAdd(asOf, -13))} to ${esc(dAdd(asOf, -7))},
+    from the same published series as the charts. A different question from the velocity lists above:
+    velocity compares each topic with its own prior month; this compares it with last week alone.
+    A topic needs at least 4 measured days in each week to be compared${excluded
+      ? `; ${excluded} scored ${excluded === 1 ? "topic" : "topics"} could not be compared this week`
+      : ""}.</div>`;
+}
+
+function csvWow() {
+  const asOf = DATA.measured_as_of || DATA.generated;
+  const { rows, excluded } = weekOverWeek();
+  const out = [
+    ["Audience Intelligence Atlas · week-over-week attention change (decision support, not a measure of media coverage or public opinion)"],
+    ["Windows", `${dAdd(asOf, -6)} to ${asOf} vs ${dAdd(asOf, -13)} to ${dAdd(asOf, -7)} (average daily Wikipedia views, all tracked language editions summed, from the published daily series)`],
+    ["Method", "A different question from velocity: velocity compares each topic with its own prior month; this compares it with last week alone. A topic needs at least 4 measured days in each week and the 25-views/day floor in one of them; days the pipeline withheld are missing, never zero."],
+    [],
+    ["topic", "category", "last_week_avg_views_day", "last_week_measured_days",
+     "this_week_avg_views_day", "this_week_measured_days", "change", "change_pct_as_shown", "qid"],
+  ];
+  for (const r of rows) {
+    out.push([r.label, CAT_LABELS[r.category] || r.category,
+      Math.round(r.lastMean * 10) / 10, r.lastDays,
+      Math.round(r.thisMean * 10) / 10, r.thisDays,
+      Math.round(r.chg * 1000) / 1000, Math.round(r.chg * 100), r.qid]);
+  }
+  if (excluded) {
+    out.push([]);
+    out.push([`${excluded} scored ${excluded === 1 ? "topic" : "topics"} could not be compared (fewer than 4 measured days in a week, under the traffic floor, or a zero-attention base week)`]);
+  }
+  AtlasCSV.download(`atlas-week-over-week-${asOf}.csv`, out);
+}
+
+/* Global open-social pulse (Bluesky) — a second live signal next to the
+   Wikipedia movers: what the open social web is talking about right now,
+   network-wide. GLOBAL only (the API has no country split, so this never
+   appears on country pages), and Bluesky users are not the general
+   population — the on-screen note says both. Renders nothing when the
+   optional file is absent; rows are deliberately inert (no data-qid), so
+   bindMoverClicks never picks them up. */
+function bskyPulse() {
+  if (!BSKY || !(BSKY.trends || []).length) return "";
+  const rows = BSKY.trends.slice(0, 8).map(t => {
+    const hot = t.hot ? ` <span style="font-size:10px;font-weight:600;color:var(--positive);">hot</span>` : "";
+    const isNew = t.new ? ` <span style="font-size:10px;color:var(--muted);">new today</span>` : "";
+    const cat = t.category ? `<span style="font-size:11px;color:var(--muted);"> · ${esc(t.category)}</span>` : "";
+    return `<div style="display:flex;justify-content:space-between;gap:10px;padding:5px 2px;font-size:13px;">
+      <span>${esc(t.display_name)}${cat}${hot}${isNew}</span>
+      <span style="color:var(--muted);white-space:nowrap;">~${Number(t.post_count).toLocaleString()} posts</span></div>`;
+  }).join("");
+  return `<h3 class="sect">Open social web right now (Bluesky · global)</h3>
+    <div>${rows}</div>
+    <div class="note">Trending across Bluesky network-wide as of ${esc(BSKY.date)}: aggregate topics and
+    counts only; no posts or accounts are stored. Bluesky's users are not the general population; the Atlas
+    carries this as its open-social signal because X/Twitter's data access closed in 2026. Post counts are
+    the size of each trend's feed (magnitudes, not shares), and no per-country split exists.</div>`;
+}
+
+/* Date-range for the attention chart (shared control): slices the topic's own
+   120-day daily series client-side. Velocity keeps its fixed definition
+   (7d vs prior 30d) regardless of the chart range — the label says so. */
+let TE_RANGE_DAYS = 120;
+
+function renderDetail() {
+  const el = document.getElementById("detail");
+  if (!activeQid) { el.innerHTML = renderGlobalMovers(); bindMoverClicks(el); bindCsvButtons(el); return; }
+  const t = viewTopics()[activeQid];
+  if (!t && RANGE_VM) {
+    const meta = DATA.topics[activeQid] || (DATA.topics_unscored || []).find(u => u.qid === activeQid) || {};
+    el.innerHTML = `<h1 tabindex="-1">${esc(meta.label_en || "This topic")}</h1>
+      <div class="range-banner"><b>Range view.</b> This topic had too little data in the selected
+      window to measure (fewer than the required days above the traffic floor). Its daily figures
+      are unaffected; select "Daily view" to see them.</div>`;
+    return;
+  }
+  if (!t) { el.innerHTML = `<div class="empty">This topic is not scored today.</div>`; return; }
+  const pct = Math.round(t.global_velocity * 100);
+  // rounded zero renders flat (no sign, no color): -0 >= 0 would paint a
+  // small genuine decline green (2026-08-18 review finding)
+  const velFlat = pct === 0;
+  const velCls = velFlat ? "" : pct > 0 ? "up" : "down";
+  const velSym = !velFlat && pct > 0 ? "+" : "";
+
+  // In range mode the demand rows come from the in-browser recompute; the
+  // daily view renders the pipeline's published rows untouched. The same
+  // extraction feeds the CSV download (detailDemandRows).
+  const demandRows = detailDemandRows(t);
+  let langRows = "";
+  for (const [lang, mean, vel] of demandRows) {
+    const v = Math.round(vel * 100);
+    langRows += `<tr><td>${esc(LANG_NAMES[lang] || lang)}</td>
+      <td class="num">${Math.round(mean).toLocaleString()}</td>
+      <td class="num ${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v}%</td></tr>`;
+  }
+  const daily = DATA.topics[activeQid];   // pipeline figures: series + media
+  const rangeDays = RANGE ? dDiff(RANGE.start, RANGE.end) + 1 : null;
+  const rangeNews = RANGE_VM && !RANGE_VM.published ? rangeGdeltCount(activeQid) : null;
+
+  let mediaRows = "";
+  const mediaTop = ((RANGE_VM && !RANGE_VM.published ? null : t.media_intensity_by_country) || []).slice(0, 8);
+  for (const c of mediaTop) {
+    mediaRows += `<tr><td>${esc(countryLabel(c.iso3))}</td><td class="num">${Number(c.pct_of_country_news_volume).toFixed(1)}%</td></tr>`;
+  }
+  // topic → action: hand the top-airtime countries to the analyst, which
+  // carries the full activation specifics (broadcasters, platform order,
+  // audience structure) for a campaign there
+  const actLinks = mediaTop.filter(c => COUNTRY_NAMES[c.iso3]).slice(0, 3).map(c =>
+    `<a href="ask.html?q=${encodeURIComponent(`How should we run ${t.label_en} content in ${COUNTRY_NAMES[c.iso3]}?`)}">${esc(countryLabel(c.iso3))}</a>`).join(" · ");
+
+  el.innerHTML = `
+    <h1 tabindex="-1">${esc(t.label_en)}</h1>
+    <div class="sub">${esc(CAT_LABELS[t.category] || t.category)} · ${momentumBadge(t.momentum)}</div>
+    <div class="mover-tools"><button type="button" class="btn-quiet" data-print="1" title="Prints this topic's full page (chart, tables and sources) as a clean document; choose 'Save as PDF' in the print window to download it">Print / save PDF</button></div>
+    <div class="kpis">
+      <div class="kpi"><div class="v ${velCls}">${velSym}${pct}%</div><div class="l">${RANGE_VM && !RANGE_VM.published ? `range velocity (${rangeDays}d vs prior 30d)` : "global velocity (7d vs 30d)"}</div></div>
+      ${RANGE_VM && RANGE_VM.archive && t.window_mean != null
+        ? `<div class="kpi"><div class="v">${Math.round(t.window_mean).toLocaleString()}</div><div class="l">global views/day in window (${t.days_measured} of ${rangeDays} days measured)</div></div>` : ""}
+      ${RANGE_VM && !RANGE_VM.published
+        ? (rangeNews != null ? `<div class="kpi"><div class="v">${rangeNews.toLocaleString()}</div><div class="l">news articles in window (GDELT)</div></div>` : "")
+        : (t.news_articles_7d != null ? `<div class="kpi"><div class="v">${t.news_articles_7d.toLocaleString()}</div><div class="l">news articles, 7 days (GDELT)</div></div>` : "")}
+      ${(() => {
+        // Week-over-week level shift, daily view only - a different question
+        // from velocity (see weekDiffSection); same published series. The
+        // label carries the measured-day basis (a withheld day is missing,
+        // never zero) so the figure keeps its caveat on this pane and in
+        // print, matching the archive window-mean KPI above. A change that
+        // rounds to zero renders flat, never "+0%" (Math.round(-0.4) is -0).
+        if (RANGE_VM) return "";
+        const w = wowStats(t);
+        if (!w) return "";
+        const wp = Math.round(w.chg * 100);
+        const flat = wp === 0;
+        return `<div class="kpi"><div class="v ${flat ? "" : wp > 0 ? "up" : "down"}">${!flat && wp > 0 ? "+" : ""}${wp}%</div>
+          <div class="l">vs last week (avg views/day, ${w.thisDays} and ${w.lastDays} of 7 days measured)</div></div>`;
+      })()}
+    </div>
+    ${RANGE_VM ? (RANGE_VM.archive
+      ? `<div class="range-banner"><b>Archive view</b> ${esc(RANGE.start)} to ${esc(RANGE.end)}:
+      computed in your browser from the long-term archive's global daily totals. Per-language
+      detail and the non-organic-traffic screen exist only inside the live 120-day window;
+      archive data before August 2026 was never screened, and history reflects this topic's
+      current article titles. The shaded band on the chart marks the window; the line starts
+      30 days earlier to show the baseline. Daily figures are unchanged.</div>`
+      : `<div class="range-banner"><b>Range view</b> ${esc(RANGE.start)} to ${esc(RANGE.end)}:
+      figures computed in your browser from the same daily series and rules as the daily engine.
+      The shaded band on the chart marks the window. Daily figures are unchanged.</div>`) : ""}
+    ${RANGE_VM && RANGE_VM.archive ? archiveChartSection() : buildChartSection(t, daily)}
+    ${RANGE_VM && RANGE_VM.archive
+      ? `<h3 class="sect">Demand by language (what people look up)</h3>
+    <div class="note" style="margin-top:0">Not available for archive windows. The Atlas stores
+      per-language series only for the live 120-day window; this window's figures come from the
+      one global daily total the archive keeps per topic. Pick a start date within the last
+      120 days to see the per-language breakdown.</div>`
+      : `<div class="sect-head"><h3 class="sect">Demand by language (what people look up)</h3>
+      ${demandRows.length ? `<button type="button" class="btn-quiet" data-csv="demand" title="Download this table as a spreadsheet">Download CSV</button>` : ""}</div>
+    <table><tr><th>Language</th><th style="text-align:right">${RANGE_VM ? "Views/day (window)" : "Views/day (7d avg)"}</th><th style="text-align:right">Velocity</th></tr>${langRows}</table>`}
+    ${mediaRows ? `<div class="sect-head"><h3 class="sect">Where this topic gets the most airtime (GDELT, 14d)</h3>
+      <button type="button" class="btn-quiet" data-csv="media" title="Download the full list as a spreadsheet (the page shows the top 8)">Download CSV</button></div>
+    <table><tr><th>Outlet country</th><th style="text-align:right">% of that country's news output</th></tr>${mediaRows}</table>
+    <div class="note">This is coverage <em>intensity</em>, not a share of world coverage: it is how much of
+    each country's own monitored news output matches this topic, attributed to where the outlet is based.
+    A small media market covering a topic heavily therefore ranks above a large one publishing more
+    articles about it in absolute terms.</div>
+    ${actLinks ? `<div class="note"><strong>Act on it:</strong> ask the AI Analyst for a campaign plan with named broadcasters, platform order and audience structure — ${actLinks}.</div>` : ""}` : ""}
+    <div class="note">Demand (Wikipedia lookups) and supply (news coverage) are deliberately separate
+    signals: a gap between them can mean an under-served information need.</div>
+    <div class="sources"><span class="fn-label">Sources</span><ol>
+      <li>Attention / demand: Wikimedia Pageviews API (CC0), per language edition, measured through
+        ${esc(DATA.measured_as_of || DATA.generated)}.
+        <a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener noreferrer">API ↗</a></li>
+      <li>News coverage / supply: GDELT 2.0 DOC API, attributed to where the outlet is based.
+        <a href="https://www.gdeltproject.org" target="_blank" rel="noopener noreferrer">GDELT ↗</a></li>
+      <li>Country attribution of demand is a documented approximation: language-edition traffic is
+        mapped to countries by speaker-population weights, never measured per country.</li>
+      ${RANGE_VM ? (RANGE_VM.archive
+        ? `<li>Archive windows are computed in the browser from the long-term archive
+        (data/trends/attention_archive.json): one global daily total per topic back to 2024,
+        fetched once from the Wikimedia per-article API with the current registry titles and
+        kept equal to the live file on every day both cover. Per-language detail, quarantine
+        screening and the media table exist only for windows inside the last 120 days.</li>`
+        : `<li>Range figures are computed in the browser from the published raw series
+        (data/trends/wiki_pageviews.json) with the daily engine's formula, floors and
+        quarantine exclusions; the media-coverage intensity table appears only in the daily
+        view because it is a fixed 14-day pipeline measure.</li>`) : ""}
+      ${CMP_DRAWN ? `<li>Comparison lines are drawn from the same published daily series as the
+        main chart, aligned by calendar date. The indexed view scales each topic to its own
+        average over its measured days shown (100 = its usual level): it compares shapes,
+        never sizes; the legend and the CSV keep every topic's real views/day.</li>` : ""}
+    </ol></div>`;
+
+  // Mount the shared range control after the innerHTML swap. The velocity
+  // badge and KPIs keep their fixed 7d-vs-30d definition at every range.
+  // In range mode the custom window IS the range control, so the chart
+  // chips are not mounted and the full 120-day series is always shown.
+  const slot = document.getElementById("te-range-slot");
+  if (slot && !RANGE_VM && window.AtlasDateRange) {
+    window.AtlasDateRange(slot, {
+      ariaLabel: "Attention chart range",
+      active: String(TE_RANGE_DAYS),
+      options: [
+        { key: "30", label: "30 days" }, { key: "60", label: "60 days" }, { key: "120", label: "120 days" },
+      ],
+      note: "chart range only; velocity stays 7d vs prior 30d",
+      onChange: (k) => { TE_RANGE_DAYS = parseInt(k, 10) || 120; renderDetail(); },
+    });
+  }
+
+  // Comparison-overlay controls (rebuilt with every innerHTML swap above).
+  // Each handler re-renders the pane, which destroys the control that held
+  // keyboard focus — so each one hands focus to that control's successor,
+  // the same discipline the topic list and mover rows follow. Adding is an
+  // explicit Add button rather than the select's change event: on some
+  // platforms arrowing through a closed select fires change on every step,
+  // which would re-render mid-browse and yank the keyboard away.
+  const addGo = document.getElementById("cmp-add-go");
+  if (addGo) addGo.addEventListener("click", () => {
+    const addSel = document.getElementById("cmp-add");
+    if (addSel && addSel.value && COMPARE.length < 2 && DATA.topics[addSel.value]) {
+      COMPARE.push(addSel.value);
+      renderDetail();
+      const next = document.getElementById("cmp-add") || document.getElementById("cmp-scale");
+      if (next) next.focus({ preventScroll: true });
+    }
+  });
+  const scaleBtn = document.getElementById("cmp-scale");
+  if (scaleBtn) scaleBtn.addEventListener("click", () => {
+    CMP_SCALE = CMP_SCALE === "indexed" ? "absolute" : "indexed";
+    renderDetail();
+    const next = document.getElementById("cmp-scale");
+    if (next) next.focus({ preventScroll: true });
+  });
+  el.querySelectorAll("[data-cmp-del]").forEach(b => b.addEventListener("click", () => {
+    COMPARE = COMPARE.filter(q => q !== b.dataset.cmpDel);
+    renderDetail();
+    const next = document.getElementById("cmp-add") || document.getElementById("cmp-scale");
+    if (next) next.focus({ preventScroll: true });
+  }));
+  bindCsvButtons(el);
+}
+
+function bindMoverClicks(scope) {
+  const activate = (r) => {
+    activeQid = r.dataset.qid; renderDetail(); renderList(document.getElementById("search").value);
+    // a mover row lives inside #detail, which renderDetail has just replaced, so
+    // there is no row left to give focus back to — the new heading is where the
+    // reader is now, and focusing it makes a screen reader read the topic out.
+    const heading = document.querySelector("#detail h1");
+    if (heading) heading.focus({ preventScroll: true });
+  };
+  scope.querySelectorAll(".topic-row[data-qid]").forEach(r => {
+    r.addEventListener("click", () => activate(r));
+    r.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(r); } });
+  });
+}
+
+document.getElementById("search").addEventListener("input", e => renderList(e.target.value));
+
+let BSKY = null;   // global Bluesky pulse — optional layer, see bskyPulse()
+
+(async function init() {
+  try {
+    const [r, bskyRes] = await Promise.all([
+      fetch("data/trends/topic_intelligence.json", { cache: "no-cache" }),
+      fetch("data/trends/bluesky_trends.json", { cache: "no-cache" }).catch(() => null),
+    ]);
+    DATA = await r.json();
+    BSKY = (bskyRes && bskyRes.ok) ? await bskyRes.json().catch(() => null) : null;
+    renderRangeBar();
+    renderList("");
+    renderDetail();
+  } catch (err) {
+    document.getElementById("detail").innerHTML =
+      `<div class="empty">Trend data is not available yet. It is generated by the daily
+       trend-engine workflow. (${esc(err.message)})</div>`;
+    document.getElementById("list-body").innerHTML =
+      `<div class="empty">Topics will appear once the daily trend engine has run.</div>`;
+  }
+})();
+</script>
+</body>
+</html>
