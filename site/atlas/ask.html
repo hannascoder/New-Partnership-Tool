@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Atlas's AI Analyst: evidence-backed answers about media landscapes, platforms, and trends in 195 countries, computed in your browser from verified, cited data.">
+<title>AI Analyst · Audience Intelligence Atlas</title>
+<link rel="stylesheet" href="assets/atlas.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23009EDB'/><circle cx='50' cy='50' r='30' fill='none' stroke='white' stroke-width='5'/><path d='M20 50h60M50 20c12 10 12 50 0 60M50 20c-12 10-12 50 0 60' stroke='white' stroke-width='5' fill='none'/></svg>">
+<style>
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--ink); display: flex; flex-direction: column; min-height: 100vh; }
+
+  .chat { flex: 1; max-width: 860px; margin: 0 auto; width: 100%; padding: 16px; display: flex;
+          flex-direction: column; gap: 14px; }
+  .msg { max-width: 92%; border-radius: var(--radius); padding: 12px 16px; font-size: 14px; line-height: 1.55; }
+  .msg.user { align-self: flex-end; background: var(--un-blue-dark); color: #fff; }
+  .msg.analyst { align-self: flex-start; background: var(--surface); border: 1px solid var(--border);
+                 box-shadow: var(--shadow); width: 92%; }
+  .msg.analyst .body p { margin: 0 0 8px; }
+  .msg.analyst .body ul { margin: 0 0 8px 18px; }
+  .msg.analyst .body li { margin-bottom: 3px; }
+  .msg.analyst .body hr { border: 0; border-top: 1px solid var(--border-soft); margin: 12px 0; }
+  /* consulting-brief section headings */
+  .msg.analyst .body .sect-h {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--un-blue-ink); margin: 18px 0 8px; padding-bottom: 5px;
+    border-bottom: 1px solid var(--border);
+  }
+  .msg.analyst .body .sect-h:first-child { margin-top: 4px; }
+  .msg.analyst .body ul + .sect-h, .msg.analyst .body p + .sect-h { margin-top: 20px; }
+
+  /* Footnote-style sources — always visible beneath each answer */
+  .footnotes { margin-top: 10px; border-top: 1px solid var(--border-soft); padding-top: 7px; }
+  .footnotes .fn-label { font-size: 11px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.07em; color: var(--muted-2); }
+  .footnotes ol { margin: 4px 0 0; padding-left: 18px; }
+  .footnotes li { font-size: 12px; color: var(--muted); padding: 1.5px 0; }
+  .footnotes li a { color: var(--un-blue-dark); text-decoration: none; }
+  .footnotes li a:hover, .footnotes li a:focus-visible { text-decoration: underline; }
+  .footnotes li .t { color: var(--ink); font-weight: 600; }
+  .footnotes li .xtras a { font-size: 11px; color: var(--muted); margin-left: 6px; }
+
+  .note { font-size: 11px; color: var(--muted-2); margin-top: 8px; }
+  .thinking { color: var(--muted-2); font-size: 13px; align-self: flex-start; padding: 4px 2px; }
+  .thinking span { animation: blink 1.2s infinite; } .thinking span:nth-child(2) { animation-delay: .2s; }
+  .thinking span:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  /* Live reasoning replay: the engine's own trace, one step at a time */
+  .think-step { animation: stepIn .3s ease; color: var(--muted-2); font-size: 12.5px;
+    line-height: 1.5; padding-left: 14px; position: relative; }
+  .think-step::before { content: "▸"; position: absolute; left: 0; font-size: 10px; top: 2px; }
+  .think-step.done::before { content: "✓"; color: var(--un-blue); }
+  .think-step:not(.done)::after { content: "…"; animation: blink 1.2s infinite; }
+  @keyframes stepIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .thinking span, .think-step { animation: none; } }
+
+  .suggest { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-pill);
+    font-size: 12px; padding: 7px 14px; cursor: pointer; color: var(--un-blue-ink);
+    font-family: inherit; text-align: left; }
+  .chip:hover, .chip:focus-visible { background: var(--accent-soft); border-color: var(--un-blue); }
+
+  form.askbar { position: sticky; bottom: 0; background: linear-gradient(transparent, var(--bg) 30%);
+    padding: 10px 16px 18px; }
+  .askbar .inner { max-width: 860px; margin: 0 auto; display: flex; gap: 8px; }
+  .askbar input { flex: 1; padding: 13px 16px; border: 1px solid var(--border); border-radius: var(--r-pill);
+    font-size: 16px; background: var(--surface); box-shadow: var(--shadow); outline: none; min-width: 0; }
+  .askbar input:focus { border-color: var(--un-blue); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .askbar button { border: 0; background: var(--un-blue-dark); color: #fff; font-weight: 600;
+    border-radius: var(--r-pill); padding: 0 22px; font-size: 14px; cursor: pointer; font-family: inherit; }
+  .askbar button:hover, .askbar button:focus-visible { background: var(--un-blue-ink); }
+  .askbar button:disabled { background: var(--muted-2); cursor: default; }
+  .reasoning { margin-top: 10px; border-top: 1px solid var(--border-soft); padding-top: 8px; }
+  .reasoning summary { cursor: pointer; font-size: 12px; color: var(--muted-2);
+    list-style: none; display: inline-flex; align-items: center; gap: 5px; }
+  .reasoning summary::-webkit-details-marker { display: none; }
+  .reasoning summary::before { content: "▸"; font-size: 11px; }
+  .reasoning[open] summary::before { content: "▾"; }
+  .reasoning summary:hover { color: var(--un-blue-dark); }
+  .reasoning ol { margin: 8px 0 0; padding-left: 20px; font-size: 12px; color: var(--muted);
+    line-height: 1.6; }
+  .reasoning li { margin-bottom: 4px; }
+  .answer-tools { display: flex; gap: 8px; margin-top: 8px; }
+  /* An author `display` declaration beats the browser's own [hidden] rule, so
+     hiding the toolbar on status notices needs saying here too — otherwise the
+     Copy/Print buttons appear on error messages that have nothing to share. */
+  .answer-tools[hidden] { display: none; }
+  .answer-tools .tool { border: 1px solid var(--border); background: #fff; color: var(--muted);
+    font: inherit; font-size: 12px; padding: 3px 10px; border-radius: var(--r-pill); cursor: pointer; }
+  .answer-tools .tool:hover { color: var(--un-blue-dark); border-color: var(--un-blue); }
+
+  /* Print: one clean, cited page. Only the chosen answer (.print-target)
+     is printed — chrome, input, chips and other messages are dropped. */
+  /* Print: page chrome and controls are dropped, answers keep their sources.
+     The per-answer "Print" button narrows the output to ONE answer by putting
+     .printing-one on <body>; without it — someone pressing Ctrl/Cmd+P, which
+     is the natural instinct — the whole conversation prints. Scoping the
+     hide-others rule under .printing-one is what stops a plain Ctrl+P from
+     producing a blank page. */
+  @media print {
+    header.site, form#askform, #suggestions, #mode-banner, .footer-note,
+    .answer-tools, .suggest, .msg.user, .thinking { display: none !important; }
+    /* a printed brief should carry the reasoning, whether or not it was expanded */
+    .reasoning[open] > *:not(summary), .reasoning > *:not(summary) { display: block !important; }
+    .reasoning summary { font-weight: 600; }
+    body { background: #fff; }
+    #chat .msg.analyst { border: none; box-shadow: none; max-width: 100%; padding: 0;
+      break-inside: avoid; margin-bottom: 18px; }
+    body.printing-one #chat .msg.analyst { display: none; }
+    body.printing-one #chat .msg.analyst.print-target { display: block; }
+    #chat .msg.analyst::before {
+      content: "Audience Intelligence Atlas · United Nations · generated answer, sources below";
+      display: block; font-size: 11px; color: #555; border-bottom: 1px solid #ccc;
+      padding-bottom: 6px; margin-bottom: 12px; }
+    a { color: #000; text-decoration: none; }
+    .footnotes a::after { content: " (" attr(href) ")"; font-size: 11px; color: #555; }
+  }
+  .footer-note { text-align: center; font-size: 11px; color: var(--muted-2); padding: 0 16px 14px; }
+  /* the answer shown when something goes wrong tells the reader to use
+     "Report an error" — the link has to exist on this page for that to work */
+  .footer-legal { margin-top: 5px; }
+  .footer-legal a { color: var(--un-blue-dark); text-decoration: none; }
+  .footer-legal a:hover, .footer-legal a:focus-visible { text-decoration: underline; }
+
+  .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  table { border-collapse: collapse; margin: 6px 0; font-size: 13px; }
+  th, td { border: 1px solid var(--border); padding: 5px 10px; text-align: left; }
+  th { background: var(--bg); }
+  .tablewrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#chat">Skip to the conversation</a>
+<header class="site">
+  <div class="brand">
+    <a href="index.html" aria-label="United Nations emblem, back to the map" style="display:block; line-height:0;">
+      <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    </a>
+    <div>
+      <div class="title">AI Analyst</div>
+      <div class="subtitle">Evidence-backed answers from the Atlas's verified data</div>
+    </div>
+  </div>
+  <nav aria-label="Atlas pages">
+    <a href="index.html">Map</a>
+    <a href="topics.html">Topic Explorer</a>
+    <a href="finder.html">Market Finder</a>
+    <a href="compare.html">Compare</a>
+    <a href="ask.html" aria-current="page">AI Analyst</a>
+  </nav>
+</header>
+
+<div id="mode-banner" class="banner" hidden></div>
+
+<main class="chat" id="chat" aria-live="polite">
+  <div class="msg analyst">
+    <div class="body">
+      <p>Hello. I answer questions about <b>where and how to communicate</b>, using only the Atlas's verified data: platform usage and trust per country (Reuters Institute DNR 2026, Afrobarometer), press and political freedom (RSF 2026, official Freedom House 2026 files), connectivity (World Bank), and live topic trends updated daily.</p>
+      <p>Ask in your own words; I understand typos, comparisons, rankings, and follow-ups. When the data can't support an answer, I say so. Try one of these:</p>
+    </div>
+    <div class="suggest" id="suggestions" role="group" aria-label="Example questions"></div>
+  </div>
+</main>
+
+<form class="askbar" id="askform">
+  <div class="inner">
+    <label for="q" class="visually-hidden">Ask the analyst a question</label>
+    <input id="q" type="text" maxlength="600" placeholder="Ask about countries, platforms, topics, audiences…" autocomplete="off">
+    <button id="send" type="submit">Ask</button>
+  </div>
+</form>
+<footer class="footer-note">The analyst only cites the Atlas's own sources and refuses to guess. Answers are decision support, not policy positions.
+  <span id="qlog-ui" hidden> · Questions are remembered <em>only in this browser</em> (never uploaded) so coverage gaps can be reviewed:
+    <a href="#" id="qlog-download" title="Download every question asked in this browser as a CSV (opens in Excel): timestamp, question, and whether the analyst answered, asked to clarify, or missed">download log (<span id="qlog-count">0</span>)</a> ·
+    <a href="#" id="qlog-clear" title="Erase the local question log">clear</a>
+  </span>
+  <div class="footer-legal">© 2026 · United Nations · Audience Intelligence Atlas ·
+    <a href="https://github.com/Shakcoder/UN-Media-Consumption-Map-/issues/new" target="_blank" rel="noopener">Report an error</a></div>
+</footer>
+
+<script type="module">
+import { initEngine, answerQuestion } from "./ask-engine.js";
+
+/* =========================================================================
+   EXPERIMENTAL, OFF BY DEFAULT — the page is fully functional without it.
+   worker/analyst-worker.js is an unfinished Cloudflare prose-polish layer.
+   It is switched off in its own code (WORKER_ENABLED = false) and refuses
+   every request, so leaving this URL empty is the supported configuration.
+   Do not paste a URL here without reading worker/DEPLOY_GUIDE.md first: the
+   Worker rewrites answers with a language model, and only the browser engine
+   below is covered by the eval suites that guarantee the Atlas's citations.
+   ========================================================================= */
+const WORKER_URL = "";
+
+const chat = document.getElementById("chat");
+const form = document.getElementById("askform");
+const input = document.getElementById("q");
+const send = document.getElementById("send");
+const banner = document.getElementById("mode-banner");
+
+/* Starter-question chips. NOTE: this constant was accidentally deleted on
+ * 2026-08-06 along with the (adjacent, unrelated) Google-Analytics block —
+ * the reference at the suggestions loop then threw at module top level and
+ * took the whole page down: no chips, and a submit handler that never bound.
+ * The eval suites did not catch it because they import ask-engine.js
+ * directly and never execute this page. If you remove a block here, run the
+ * page itself once in a browser before shipping. */
+const STARTERS = [
+  "Top 5 trending topics report",
+  "Where should we focus dissemination?",
+  "What is trending in Kenya this week?",
+  "Compare news trust in France and Germany",
+];
+
+/* ---------- Engine boot ---------- */
+let engineReady = false, engineError = null;
+initEngine().then(() => { engineReady = true; })
+  .catch(e => { engineError = e; console.error("Engine failed to load:", e); });
+
+banner.hidden = false;
+banner.className = "banner live";
+banner.innerHTML = "<b>Live.</b> The analyst runs entirely in your browser on the Atlas's published data: free-text questions, no account, nothing sent anywhere." +
+  (WORKER_URL ? " An experimental AI prose layer is configured; every figure still comes from the same verified data." : "");
+
+const sugg = document.getElementById("suggestions");
+for (const s of STARTERS) {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = s;
+  b.addEventListener("click", () => { input.value = s; form.requestSubmit(); });
+  sugg.appendChild(b);
+}
+
+/* ---------- Minimal, safe markdown rendering ---------- */
+function mdLite(s) {
+  s = s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  s = s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  s = s.replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<i>$2</i>");
+  s = s.replace(/\[E(\d+)\]/g, "");           // strip any stray legacy tags
+
+  const lines = s.split("\n");
+  let html = "", inUl = false, tableBuf = [];
+  const flushTable = () => {
+    if (!tableBuf.length) return;
+    const rows = tableBuf.filter(r => !/^\|[\s\-|]+\|$/.test(r));
+    html += '<div class="tablewrap"><table>' +
+      rows.map((r, i) => "<tr>" + r.split("|").slice(1, -1).map(c =>
+        `<${i === 0 ? "th" : "td"}>${c.trim()}</${i === 0 ? "th" : "td"}>`
+      ).join("") + "</tr>").join("") + "</table></div>";
+    tableBuf = [];
+  };
+  for (const ln of lines) {
+    if (/^\|.*\|$/.test(ln.trim())) { tableBuf.push(ln.trim()); continue; }
+    flushTable();
+    if (/^---+$/.test(ln.trim())) { if (inUl) { html += "</ul>"; inUl = false; } html += "<hr>"; continue; }
+    // section headings (### / ##) — the consulting briefs are built from these
+    const h = ln.match(/^(#{2,4})\s+(.*)$/);
+    if (h) {
+      if (inUl) { html += "</ul>"; inUl = false; }
+      const lvl = Math.min(h[1].length + 1, 5);
+      html += `<h${lvl} class="sect-h">${h[2]}</h${lvl}>`;
+      continue;
+    }
+    if (/^\s*[-•] /.test(ln)) {
+      if (!inUl) { html += "<ul>"; inUl = true; }
+      html += "<li>" + ln.replace(/^\s*[-•] /, "") + "</li>";
+    } else {
+      if (inUl) { html += "</ul>"; inUl = false; }
+      if (ln.trim()) html += "<p>" + ln + "</p>";
+    }
+  }
+  if (inUl) html += "</ul>";
+  flushTable();
+  return html;
+}
+
+/* ---------- Message rendering ---------- */
+function addUser(text) {
+  const el = document.createElement("div");
+  el.className = "msg user"; el.textContent = text;
+  chat.appendChild(el); el.scrollIntoView({ behavior: "smooth" });
+}
+
+function sourcesBlock(evidence) {
+  // Footnote style: always visible, compact, one numbered line per source —
+  // name is the clickable link; methodology detail lives in the hover
+  // tooltip (title attribute) instead of cluttering the answer.
+  if (!evidence || !evidence.length) return "";
+  const items = evidence.map((e, i) => {
+    const first = (e.links || [])[0];
+    const name = first
+      ? `<a href="${escapeAttr(first.url)}" target="_blank" rel="noopener" title="${escapeAttr(e.detail || "")}">${escapeHtml(e.title)} ↗</a>`
+      : `<span class="t" title="${escapeAttr(e.detail || "")}">${escapeHtml(e.title)}</span>`;
+    const extra = (e.links || []).slice(1).map(l =>
+      `<a class="xtra" href="${escapeAttr(l.url)}" target="_blank" rel="noopener">${escapeHtml(l.label)} ↗</a>`).join(" ");
+    return `<li>${name}${extra ? ` <span class="xtras">${extra}</span>` : ""}</li>`;
+  }).join("");
+  return `<div class="footnotes"><span class="fn-label">Sources</span><ol>${items}</ol></div>`;
+}
+
+const escapeHtml = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const escapeAttr = (s) => escapeHtml(s).replace(/"/g, "&quot;");
+
+/* The engine reports the decisions it actually made — which words it
+   recognised, which route it took, what it drew on. Collapsed by default: it
+   is there for the reader who wonders "why did it answer THAT", and for
+   anyone who needs to show the tool is not a black box. */
+function reasoningBlock(reasoning) {
+  if (!reasoning || !reasoning.length) return "";
+  const items = reasoning.map(r => `<li>${mdLite(r)}</li>`).join("");
+  return `<details class="reasoning"><summary>How I got this</summary><ol>${items}</ol></details>`;
+}
+
+function addAnalyst(answer, evidence, note, followups, forQuestion, reasoning) {
+  const el = document.createElement("div");
+  el.className = "msg analyst";
+  let html = `<div class="body">${mdLite(answer)}</div>`;
+  html += reasoningBlock(reasoning);
+  html += sourcesBlock(evidence);
+  // Escape-then-format like the body above: every caller today passes "" or a
+  // hardcoded literal, but this sink must stay safe if a data-derived note is
+  // ever passed (defense-in-depth, security review 2026-07-29).
+  if (note) html += `<div class="note">${mdLite(note)}</div>`;
+  el.innerHTML = html;
+  if (followups && followups.length) {
+    const wrap = document.createElement("div");
+    wrap.className = "suggest";
+    wrap.setAttribute("role", "group");
+    wrap.setAttribute("aria-label", "Suggested follow-up questions");
+    for (const f of followups) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.textContent = f;
+      b.addEventListener("click", () => { input.value = f; form.requestSubmit(); });
+      wrap.appendChild(b);
+    }
+    el.appendChild(wrap);
+  }
+  const tools = document.createElement("div");
+  tools.className = "answer-tools";
+  if (!forQuestion) tools.hidden = true;   // status notices have nothing to share
+  const copy = document.createElement("button");
+  copy.type = "button"; copy.className = "tool"; copy.textContent = "Copy link";
+  copy.title = "Copy a link that re-asks this question from scratch in the recipient's browser. Follow-up questions (\"what about radio there?\") depend on this conversation — the link will ask for the missing context rather than guess";
+  // The link is built from THIS answer's own question, captured when the
+  // answer was created. Reading the address bar instead would hand out a link
+  // to whatever was asked most recently — so copying from an earlier answer in
+  // a conversation would silently share a different question.
+  const linkFor = (() => {
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.set("q", forQuestion || "");
+      return u.origin + u.pathname + "?" + u.searchParams.toString();
+    } catch (e) { return window.location.href; }
+  })();
+  let resetLabel;
+  copy.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(linkFor);
+      copy.textContent = "Link copied ✓";
+    } catch (e) {
+      // clipboard can be blocked (permissions, insecure origin) — say so
+      copy.textContent = "Copy from the address bar";
+    }
+    clearTimeout(resetLabel);            // a second click must not be reset early
+    resetLabel = setTimeout(() => { copy.textContent = "Copy link"; }, 2500);
+  });
+  const prt = document.createElement("button");
+  prt.type = "button"; prt.className = "tool"; prt.textContent = "Print / save PDF";
+  prt.title = "Prints this answer with its sources as a clean one-pager";
+  prt.addEventListener("click", () => {
+    // Narrow the printout to THIS answer, then put the page back exactly as it
+    // was — leaving the marker behind would silently narrow a later Ctrl+P to
+    // an answer the reader had scrolled past.
+    document.querySelectorAll(".msg.print-target").forEach(m => m.classList.remove("print-target"));
+    el.classList.add("print-target");
+    document.body.classList.add("printing-one");
+    const restore = () => {
+      document.body.classList.remove("printing-one");
+      el.classList.remove("print-target");
+      window.removeEventListener("afterprint", restore);
+    };
+    window.addEventListener("afterprint", restore);
+    window.print();
+    // Safari never fires afterprint; clean up on the next tick as well, which
+    // is harmless where afterprint does fire (the listener is removed once).
+    setTimeout(restore, 1000);
+  });
+  tools.append(copy, prt);
+  el.appendChild(tools);
+  chat.appendChild(el);
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function addClarify(clarify) {
+  const el = document.createElement("div");
+  el.className = "msg analyst";
+  el.innerHTML = `<div class="body"><p>${escapeHtml(clarify.question)}</p></div>`;
+  const wrap = document.createElement("div");
+  wrap.className = "suggest";
+  wrap.setAttribute("role", "group");
+  wrap.setAttribute("aria-label", "Suggested ways to continue");
+  for (const o of clarify.options || []) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = o;
+    b.addEventListener("click", () => { input.value = o; form.requestSubmit(); });
+    wrap.appendChild(b);
+  }
+  el.appendChild(wrap);
+  chat.appendChild(el);
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function addThinking() {
+  const el = document.createElement("div");
+  el.className = "thinking"; el.id = "thinking";
+  el.setAttribute("aria-hidden", "true");
+  el.innerHTML = "Consulting the Atlas<span>.</span><span>.</span><span>.</span>";
+  chat.appendChild(el); el.scrollIntoView({ behavior: "smooth" });
+  // The replay is decorative (aria-hidden), so assistive tech must still
+  // hear that work is happening — one polite announcement, not step spam
+  const sr = document.createElement("div");
+  sr.id = "thinking-sr"; sr.setAttribute("role", "status");
+  sr.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)";
+  sr.textContent = "Working on the answer";
+  chat.appendChild(sr);
+}
+function removeThinking() {
+  const el = document.getElementById("thinking"); if (el) el.remove();
+  const sr = document.getElementById("thinking-sr"); if (sr) sr.remove();
+}
+
+/* ---------- Live reasoning replay ----------
+ * Before an answer appears, its reasoning trace plays step by step in the
+ * thinking bubble. Nothing here is invented or padded: these are exactly
+ * the steps the engine recorded for THIS answer — the same ones kept under
+ * "How I got this" — replayed at reading pace so the analyst's work is
+ * visible rather than instant. Honesty rule: never animate steps that
+ * didn't happen, and never delay longer than it takes to show real ones.
+ * Reduced-motion readers get the answer immediately, as before. */
+const REDUCED_MOTION = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function liveStepText(step) {
+  let plain = step.replace(/\*/g, "");
+  const swaps = [
+    [/^Read your question as/, "Reading your question"],
+    [/^Interpreted the wording/, "Interpreting the wording"],
+    [/^Chose the (\w+) route/, "Choosing the $1 route"],
+    [/^Resolved the ordering/, "Resolving the ordering"],
+    [/^Drew on/, "Gathering evidence"],
+    [/^Left out/, "Deciding what to leave out"],
+    [/^Checked the honesty rules/, "Checking the honesty rules"],
+  ];
+  for (const [re, to] of swaps) { if (re.test(plain)) { plain = plain.replace(re, to); break; } }
+  return plain.length > 130 ? plain.slice(0, 127) + "…" : plain;
+}
+async function playThinking(reasoning) {
+  const el = document.getElementById("thinking");
+  // A hidden tab throttles timers — the replay must NEVER hold a computed
+  // answer hostage for a viewer who isn't there. Same for the hard cap:
+  // if anything slows the timers, the answer wins over the animation.
+  if (!el || REDUCED_MOTION || document.hidden || !reasoning || !reasoning.length) return;
+  const deadline = performance.now() + 6500;
+  el.innerHTML = "";
+  const steps = reasoning.slice(0, 6).map(liveStepText);
+  let first = true;
+  for (const s of steps) {
+    const row = document.createElement("div");
+    row.className = "think-step"; row.textContent = s;
+    el.appendChild(row);
+    el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    if (document.hidden || performance.now() > deadline) { row.classList.add("done"); break; }
+    // reading pace: a beat to read each line, a touch longer for the
+    // meatier middle steps — all of it real work being replayed
+    await new Promise(r => setTimeout(r, first ? 550 : 850));
+    first = false;
+    row.classList.add("done");
+  }
+  if (!document.hidden && performance.now() < deadline)
+    await new Promise(r => setTimeout(r, 250));
+}
+
+/* ---------- Ask flow: local engine first, worker as optional upgrade ---------- */
+async function askLocal(question) {
+  if (!engineReady) {
+    // data still loading — wait briefly, then either answer or explain
+    for (let i = 0; i < 40 && !engineReady && !engineError; i++) await new Promise(r => setTimeout(r, 250));
+  }
+  if (engineError) {
+    addAnalyst("I couldn't load the Atlas's data files (" + escapeHtml(engineError.message) + "). If you're opening this page directly from a file, use the published site instead; the data loads from the same address as the page.", [], "", []);
+    return;
+  }
+  if (!engineReady) {
+    addAnalyst("The Atlas's data is still loading (slow connection). Please try again in a few seconds.", [], "", []);
+    return;
+  }
+  const r = answerQuestion(question);
+  logQuestion(question, r.clarify ? "clarify"
+    : /couldn't match that to the Atlas/.test(r.answer || "") ? "no-match" : "answered");
+  if (r.clarify) { addClarify(r.clarify); return; }
+  await playThinking(r.reasoning);
+  addAnalyst(r.answer, r.evidence, "", r.followups, question, r.reasoning);
+}
+
+/* ---------- Local question log (improvement loop, 2026-07-23) ----------
+ * Every question is recorded ONLY in this browser's localStorage — nothing
+ * is uploaded, so the page's privacy promise stays intact. The download
+ * button exports a CSV (Excel-ready) so recurring misses can be reviewed
+ * and turned into new analyst capabilities or documented gaps. */
+const QLOG_KEY = "atlas_question_log_v1";
+function qlogRead() {
+  try { return JSON.parse(localStorage.getItem(QLOG_KEY) || "[]"); } catch (e) { return []; }
+}
+function logQuestion(question, outcome) {
+  try {
+    const log = qlogRead();
+    log.push({ t: new Date().toISOString(), q: question, outcome });
+    while (log.length > 1000) log.shift();          // cap: newest 1,000
+    localStorage.setItem(QLOG_KEY, JSON.stringify(log));
+    qlogRefresh();
+  } catch (e) { /* storage blocked (private browsing) — log silently off */ }
+}
+function qlogRefresh() {
+  const ui = document.getElementById("qlog-ui");
+  const n = qlogRead().length;
+  if (ui) { ui.hidden = n === 0; const c = document.getElementById("qlog-count"); if (c) c.textContent = n; }
+}
+/* Excel and LibreOffice treat a cell that begins with = + - @ (or a tab or
+   carriage return) as a formula to run, even when the cell is quoted. A
+   question typed as =HYPERLINK("http://…") would therefore execute when the log is
+   opened for review. A leading apostrophe forces the cell to be plain text and
+   is not displayed by the spreadsheet, so the question still reads normally. */
+const csvCell = (v) => {
+  const s = String(v);
+  return '"' + (/^[=+\-@\t\r]/.test(s) ? "'" + s : s).replace(/"/g, '""') + '"';
+};
+document.getElementById("qlog-download").addEventListener("click", (e) => {
+  e.preventDefault();
+  const rows = [["timestamp", "question", "outcome"]]
+    .concat(qlogRead().map(r => [r.t, r.q, r.outcome]));
+  const csv = "﻿" + rows.map(r =>
+    r.map(csvCell).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  a.download = "atlas-question-log-" + new Date().toISOString().slice(0, 10) + ".csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+document.getElementById("qlog-clear").addEventListener("click", (e) => {
+  e.preventDefault();
+  try { localStorage.removeItem(QLOG_KEY); } catch (err) {}
+  qlogRefresh();
+});
+qlogRefresh();
+
+async function askWorker(question) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 45000);
+  try {
+    const resp = await fetch(WORKER_URL, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ question }),
+      signal: ctrl.signal,
+    });
+    clearTimeout(timer);
+    const data = await resp.json();
+    if (data.error) throw new Error(data.error);
+    const note = data.engine === "workers-ai" ? "Written by the Atlas's free AI engine strictly from the cited Atlas data."
+      : data.engine === "claude" ? "Written by Claude strictly from the cited Atlas data." : "";
+    addAnalyst(data.answer, data.evidence || [], note, [], question);
+    logQuestion(question, "answered-worker");
+    return true;
+  } catch (e) {
+    clearTimeout(timer);
+    // Falling back to the browser engine is the correct, invisible outcome for
+    // a reader — but a maintainer debugging a configured Worker needs to know
+    // WHY it declined (it refuses outright while disabled, and rejects its own
+    // output when a figure is not in the evidence pack). Console only: the
+    // answer the reader gets is the same either way.
+    console.info("[atlas] worker declined, using the browser engine:", e && e.message);
+    return false;
+  }
+}
+
+let busy = false;   // suggestion chips call form.requestSubmit() directly and
+                    // would otherwise interleave answers with a click-spam
+async function ask(question) {
+  if (busy) return;
+  busy = true;
+  reflectQuestionInUrl(question);
+  addUser(question);
+  input.value = ""; send.disabled = true;
+  addThinking();
+  try {
+    if (WORKER_URL) {
+      const ok = await askWorker(question);
+      if (!ok) await askLocal(question);
+    } else {
+      await new Promise(r => setTimeout(r, 250));   // brief beat so the flow reads naturally
+      await askLocal(question);
+    }
+  } catch (e) {
+    // never leave the user with silence — surface the problem in the chat
+    console.error("Analyst error:", e);
+    addAnalyst("Something went wrong while answering (" + e.message + "). Please try rephrasing the question. If this keeps happening, use \"Report an error\" at the bottom of this page.", [], "", []);
+  } finally {
+    removeThinking();
+    send.disabled = false;
+    busy = false;
+    input.focus();
+  }
+}
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const q = input.value.trim();
+  if (!q) return;
+  if (busy) {
+    // Chips call requestSubmit() directly, so they bypass the disabled Ask
+    // button: clicking two in a row used to drop the second question without
+    // a word, leaving it in the box looking as though it had been sent.
+    send.textContent = "One at a time";
+    setTimeout(() => { send.textContent = "Ask"; }, 1600);
+    return;
+  }
+  ask(q);
+});
+
+/* ---------- Shareable answers ----------
+ * The address bar always holds a link to the current question: asking
+ * anything writes ?q= into the URL (replaceState — no history spam), and
+ * opening a link with ?q= asks it automatically once the engine is ready.
+ * Nothing is sent anywhere — the link just tells the recipient's browser
+ * which question to compute for itself, on the same published data.
+ */
+function reflectQuestionInUrl(q) {
+  try {
+    const u = new URL(window.location.href);
+    u.searchParams.set("q", q);
+    history.replaceState(null, "", u.pathname + "?" + u.searchParams.toString());
+  } catch (e) { /* URL updates are a convenience, never load-bearing */ }
+}
+
+async function runSharedQuestion() {
+  let q;
+  try { q = new URLSearchParams(window.location.search).get("q"); } catch (e) { return; }
+  if (!q) return;
+  q = q.trim();
+  if (!q) return;
+  // Shared links open cold, so wait for the engine rather than racing it.
+  for (let i = 0; i < 100 && !engineReady && !engineError; i++)
+    await new Promise(r => setTimeout(r, 100));
+  input.value = q;
+  if (engineReady) { form.requestSubmit(); return; }
+  // Someone followed a link and the data would not load. Doing nothing leaves
+  // them staring at an empty page with no idea a question was even asked —
+  // put the question in the box and say what happened, so they can retry.
+  addUser(q);
+  addAnalyst(engineError
+    ? "I couldn't load the Atlas's data files (" + engineError.message + "), so this shared question hasn't been answered. It's in the box below; press Ask to try again."
+    : "The Atlas's data is still loading (slow connection), so this shared question hasn't been answered yet. It's in the box below; press Ask to try again.",
+    [], "", []);
+}
+runSharedQuestion();
+</script>
+</body>
+</html>

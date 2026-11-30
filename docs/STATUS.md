@@ -5,6 +5,9 @@ Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `
 ## Next feature (24.11.2026): Get feedback
 Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built 24.11.2026 (demo data), waiting for the owner's check; then F1b.
 
+## Atlas integration (30.11.2026)
+Plan: `docs/ATLAS_INTEGRATION.md` (steps A1-A6). **A1 done 30.11.2026**: Atlas pages, `ask-engine.js`, `assets/`, `data/` copied unchanged to `site/atlas/` (40 files, 13 MB); all 5 pages load without errors locally. Waiting for the owner's check of `/atlas/` after merge to `main`; then A2 (menu item). Workflows/scripts/docs of the Atlas are NOT copied yet (A3-A5). The Atlas repo stays untouched and live.
+
 ## Live
 https://new-partnership-tool.hannacstevens.workers.dev (Cloudflare Access login). Every merge to `main`
 is published automatically (only the PR *preview* builds fail; harmless).
