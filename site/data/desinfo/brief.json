@@ -1,27 +1,38 @@
 {
- "from": "2026-11-17",
- "to": "2026-11-23",
- "week": 1299,
- "prev_avg": 279.8,
- "rising": [],
+ "from": "2026-11-24",
+ "to": "2026-11-30",
+ "week": 1401,
+ "prev_avg": 592.5,
+ "rising": [
+  [
+   "Pandemic",
+   5,
+   8.54978354978355
+  ],
+  [
+   "Tsunami",
+   5,
+   4.274891774891775
+  ],
+  [
+   "Human rights",
+   6,
+   2.051948051948052
+  ]
+ ],
  "gaps": [
   [
    "Misinformation",
-   30,
+   33,
    0
   ],
   [
-   "Energy poverty",
-   10,
-   1
-  ],
-  [
    "Fake news",
-   8,
+   12,
    1
   ],
   [
-   "ChatGPT",
+   "Tsunami",
    5,
    0
   ]

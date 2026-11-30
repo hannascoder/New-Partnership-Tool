@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-11-29T14:03:32Z",
-  "records": 1411,
+  "fetched_at": "2026-11-30T16:34:32Z",
+  "records": 1424,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 279,
-      "requests": 1999,
+      "items": 275,
+      "requests": 1800,
       "errors": [],
       "max_age_days": 14
     },
@@ -40,13 +40,13 @@
         "url": "https://www.newtral.es/feed/"
       },
       "Aos Fatos": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found)",
         "url": "https://www.aosfatos.org/noticias/feed/"
       },
       "BOOM": {
         "ok": true,
-        "items": 9,
+        "items": 3,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -95,8 +95,8 @@
         "url": "https://pesacheck.org/feed"
       },
       "Dubawa": {
-        "ok": false,
-        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
+        "ok": true,
+        "items": 10,
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -105,8 +105,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -121,9 +121,9 @@
       }
     },
     "discovered_feeds": {
-      "ok": 57,
-      "failed": 4,
-      "known": 174
+      "ok": 62,
+      "failed": 0,
+      "known": 175
     }
   }
 }
