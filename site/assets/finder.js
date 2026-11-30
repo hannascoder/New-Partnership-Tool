@@ -230,6 +230,7 @@
     Object.keys(CFG.regions).forEach((r) => {
       const g = document.createElement("optgroup"); g.label = r;
       g.append(new Option(r + " (all)", "R:" + r));
+      ((CFG.extra_regions || {})[r] || []).forEach((x) => g.append(new Option(x.name, "X:" + x.name)));  // e.g. Middle East (config/regions_extra.yaml)
       CFG.regions[r].forEach((s) => g.append(new Option(s, "S:" + s)));
       $("f-region").append(g);
     });
@@ -476,6 +477,7 @@
   function inRegion(c) {
     if (!S.region) return true;
     const k = CFG.countryName[c]; if (!k) return false;
+    if (S.region.startsWith("X:")) { const n = S.region.slice(2); return Object.values(CFG.extra_regions || {}).some((l) => l.some((x) => x.name === n && x.countries.includes(c))); }
     return S.region.startsWith("R:") ? k.region === S.region.slice(2) : k.subregion === S.region.slice(2);
   }
   function drawCountries() {

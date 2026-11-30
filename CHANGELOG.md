@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-30: Middle East filter
+- Region menu (media and NGO page): new entry "Middle East" under Asia. Countries in `config/regions_extra.yaml`; country menu follows. Media: 1,644 outlets match. NGOs: based in or active there.
+
 ## 2026-11-24 (night): "Mini" split, size filter for NGOs
 - Media: "Mini" is split in two. Mini (10,907): one source, nothing verified, but a website address is known
   (can be looked up by hand). Micro (5,456): only a name, no website, no contact. (All "Mini" outlets had no
