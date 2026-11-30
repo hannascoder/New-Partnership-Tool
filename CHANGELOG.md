@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-24 (night): "Mini" split, size filter for NGOs
+- Media: "Mini" is split in two. Mini (10,907): one source, nothing verified, but a website address is known
+  (can be looked up by hand). Micro (5,456): only a name, no website, no contact. (All "Mini" outlets had no
+  verified website or contact: the score gives points for exactly those.)
+- NGO page: new filter "How big / well-known is it?" with the same five buttons, shown on the card ("Size") and as
+  a new export column. An estimate from UN status (ECOSOC general = well-known), Wikipedia articles, countries of
+  activity, number of sources and whether a website / e-mail is known. Rules: `config/ngo.yaml` `size_tier`.
+  (Well-known 1,337, Mid-size 2,864, Small 9,185, Mini 1,667, Micro 3,552.)
+
 ## 2026-11-30: "Start from a UN mail or text" tuned with 11 more real texts
 - **Bug fixed:** 16 topics (e.g. Technology, Children & youth, Sports, Elections, Agriculture, Culture) were never
   recognised in a pasted text, because their words are stored differently in `config/topic_keywords.yaml`.

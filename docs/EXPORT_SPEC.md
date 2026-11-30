@@ -78,3 +78,7 @@ text), so filters added later automatically appear in the export without code ch
 
 ## 24.11.2026: column "Size" (media only)
 New column "Size" (Well-known / Mid-size / Small / lesser-known) directly after "Scope", also in the portrait layouts. An estimated scope is written "National (estimate)". The NGO files have no such column. 16 columns for media.
+
+
+## 24.11.2026 (night): "Size" also in the NGO files
+Column "Size" after "Geographic scope" (landscape) and in the first block (portrait). Media: Well-known / Mid-size / Small / Mini / Micro.
