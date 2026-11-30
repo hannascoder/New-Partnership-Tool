@@ -1,0 +1,138 @@
+# Disinformation monitor: DAILY update (owner 17.11.2026: free, open source, renews itself).
+#   0. weekly (Mondays) or on request: look for new fact-checkers worldwide (Wikidata) and their feeds
+#   1. fetch: Google Fact Check API (secret GOOGLE_FACTCHECK_API_KEY), fact-checker feeds, Atlas data, UN news feeds
+#   2. build: topics + countries + daily counts + UN content -> site/data/desinfo/, reports/desinfo_*.md
+#   3. save on the branch it ran on (main -> Cloudflare publishes). If it fails an issue is opened (e-mail).
+# Start by hand: Actions -> "Disinformation monitor" -> Run workflow.
+#   "Backfill" = ask Google for the last 12 months once (fills topics, makes the red marker work at once).
+#   "Discover" = search for new fact-checkers now.
+# Plan: docs/DESINFO_PLAN.md
+name: Disinformation monitor
+on:
+  schedule:
+    - cron: "41 4 * * *"   # every day 04:41 UTC
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Backfill: ask Google for the last 12 months (about 30 minutes)"
+        type: boolean
+        default: false
+      discover:
+        description: "Discover: look for new fact-checkers and their feeds now"
+        type: boolean
+        default: false
+      brief:
+        description: "Brief: make the weekly brief now (and send it by e-mail if the secrets are set)"
+        type: boolean
+        default: false
+  push:   # test runs on the development branch (only changes of the code, never of the data)
+    branches: ["claude/quirky-albattani-um2yqd"]
+    paths: ["pipeline/fetch/desinfo*.py", "pipeline/fetch/un_content.py", "pipeline/desinfo/**", "config/desinfo*.yaml", "config/factcheck_*.yaml", "config/un_sources.yaml", ".github/workflows/desinfo.yml"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: desinfo
+  cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Find new fact-checkers and feeds (Mondays, or on request)
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          DISCOVER: ${{ github.event.inputs.discover }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "$DISCOVER" = "true" ] || [ "$EVENT" = "push" ]; then
+            python pipeline/fetch/desinfo_discover.py
+          else
+            echo "not a Monday: skipped"
+          fi
+      - name: Fetch fact-checks and Atlas data
+        env:
+          GOOGLE_FACTCHECK_API_KEY: ${{ secrets.GOOGLE_FACTCHECK_API_KEY }}
+          DESINFO_BACKFILL: ${{ github.event.inputs.backfill == 'true' && '1' || '0' }}
+        run: python pipeline/fetch/desinfo.py
+      - name: Fetch UN news feeds
+        continue-on-error: true
+        run: python pipeline/fetch/un_content.py
+      - name: Build site data
+        run: |
+          python pipeline/desinfo/build.py
+          python pipeline/desinfo/build_un.py
+          python pipeline/desinfo/partners.py
+      - name: Cache translation models (Argos Translate)
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate
+          key: argos-translate-models-v1
+      - name: Install the translation software (Argos Translate)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: pip install argostranslate
+      - name: Translate titles to English (open source, optional)
+        continue-on-error: true
+        timeout-minutes: 35
+        run: |
+          python pipeline/desinfo/translate.py
+          python pipeline/desinfo/build.py
+          python pipeline/desinfo/build_un.py
+          python pipeline/desinfo/partners.py
+      - name: Weekly brief (Mondays, or on request)
+        continue-on-error: true
+        env:
+          BRIEF: ${{ github.event.inputs.brief }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "$BRIEF" = "true" ]; then
+            python pipeline/desinfo/weekly_brief.py > /dev/null
+          else
+            echo "not a Monday: no brief"
+          fi
+      - name: Save
+        run: |
+          git config user.name "partner-finder-bot"
+          git config user.email "partner-finder-bot@users.noreply.github.com"
+          for f in raw/desinfo raw/desinfo_atlas raw/un_content cache/desinfo_items.json cache/desinfo_series.json \
+                   cache/desinfo_series_about.json cache/desinfo_feeds.json cache/un_items.json cache/un_feeds.json cache/desinfo_translations.json reports/desinfo_translation.md \
+                   site/data/desinfo reports/desinfo_sources.md reports/desinfo_coverage.md reports/weekly_brief.md site/brief.html; do
+            if [ -e "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Disinformation monitor: daily update $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase -X theirs origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          echo "could not push" >&2; exit 1
+      - name: Send the weekly brief by e-mail (Mondays, only if the secrets are set)
+        continue-on-error: true
+        env:
+          BRIEF: ${{ github.event.inputs.brief }}
+          BRIEF_SMTP_HOST: ${{ secrets.BRIEF_SMTP_HOST }}
+          BRIEF_SMTP_PORT: ${{ secrets.BRIEF_SMTP_PORT }}
+          BRIEF_SMTP_USER: ${{ secrets.BRIEF_SMTP_USER }}
+          BRIEF_SMTP_PASS: ${{ secrets.BRIEF_SMTP_PASS }}
+          BRIEF_FROM: ${{ secrets.BRIEF_FROM }}
+          BRIEF_TO: ${{ secrets.BRIEF_TO }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "$BRIEF" = "true" ]; then
+            python pipeline/desinfo/send_brief.py
+          fi
+      - name: Open an issue if it failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Disinformation monitor: daily update failed ($(date -u +%Y-%m-%d))" \
+            --body "The daily run failed. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. The published page stays as it was."

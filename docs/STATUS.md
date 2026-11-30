@@ -2,6 +2,9 @@
 
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
+## Next feature (24.11.2026): Get feedback
+Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built 24.11.2026 (demo data), waiting for the owner's check; then F1b.
+
 ## Live
 https://new-partnership-tool.hannacstevens.workers.dev (Cloudflare Access login). Every merge to `main`
 is published automatically (only the PR *preview* builds fail; harmless).
@@ -296,6 +299,24 @@ pasting text is enough; media and NGOs stay on their two pages.
 - **Stage 2 (next, after the owner's test):** mark outlets that reported on the subject in the last days
   (GDELT, open, no key; first test whether it answers reliably from the page / from a workflow).
 - Ideas noted: use headline / contact of the pasted mail in the "Send mail" template.
+
+## 17.11.2026: new page "Disinformation & fake news monitor" - PLAN written, nothing built
+Owner's decisions and the step plan D0-D6: `docs/DESINFO_PLAN.md`. Owner answered both question rounds (17.11.2026). Next: D1. Findings (Atlas already has Google Trends + Wikipedia + GDELT daily data): see plan.
+D1 (fetch + daily workflow `desinfo.yml`) and D2 (page `site/desinfo.html`, `site/assets/desinfo.js`: trends view, map, timeline, topic list, filters) BUILT 17.11.2026 on branch claude/quirky-albattani-um2yqd; D3 (UN check, gap list) next. Google key: entered by the owner 17.11.2026.
+Topic detection improved 17.11.2026 (`config/desinfo_topic_synonyms.yaml`, ~180 topics with extra words in several languages; topics re-derived at every run from title + claim, claim kept in cache/ only). PR #35 merged 17.11.2026; later work is on the same branch and needs a new PR.
+17.11.2026 evening: backfill, fact-checker discovery, 'about' countries, UN content + content-gap view BUILT (docs/DESINFO_PLAN.md, last section). Next: look at reports/desinfo_sources.md after the first full run (which UN feeds and fact-checker feeds work) and fix addresses.
+18.11.2026: export (PDF/Word/Excel), topic links to the Partner Finder, AFP country rule and UNDP iVerify seeds built (docs/DESINFO_PLAN.md, last section). Next: owner reviews the topic mapping; UNDP iVerify team to name the live instances.
+Old to-do: free Google API key (Fact Check Tools); apply for Google Trends API alpha (optional).
+
+## 24.11.2026: "Reach & size" filter BUILT (owner's colleagues: find less well-known outlets and NGOs)
+Owner's answers: scope better visible + also a well-known/size estimate; two levels (in one country /
+several countries - worldwide, then local - province - national ...); "Unknown" button + estimate;
+NGOs: local / national / international matter most; Excel/PDF/Word get a column "Size" (media).
+Built: block "Reach & size" first in the filter list (both pages); new scope value `subnational`
+(province / state); `size_tier` (config/categories.yaml, rules in config/rules.yaml) stored as `sz` 1/2/3;
+estimates for unknown scope (config/rules.yaml `scope`, config/ngo.yaml `scope_estimate`), marked "Estimate".
+To check by the owner: the thresholds of "Well-known / Mid-size / Small" (see numbers in CHANGELOG) and the
+estimated scopes on a few cards. NGOs have no "Size" (no open figure); only scope.
 
 ## Next steps (agreed order)
 1. ~~4d topics + UN profile~~ (built, owner checks it).

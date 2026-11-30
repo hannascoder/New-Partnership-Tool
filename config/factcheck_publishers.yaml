@@ -1,0 +1,37 @@
+# Country of a fact-checker when its web address does not tell (e.g. .com / .org). Name as shown by the source.
+# Only add what is certain; grow this list from reports/desinfo_coverage.md ("items without a country").
+publishers:
+  "EFE Verifica": ES
+  "AFP Checamos": BR
+  "Fact Crescendo": IN
+  "Fact Crescendo Sri Lanka": LK
+  "Rappler": PH
+  "PTI": IN
+  "PTI Fact Check": IN
+  "विश्वास न्यूज": IN
+  "Vishvas News": IN
+  "Telugu Post": IN
+  "The Quint": IN
+  "THIP Media": IN
+  "Factchequeado": US
+  "Lead Stories": US
+  "StopFake": UA
+  "Cotejo.info": VE
+  "Ecuador Chequea": EC
+  "annie lab": HK
+  "Science Feedback": FR
+  # added 17.11.2026 from reports/desinfo_coverage.md (certain ones only)
+  "تأكد": SY
+  "منصة \"تأكد\"": SY
+  "منصة تأكد": SY
+  "Press Trust of India - PTI": IN
+  "Press Trust of India": IN
+  "Press Trust Of India - PTI": IN
+  "Verificat": ES
+  "E-farsas": BR
+  "dpa-factchecking": DE
+  "DW News": DE
+  "AletheiaFact.org": BR
+  "Dismislab": BD
+  "Ghana Fact": GH
+  "The Lallantop": IN

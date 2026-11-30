@@ -3,20 +3,137 @@
 A new sample is drawn every day. For each value: what the tool says and why.
 Wrong? Tell Claude the id, or note it in overrides.csv.
 
-## ART TV — Greece · pf-037734
+## Setif News — Algeria · pf-064837
 
-- Website: https://arttv.gr/ (check: ok)
-- Sources: iptv_org
+- Website: http://www.setifnews.com/ (check: ok)
+- Sources: media_cloud
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: local (iptv-org broadcast area: city / region)
-- Languages: ell · Channels: tv, website, social_media
-- Topics: general_news (Specialist: iptv-org category "general"); culture (Specialist: name mentions "art"); community_local (Specialist: scope local); sports (Has a section on it: website section /category/sports/)
+- Scope: local (Media Cloud collection "Algeria - State & Local")
+- Languages: ara · Channels: website
+- Topics: community_local (Specialist: scope local); sports (Has a section on it: website section "Sports")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: https://setifnews.com/contact-us/ · latest article: 2025-08-18
+
+## El Miño — Spain · pf-013136
+
+- Website: - (check: not checked)
+- Sources: wikidata
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: unknown (no scope information in the sources)
+- Languages: - · Channels: print
+- Topics: general_news (Specialist: Wikidata: newspaper)
 - Target audience: -
 - UN profile: -
 - Contact: - · contact page: - · latest article: -
 
-## Lake County News — United States of America · pf-018106
+## Pluto TV Vida Real — United States of America · pf-046085
+
+- Website: https://pluto.tv/en/live-tv/pluto-tv-vida-real-ptv1 (check: ok)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: regional (iptv-org broadcast area LATAM)
+- Languages: por, spa · Channels: tv, website, social_media
+- Topics: education (Specialist: iptv-org category "education")
+- Target audience: -
+- UN profile: educational (iptv-org category "education"); multilingual (2 languages)
+- Contact: - · contact page: https://pluto.tv/us/watch/live-tv/ · latest article: -
+
+## Windows Magazine — United States of America · pf-011354
+
+- Website: - (check: not checked)
+- Sources: wikidata
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: unknown (no scope information in the sources)
+- Languages: - · Channels: print
+- Topics: general_news (Reports on it: no topic in the sources: general news)
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## Wines & Vines — United States of America · pf-011357
+
+- Website: http://www.winesandvines.com/ (check: ok)
+- Sources: wikidata
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: unknown (no scope information in the sources)
+- Languages: eng · Channels: print, website
+- Topics: work_economy (Specialist: description mentions "trade")
+- Target audience: business_professionals (description mentions "trade magazine")
+- UN profile: -
+- Contact: support@marketpour.com · contact page: https://www.marketpour.com/contact/ · latest article: -
+
+## Zap Ligue 1 — Angola · pf-050333
+
+- Website: https://www.zap.co.ao/ (check: ok)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: national (iptv-org broadcast area: whole country)
+- Languages: por · Channels: tv, website
+- Topics: sports (Specialist: iptv-org category "sports")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: https://www.zap.co.ao/contact · latest article: -
+
+## flannerypubs.com — United States of America · pf-064803
+
+- Website: http://flannerypubs.com/ (check: ok)
+- Sources: media_cloud
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Media Cloud collection "United States - State & Local")
+- Languages: eng · Channels: print, website
+- Topics: community_local (Specialist: scope local)
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: http://flannerypubs.com/contact · latest article: -
+
+## minnesotaindependent.com — United States of America · pf-059850
+
+- Website: http://minnesotaindependent.com/ (check: ok)
+- Sources: media_cloud
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Media Cloud collection "United States - State & Local")
+- Languages: eng · Channels: website
+- Topics: community_local (Specialist: scope local)
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: 2019-11-26
+
+## Listowel Free Press — Canada · pf-062791
+
+- Website: http://listowelfreepress.com/ (check: ok)
+- Sources: media_cloud
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Media Cloud collection "Canada - State & Local")
+- Languages: eng · Channels: website
+- Topics: community_local (Specialist: scope local)
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## srf.ch — Switzerland · pf-057630
+
+- Website: http://srf.ch/ (check: ok)
+- Sources: media_cloud
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: national (Media Cloud collection "Switzerland - National")
+- Languages: deu · Channels: tv, website, podcast, newsletter
+- Topics: children_youth (Has a section on it: website section "Kids"); sports (Has a section on it: website section "Sport")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: https://www.srf.ch/hilfe-kontakt · latest article: -
+
+## Big Bend Sentinel — United States of America · pf-020781
 
 - Website: - (check: not checked)
 - Sources: wikidata
@@ -29,20 +146,111 @@ Wrong? Tell Claude the id, or note it in overrides.csv.
 - UN profile: -
 - Contact: - · contact page: - · latest article: -
 
-## lapatriaenlinea.com — Bolivia (Plurinational State of) · pf-052398
+## RT Caribrod (Serbian) — Serbia · pf-032727
 
-- Website: http://lapatriaenlinea.com/ (check: ok)
+- Website: http://rtcaribrod.rs/sr/почетна/ (check: error)
+- Sources: iptv_org, media_cloud, radio_browser
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: national (iptv-org broadcast area: whole country)
+- Languages: srp, bul · Channels: tv, website, radio
+- Topics: general_news (Specialist: AI reading: radio and TV (Bulgarian minority)); community_local (Specialist: Radio Browser tag "local news")
+- Target audience: minority_language (in Bulgarian: not an official language of the country)
+- UN profile: multilingual (2 languages)
+- Contact: - · contact page: - · latest article: -
+
+## Hermes TV Vigo — Spain · pf-041907
+
+- Website: https://hermesvigo.com/ (check: ok)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (iptv-org broadcast area: city)
+- Languages: spa, glg · Channels: tv, website, social_media
+- Topics: work_economy (Reports on it: website headlines: "huelga", "sindicatos"); general_news (Specialist: iptv-org category "news"); culture (Has a section on it: website section "Cultura"); community_local (Specialist: scope local)
+- Target audience: -
+- UN profile: multilingual (2 languages)
+- Contact: infonouka@gmail.com · contact page: https://hermesvigo.com/contact-info/ · latest article: 2026-11-09
+
+## Tele Bocal — France · pf-048209
+
+- Website: https://telebocal.org/ (check: ok)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: national (iptv-org broadcast area: whole country)
+- Languages: fra · Channels: tv, website
+- Topics: general_news (Specialist: iptv-org category "general")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: https://telebocal.org/contact/ · latest article: 2026-11-09
+
+## LATEST NIGERIAN NEWS BREAKING HEADLINES NEWSPAPERS - LATEST NIGERIAN NEWS BREAKING HEADLINES NEWSPAPERS — Nigeria · pf-058693
+
+- Website: http://www.nigerianmonitor.com/ (check: ok)
 - Sources: media_cloud
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: national (Media Cloud collection "Bolivia, Plurinational State of - National")
-- Languages: spa · Channels: print, website
+- Scope: national (Media Cloud collection "Nigeria - National")
+- Languages: eng · Channels: website
 - Topics: general_news (Reports on it: no topic in the sources: general news)
 - Target audience: -
 - UN profile: -
 - Contact: - · contact page: - · latest article: -
 
-## The Siam Mercantile Gazette — Thailand · pf-024872
+## Lobpreis By Echingtv — Germany · pf-031678
+
+- Website: https://laut.fm/lobpreis-by-echingtv (check: error)
+- Sources: radio_browser
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: unknown (no scope information in the sources)
+- Languages: - · Channels: radio, website
+- Topics: religion (Specialist: Radio Browser tag "christian")
+- Target audience: religious (Radio Browser tag "christian")
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## Belarusian Telegraph Agency — Belarus · pf-000958
+
+- Website: http://www.belta.by (check: ok)
+- Sources: wikidata
+- Type: news_agency (Wikidata: news agency)
+- Ownership: state_controlled (Wikidata: owner Council of Ministers of the Republic of Belarus (executive branch))
+- Scope: international (Estimate: Wikipedia articles in 4 world languages (en, es, ru, zh))
+- Languages: rus, bel, eng, deu, spa, zho · Channels: website, social_media
+- Topics: work_economy (Has a section on it: website section "Экономика"); general_news (Specialist: Wikidata: news agency); culture (Has a section on it: website section "Культура"); community_local (Has a section on it: website section /regions/); technology (Has a section on it: website section "Технологии"); sports (Has a section on it: website section "Спорт")
+- Target audience: minority_language (in German: not an official language of the country)
+- UN profile: multilingual (6 languages)
+- Contact: vimatveev@belta.by · contact page: http://belta.by/contacts/ · latest article: -
+
+## Agricom | Le journal des agriculteurs francophones de l'Ontario — Canada · pf-054363
+
+- Website: http://journalagricom.ca/ (check: ok)
+- Sources: media_cloud
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Media Cloud collection "Canada - State & Local")
+- Languages: fra · Channels: print, website, social_media, newsletter
+- Topics: climate (Has a section on it: website section "Environnement"); life_on_land (Has a section on it: website section "Forêts"); work_economy (Has a section on it: website section "Économie et politique"); community_local (Specialist: scope local); agriculture (Specialist: name mentions "agriculteurs")
+- Target audience: rural_farmers (topic agriculture)
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## Radio Te Aroha 88FM — New Zealand · pf-033690
+
+- Website: https://tearoha34.wixsite.com/radiotearoha (check: ok)
+- Sources: radio_browser
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Radio Browser tag "community")
+- Languages: eng · Channels: radio, website, social_media
+- Topics: health (Reports on it: website About page: "covid", "covid 19"); culture (Reports on it: website About page: "theatre"); community_local (Specialist: Radio Browser tag "community"); disasters (Specialist: website About page: "earthquakes", "floods", "landslides")
+- Target audience: local_communities (description mentions "community radio")
+- UN profile: -
+- Contact: radiotearoha@gmail.com · contact page: https://www.radiotearoha.com/contact-us · latest article: -
+
+## Muerde — Spain · pf-006621
 
 - Website: - (check: not checked)
 - Sources: wikidata
@@ -50,27 +258,92 @@ Wrong? Tell Claude the id, or note it in overrides.csv.
 - Ownership: unknown (no ownership information in the sources)
 - Scope: unknown (no scope information in the sources)
 - Languages: - · Channels: print
-- Topics: general_news (Specialist: Wikidata: newspaper)
+- Topics: general_news (Reports on it: no topic in the sources: general news)
 - Target audience: -
 - UN profile: -
 - Contact: - · contact page: - · latest article: -
 
-## Jackson County Herald Tribune — United States of America · pf-052075
+## Shakti — India · pf-013435
 
-- Website: https://www.jacksonconews.com/ (check: ok)
-- Sources: media_cloud
+- Website: - (check: not checked)
+- Sources: wikidata
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United States - State & Local")
-- Languages: eng · Channels: print, website, social_media
-- Topics: community_local (Specialist: scope local); sports (Has a section on it: website section "Sports")
+- Scope: unknown (no scope information in the sources)
+- Languages: tam · Channels: print
+- Topics: general_news (Reports on it: no topic in the sources: general news)
 - Target audience: -
 - UN profile: -
-- Contact: info@texaslocalmedia.com · contact page: https://www.jacksonconews.com/site/contact.html · latest article: -
+- Contact: - · contact page: - · latest article: -
 
-## Milenium Tvi — Ecuador · pf-044075
+## HBTV Channel 9 — Guyana · pf-041858
 
-- Website: https://mileniumtvi.com/ (check: ok)
+- Website: - (check: not checked)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: national (iptv-org broadcast area: whole country)
+- Languages: eng · Channels: tv
+- Topics: general_news (Specialist: iptv-org category "general")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## 昆明老年广播 — China · pf-036311
+
+- Website: https://www.kmtv.com.cn/ (check: error)
+- Sources: radio_browser
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: unknown (no scope information in the sources)
+- Languages: zho · Channels: radio, website
+- Topics: general_news (Specialist: Radio Browser tag "news")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## Prairie Post — Canada · pf-008920
+
+- Website: http://www.prairiepost.com/ (check: ok)
+- Sources: media_cloud, wikidata
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: local (Media Cloud collection "Canada - State & Local")
+- Languages: eng · Channels: print, website, social_media
+- Topics: general_news (Specialist: Wikidata: weekly newspaper); culture (Has a section on it: website section "Entertainment"); community_local (Specialist: scope local); agriculture (Has a section on it: website section "Agriculture"); sports (Has a section on it: website section "Sports")
+- Target audience: rural_farmers (topic agriculture)
+- UN profile: -
+- Contact: - · contact page: https://prairiepost.com/contact-us/ · latest article: -
+
+## Nick Jr. Africa — South Africa · pf-045076
+
+- Website: http://www.nickelodeonafrica.com/ (check: ok)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: private (Wikidata: owner Paramount Networks EMEAA (named by iptv-org) (business))
+- Scope: regional (iptv-org broadcast area SSA)
+- Languages: eng, amh · Channels: tv, website
+- Topics: children_youth (Specialist: iptv-org category "kids")
+- Target audience: children (iptv-org category "kids"); minority_language (in Amharic: not an official language of the country)
+- UN profile: multilingual (2 languages)
+- Contact: - · contact page: - · latest article: -
+
+## Golf Channel Latin America — United States of America · pf-041576
+
+- Website: http://www.golfchannel-la.com/ (check: error)
+- Sources: iptv_org
+- Type: news_outlet (no evidence for another type)
+- Ownership: unknown (no ownership information in the sources)
+- Scope: regional (iptv-org broadcast area NORAM)
+- Languages: spa · Channels: tv, website
+- Topics: sports (Specialist: iptv-org category "sports")
+- Target audience: -
+- UN profile: -
+- Contact: - · contact page: - · latest article: -
+
+## Quinta Vision — Chile · pf-046365
+
+- Website: https://www.quintavision.cl/ (check: error)
 - Sources: iptv_org
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
@@ -81,315 +354,42 @@ Wrong? Tell Claude the id, or note it in overrides.csv.
 - UN profile: -
 - Contact: - · contact page: - · latest article: -
 
-## UNIVERSAL y LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México — Mexico · pf-034923
+## Larawbar — Afghanistan · pf-061127
 
-- Website: https://www.universal881.com/ (check: robots)
-- Sources: radio_browser
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: unknown (no scope information in the sources)
-- Languages: spa · Channels: radio, website
-- Topics: general_news (Specialist: Radio Browser tag "news"); community_local (Specialist: Radio Browser tag "noticias locales")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## North Channel Star — United States of America · pf-068908
-
-- Website: http://www.northchannelstar.com/ (check: ok)
+- Website: http://larawbar.net/ (check: ok)
 - Sources: media_cloud
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United States - State & Local")
-- Languages: eng · Channels: print, website, social_media
-- Topics: community_local (Specialist: scope local); sports (Has a section on it: website section "Sports")
+- Scope: national (Media Cloud collection "Afghanistan - National")
+- Languages: pus · Channels: website, social_media
+- Topics: work_economy (Has a section on it: website section "اقتصادي")
 - Target audience: -
 - UN profile: -
-- Contact: - · contact page: - · latest article: 2026-11-07
+- Contact: - · contact page: - · latest article: 2025-11-06
 
-## CPB Noticias — Argentina · pf-069348
+## NTS — Ukraine · pf-045310
 
-- Website: http://www.cpbnoticias.com/ (check: not checked)
-- Sources: media_cloud
+- Website: http://www.nts-tv.com/ (check: ok)
+- Sources: iptv_org, media_cloud
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: national (Media Cloud collection "Argentina - National")
-- Languages: spa · Channels: website
-- Topics: general_news (Reports on it: no topic in the sources: general news)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## cm.greatfallstribune.com — United States of America · pf-068144
-
-- Website: http://cm.greatfallstribune.com/ (check: error)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United States - State & Local")
-- Languages: eng · Channels: print, website
-- Topics: community_local (Specialist: scope local)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## enlineanoticias.com.ar — Argentina · pf-067968
-
-- Website: http://enlineanoticias.com.ar/ (check: ok)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (Media Cloud collection "Argentina - National")
-- Languages: spa · Channels: website, social_media
-- Topics: culture (Reports on it: website headlines: "cultural", "musica", "teatro"); disability (Reports on it: website headlines: "discapacidad", "personas con discapacidad"); sports (Has a section on it: website section "Deportes")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: https://enlineanoticias.com.ar/contacto/ · latest article: 2026-11-09
-
-## smudailycampus.com — United States of America · pf-066398
-
-- Website: http://smudailycampus.com/ (check: ok)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United States - State & Local")
-- Languages: eng · Channels: print, website, social_media
-- Topics: cities (Has a section on it: website section "City"); culture (Has a section on it: website section "Arts & Culture"); community_local (Specialist: scope local); sports (Has a section on it: website section "Sports")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: https://smudailycampus.com/contact-our-editors/ · latest article: 2026-11-09
-
-## Tayny Galaktiki — Russian Federation · pf-048111
-
-- Website: https://www.galaxy-tv.ru/ (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
+- Scope: national (Media Cloud collection "Ukraine - National")
 - Languages: rus · Channels: tv, website, social_media
-- Topics: general_news (Reports on it: no topic in the sources: general news)
-- Target audience: -
-- UN profile: storytelling (iptv-org category "documentary")
-- Contact: - · contact page: - · latest article: -
-
-## O Norte — Brazil · pf-011844
-
-- Website: http://www.onorte.net/ (check: error)
-- Sources: media_cloud, wikidata
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "Brazil - State & Local")
-- Languages: por · Channels: print, website
-- Topics: general_news (Specialist: Wikidata: newspaper); community_local (Specialist: scope local)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## Hijrah TV — Nigeria · pf-041928
-
-- Website: http://hijrahtv.com/ (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: eng · Channels: tv, website, social_media, podcast
-- Topics: general_news (Specialist: iptv-org category "general"); religion (Specialist: description mentions "islam")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## Roll Call — United States of America · pf-009113
-
-- Website: https://rollcall.com/ (check: ok)
-- Sources: media_cloud, wikidata
-- Type: news_outlet (no evidence for another type)
-- Ownership: private (Wikidata: owner The Economist Group (business))
-- Scope: national (Media Cloud collection "United States - National")
-- Languages: eng · Channels: print, website, social_media, podcast, newsletter
-- Topics: health (Has a section on it: website section "Health Care"); climate (Has a section on it: website section "Energy/Environment"); general_news (Specialist: Wikidata: newspaper); culture (Has a section on it: website section "Political Theater"); conflict_security (Has a section on it: website section "Defense"); technology (Has a section on it: website section "Technology"); elections (Specialist: description mentions "elections")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: https://rollcall.com/about/contact-cq-roll-call/ · latest article: -
-
-## Fun Facts — Germany · pf-027108
-
-- Website: https://www.funfacts.de/ (check: ok)
-- Sources: wikidata
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: unknown (no scope information in the sources)
-- Languages: deu · Channels: podcast, website, social_media
-- Topics: general_news (Specialist: Wikidata subject: news program)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## Cortijos y Rascacielos — Spain · pf-021484
-
-- Website: - (check: not checked)
-- Sources: wikidata
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: unknown (no scope information in the sources)
-- Languages: spa · Channels: print
-- Topics: general_news (Reports on it: no topic in the sources: general news)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## De Oude Emigrant — South Africa · pf-014722
-
-- Website: - (check: not checked)
-- Sources: wikidata
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: unknown (no scope information in the sources)
-- Languages: - · Channels: print
-- Topics: general_news (Specialist: Wikidata: newspaper)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## TV Hispanic — United States of America · pf-049141
-
-- Website: https://www.tvhispanic.com/ (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: spa · Channels: tv, website, social_media, podcast
-- Topics: general_news (Specialist: iptv-org category "general"); culture (Has a section on it: website section "Video Cine Palau"); religion (Has a section on it: website section "Keys Of Heaven Church"); disability (Reports on it: website headlines: "discapacidad", "personas con discapacidad"); media_freedom (Has a section on it: website section "La Verdad sin Censura"); elections (Has a section on it: website section "Debate Electoral"); sports (Has a section on it: website section "Deportes, Farandula")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: https://www.tvhispanic.com/contact/ · latest article: 2025-12-10
-
-## Pirai TV — Sri Lanka · pf-045936
-
-- Website: https://www.dantv.lk/ (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: tam · Channels: tv, website, social_media
-- Topics: religion (Specialist: iptv-org category "religious")
-- Target audience: religious (iptv-org category "religious")
-- UN profile: -
-- Contact: info@dantv.lk · contact page: https://www.dantv.lk/contact.php · latest article: -
-
-## Melodicos TV — Peru · pf-043983
-
-- Website: - (check: not checked)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: spa · Channels: tv
 - Topics: general_news (Specialist: iptv-org category "general")
 - Target audience: -
 - UN profile: -
-- Contact: - · contact page: - · latest article: -
+- Contact: info@nts-tv.com · contact page: https://nts-tv.com/contacts/ · latest article: -
 
-## littlehamptongazette.co.uk — United Kingdom of Great Britain and Northern Ireland · pf-067949
+## Top Channel — Greece · pf-048673
 
-- Website: http://littlehamptongazette.co.uk/ (check: ok)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United Kingdom - State & Local")
-- Languages: eng · Channels: print, website, social_media, newsletter
-- Topics: health (Has a section on it: website section "Health"); education (Has a section on it: website section "Education"); climate (Has a section on it: website section "Environment"); work_economy (Has a section on it: website section "Business"); culture (Has a section on it: website section "Arts and Entertainment"); community_local (Specialist: scope local); sports (Has a section on it: website section /sport/football/brighton-and-hove-albion/)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: https://www.sussexexpress.co.uk/contact-us · latest article: 2026-11-09
-
-## DSB TV — Mongolia · pf-040375
-
-- Website: - (check: not checked)
+- Website: https://top-channel.gr/ (check: ok)
 - Sources: iptv_org
 - Type: news_outlet (no evidence for another type)
 - Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: mon · Channels: tv
-- Topics: general_news (Specialist: iptv-org category "general")
+- Scope: local (iptv-org broadcast area: city)
+- Languages: ell · Channels: tv, website, social_media
+- Topics: general_news (Specialist: iptv-org category "general"); community_local (Specialist: scope local)
 - Target audience: -
 - UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## ANP — Netherlands (Kingdom of the) · pf-070524
-
-- Website: http://www.anp.nl/ (check: ok)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (Media Cloud collection "Netherlands - National")
-- Languages: nld · Channels: website, social_media
-- Topics: general_news (Reports on it: no topic in the sources: general news)
-- Target audience: -
-- UN profile: -
-- Contact: info@anp.nl · contact page: https://www.anp.nl/contact · latest article: -
-
-## KS TV | Lives Of Famous People — Ukraine · pf-043107
-
-- Website: https://tv.kyivstar.ua/en/live-channels/6492f7f08b94b9c41993be28-ks-tv-lives-of-famous-people (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: ukr · Channels: tv, website
-- Topics: general_news (Reports on it: no topic in the sources: general news)
-- Target audience: -
-- UN profile: storytelling (iptv-org category "documentary")
-- Contact: - · contact page: - · latest article: -
-
-## The Bourne Courier: Local & World News, Sports & Entertainment in Bourne, MA — United States of America · pf-054089
-
-- Website: http://bourne.wickedlocal.com/ (check: error)
-- Sources: media_cloud
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (Media Cloud collection "United States - State & Local")
-- Languages: eng · Channels: print, website
-- Topics: community_local (Specialist: scope local)
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## TV Cosmos 15.2 — Peru · pf-049069
-
-- Website: https://tvcosmos.pe (check: ok)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: local (iptv-org broadcast area: city / region)
-- Languages: spa · Channels: tv, website, social_media
-- Topics: general_news (Specialist: iptv-org category "general"); community_local (Specialist: scope local); technology (Has a section on it: website section "Digital"); sports (Has a section on it: website section "Deportes")
-- Target audience: -
-- UN profile: -
-- Contact: contacto@cosmos.pe · contact page: - · latest article: 2026-11-05
-
-## Hotmix Sport Hits — France · pf-031034
-
-- Website: https://hotmixradio.com/ (check: ok)
-- Sources: radio_browser
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: unknown (no scope information in the sources)
-- Languages: eng · Channels: radio, website, social_media
-- Topics: culture (Specialist: description mentions "music"); sports (Specialist: Radio Browser tag "sports")
-- Target audience: -
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
-
-## Al-Nahar Noor — Egypt · pf-037370
-
-- Website: - (check: not checked)
-- Sources: iptv_org
-- Type: news_outlet (no evidence for another type)
-- Ownership: unknown (no ownership information in the sources)
-- Scope: national (iptv-org broadcast area: whole country)
-- Languages: ara · Channels: tv
-- Topics: religion (Specialist: iptv-org category "religious")
-- Target audience: religious (iptv-org category "religious")
-- UN profile: -
-- Contact: - · contact page: - · latest article: -
+- Contact: - · contact page: https://top-channel.gr/contact/ · latest article: 2026-11-09
 
