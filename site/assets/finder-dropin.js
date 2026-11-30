@@ -109,7 +109,7 @@
     let topics = Object.values(ts).filter((e) => e.strong.size).map((e) => {
       // "peacekeeping" inside "peacekeeping mission" is the same find, not two
       const words = [...e.strong.keys()], own = words.filter((w) => !words.some((x) => x !== w && (" " + x + " ").includes(" " + w + " ")));
-      return { id: e.id, score: own.reduce((n, w) => n + e.strong.get(w), 0) + e.context.size, found: own.concat([...e.context].filter((w) => !e.strong.has(w))) };
+      return { id: e.id, score: own.reduce((n, w) => n + e.strong.get(w), 0) + e.context.size, strong: own, found: own.concat([...e.context].filter((w) => !e.strong.has(w))) };
     }).sort((a, b) => b.score - a.score);
     // a topic whose words are all already used by a better topic adds nothing ("returnees" = migration AND diaspora)
     topics = topics.filter((t, i) => !topics.slice(0, i).some((k) => t.found.every((w) => k.found.includes(w))));
@@ -132,7 +132,47 @@
     });
     return { headline, countries: countries.map((c) => ({ code: c.code, score: c.score, found: [...c.found] })), topics, formats, shape, duration, langs };
   }
-  window.PartnerDropin = { analyse, norm };
+  /* ------------------------------------------------ stage 2: who reported on it in the last days (GDELT) */
+  /* The search words come from the reading above (what was FOUND in the text), never the text itself:
+     country name(s) AND some of the strongest topic words. Only plain English words are used (GDELT
+     searches its English translation of the news). */
+  function gdeltQuery(R, countryName) {
+    const quote = (w) => '"' + String(w).replace(/"/g, "") + '"';
+    const ok = (w) => /^[a-z0-9][a-z0-9 .'-]{3,}$/i.test(w);
+    const places = R.countries.slice(0, 2).map((c) => {
+      const w = c.found.find((f) => ok(f) && f !== f.toUpperCase());
+      return w || (countryName[c.code] || {}).name || "";
+    }).filter(ok);
+    const words = [];
+    R.topics.slice(0, 2).forEach((t) => (t.strong || t.found).filter(ok).slice(0, 4).forEach((w) => { if (!words.includes(w)) words.push(w); }));
+    if (!words.length) return "";
+    const group = (l) => (l.length > 1 ? "(" + l.map(quote).join(" OR ") + ")" : quote(l[0]));
+    return (places.length ? group(places) + " " : "") + group(words.slice(0, 6));
+  }
+  const apiDate = (d) => (/^\d{8}T/.test(d || "") ? `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6, 8)}` : "");
+  /* article address -> outlet: exact domain first, then without leading parts (news.example.com -> example.com) */
+  function matchOutlets(articles, all) {
+    const dom = (u) => String(u || "").toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
+    const index = new Map();
+    const add = (d, o) => { d = dom(d); if (d && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(d)) (index.get(d) || index.set(d, []).get(d)).push(o); };
+    all.forEach((o) => { add(o.w, o); (o.a || []).forEach((a) => add(a, o)); });
+    const found = new Map(), seen = new Set();
+    articles.forEach((a) => {
+      const d = dom(a.url);
+      for (let p = d.split("."); p.length >= 2; p.shift()) {
+        const hit = index.get(p.join("."));
+        if (!hit) continue;
+        hit.forEach((o) => {
+          const e = found.get(o.i);
+          if (e) { e.n++; return; }
+          found.set(o.i, { n: 1, title: a.title || "", url: a.url, date: apiDate(a.seendate) });
+        });
+        break;
+      }
+    });
+    return found;
+  }
+  window.PartnerDropin = { analyse, norm, gdeltQuery, matchOutlets };
   if (typeof document === "undefined" || !document.getElementById("dropin")) return;
 
   /* ---------------------------------------------------------------- the page */
@@ -191,6 +231,7 @@
       + '<div class="chips" id="dropChips"></div>'
       + '<p class="hint">Dark buttons are switched on as filters. Click a button to switch it off or on; all other filters on the left work as usual.</p>'
       + (list.some((i) => i.found.length) ? `<details class="explain"><summary>Why these suggestions?</summary><ul class="dropin-why">${list.filter((i) => i.found.length).map((i) => `<li><b>${esc(i.label)}:</b> found “${i.found.slice(0, 8).map(esc).join("”, “")}”</li>`).join("")}</ul></details>` : "")
+      + (R.topics.length ? '<div class="dropin-recent" id="dropRecent"></div>' : "")
       + (R.topics.length || R.countries.length ? `<p class="dropin-other"><a href="${other[0]}" id="dropOther">Show matching ${other[1]} for this text →</a></p>` : "");
     list.forEach((it) => {
       const b = document.createElement("button");
@@ -203,6 +244,62 @@
     });
     const o = $("dropOther");
     if (o) o.addEventListener("click", () => store.set({ text: $("dropText").value, run: true }));
+    drawRecent();
+  }
+
+  /* ---- "Check who reported on this in the last 7 days" (GDELT) ---- */
+  let recent = null, lastCall = 0;   // recent = {query, articles, matched} of the last check
+  function drawRecent(msg) {
+    const box = $("dropRecent");
+    if (!box) return;
+    const PF = window.PF, q = gdeltQuery(R, PF.cfg().countryName);
+    if (!q) { box.innerHTML = ""; return; }
+    const keep = { only: PF.state.recentOnly };
+    let html = '<h3 class="dropin-sub">Who reported on this in the last 7 days?</h3>';
+    if (recent && recent.query === q) {
+      const shown = [...PF.recent.map.keys()].length;
+      html += `<p class="row">${recent.articles} articles from the last 7 days found, written by <b>${shown}</b> ${PF.mode === "media" ? "outlets" : "organisations"} of this tool. They are marked on the cards and listed first.</p>`
+        + `<label class="check"><input type="checkbox" id="dropRecentOnly"${keep.only ? " checked" : ""}> Show only ${PF.mode === "media" ? "outlets" : "organisations"} that reported</label>`
+        + '<p class="hint">A missing mark does not mean that an outlet is silent: the database only holds a sample of the news (at most 250 articles per search, mostly English-language and large outlets).</p>';
+    } else {
+      html += `<button type="button" class="btn-quiet" id="dropRecentGo"${msg === "busy" ? " disabled" : ""}>Check the news of the last 7 days</button> `
+        + `<p class="hint">Sends only these search words to the open news database GDELT (gdeltproject.org) from your browser: <code>${esc(q)}</code>. The text of your mail is not sent. It can take up to 30 seconds.</p>`;
+    }
+    if (msg && msg !== "busy") html += `<p class="dropin-note">${esc(msg)}</p>`;
+    box.innerHTML = html;
+    const go = $("dropRecentGo");
+    if (go) go.addEventListener("click", () => checkRecent(q));
+    if ($("dropRecentOnly")) $("dropRecentOnly").addEventListener("change", (e) => { PF.state.recentOnly = e.target.checked; PF.apply(); });
+  }
+  async function fetchArticles(q) {
+    const url = "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=250&sort=datedesc&timespan=7d&query=" + encodeURIComponent(q);
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const wait = lastCall + 6000 - Date.now();   // GDELT: at most one request every 5 seconds
+      if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+      lastCall = Date.now();
+      const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 60000);
+      try {
+        const r = await fetch(url, { signal: ctl.signal });
+        const t = await r.text();
+        if (r.ok && /^\s*[{\[]/.test(t)) return (JSON.parse(t).articles || []);
+        if (r.status !== 429 && !r.ok) throw new Error("HTTP " + r.status);
+      } finally { clearTimeout(timer); }
+    }
+    throw new Error("busy");
+  }
+  async function checkRecent(q) {
+    const PF = window.PF, go = $("dropRecentGo");
+    if (go) { go.disabled = true; go.textContent = "Asking GDELT … (up to 30 seconds)"; }
+    try {
+      const articles = await fetchArticles(q);
+      const matched = matchOutlets(articles, PF.all());
+      recent = { query: q, articles: articles.length, matched: matched.size };
+      PF.recent.set(matched);
+      drawRecent(articles.length ? (matched.size ? "" : "None of these articles comes from an outlet in this tool.") : "GDELT found no article for these words in the last 7 days.");
+    } catch (e) {
+      recent = null;
+      drawRecent(e.message === "busy" ? "The news database is busy right now (it allows few requests). Please try again in a minute." : "The news database could not be reached. Please try again later.");
+    }
   }
 
   function run(setFilters) {
@@ -210,6 +307,7 @@
     if (!text) { R = null; drawResult(); return; }
     rules().then(() => {
       R = analyse(text, D);
+      recent = null; window.PF.state.recentOnly = false; window.PF.recent.map.size && window.PF.recent.set(null);
       store.set({ text });
       if (setFilters) applyReading(); else drawResult();
     }).catch(() => { $("dropResult").innerHTML = '<p class="dropin-note">The word lists could not be loaded. Please reload the page.</p>'; });

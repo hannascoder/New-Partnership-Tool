@@ -300,8 +300,13 @@ pasting text is enough; media and NGOs stay on their two pages.
   in the repo (only in the session). **Open question to the owner:** does the owner paste ONE story at a time,
   or a whole newsletter? A whole newsletter pasted at once gives a mixed result (3 countries, 2 topics of
   different stories); splitting it into stories (one result per story) is possible but not built.
-- **Stage 2 (next, after the owner's test):** mark outlets that reported on the subject in the last days
-  (GDELT, open, no key; first test whether it answers reliably from the page / from a workflow).
+- **Stage 2 BUILT 30.11.2026 (owner: "mach weiter mit stufe 2"):** button "Check the news of the last 7 days" in the
+  box; GDELT DOC 2.0 API called from the browser (CORS is open, no key); query = country + strongest topic words
+  (`gdeltQuery` in `finder-dropin.js`); articles matched to outlets by website domain (`matchOutlets`); marks on
+  cards (`RECENT` in `finder.js`), listed first, box "only ... that reported". Probe results: `probe-gdelt.yml`
+  (GitHub's machines are often refused with 429; 10-15 s per answer; 10-250 articles per search). Not in the export.
+  Ideas if the owner wants more: also search in the 9 languages; add the recent article to the export; a second
+  free source (e.g. Google News RSS).
 - Ideas noted: use headline / contact of the pasted mail in the "Send mail" template.
 
 ## 17.11.2026: new page "Disinformation & fake news monitor" - PLAN written, nothing built
