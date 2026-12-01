@@ -144,6 +144,10 @@ jobs:
     timeout-minutes: 5
     permissions:
       actions: write
+    # This job has no checkout, so the Atlas working directory does not exist here.
+    defaults:
+      run:
+        working-directory: .
     steps:
       - name: Reset the 60-day inactivity clock on every workflow
         env:
