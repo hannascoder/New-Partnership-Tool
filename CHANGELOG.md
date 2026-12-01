@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-30 (evening): "Start from a UN mail or text" - stage 2: who reported on it recently
+- After reading a text, the box offers the button "Check the news of the last 7 days". It asks the open news
+  database GDELT (free, no key) for articles that contain the country and the strongest topic words found in
+  the text, matches the article addresses with the websites of the outlets / organisations in the tool, and
+  marks the matches on the cards ("Reported in the last 7 days: <headline>"). They are listed first; a box
+  "Show only ... that reported" shows only them.
+- Only the search words go to GDELT (shown before the click), from the visitor's browser; the text of the mail is
+  not sent. If GDELT is busy (it allows one request per 5 seconds) the page says so and asks to try again.
+- Honest limits (test 30.11.2026, `.github/workflows/probe-gdelt.yml`): an answer takes 10-15 seconds; per search
+  10-250 articles, mostly English and large or syndication sites; a missing mark does not mean an outlet is silent.
+- Works on both pages; nothing to maintain in the automatic update.
+
 ## 2026-11-30: Middle East filter
 - Region menu (media and NGO page): new entry "Middle East" under Asia. Countries in `config/regions_extra.yaml`; country menu follows. Media: 1,644 outlets match. NGOs: based in or active there.
 

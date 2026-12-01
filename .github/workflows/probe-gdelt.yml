@@ -1,0 +1,73 @@
+# Checks once whether the open news database GDELT (DOC 2.0 API, free, no key) can be used for
+# "reporting on it right now" (stage 2 of "Start from a UN mail or text", owner 30.11.2026).
+# Nothing is saved: the result is only read in the log.
+name: Probe GDELT
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/probe-gdelt.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe the API
+        shell: bash
+        run: |
+          UA="UN-Partner-Finder/0.1 (internal research tool; github.com/hannascoder)"
+          API="https://api.gdeltproject.org/api/v2/doc/doc"
+          mkdir -p /tmp/g
+          # one try = one request; GDELT answers 429 when asked more than once per 5 seconds (also for
+          # other users of the same GitHub machine), so: wait and try again, up to 5 times
+          call () {  # $1 = file, $2 = query, $3 = extra params
+            enc=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$2")
+            for try in 1 2 3 4 5; do
+              curl -sS -m 90 -A "$UA" -H "Origin: https://new-partnership-tool.hannacstevens.workers.dev" -D /tmp/g/hd -o "$1" \
+                -w "try $try: HTTP %{http_code} in %{time_total}s, %{size_download} bytes\n" \
+                "$API?query=$enc&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=7d$3" || true
+              if head -c 1 "$1" | grep -q '{'; then grep -i -E "access-control|content-type" /tmp/g/hd | tr -d '\r'; return; fi
+              sleep 25
+            done
+          }
+          i=0
+          while IFS= read -r q; do
+            i=$((i+1)); echo; echo "== Q$i: $q"
+            call /tmp/g/q$i.json "$q" ""
+            sleep 8
+          done <<'EOF'
+          "UNIFIL"
+          Lebanon peacekeepers sourcelang:eng
+          Yemen humanitarian displaced sourcelang:eng
+          Nepal floods glacier
+          Liban "casques bleus" sourcelang:fra
+          EOF
+          echo; echo "== analysis"
+          python3 - <<'E'
+          import glob, json, re, collections
+          def dom(u):
+              u = re.sub(r'^https?://', '', (u or '').lower()).split('/')[0].split(':')[0]
+              return u[4:] if u.startswith('www.') else u
+          known = set()
+          for f in glob.glob('site/data/outlets-*.json'):
+              for o in json.load(open(f, encoding='utf-8')):
+                  known.add(dom(o.get('w')))
+                  for a in o.get('a') or []: known.add(dom(a))
+          known.discard('')
+          print('outlet web domains known to the tool:', len(known))
+          for f in sorted(glob.glob('/tmp/g/q*.json')):
+              try:
+                  arts = json.load(open(f, encoding='utf-8')).get('articles', [])
+              except Exception as e:
+                  print(f, 'not JSON:', open(f, errors='replace').read()[:150].replace('\n', ' ')); continue
+              doms = [dom(a['url']) for a in arts]
+              hit = [d for d in doms if d in known or any(d.endswith('.' + k) for k in known if '.' in k and len(k) > 6)]
+              print(f"{f}: {len(arts)} articles, {len(set(doms))} domains, {len(set(hit))} domains known to the tool "
+                    f"({100*len(hit)//max(1,len(doms))} % of articles); languages {dict(collections.Counter(a.get('language') for a in arts).most_common(4))}; "
+                    f"countries {dict(collections.Counter(a.get('sourcecountry') for a in arts).most_common(4))}")
+              for a in arts[:3]: print('    ', a.get('seendate'), dom(a['url']), '|', (a.get('title') or '')[:80])
+              print('     top domains:', collections.Counter(doms).most_common(6))
+          E

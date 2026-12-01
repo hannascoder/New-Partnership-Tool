@@ -247,3 +247,7 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 
 /* "Reach & size" block: the group buttons ("In one country") stand out from the single values */
 .chip-group { font-weight: 600; }
+.dropin-recent { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); }
+.dropin-sub { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--un-blue-dark); }
+.dropin-recent code { font-size: 11px; word-break: break-word; }
+.row.recent { background: var(--accent-soft); border-radius: var(--r-sm); padding: 3px 8px; }

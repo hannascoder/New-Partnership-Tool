@@ -13,7 +13,8 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false };
+  const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
   let CFG, ALL = [], shown = 0, current = [], nMatch = 0, DEFAULT_CHECKS = new Set();
   const exportList = new Set(loadList());
   let filterSets = loadSets();  // every distinct filter combination active when items were added
@@ -546,6 +547,7 @@
       T.push(["q", (o) => { const h = o._q || (o._q = fold(o.n + " " + (o.a || []).join(" ") + " " + (o.w || ""))); return words.every((w) => h.includes(w)); }]);
       if (S.qAll) return T;  // "search all": the name alone decides
     }
+    if (S.recentOnly && RECENT.size) T.push(["recent", (o) => RECENT.has(o.i)]);
     if (MODE === "ngo") {
       // other ECOSOC types (associations, foundations ...): only with the box (owner 17.11.2026)
       if (!S.inclExtra) T.push(["inclExtra", (o) => !o.xt]);
@@ -626,7 +628,7 @@
     current.forEach((o) => { o._s = null; });
     // equal match: outlets based in the chosen country before outlets that only reach it (owner, 09.11.2026)
     const home = (o) => (S.countries.has(o.c) ? 1 : 0);
-    if (mode === "best_match") current.sort((a, b) => score(b) - score(a) || home(b) - home(a) || b.p - a.p || byName(a, b));
+    if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || home(b) - home(a) || b.p - a.p || byName(a, b));
     else if (mode === "country") current.sort((a, b) => ((CFG.countryName[a.c] || {}).name || "").localeCompare((CFG.countryName[b.c] || {}).name || "") || a.r - b.r || byName(a, b));
     else current.sort(byName);
     const countries = new Set(current.map((o) => o.c)).size;
@@ -661,6 +663,8 @@
     const verified = o.s.length >= 2 ? '<span class="badge verified" title="Listed by 2 or more independent sources">verified</span>' : '<span class="badge unverified" title="Listed by one source only">1 source</span>';
     const inList = exportList.has(o.i);
     const N = CFG.ngo || {};
+    const rc = RECENT.get(o.i);  // "Start from a UN text" -> "Check who reported on this": a recent article of this outlet
+    const recentRow = rc ? `<p class="row recent"><b>Reported in the last 7 days:</b> ${rc.url && /^https?:/.test(rc.url) ? `<a href="${esc(rc.url)}" target="_blank" rel="noopener">${esc(rc.title || rc.url)}</a>` : esc(rc.title)} <span class="pending">(${esc(rc.date)}${rc.n > 1 ? " · " + rc.n + " articles" : ""})</span></p>` : "";
     // topics: the chosen ones first, then the strongest; the short card shows 4, the details all with their reason
     const matched = new Set((o._m || []).filter((m) => m[0] === "tp").map((m) => m[1]));
     const hiddenTopic = new Set(C.topics.filter((t) => !offered(t)).map((t) => t.id));  // e.g. "Community & local" = Scope "Local"
@@ -713,6 +717,7 @@
       ${o.ms ? `<p class="row warn">ⓘ Not found in the sources at the last update. It will be removed at the next update unless it comes back.</p>` : ""}
       ${o.ww ? `<p class="row warn">⚠ Website may no longer belong to this outlet: ${esc(o.ww)}</p>` : ""}
       ${site || contact ? `<p class="row">${site ? `<b>Website:</b> ${site}${o.wd ? ' <span class="warn">(did not answer at the last check)</span>' : ""}` : ""}${site && contact ? " · " : ""}${contact ? `<b>Contact:</b> ${contact}` : ""}</p>` : ""}
+      ${recentRow}
       ${o._m && o._m.length ? `<span class="matches">Matches: ${esc(o._m.map(([k2, id, s]) => lab(k2 === "tp" ? C.topics : k2 === "au" ? C.audience : C.un_profile, id) + (k2 === "tp" && strengthOf(id, s) ? ` (${strengthOf(id, s)})` : "")).join(", "))}</span>` : ""}
       <div class="card-foot">${o.em && !o.ww ? `<button type="button" class="btn-quiet mail-btn" data-mail="${esc(o.i)}">✉ Send mail</button>` : o.cp && !o.ww ? `<a class="btn-quiet mail-btn" href="${esc(o.cp)}" target="_blank" rel="noopener">Open contact page ↗</a>` : ""}<label class="export-check"><input type="checkbox" class="export-box" data-id="${esc(o.i)}" ${inList ? "checked" : ""}> Export</label>
       <details class="more-info"><summary>Details and reasons</summary>${details}</details></div></li>`;
@@ -1003,7 +1008,7 @@
 
   window.PF = { exportList: buildExportList, all: () => ALL, cfg: () => CFG,
     // for finder-dropin.js ("Start from a UN text"): the filter state and a way to change several filters at once
-    state: S, mode: MODE, apply, drawChosenCountries, drawOtherLangs,
+    state: S, mode: MODE, apply, recent: { map: RECENT, set(m) { RECENT.clear(); if (m) m.forEach((v, k) => RECENT.set(k, v)); apply(); } }, drawChosenCountries, drawOtherLangs,
     batch(fn) { restoring = true; try { fn(); } finally { restoring = false; } apply(); } };
 
   function updateExportCount() {
