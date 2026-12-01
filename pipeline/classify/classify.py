@@ -600,6 +600,7 @@ def partner_content(w, words):
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
 from org_email import org_email  # noqa: E402  (one rule for all: config/rules.yaml org_email)
+from website_problem import website_problem  # noqa: E402  (dead / blocked / unclear, config/rules.yaml automation)
 
 
 def apply_ai(o, cat, ai, un_order, aud_order):
@@ -856,6 +857,8 @@ def main():
             if w.get("social") and "social_media" not in o["channels"]:
                 o["channels"].append("social_media")
         cat["website_status"] = w.get("status")
+        if w.get("status") == "error":
+            cat["website_problem"] = website_problem(w.get("error"))
         if w.get("contact_url"):
             o["contact_page"] = w["contact_url"]
         if w.get("last_post"):

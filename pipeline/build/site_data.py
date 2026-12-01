@@ -299,7 +299,9 @@ def main():
         e["s"] = o["sources"]
         e["f"] = o["first_seen"]
         if (o.get("cat") or {}).get("website_status") == "error":
-            e["wd"] = 1  # website did not answer at the last website check
+            # why the last website check failed (config/rules.yaml automation): wd = the address no longer
+            # exists, wb = the site exists but blocks our automatic visit, wu = could not be checked
+            e[{"dead": "wd", "blocked": "wb"}.get((o.get("cat") or {}).get("website_problem"), "wu")] = 1
         if (o.get("cat") or {}).get("website_warning"):
             e["ww"] = o["cat"]["website_warning"]  # website seems to belong to someone else now
         cat = o.get("cat", {})

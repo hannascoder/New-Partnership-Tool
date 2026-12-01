@@ -272,7 +272,7 @@ website_texts:
   # ... and every website that this many outlets or more give as their own
   ignore_hosts_shared_by: 100
   # Signs that a website no longer belongs to the outlet: the card shows a warning, the website's
-  # texts are not used, and "Hide outlets whose website did not answer" hides it.
+  # texts are not used, and "Hide outlets whose website address no longer exists" hides it.
   taken_over:
     # most of the title / description is in a script that none of the outlet's languages uses
     # (scripts and their languages: name_scripts below), e.g. Thai text on a Ghanaian news site
@@ -469,6 +469,11 @@ automation:
   # longer exists). Refused visits (HTTP 403 / 429), time-outs and certificate problems do not count:
   # many large outlets block robots.
   dead_errors: ["Name or service not known", "No address associated with hostname", "Connection refused"]
+  # The website ANSWERED but refused our automatic visit (owner 01.12.2026: large outlets such as Forbes or
+  # Business Standard were shown as "did not answer"). The card says "blocks our automatic check", not "dead".
+  # Everything else that failed (time-outs, "404", ...) is shown as "could not be checked".
+  blocked_errors: ["Forbidden", "Too Many Requests", "Unauthorized", "Not Acceptable", "CERTIFICATE_VERIFY_FAILED",
+                   "Internal Server Error", "Bad Gateway", "Service Unavailable", "Gateway Time-out"]
   # An outlet is not shown when its website was dead at this many checks in a row; it comes back
   # as soon as the website answers. Listed in reports/hidden_websites.md.
   hide_after_dead_checks: 3

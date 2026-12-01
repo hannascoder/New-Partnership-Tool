@@ -364,8 +364,8 @@ checkboxes:
     description: "Hides outlets whose web address now shows betting, adult or other foreign content. Most of them have probably closed."
     default: true
   - id: hide_website_down
-    label: Hide outlets whose website did not answer
-    description: "Hides outlets whose website gave no answer at the last check. Some of them only block automatic visits, so real outlets can be among them."
+    label: Hide outlets whose website address no longer exists
+    description: "Hides outlets whose web address no longer answers at all (probably closed). Websites that only block our automatic check, or could not be read, stay in the list."
     default: false
   - id: only_new
     label: Only new (found in the last 4 months)
