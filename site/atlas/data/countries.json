@@ -130,7 +130,7 @@
       "press_freedom_rank_prev": 175,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 8,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -176,7 +176,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "AGO": {
     "name": "Angola",
@@ -341,8 +341,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ALB": {
     "name": "Albania",
@@ -447,7 +447,7 @@
       "press_freedom_rank_prev": 80,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 69,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 28,
@@ -495,7 +495,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "AND": {
     "name": "Andorra",
@@ -607,7 +607,7 @@
       "press_freedom_rank_prev": 65,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 93,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -653,7 +653,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ARE": {
     "name": "United Arab Emirates",
@@ -831,8 +831,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ARG": {
     "name": "Argentina",
@@ -958,9 +958,9 @@
         "safety": 75.09
       },
       "press_freedom_rank_prev": 87,
-      "internet_freedom_score": 71,
+      "internet_freedom_score": 70,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 85,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -998,7 +998,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/arg",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -1009,8 +1009,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ARM": {
     "name": "Armenia",
@@ -1175,8 +1175,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ATG": {
     "name": "Antigua and Barbuda",
@@ -1273,7 +1273,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 83,
       "political_freedom_status": "Free",
       "political_rights_score": 32,
@@ -1315,7 +1315,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "AUS": {
     "name": "Australia",
@@ -1428,7 +1428,7 @@
       "press_freedom_rank_prev": 29,
       "internet_freedom_score": 75,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 94,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -1465,7 +1465,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/aus",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -1474,8 +1474,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "AUT": {
     "name": "Austria",
@@ -1604,7 +1604,7 @@
       "press_freedom_rank_prev": 22,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 94,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -1650,7 +1650,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "AZE": {
     "name": "Azerbaijan",
@@ -1807,8 +1807,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "BDI": {
     "name": "Burundi",
@@ -1914,7 +1914,7 @@
       "press_freedom_rank_prev": 125,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 13,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -1961,7 +1961,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BEL": {
     "name": "Belgium",
@@ -2092,7 +2092,7 @@
       "press_freedom_rank_prev": 18,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 95,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -2138,7 +2138,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BEN": {
     "name": "Benin",
@@ -2250,7 +2250,7 @@
       "press_freedom_rank_prev": 92,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 61,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 19,
@@ -2297,7 +2297,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BFA": {
     "name": "Burkina Faso",
@@ -2409,7 +2409,7 @@
       "press_freedom_rank_prev": 105,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 20,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -2458,7 +2458,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BGD": {
     "name": "Bangladesh",
@@ -2574,9 +2574,9 @@
         "safety": 30.51
       },
       "press_freedom_rank_prev": 149,
-      "internet_freedom_score": 45,
+      "internet_freedom_score": 50,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 44,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 15,
@@ -2616,7 +2616,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/bgd",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2018), weighted microdata (n=1,200)",
       "news_radio": "World Values Survey Wave 7 (2018), weighted microdata (n=1,200)",
@@ -2626,8 +2626,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "BGR": {
     "name": "Bulgaria",
@@ -2750,7 +2750,7 @@
       "press_freedom_rank_prev": 70,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 74,
       "political_freedom_status": "Free",
       "political_rights_score": 30,
@@ -2797,7 +2797,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BHR": {
     "name": "Bahrain",
@@ -2949,8 +2949,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "BHS": {
     "name": "Bahamas, The",
@@ -3049,7 +3049,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 90,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -3092,7 +3092,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BIH": {
     "name": "Bosnia and Herzegovina",
@@ -3223,7 +3223,7 @@
       "press_freedom_rank_prev": 86,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 54,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 17,
@@ -3272,7 +3272,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BLR": {
     "name": "Belarus",
@@ -3376,9 +3376,9 @@
         "safety": 24.11
       },
       "press_freedom_rank_prev": 166,
-      "internet_freedom_score": 20,
+      "internet_freedom_score": 21,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 7,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -3417,7 +3417,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/blr",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
       "mobile_connectivity_index": "GSMA Mobile Connectivity Index 2025 | https://www.mobileconnectivityindex.com/",
@@ -3425,8 +3425,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "BLZ": {
     "name": "Belize",
@@ -3563,7 +3563,7 @@
       "press_freedom_rank_prev": 47,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 87,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -3611,7 +3611,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BOL": {
     "name": "Bolivia",
@@ -3744,7 +3744,7 @@
       "press_freedom_rank_prev": 93,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 69,
       "political_freedom_status": "Free",
       "political_rights_score": 30,
@@ -3795,7 +3795,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BRA": {
     "name": "Brazil",
@@ -3919,9 +3919,9 @@
         "safety": 83.27
       },
       "press_freedom_rank_prev": 63,
-      "internet_freedom_score": 65,
+      "internet_freedom_score": 66,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 73,
       "political_freedom_status": "Free",
       "political_rights_score": 30,
@@ -3961,7 +3961,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/bra",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -3972,8 +3972,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "BRB": {
     "name": "Barbados",
@@ -4065,7 +4065,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 94,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -4107,7 +4107,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BRN": {
     "name": "Brunei Darussalam",
@@ -4223,7 +4223,7 @@
       "press_freedom_rank_prev": 97,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 27,
       "political_freedom_status": "Not Free",
       "political_rights_score": 7,
@@ -4269,7 +4269,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BTN": {
     "name": "Bhutan",
@@ -4391,7 +4391,7 @@
       "press_freedom_rank_prev": 152,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 69,
       "political_freedom_status": "Free",
       "political_rights_score": 33,
@@ -4438,7 +4438,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "BWA": {
     "name": "Botswana",
@@ -4543,7 +4543,7 @@
       "press_freedom_rank_prev": 81,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 75,
       "political_freedom_status": "Free",
       "political_rights_score": 31,
@@ -4592,7 +4592,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CAF": {
     "name": "Central African Republic",
@@ -4697,7 +4697,7 @@
       "press_freedom_rank_prev": 72,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 5,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -4742,7 +4742,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CAN": {
     "name": "Canada",
@@ -4928,8 +4928,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "CHE": {
     "name": "Switzerland",
@@ -5061,7 +5061,7 @@
       "press_freedom_rank_prev": 9,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 96,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -5107,7 +5107,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CHL": {
     "name": "Chile",
@@ -5288,8 +5288,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "CHN": {
     "name": "China",
@@ -5422,7 +5422,7 @@
       "press_freedom_rank_prev": 178,
       "internet_freedom_score": 9,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 9,
       "political_freedom_status": "Not Free",
       "political_rights_score": -2,
@@ -5460,7 +5460,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/chn",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2018), weighted microdata (n=3,036)",
       "news_radio": "World Values Survey Wave 7 (2018), weighted microdata (n=3,036)",
@@ -5470,8 +5470,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "CIV": {
     "name": "Cote d'Ivoire",
@@ -5590,7 +5590,7 @@
       "press_freedom_rank_prev": 64,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 46,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 17,
@@ -5639,7 +5639,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CMR": {
     "name": "Cameroon",
@@ -5771,7 +5771,7 @@
       "press_freedom_rank_prev": 131,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 15,
       "political_freedom_status": "Not Free",
       "political_rights_score": 6,
@@ -5821,7 +5821,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "COD": {
     "name": "Democratic Republic of the Congo",
@@ -5955,7 +5955,7 @@
       "press_freedom_rank_prev": 133,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 18,
       "political_freedom_status": "Not Free",
       "political_rights_score": 4,
@@ -6001,7 +6001,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "COG": {
     "name": "Congo, Rep.",
@@ -6108,7 +6108,7 @@
       "press_freedom_rank_prev": 71,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 17,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -6157,7 +6157,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "COL": {
     "name": "Colombia",
@@ -6329,8 +6329,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "COM": {
     "name": "Comoros",
@@ -6448,7 +6448,7 @@
       "press_freedom_rank_prev": 75,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 41,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 16,
@@ -6495,7 +6495,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CPV": {
     "name": "Cabo Verde",
@@ -6600,7 +6600,7 @@
       "press_freedom_rank_prev": 30,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 92,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -6648,7 +6648,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CRI": {
     "name": "Costa Rica",
@@ -6766,7 +6766,7 @@
       "press_freedom_rank_prev": 36,
       "internet_freedom_score": 86,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 91,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -6805,7 +6805,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/cri",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
       "mobile_connectivity_index": "GSMA Mobile Connectivity Index 2025 | https://www.mobileconnectivityindex.com/",
@@ -6815,8 +6815,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "CUB": {
     "name": "Cuba",
@@ -6913,9 +6913,9 @@
         "safety": 60.88
       },
       "press_freedom_rank_prev": 165,
-      "internet_freedom_score": 21,
+      "internet_freedom_score": 19,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 9,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -6953,15 +6953,15 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/cub",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
       "languages_detail": "Unicode CLDR territory-language data (Unicode License V3) | https://github.com/unicode-org/cldr-json",
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "CYP": {
     "name": "Cyprus",
@@ -7078,7 +7078,7 @@
       "press_freedom_rank_prev": 77,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 90,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -7126,7 +7126,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "CZE": {
     "name": "Czechia",
@@ -7243,7 +7243,7 @@
       "press_freedom_rank_prev": 10,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 95,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -7288,7 +7288,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "DEU": {
     "name": "Germany",
@@ -7465,8 +7465,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "DJI": {
     "name": "Djibouti",
@@ -7585,7 +7585,7 @@
       "press_freedom_rank_prev": 168,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 24,
       "political_freedom_status": "Not Free",
       "political_rights_score": 5,
@@ -7628,7 +7628,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "DMA": {
     "name": "Dominica",
@@ -7721,7 +7721,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 92,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -7763,7 +7763,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "DNK": {
     "name": "Denmark",
@@ -7880,7 +7880,7 @@
       "press_freedom_rank_prev": 6,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 97,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -7927,7 +7927,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "DOM": {
     "name": "Dominican Republic",
@@ -8046,7 +8046,7 @@
       "press_freedom_rank_prev": 43,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 67,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 27,
@@ -8095,7 +8095,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "DZA": {
     "name": "Algeria",
@@ -8227,7 +8227,7 @@
       "press_freedom_rank_prev": 126,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 31,
       "political_freedom_status": "Not Free",
       "political_rights_score": 10,
@@ -8277,7 +8277,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ECU": {
     "name": "Ecuador",
@@ -8461,8 +8461,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "EGY": {
     "name": "Egypt",
@@ -8580,7 +8580,7 @@
       "press_freedom_rank_prev": 170,
       "internet_freedom_score": 28,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 18,
       "political_freedom_status": "Not Free",
       "political_rights_score": 6,
@@ -8620,7 +8620,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/egy",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2018), weighted microdata (n=1,200)",
       "news_radio": "World Values Survey Wave 7 (2018), weighted microdata (n=1,200)",
@@ -8630,8 +8630,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ERI": {
     "name": "Eritrea",
@@ -8761,7 +8761,7 @@
       "press_freedom_rank_prev": 180,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 3,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -8803,7 +8803,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ESP": {
     "name": "Spain",
@@ -8935,7 +8935,7 @@
       "press_freedom_rank_prev": 23,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 91,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -8983,7 +8983,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "EST": {
     "name": "Estonia",
@@ -9106,7 +9106,7 @@
       "press_freedom_rank_prev": 2,
       "internet_freedom_score": 91,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 96,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -9144,7 +9144,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/est",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Eurobarometer 102.2 (Oct-Nov 2024), weighted microdata (n=1,001)",
       "news_radio": "Eurobarometer 102.2 (Oct-Nov 2024), weighted microdata (n=1,001)",
@@ -9154,8 +9154,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ETH": {
     "name": "Ethiopia",
@@ -9289,7 +9289,7 @@
       "press_freedom_rank_prev": 145,
       "internet_freedom_score": 30,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 18,
       "political_freedom_status": "Not Free",
       "political_rights_score": 8,
@@ -9327,7 +9327,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/eth",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Afrobarometer Round 9 (2023)",
       "news_radio": "Afrobarometer Round 9 (2023), computed from weighted microdata | https://www.afrobarometer.org/data/",
@@ -9337,8 +9337,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "FIN": {
     "name": "Finland",
@@ -9456,7 +9456,7 @@
       "press_freedom_rank_prev": 5,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 100,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -9502,7 +9502,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "FJI": {
     "name": "Fiji",
@@ -9621,7 +9621,7 @@
       "press_freedom_rank_prev": 40,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 72,
       "political_freedom_status": "Free",
       "political_rights_score": 28,
@@ -9664,7 +9664,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "FRA": {
     "name": "France",
@@ -9792,9 +9792,9 @@
         "safety": 88.38
       },
       "press_freedom_rank_prev": 25,
-      "internet_freedom_score": 76,
+      "internet_freedom_score": 75,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 89,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -9832,7 +9832,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/fra",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -9841,8 +9841,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "FSM": {
     "name": "Micronesia, Fed. Sts.",
@@ -9964,7 +9964,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 92,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -10005,7 +10005,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GAB": {
     "name": "Gabon",
@@ -10109,7 +10109,7 @@
       "press_freedom_rank_prev": 41,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 25,
       "political_freedom_status": "Not Free",
       "political_rights_score": 5,
@@ -10156,7 +10156,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GBR": {
     "name": "United Kingdom",
@@ -10286,9 +10286,9 @@
         "safety": 89.85
       },
       "press_freedom_rank_prev": 20,
-      "internet_freedom_score": 76,
+      "internet_freedom_score": 75,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 92,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -10326,7 +10326,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/gbr",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -10335,8 +10335,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "GEO": {
     "name": "Georgia",
@@ -10462,9 +10462,9 @@
         "safety": 44.85
       },
       "press_freedom_rank_prev": 114,
-      "internet_freedom_score": 70,
-      "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_score": 68,
+      "internet_freedom_status": "Partly Free",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 51,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 19,
@@ -10502,7 +10502,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/geo",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Eurobarometer 102.2 (Oct-Nov 2024), weighted microdata (n=1,007)",
       "news_radio": "Eurobarometer 102.2 (Oct-Nov 2024), weighted microdata (n=1,007)",
@@ -10512,8 +10512,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "GHA": {
     "name": "Ghana",
@@ -10645,9 +10645,9 @@
         "safety": 87.1
       },
       "press_freedom_rank_prev": 52,
-      "internet_freedom_score": 64,
+      "internet_freedom_score": 66,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 80,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -10685,7 +10685,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/gha",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Afrobarometer Round 10 (2024), weighted microdata (n=2,400)",
       "news_radio": "Afrobarometer Round 10 (2024), weighted microdata (n=2,400) | https://www.afrobarometer.org/data/",
@@ -10695,8 +10695,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "GIN": {
     "name": "Guinea",
@@ -10827,7 +10827,7 @@
       "press_freedom_rank_prev": 103,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 28,
       "political_freedom_status": "Not Free",
       "political_rights_score": 6,
@@ -10876,7 +10876,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GMB": {
     "name": "Gambia, The",
@@ -10988,9 +10988,9 @@
         "safety": 91.73
       },
       "press_freedom_rank_prev": 58,
-      "internet_freedom_score": null,
-      "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_score": 60,
+      "internet_freedom_status": "Partly Free",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 51,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 22,
@@ -11029,6 +11029,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/gmb",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Afrobarometer Round 10 (2024), weighted microdata (n=1,200)",
       "news_radio": "Afrobarometer Round 10 (2024), weighted microdata (n=1,200) | https://www.afrobarometer.org/data/",
@@ -11038,8 +11039,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "GNB": {
     "name": "Guinea-Bissau",
@@ -11150,7 +11151,7 @@
       "press_freedom_rank_prev": 110,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 33,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 7,
@@ -11196,7 +11197,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GNQ": {
     "name": "Equatorial Guinea",
@@ -11314,7 +11315,7 @@
       "press_freedom_rank_prev": 118,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 5,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -11358,7 +11359,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GRC": {
     "name": "Greece",
@@ -11487,7 +11488,7 @@
       "press_freedom_rank_prev": 89,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 85,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -11534,7 +11535,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GRD": {
     "name": "Grenada",
@@ -11633,7 +11634,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 89,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -11677,7 +11678,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GTM": {
     "name": "Guatemala",
@@ -11829,7 +11830,7 @@
       "press_freedom_rank_prev": 138,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 48,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 19,
@@ -11880,7 +11881,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "GUY": {
     "name": "Guyana",
@@ -11982,7 +11983,7 @@
       "press_freedom_rank_prev": 73,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 74,
       "political_freedom_status": "Free",
       "political_rights_score": 29,
@@ -12028,7 +12029,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "HND": {
     "name": "Honduras",
@@ -12146,7 +12147,7 @@
       "press_freedom_rank_prev": 142,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 47,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 21,
@@ -12195,7 +12196,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "HRV": {
     "name": "Croatia",
@@ -12306,7 +12307,7 @@
       "press_freedom_rank_prev": 60,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 82,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -12352,7 +12353,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "HTI": {
     "name": "Haiti",
@@ -12457,7 +12458,7 @@
       "press_freedom_rank_prev": 111,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 22,
       "political_freedom_status": "Not Free",
       "political_rights_score": 5,
@@ -12502,7 +12503,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "HUN": {
     "name": "Hungary",
@@ -12619,7 +12620,7 @@
       "press_freedom_rank_prev": 68,
       "internet_freedom_score": 69,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 65,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 24,
@@ -12656,7 +12657,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/hun",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -12665,8 +12666,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "IDN": {
     "name": "Indonesia",
@@ -12796,9 +12797,9 @@
         "safety": 67.96
       },
       "press_freedom_rank_prev": 127,
-      "internet_freedom_score": 48,
+      "internet_freedom_score": 46,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 56,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 28,
@@ -12837,7 +12838,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/idn",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -12846,8 +12847,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "IND": {
     "name": "India",
@@ -12977,9 +12978,9 @@
         "safety": 32.77
       },
       "press_freedom_rank_prev": 151,
-      "internet_freedom_score": 51,
+      "internet_freedom_score": 50,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 62,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 31,
@@ -13017,7 +13018,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/ind",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -13026,8 +13027,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "IRL": {
     "name": "Ireland",
@@ -13139,7 +13140,7 @@
       "press_freedom_rank_prev": 7,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 98,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -13185,7 +13186,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "IRN": {
     "name": "Iran",
@@ -13317,9 +13318,9 @@
         "safety": 17.18
       },
       "press_freedom_rank_prev": 176,
-      "internet_freedom_score": 13,
+      "internet_freedom_score": 9,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 10,
       "political_freedom_status": "Not Free",
       "political_rights_score": 4,
@@ -13359,7 +13360,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/irn",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2020), weighted microdata (n=1,499)",
       "news_radio": "World Values Survey Wave 7 (2020), weighted microdata (n=1,499)",
@@ -13369,8 +13370,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "IRQ": {
     "name": "Iraq",
@@ -13546,8 +13547,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ISL": {
     "name": "Iceland",
@@ -13690,8 +13691,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ISR": {
     "name": "Israel",
@@ -13821,7 +13822,7 @@
       "press_freedom_rank_prev": 112,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 73,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -13866,7 +13867,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ITA": {
     "name": "Italy",
@@ -14045,8 +14046,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "JAM": {
     "name": "Jamaica",
@@ -14159,7 +14160,7 @@
       "press_freedom_rank_prev": 26,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 81,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -14207,7 +14208,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "JOR": {
     "name": "Jordan",
@@ -14322,9 +14323,9 @@
         "safety": 62.1
       },
       "press_freedom_rank_prev": 147,
-      "internet_freedom_score": 47,
+      "internet_freedom_score": 44,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 34,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 12,
@@ -14361,7 +14362,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/jor",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2018), weighted microdata (n=1,203)",
       "news_radio": "World Values Survey Wave 7 (2018), weighted microdata (n=1,203)",
@@ -14371,8 +14372,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "JPN": {
     "name": "Japan",
@@ -14520,8 +14521,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KAZ": {
     "name": "Kazakhstan",
@@ -14692,8 +14693,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KEN": {
     "name": "Kenya",
@@ -14822,9 +14823,9 @@
         "safety": 65.46
       },
       "press_freedom_rank_prev": 117,
-      "internet_freedom_score": 58,
+      "internet_freedom_score": 59,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 49,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 21,
@@ -14864,7 +14865,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/ken",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "news_radio": "Afrobarometer Round 10 (2024), weighted microdata (n=2,400) | https://www.afrobarometer.org/data/",
@@ -14874,8 +14875,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KGZ": {
     "name": "Kyrgyz Republic",
@@ -14978,9 +14979,9 @@
         "safety": 34.81
       },
       "press_freedom_rank_prev": 144,
-      "internet_freedom_score": 47,
+      "internet_freedom_score": 45,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 25,
       "political_freedom_status": "Not Free",
       "political_rights_score": 4,
@@ -15019,7 +15020,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/kgz",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
       "news_radio": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
@@ -15029,8 +15030,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KHM": {
     "name": "Cambodia",
@@ -15183,8 +15184,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KIR": {
     "name": "Kiribati",
@@ -15282,7 +15283,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 89,
       "political_freedom_status": "Free",
       "political_rights_score": 36,
@@ -15324,7 +15325,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "KNA": {
     "name": "St. Kitts and Nevis",
@@ -15416,7 +15417,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 89,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -15457,7 +15458,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "KOR": {
     "name": "South Korea",
@@ -15605,8 +15606,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "KWT": {
     "name": "Kuwait",
@@ -15704,7 +15705,7 @@
       "press_freedom_rank_prev": 128,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 30,
       "political_freedom_status": "Not Free",
       "political_rights_score": 7,
@@ -15753,7 +15754,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LAO": {
     "name": "Lao PDR",
@@ -15869,7 +15870,7 @@
       "press_freedom_rank_prev": 150,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 13,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -15914,7 +15915,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LBN": {
     "name": "Lebanon",
@@ -16093,8 +16094,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "LBR": {
     "name": "Liberia",
@@ -16222,7 +16223,7 @@
       "press_freedom_rank_prev": 54,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 65,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 31,
@@ -16271,7 +16272,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LBY": {
     "name": "Libya",
@@ -16415,8 +16416,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "LCA": {
     "name": "St. Lucia",
@@ -16510,7 +16511,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 91,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -16553,7 +16554,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LIE": {
     "name": "Liechtenstein",
@@ -16663,7 +16664,7 @@
       "press_freedom_rank_prev": 12,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 90,
       "political_freedom_status": "Free",
       "political_rights_score": 33,
@@ -16705,7 +16706,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LKA": {
     "name": "Sri Lanka",
@@ -16862,8 +16863,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "LSO": {
     "name": "Lesotho",
@@ -16980,7 +16981,7 @@
       "press_freedom_rank_prev": 107,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 67,
       "political_freedom_status": "Free",
       "political_rights_score": 31,
@@ -17029,7 +17030,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LTU": {
     "name": "Lithuania",
@@ -17146,7 +17147,7 @@
       "press_freedom_rank_prev": 14,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 90,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -17194,7 +17195,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LUX": {
     "name": "Luxembourg",
@@ -17318,7 +17319,7 @@
       "press_freedom_rank_prev": 13,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 97,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -17365,7 +17366,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "LVA": {
     "name": "Latvia",
@@ -17482,7 +17483,7 @@
       "press_freedom_rank_prev": 15,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 89,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -17530,7 +17531,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MAR": {
     "name": "Morocco",
@@ -17711,8 +17712,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "MCO": {
     "name": "Monaco",
@@ -17804,7 +17805,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 82,
       "political_freedom_status": "Free",
       "political_rights_score": 25,
@@ -17846,7 +17847,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MDA": {
     "name": "Moldova",
@@ -17969,7 +17970,7 @@
       "press_freedom_rank_prev": 35,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 60,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 25,
@@ -18017,7 +18018,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MDG": {
     "name": "Madagascar",
@@ -18130,7 +18131,7 @@
       "press_freedom_rank_prev": 113,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 50,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 16,
@@ -18180,7 +18181,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MDV": {
     "name": "Maldives",
@@ -18283,7 +18284,7 @@
       "press_freedom_rank_prev": 104,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 41,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 19,
@@ -18332,7 +18333,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MEX": {
     "name": "Mexico",
@@ -18457,9 +18458,9 @@
         "safety": 31.35
       },
       "press_freedom_rank_prev": 124,
-      "internet_freedom_score": 61,
+      "internet_freedom_score": 59,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 58,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 26,
@@ -18499,7 +18500,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/mex",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -18510,8 +18511,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "MHL": {
     "name": "Marshall Islands",
@@ -18610,7 +18611,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 93,
       "political_freedom_status": "Free",
       "political_rights_score": 38,
@@ -18652,7 +18653,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MKD": {
     "name": "North Macedonia",
@@ -18764,7 +18765,7 @@
       "press_freedom_rank_prev": 42,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 67,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 28,
@@ -18812,7 +18813,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MLI": {
     "name": "Mali",
@@ -18941,7 +18942,7 @@
       "press_freedom_rank_prev": 119,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 21,
       "political_freedom_status": "Not Free",
       "political_rights_score": 3,
@@ -18990,7 +18991,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MLT": {
     "name": "Malta",
@@ -19108,7 +19109,7 @@
       "press_freedom_rank_prev": 67,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 88,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -19156,7 +19157,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MMR": {
     "name": "Myanmar",
@@ -19284,7 +19285,7 @@
       "press_freedom_rank_prev": 169,
       "internet_freedom_score": 9,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 4,
       "political_freedom_status": "Not Free",
       "political_rights_score": -2,
@@ -19324,7 +19325,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/mmr",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
       "news_radio": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
@@ -19334,8 +19335,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "MNE": {
     "name": "Montenegro",
@@ -19445,7 +19446,7 @@
       "press_freedom_rank_prev": 37,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 68,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 26,
@@ -19493,7 +19494,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MNG": {
     "name": "Mongolia",
@@ -19603,7 +19604,7 @@
       "press_freedom_rank_prev": 102,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 84,
       "political_freedom_status": "Free",
       "political_rights_score": 36,
@@ -19652,7 +19653,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MOZ": {
     "name": "Mozambique",
@@ -19786,7 +19787,7 @@
       "press_freedom_rank_prev": 101,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 42,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 13,
@@ -19836,7 +19837,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MRT": {
     "name": "Mauritania",
@@ -19953,7 +19954,7 @@
       "press_freedom_rank_prev": 50,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 38,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 15,
@@ -20000,7 +20001,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MUS": {
     "name": "Mauritius",
@@ -20132,7 +20133,7 @@
       "press_freedom_rank_prev": 51,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 87,
       "political_freedom_status": "Free",
       "political_rights_score": 36,
@@ -20180,7 +20181,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "MWI": {
     "name": "Malawi",
@@ -20340,8 +20341,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "MYS": {
     "name": "Malaysia",
@@ -20524,8 +20525,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "NAM": {
     "name": "Namibia",
@@ -20656,7 +20657,7 @@
       "press_freedom_rank_prev": 28,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 73,
       "political_freedom_status": "Free",
       "political_rights_score": 28,
@@ -20705,7 +20706,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "NER": {
     "name": "Niger",
@@ -20829,7 +20830,7 @@
       "press_freedom_rank_prev": 83,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 27,
       "political_freedom_status": "Not Free",
       "political_rights_score": 3,
@@ -20878,7 +20879,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "NGA": {
     "name": "Nigeria",
@@ -21010,9 +21011,9 @@
         "safety": 37.84
       },
       "press_freedom_rank_prev": 122,
-      "internet_freedom_score": 59,
+      "internet_freedom_score": 56,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 44,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 20,
@@ -21050,7 +21051,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/nga",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "news_radio": "Afrobarometer Round 10 (2024), weighted microdata (n=1,600) | https://www.afrobarometer.org/data/",
@@ -21060,8 +21061,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "NIC": {
     "name": "Nicaragua",
@@ -21164,9 +21165,9 @@
         "safety": 24.09
       },
       "press_freedom_rank_prev": 172,
-      "internet_freedom_score": 38,
+      "internet_freedom_score": 36,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 14,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -21205,7 +21206,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/nic",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
       "news_radio": "World Values Survey Wave 7 (2020), weighted microdata (n=1,200)",
@@ -21216,8 +21217,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "NLD": {
     "name": "Netherlands",
@@ -21393,8 +21394,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "NOR": {
     "name": "Norway",
@@ -21506,7 +21507,7 @@
       "press_freedom_rank_prev": 1,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 99,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -21552,7 +21553,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "NPL": {
     "name": "Nepal",
@@ -21687,7 +21688,7 @@
       "press_freedom_rank_prev": 90,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 59,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 27,
@@ -21735,7 +21736,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "NRU": {
     "name": "Nauru",
@@ -21833,7 +21834,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 75,
       "political_freedom_status": "Free",
       "political_rights_score": 32,
@@ -21875,7 +21876,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "NZL": {
     "name": "New Zealand",
@@ -21982,7 +21983,7 @@
       "press_freedom_rank_prev": 16,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 99,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -22029,7 +22030,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "OMN": {
     "name": "Oman",
@@ -22134,7 +22135,7 @@
       "press_freedom_rank_prev": 134,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 24,
       "political_freedom_status": "Not Free",
       "political_rights_score": 6,
@@ -22181,7 +22182,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PAK": {
     "name": "Pakistan",
@@ -22316,7 +22317,7 @@
       "press_freedom_rank_prev": 158,
       "internet_freedom_score": 27,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 32,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 12,
@@ -22356,7 +22357,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/pak",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2018), weighted microdata (n=1,995)",
       "news_radio": "World Values Survey Wave 7 (2018), weighted microdata (n=1,995)",
@@ -22366,8 +22367,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "PAN": {
     "name": "Panama",
@@ -22492,7 +22493,7 @@
       "press_freedom_rank_prev": 53,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 82,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -22541,7 +22542,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PER": {
     "name": "Peru",
@@ -22675,7 +22676,7 @@
       "press_freedom_rank_prev": 130,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 66,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 27,
@@ -22726,7 +22727,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PHL": {
     "name": "Philippines",
@@ -22909,8 +22910,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "PLW": {
     "name": "Palau",
@@ -23008,7 +23009,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 92,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -23051,7 +23052,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PNG": {
     "name": "Papua New Guinea",
@@ -23164,7 +23165,7 @@
       "press_freedom_rank_prev": 78,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 61,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 22,
@@ -23208,7 +23209,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "POL": {
     "name": "Poland",
@@ -23332,7 +23333,7 @@
       "press_freedom_rank_prev": 31,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 82,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -23379,7 +23380,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PRK": {
     "name": "Korea, Dem. People's Rep.",
@@ -23478,7 +23479,7 @@
       "press_freedom_rank_prev": 179,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 3,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -23517,7 +23518,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PRT": {
     "name": "Portugal",
@@ -23634,7 +23635,7 @@
       "press_freedom_rank_prev": 8,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 96,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -23681,7 +23682,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PRY": {
     "name": "Paraguay",
@@ -23812,7 +23813,7 @@
       "press_freedom_rank_prev": 84,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 63,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 26,
@@ -23861,7 +23862,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "PSE": {
     "name": "West Bank and Gaza",
@@ -23965,7 +23966,7 @@
       "press_freedom_rank_prev": 163,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": null,
       "political_freedom_status": null,
       "political_rights_score": null,
@@ -24011,7 +24012,7 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "QAT": {
     "name": "Qatar",
@@ -24115,7 +24116,7 @@
       "press_freedom_rank_prev": 79,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 25,
       "political_freedom_status": "Not Free",
       "political_rights_score": 7,
@@ -24162,7 +24163,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ROU": {
     "name": "Romania",
@@ -24285,7 +24286,7 @@
       "press_freedom_rank_prev": 55,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 83,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -24332,7 +24333,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "RUS": {
     "name": "Russia",
@@ -24455,9 +24456,9 @@
         "safety": 23.8
       },
       "press_freedom_rank_prev": 171,
-      "internet_freedom_score": 17,
+      "internet_freedom_score": 16,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 12,
       "political_freedom_status": "Not Free",
       "political_rights_score": 4,
@@ -24497,7 +24498,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/rus",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2017), weighted microdata (n=1,810)",
       "news_radio": "World Values Survey Wave 7 (2017), weighted microdata (n=1,810)",
@@ -24507,8 +24508,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "RWA": {
     "name": "Rwanda",
@@ -24667,8 +24668,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "SAU": {
     "name": "Saudi Arabia",
@@ -24774,7 +24775,7 @@
       "press_freedom_rank_prev": 162,
       "internet_freedom_score": 25,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 9,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -24812,7 +24813,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/sau",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
       "mobile_connectivity_index": "GSMA Mobile Connectivity Index 2025 | https://www.mobileconnectivityindex.com/",
@@ -24820,8 +24821,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "SDN": {
     "name": "Sudan",
@@ -24956,7 +24957,7 @@
       "press_freedom_rank_prev": 156,
       "internet_freedom_score": 27,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 1,
       "political_freedom_status": "Not Free",
       "political_rights_score": -4,
@@ -24994,7 +24995,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/sdn",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Afrobarometer Round 9 (2023)",
       "news_radio": "Afrobarometer Round 9 (2023), computed from weighted microdata | https://www.afrobarometer.org/data/",
@@ -25004,8 +25005,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "SEN": {
     "name": "Senegal",
@@ -25137,7 +25138,7 @@
       "press_freedom_rank_prev": 74,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 70,
       "political_freedom_status": "Free",
       "political_rights_score": 30,
@@ -25186,7 +25187,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SGP": {
     "name": "Singapore",
@@ -25366,8 +25367,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "SLB": {
     "name": "Solomon Islands",
@@ -25471,7 +25472,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 74,
       "political_freedom_status": "Free",
       "political_rights_score": 27,
@@ -25514,7 +25515,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SLE": {
     "name": "Sierra Leone",
@@ -25639,7 +25640,7 @@
       "press_freedom_rank_prev": 56,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 61,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 23,
@@ -25686,7 +25687,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SLV": {
     "name": "El Salvador",
@@ -25804,7 +25805,7 @@
       "press_freedom_rank_prev": 135,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 42,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 15,
@@ -25853,7 +25854,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SMR": {
     "name": "San Marino",
@@ -25945,7 +25946,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 97,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -25987,7 +25988,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SOM": {
     "name": "Somalia, Fed. Rep.",
@@ -26099,7 +26100,7 @@
       "press_freedom_rank_prev": 136,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 8,
       "political_freedom_status": "Not Free",
       "political_rights_score": 2,
@@ -26144,7 +26145,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SRB": {
     "name": "Serbia",
@@ -26265,9 +26266,9 @@
         "safety": 76.64
       },
       "press_freedom_rank_prev": 96,
-      "internet_freedom_score": 67,
+      "internet_freedom_score": 66,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 53,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 18,
@@ -26306,7 +26307,7 @@
       "mobile_4g_coverage_pct": "ITU DataHub (CC BY 4.0), 2024 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=MOB_COV_4G",
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/srb",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -26314,8 +26315,8 @@
       "languages_detail": "Unicode CLDR territory-language data (Unicode License V3) | https://github.com/unicode-org/cldr-json",
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "SSD": {
     "name": "South Sudan",
@@ -26426,7 +26427,7 @@
       "press_freedom_rank_prev": 109,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 0,
       "political_freedom_status": "Not Free",
       "political_rights_score": -4,
@@ -26471,7 +26472,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "STP": {
     "name": "Sao Tome and Principe",
@@ -26569,7 +26570,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 84,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -26613,7 +26614,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SUR": {
     "name": "Suriname",
@@ -26733,7 +26734,7 @@
       "press_freedom_rank_prev": 32,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 81,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -26778,7 +26779,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SVK": {
     "name": "Slovak Republic",
@@ -26907,7 +26908,7 @@
       "press_freedom_rank_prev": 38,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 88,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -26953,7 +26954,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SVN": {
     "name": "Slovenia",
@@ -27076,7 +27077,7 @@
       "press_freedom_rank_prev": 33,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 97,
       "political_freedom_status": "Free",
       "political_rights_score": 39,
@@ -27123,7 +27124,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SWE": {
     "name": "Sweden",
@@ -27234,7 +27235,7 @@
       "press_freedom_rank_prev": 4,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 99,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -27280,7 +27281,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SWZ": {
     "name": "Eswatini",
@@ -27397,7 +27398,7 @@
       "press_freedom_rank_prev": 98,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 17,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -27446,7 +27447,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SYC": {
     "name": "Seychelles",
@@ -27557,7 +27558,7 @@
       "press_freedom_rank_prev": 45,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 81,
       "political_freedom_status": "Free",
       "political_rights_score": 35,
@@ -27605,7 +27606,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "SYR": {
     "name": "Syrian Arab Republic",
@@ -27727,7 +27728,7 @@
       "press_freedom_rank_prev": 177,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 10,
       "political_freedom_status": "Not Free",
       "political_rights_score": -2,
@@ -27771,7 +27772,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TCD": {
     "name": "Chad",
@@ -27876,7 +27877,7 @@
       "press_freedom_rank_prev": 108,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 15,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -27923,7 +27924,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TGO": {
     "name": "Togo",
@@ -28035,7 +28036,7 @@
       "press_freedom_rank_prev": 121,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 37,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 11,
@@ -28082,7 +28083,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "THA": {
     "name": "Thailand",
@@ -28263,8 +28264,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "TJK": {
     "name": "Tajikistan",
@@ -28370,7 +28371,7 @@
       "press_freedom_rank_prev": 153,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 5,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -28417,7 +28418,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TKM": {
     "name": "Turkmenistan",
@@ -28527,7 +28528,7 @@
       "press_freedom_rank_prev": 174,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 1,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -28571,7 +28572,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TLS": {
     "name": "Timor-Leste",
@@ -28676,7 +28677,7 @@
       "press_freedom_rank_prev": 39,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 73,
       "political_freedom_status": "Free",
       "political_rights_score": 33,
@@ -28720,7 +28721,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TON": {
     "name": "Tonga",
@@ -28825,7 +28826,7 @@
       "press_freedom_rank_prev": 46,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 79,
       "political_freedom_status": "Free",
       "political_rights_score": 29,
@@ -28870,7 +28871,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TTO": {
     "name": "Trinidad and Tobago",
@@ -28975,7 +28976,7 @@
       "press_freedom_rank_prev": 19,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 83,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -29022,7 +29023,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TUN": {
     "name": "Tunisia",
@@ -29181,8 +29182,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "TUR": {
     "name": "Türkiye",
@@ -29307,7 +29308,7 @@
       "press_freedom_rank_prev": 159,
       "internet_freedom_score": 31,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 32,
       "political_freedom_status": "Not Free",
       "political_rights_score": 16,
@@ -29346,7 +29347,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/tur",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -29355,8 +29356,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "TUV": {
     "name": "Tuvalu",
@@ -29454,7 +29455,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 93,
       "political_freedom_status": "Free",
       "political_rights_score": 37,
@@ -29496,7 +29497,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "TZA": {
     "name": "Tanzania",
@@ -29625,7 +29626,7 @@
       "press_freedom_rank_prev": 95,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 28,
       "political_freedom_status": "Not Free",
       "political_rights_score": 6,
@@ -29674,7 +29675,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "UGA": {
     "name": "Uganda",
@@ -29855,8 +29856,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "UKR": {
     "name": "Ukraine",
@@ -29979,9 +29980,9 @@
         "safety": 47.49
       },
       "press_freedom_rank_prev": 62,
-      "internet_freedom_score": 62,
+      "internet_freedom_score": 64,
       "internet_freedom_status": "Partly Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 51,
       "political_freedom_status": "Partly Free",
       "political_rights_score": 22,
@@ -30021,7 +30022,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/ukr",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2020), weighted microdata (n=1,289)",
       "news_radio": "World Values Survey Wave 7 (2020), weighted microdata (n=1,289)",
@@ -30031,8 +30032,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "URY": {
     "name": "Uruguay",
@@ -30151,7 +30152,7 @@
       "press_freedom_rank_prev": 59,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 97,
       "political_freedom_status": "Free",
       "political_rights_score": 40,
@@ -30202,7 +30203,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "USA": {
     "name": "United States of America",
@@ -30316,7 +30317,7 @@
       "press_freedom_rank_prev": 57,
       "internet_freedom_score": 73,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 81,
       "political_freedom_status": "Free",
       "political_rights_score": 32,
@@ -30354,7 +30355,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/usa",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "median_age": "UN DESA, World Population Prospects 2024 (2025 estimate) | https://population.un.org/wpp/",
@@ -30364,8 +30365,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "UZB": {
     "name": "Uzbekistan",
@@ -30532,8 +30533,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "VAT": {
     "name": "Holy See",
@@ -30631,7 +30632,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": null,
       "political_freedom_status": null,
       "political_rights_score": null,
@@ -30656,7 +30657,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "VCT": {
     "name": "St. Vincent and the Grenadines",
@@ -30749,7 +30750,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 90,
       "political_freedom_status": "Free",
       "political_rights_score": 36,
@@ -30791,7 +30792,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "VEN": {
     "name": "Venezuela",
@@ -30905,7 +30906,7 @@
       "press_freedom_rank_prev": 160,
       "internet_freedom_score": 26,
       "internet_freedom_status": "Not Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 13,
       "political_freedom_status": "Not Free",
       "political_rights_score": 0,
@@ -30945,7 +30946,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/ven",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "World Values Survey Wave 7 (2021), weighted microdata (n=1,190)",
       "news_radio": "World Values Survey Wave 7 (2021), weighted microdata (n=1,190)",
@@ -30956,8 +30957,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "VNM": {
     "name": "Vietnam",
@@ -31119,8 +31120,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "VUT": {
     "name": "Vanuatu",
@@ -31226,7 +31227,7 @@
       "press_freedom_rank_prev": null,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 82,
       "political_freedom_status": "Free",
       "political_rights_score": 32,
@@ -31271,7 +31272,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "WSM": {
     "name": "Samoa",
@@ -31376,7 +31377,7 @@
       "press_freedom_rank_prev": 44,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 84,
       "political_freedom_status": "Free",
       "political_rights_score": 32,
@@ -31422,7 +31423,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "YEM": {
     "name": "Yemen",
@@ -31528,7 +31529,7 @@
       "press_freedom_rank_prev": 154,
       "internet_freedom_score": null,
       "internet_freedom_status": null,
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": null,
       "political_freedom_score": 10,
       "political_freedom_status": "Not Free",
       "political_rights_score": 1,
@@ -31573,7 +31574,7 @@
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
     "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "retrieved_on": "2026-12-01"
   },
   "ZAF": {
     "name": "South Africa",
@@ -31707,9 +31708,9 @@
         "safety": 89.01
       },
       "press_freedom_rank_prev": 27,
-      "internet_freedom_score": 73,
+      "internet_freedom_score": 75,
       "internet_freedom_status": "Free",
-      "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+      "internet_freedom_source": "Freedom House: Freedom on the Net 2026",
       "political_freedom_score": 81,
       "political_freedom_status": "Free",
       "political_rights_score": 34,
@@ -31749,7 +31750,7 @@
       "mobile_data_price_pct_income": "ITU DataHub (CC BY 4.0), 2025 observation, via World Bank Data360 mirror | https://datahub.itu.int/data/?i=PRI_DO_MOB",
       "smartphone_pct": "DataReportal 2024 | https://datareportal.com/",
       "press_freedom_rank": "RSF 2026 | https://rsf.org/en/country/zaf",
-      "internet_freedom": "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn",
+      "internet_freedom": "Freedom House: Freedom on the Net 2026 | https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet",
       "political_freedom": "Freedom House: Freedom in the World 2026 | official data files provided by Freedom House (July 2026) | https://freedomhouse.org/report/freedom-world",
       "news_consumption": "Reuters Institute DNR 2026 | https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
       "news_radio": "Afrobarometer Round 10 (2025), weighted microdata (n=1,600) | https://www.afrobarometer.org/data/",
@@ -31759,8 +31760,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ZMB": {
     "name": "Zambia",
@@ -31940,8 +31941,8 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "ZWE": {
     "name": "Zimbabwe",
@@ -32120,11 +32121,11 @@
       "leading_outlets": "Atlas editorial compilation, cross-referenced with national media directories and the CIA World Factbook's Broadcast media entries; not a survey ranking, and not audience-share data",
       "media_landscape": "CIA World Factbook, Broadcast media (public domain; auto-ingested weekly via the factbook.json mirror) | https://www.cia.gov/the-world-factbook/"
     },
-    "confidence": "verified",
-    "retrieved_on": "2026-11-30"
+    "confidence": "preliminary",
+    "retrieved_on": "2026-12-01"
   },
   "_meta": {
-    "generated_at": "2026-11-30T21:14:49+00:00",
+    "generated_at": "2026-12-01T19:57:03+00:00",
     "country_count": 195,
     "world_population": 8215424893.0,
     "schema_version": 2,
@@ -32134,7 +32135,7 @@
       "UN DESA World Population Prospects 2024 (median age, 195 countries)",
       "GSMA Mobile Connectivity Index 2025 (173 countries)",
       "RSF Press Freedom Index 2025 (174 countries)",
-      "Freedom House: Freedom on the Net 2025 (70 countries)",
+      "Freedom House: Freedom on the Net 2026 (37 countries); the 2025 edition is kept, labelled, for 34 further countries that 2026 does not cover",
       "Freedom House: Freedom in the World 2026, official FH data files incl. PR/CL scores & electoral democracy (193 countries)",
       "Reuters Institute Digital News Report 2026 (46 markets; non-representative samples flagged for IND/KEN/NGA/ZAF/MAR)",
       "Afrobarometer Round 10 microdata, 2024-2025 (news sources incl. radio, 38 African countries, weighted, computed by scripts/compute_afrobarometer.py); Round 9 (2023) kept for Burkina Faso, Ethiopia, Niger and Sudan",
