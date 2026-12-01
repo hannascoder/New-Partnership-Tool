@@ -185,6 +185,24 @@ def _load_rsf() -> tuple[dict, int]:
 
 RSF_INDEX, RSF_EDITION = _load_rsf()
 
+# --- Freedom House: Freedom on the Net 2026 (internet-specific, 0–100) ---
+# Official report PDF, published 2026-10: https://freedomhouse.org/sites/default/files/2026-10/FOTN%202026_final_digital.pdf
+# (global and regional rankings, pp. 19-22). The 2026 edition covers only 38 countries (2025: 72). Taiwan (78) is rated
+# but is not one of the Atlas's 195 countries, so it is not listed. Added 2026-12-01 (issue #64).
+# The scores page on freedomhouse.org answers HTTP 403 to automated requests, so the report PDF was read instead.
+FREEDOM_HOUSE_FOTN_2026: dict[str, int] = {
+    "ARG": 70, "AUS": 75, "BGD": 50, "BLR": 21, "BRA": 66,
+    "CHN": 9, "CRI": 86, "CUB": 19, "EGY": 28, "EST": 91,
+    "ETH": 30, "FRA": 75, "GBR": 75, "GEO": 68, "GHA": 66,
+    "GMB": 60, "HUN": 69, "IDN": 46, "IND": 50, "IRN": 9,
+    "JOR": 44, "KEN": 59, "KGZ": 45, "MEX": 59, "MMR": 9,
+    "NGA": 56, "NIC": 36, "PAK": 27, "RUS": 16, "SAU": 25,
+    "SDN": 27, "SRB": 66, "TUR": 31, "UKR": 64, "USA": 73,
+    "VEN": 26, "ZAF": 75,
+}
+FOTN_2026_URL = "https://freedomhouse.org/report/freedom-net/2026/seismic-shifts-global-internet"
+
+# The 2025 edition is kept ONLY for countries that the 2026 edition does not cover; each such country is labelled "2025".
 # --- Freedom House: Freedom on the Net 2025 (internet-specific, 0–100) ---
 # https://freedomhouse.org/country/scores?type=fotn
 # FOTN only assesses a subset of countries (chosen for global significance
@@ -1358,11 +1376,17 @@ def build_country(
             f"RSF {RSF_EDITION} | https://rsf.org/en/country/{iso3.lower()}")
 
     # Internet freedom (Freedom House FOTN)
-    fotn_score = FREEDOM_HOUSE_FOTN_2025.get(iso3)
+    # 2026 edition where the country is covered; otherwise the 2025 edition, labelled with its year.
+    fotn_score = FREEDOM_HOUSE_FOTN_2026.get(iso3)
+    fotn_year, fotn_url = "2026", FOTN_2026_URL
+    if fotn_score is None:
+        fotn_score = FREEDOM_HOUSE_FOTN_2025.get(iso3)
+        fotn_year, fotn_url = "2025", "https://freedomhouse.org/country/scores?type=fotn"
     if fotn_score is not None:
         values["internet_freedom_score"] = fotn_score
         values["internet_freedom_status"] = _freedom_status(fotn_score)
-        sources["internet_freedom"] = "Freedom House: Freedom on the Net 2025 | https://freedomhouse.org/country/scores?type=fotn"
+        values["internet_freedom_source"] = f"Freedom House: Freedom on the Net {fotn_year}"
+        sources["internet_freedom"] = f"Freedom House: Freedom on the Net {fotn_year} | {fotn_url}"
 
     # Political freedom (Freedom House FITW — all countries)
     fitw_score = FREEDOM_HOUSE_FITW_2025.get(iso3)
@@ -1574,7 +1598,7 @@ def build_country(
             "press_freedom_rank_prev": values.get("press_freedom_rank_prev"),
             "internet_freedom_score": values.get("internet_freedom_score"),
             "internet_freedom_status": values.get("internet_freedom_status"),
-            "internet_freedom_source": "Freedom House: Freedom on the Net 2025",
+            "internet_freedom_source": values.get("internet_freedom_source"),
             "political_freedom_score": values.get("political_freedom_score"),
             "political_freedom_status": values.get("political_freedom_status"),
             "political_rights_score": values.get("political_rights_score"),
@@ -1685,7 +1709,7 @@ def main() -> int:
             "UN DESA World Population Prospects 2024 (median age, 195 countries)",
             "GSMA Mobile Connectivity Index 2025 (173 countries)",
             "RSF Press Freedom Index 2025 (174 countries)",
-            "Freedom House: Freedom on the Net 2025 (70 countries)",
+            "Freedom House: Freedom on the Net 2026 (37 countries); the 2025 edition is kept, labelled, for 34 further countries that 2026 does not cover",
             "Freedom House: Freedom in the World 2026, official FH data files incl. PR/CL scores & electoral democracy (193 countries)",
             "Reuters Institute Digital News Report 2026 (46 markets; non-representative samples flagged for IND/KEN/NGA/ZAF/MAR)",
             "Afrobarometer Round 10 microdata, 2024-2025 (news sources incl. radio, 38 African countries, weighted, computed by scripts/compute_afrobarometer.py); Round 9 (2023) kept for Burkina Faso, Ethiopia, Niger and Sudan",

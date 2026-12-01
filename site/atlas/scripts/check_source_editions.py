@@ -60,7 +60,7 @@ RETRY_STATUSES = {0, 429}
 INTEGRATED = {
     "rsf": 2026,          # RSF World Press Freedom Index (fetch: scripts/fetch_rsf.py)
     "fh_fitw": 2026,      # Freedom House — Freedom in the World
-    "fh_fotn": 2025,      # Freedom House — Freedom on the Net
+    "fh_fotn": 2026,      # Freedom House — Freedom on the Net
     "dnr": 2026,          # Reuters Institute Digital News Report
     # YEAR CONVENTION (2026-10-06, closes the issue-#7 false alarm): GSMA
     # numbers an edition one year AHEAD of its newest data year. The
