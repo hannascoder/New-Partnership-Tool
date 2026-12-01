@@ -1,3 +1,17 @@
 work/
 __pycache__/
 *.pyc
+
+# Atlas (site/atlas): transient watchdog output and never-commit analytics exports (the old Atlas .gitignore)
+watchdog_findings.json
+ga_*.csv
+ga_*.tsv
+ga_*.xlsx
+analytics_export*
+*_analytics_raw*
+ga_pull*
+ga_export*
+ga_raw*
+*_ga_raw*
+site/atlas/data/ga_raw/
+site/atlas/data/analytics_raw/

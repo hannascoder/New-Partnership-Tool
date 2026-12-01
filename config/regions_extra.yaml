@@ -1,0 +1,10 @@
+# Extra region filters that are NOT part of UN M49 (owner's request 30.11.2026).
+# They appear in the "Region" menu under their parent region (media page and NGO page).
+# Outlets/NGOs match when they are based in one of the countries (NGOs: also when active there).
+# Edit the country list here (ISO3 codes); the next run of the pipeline passes it to the website.
+#
+# Middle East = the Asian countries that are usually counted as Middle East.
+# Not included: Armenia, Azerbaijan, Georgia (Caucasus); Egypt is in Africa, so it is not under "Asia".
+Asia:
+  - name: Middle East
+    countries: [BHR, CYP, IRN, IRQ, ISR, JOR, KWT, LBN, OMN, PSE, QAT, SAU, SYR, TUR, ARE, YEM]

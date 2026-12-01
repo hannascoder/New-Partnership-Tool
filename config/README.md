@@ -19,6 +19,8 @@ and then the finest level available: the **intermediate region** if there is one
 (e.g. Middle Africa, Caribbean, South America), otherwise the **subregion**
 (e.g. Western Asia, Northern Europe).
 
+**Middle East** (owner, 30.11.2026) is an extra entry under Asia in the Region menu, not an M49 region. Its countries are listed in `regions_extra.yaml` (Bahrain, Cyprus, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Oman, Palestine, Qatar, Saudi Arabia, Syria, Türkiye, UAE, Yemen). Change the list there; the pipeline passes it to the website.
+
 Territories that are not UN member or observer states (e.g. Hong Kong, Taiwan,
 Kosovo, Puerto Rico) are not in `countries.csv`; outlets based there are left out.
 

@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Screen every country with verified media-survey data to shortlist the best-fit markets for a UN campaign, with the weights, the reasoning, and every excluded country shown.">
+<link rel="icon" href="assets/un_emblem.png" type="image/png">
+<link rel="stylesheet" href="assets/atlas.css">
+<title>Market Finder · Audience Intelligence Atlas</title>
+<style>
+
+  main { max-width: 1060px; margin: 0 auto; padding: 22px 18px 60px; }
+  .lead { color: var(--muted); margin: 4px 0 18px; max-width: 70ch; }
+
+  form.finder { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px 16px; }
+  form.finder label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--muted-2); margin-bottom: 5px; }
+  form.finder select, form.finder input {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--border); border-radius: var(--r-sm);
+    font: inherit; background: #fff; color: var(--ink); }
+  form.finder .actions { grid-column: 1 / -1; display: flex; gap: 10px; align-items: center; }
+  form.finder button { background: var(--un-blue-dark); border: 0; color: #fff; font: inherit;
+    font-weight: 600; padding: 10px 22px; border-radius: var(--r-pill); cursor: pointer; }
+  form.finder button:hover, form.finder button:focus-visible { background: var(--un-blue); }
+  .hint { font-size: 12px; color: var(--muted-2); }
+
+  #status { margin: 16px 2px; color: var(--muted); }
+  .results { margin-top: 18px; display: none; }
+  .method { background: var(--accent-soft); border: 1px solid #CBE8F8; border-radius: var(--radius);
+    padding: 10px 14px; font-size: 12px; color: var(--ink); margin-bottom: 14px; }
+  table.rank { width: 100%; border-collapse: collapse; background: var(--surface);
+    border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+  table.rank th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em;
+    color: var(--muted-2); padding: 10px 12px; border-bottom: 1px solid var(--border); background: #FBFDFE; }
+  table.rank td { padding: 10px 12px; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+  table.rank tr:last-child td { border-bottom: none; }
+  .scorebar { display: inline-block; width: 74px; height: 7px; background: var(--border-soft);
+    border-radius: 4px; overflow: hidden; vertical-align: middle; margin-right: 7px; }
+  .scorebar i { display: block; height: 100%; background: var(--un-blue); }
+  .risk { color: var(--warn); font-size: 12px; }
+  .ok { color: var(--positive); font-size: 12px; }
+  td .why { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  a.profile { font-size: 12px; color: var(--un-blue-dark); text-decoration: none; white-space: nowrap; }
+  a.profile:hover, a.profile:focus-visible { text-decoration: underline; }
+
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .toolbar .tool { border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+    font: inherit; font-size: 12px; padding: 5px 12px; border-radius: var(--r-pill); cursor: pointer; }
+  .toolbar .tool:hover { color: var(--un-blue-dark); border-color: var(--un-blue); }
+  /* Topic lens — shown when the typed topic is one the Atlas tracks */
+  .topiclens { margin-top: 16px; background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 16px 18px; }
+  .topiclens h2 { font-size: 16px; margin: 0 0 2px; }
+  .topiclens .tl-sub { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
+  .topiclens .tl-badge { font-size: 11px; padding: 2px 8px; border-radius: var(--r-pill); font-weight: 600;
+    vertical-align: 1px; margin-left: 6px; }
+  .topiclens .tl-badge.rising { background: #E8F7EE; color: #15803D; }
+  .topiclens .tl-badge.falling { background: #FDEBEA; color: #C81E1E; }
+  .topiclens .tl-badge.steady { background: var(--border-soft); color: var(--muted); }
+  .topiclens h3 { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: var(--muted);
+    text-transform: uppercase; margin: 14px 0 6px; }
+  .topiclens table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .topiclens td, .topiclens th { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--border-soft); }
+  .topiclens td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .topiclens .tl-note { font-size: 11px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+  .topiclens .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; }
+  @media (max-width: 760px) { .topiclens .tl-grid { grid-template-columns: 1fr; } }
+  .checker { margin-top: 16px; background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 12px 14px; }
+  .checker label { display: block; font-size: 12px; font-weight: 600; color: var(--muted);
+    margin-bottom: 6px; }
+  .checker input { width: 100%; max-width: 420px; padding: 8px 10px; font: inherit;
+    border: 1px solid var(--border); border-radius: var(--r-sm); }
+  #check-answer { margin-top: 8px; font-size: 13px; line-height: 1.55; }
+  #check-answer .why-row { color: var(--ink); }
+  #check-answer .risk { color: var(--warn); }
+
+  @media print {
+    header.site, form.finder, footer.site, .toolbar, .checker, #status, .lead { display: none !important; }
+    body { background: #fff; }
+    .results { display: block !important; }
+    details.excluded { display: block; }
+    details.excluded[open] summary { font-weight: 700; }
+    .method::before {
+      content: "Audience Intelligence Atlas · United Nations · market screening";
+      display: block; font-size: 11px; color: #555; border-bottom: 1px solid #ccc;
+      padding-bottom: 6px; margin-bottom: 8px; }
+    a.profile { display: none; }
+    .sources a::after { content: " (" attr(href) ")"; font-size: 11px; color: #555; }
+  }
+  details.excluded { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  details.excluded summary { cursor: pointer; font-weight: 600; color: var(--un-blue-dark); }
+  details.excluded ul { columns: 3; margin: 8px 0 0; padding-left: 18px; }
+  @media (max-width: 700px) { details.excluded ul { columns: 1; } }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#finder-form">Skip to the campaign form</a>
+<header class="site">
+  <div class="brand">
+    <a href="index.html" aria-label="United Nations emblem, back to the map" style="display:block; line-height:0;">
+      <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    </a>
+    <div>
+      <div class="un">United Nations</div>
+      <h1 class="title">Market Finder</h1>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <nav aria-label="Atlas pages">
+    <a href="../">Partner Finder</a>
+    <a href="index.html">Map</a>
+    <a href="topics.html">Topic Explorer</a>
+    <a href="finder.html" aria-current="page">Market Finder</a>
+    <a href="compare.html">Compare</a>
+    <a href="ask.html">AI Analyst</a>
+  </nav>
+</header>
+
+<main>
+  <p class="lead">Describe the campaign. The Finder screens every country with verified media data and
+  ranks the best-fit markets, with the reasoning and every excluded country shown. It is a shortlisting
+  tool: validate top candidates with a full country brief in the <a href="ask.html">AI Analyst</a>.</p>
+
+  <form class="finder" id="finder-form">
+    <div>
+      <label for="f-objective">Campaign goal</label>
+      <select id="f-objective">
+        <option value="awareness">Maximise awareness / reach</option>
+        <option value="youth">Engage young people</option>
+        <option value="behaviour">Drive behaviour change (health etc.)</option>
+        <option value="crisis">Urgent / crisis communication</option>
+        <option value="trust">Counter misinformation</option>
+        <option value="rural">Reach rural populations</option>
+        <option value="policymakers">Reach policymakers</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-audience">Audience focus</label>
+      <select id="f-audience">
+        <option value="">General population</option>
+        <option value="youth">Young people</option>
+        <option value="rural">Rural communities</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-language">Content language</label>
+      <select id="f-language">
+        <option value="">Any / local languages</option>
+        <option value="en">English</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+        <option value="ar">Arabic</option>
+        <option value="pt">Portuguese</option>
+        <option value="ru">Russian</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-region">Region</label>
+      <select id="f-region">
+        <option value="">Worldwide</option>
+        <option value="Africa">Africa</option>
+        <option value="Americas">Americas</option>
+        <option value="Asia">Asia</option>
+        <option value="Europe">Europe</option>
+        <option value="Oceania">Oceania</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-channel">Channel (optional)</label>
+      <select id="f-channel">
+        <option value="">Best fit per country</option>
+        <option value="radio">Radio</option>
+        <option value="TV">TV</option>
+        <option value="online news">Online news</option>
+        <option value="social media">Social media</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-topic">Topic (optional, adds live-trend boost)</label>
+      <input id="f-topic" list="topic-list" placeholder="e.g. Climate change">
+      <datalist id="topic-list"></datalist>
+    </div>
+    <div class="actions">
+      <button type="submit" id="find-btn" disabled>Find markets</button>
+      <span class="hint">Every weight is disclosed with the results. Countries without the needed
+      survey data are listed as excluded, never silently ranked low.</span>
+    </div>
+  </form>
+
+  <!-- Results arrive without a page change, so this line is the only thing a
+       screen reader can announce: it is a live region and every state of the
+       search (loading, ready, how many countries ranked) is written here. -->
+  <div id="status" role="status" aria-live="polite">Loading the Atlas's data…</div>
+
+  <!-- Topic lens: appears when the typed topic is one the Atlas tracks.
+       Everything here is a client-side join over files the site already
+       publishes daily — no extra sources, no server. Momentum and language
+       demand come from topic_intelligence.json; "measurably most-read"
+       joins the topic's own per-language article titles (data/topics.json)
+       against each country's measured reading list. -->
+  <section class="topiclens" id="topiclens" role="region" aria-label="Topic lens" hidden></section>
+
+  <section class="results" id="results">
+    <div class="toolbar" id="toolbar">
+      <button type="button" class="tool" id="copy-screen" title="Copy a link that re-runs this exact screening; the recipient's browser computes it from the same published data">Copy link to this screening</button>
+      <button type="button" class="tool" id="export-csv" title="Download the full result: every ranked country with its score components, and every excluded country with its reason">Download CSV</button>
+      <button type="button" class="tool" id="print-screen" title="Prints the ranking with its method line and sources">Print / save PDF</button>
+    </div>
+    <div class="method" id="method"></div>
+    <table class="rank" id="rank-table">
+      <thead><tr id="rank-head"></tr></thead>
+      <tbody id="rank-body"></tbody>
+    </table>
+    <details class="excluded" id="excluded"></details>
+    <div class="checker" id="checker">
+      <label for="check-country">Why is a country ranked where it is, or not ranked at all?</label>
+      <input id="check-country" type="text" list="check-list" placeholder="Type a country from this screening…" autocomplete="off">
+      <datalist id="check-list"></datalist>
+      <div id="check-answer" role="status" aria-live="polite"></div>
+    </div>
+    <div class="sources" id="sources"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div>© 2026 · United Nations · Audience Intelligence Atlas</div>
+  <div>Screening is decision support, not a final market selection; validate with local teams.</div>
+  <div><a href="https://github.com/Shakcoder/UN-Media-Consumption-Map-/issues/new" target="_blank" rel="noopener">Report an error</a></div>
+</footer>
+
+<script type="module">
+import { initEngine, findMarkets } from "./ask-engine.js";
+
+const $ = (id) => document.getElementById(id);
+// Escapes quotes as well as angle brackets: several call sites interpolate
+// into HTML ATTRIBUTES (the datalist value=, the Profile link href= and
+// title=), where an unescaped double quote would end the attribute early.
+const esc = (s) => String(s == null ? "" : s)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+let TOPIC_INDEX = [];   // [label, qid]
+
+(async function boot() {
+  try {
+    await initEngine();
+    try {
+      const r = await fetch("data/topics.json", { cache: "no-cache" });
+      if (r.ok) {
+        const reg = await r.json();
+        TOPIC_INDEX = (reg.topics || []).map(t => [t.label_en, t.qid]);
+        $("topic-list").innerHTML = TOPIC_INDEX.map(([l]) => `<option value="${esc(l)}">`).join("");
+        // a topic restored from a shared URL should get its lens without
+        // the user having to retype it
+        maybeRenderLens();
+      }
+    } catch (e) { /* topic boost simply unavailable */ }
+    $("find-btn").disabled = false;
+    if (restoreFormFromUrl()) {
+      $("status").textContent = "Running the shared screening…";
+      $("finder-form").requestSubmit();
+      // the restored form may carry a topic — the lens must appear for it
+      // (the earlier call in the topics.json branch ran before the form
+      // fields were filled, so it saw an empty topic box)
+      maybeRenderLens();
+    } else {
+      $("status").textContent = "Ready. Describe the campaign above and press “Find markets”.";
+    }
+  } catch (e) {
+    $("status").textContent = "The Atlas's data could not be loaded (" + e.message + "). If you opened this page from a file, use the published site.";
+  }
+})();
+
+let LAST_RES = null;   // the full last screening (ranked + excluded) — feeds
+                       // the CSV export and the country-checker below
+
+/* ---------- Shareable screens ----------
+ * The form's whole state lives in the URL (?goal=&aud=&lang=&region=&ch=&topic=),
+ * written on every run and auto-run when a link opens with parameters — a
+ * screening someone shares in an email re-computes itself for the recipient. */
+const URL_FIELDS = [["goal","f-objective"],["aud","f-audience"],["lang","f-language"],
+                    ["region","f-region"],["ch","f-channel"],["topic","f-topic"]];
+function reflectFormInUrl() {
+  try {
+    const u = new URL(window.location.href);
+    for (const [key, id] of URL_FIELDS) {
+      const v = $(id).value;
+      if (v) u.searchParams.set(key, v); else u.searchParams.delete(key);
+    }
+    history.replaceState(null, "", u.pathname + (u.searchParams.toString() ? "?" + u.searchParams.toString() : ""));
+  } catch (e) { /* cosmetic only */ }
+}
+function restoreFormFromUrl() {
+  let any = false;
+  try {
+    const p = new URLSearchParams(window.location.search);
+    for (const [key, id] of URL_FIELDS) {
+      const v = p.get(key);
+      if (v == null || v === "") continue;
+      const el = $(id);
+      if (el.tagName === "SELECT") {
+        // A value no option carries (an edited or truncated link) would leave
+        // the dropdown showing BLANK while the screen silently ran with the
+        // engine's default — results the reader cannot account for. Ignore it
+        // and keep the visible default instead, so the form always describes
+        // the screening it actually ran.
+        if (![...el.options].some(o => o.value === v)) continue;
+        el.value = v;
+      } else {
+        el.value = v.slice(0, 80);
+      }
+      any = true;
+    }
+  } catch (e) { return false; }
+  return any;
+}
+
+$("finder-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  try {
+    runScreening();
+  } catch (err) {
+    // Never fail silently: the page's only action must always say something.
+    // Before this, an error here left the button clicked, the status line
+    // unchanged and nothing rendered — indistinguishable from a dead page.
+    console.error("Market Finder failed:", err);
+    $("results").style.display = "none";
+    $("status").textContent = "Something went wrong running that screening (" + err.message +
+      "). Try a different combination, or reload the page. If it keeps happening, use “Report an error” at the bottom.";
+  }
+});
+
+function runScreening() {
+  reflectFormInUrl();
+  const topicLabel = $("f-topic").value.trim().toLowerCase();
+  const topic = topicLabel ? TOPIC_INDEX.find(([l]) => l.toLowerCase() === topicLabel) : null;
+  const language = $("f-language").value || null;
+  const res = findMarkets({
+    objectiveKey: $("f-objective").value,
+    audience: $("f-audience").value || null,
+    language,
+    region: $("f-region").value || null,
+    channel: $("f-channel").value || null,
+    topicQid: topic ? topic[1] : null,
+    limit: 15,
+  });
+
+  LAST_RES = { res, language, langLabel: ($("f-language").selectedOptions[0] || {}).textContent || "" };
+  $("check-list").innerHTML = [...res.ranked, ...res.excluded]
+    .map(r => `<option value="${esc(r.label || r.name)}">`).join("");
+  $("check-country").value = ""; $("check-answer").innerHTML = "";
+  const langCol = !!language;
+  // The momentum criterion only scores above zero in a country whose own rising
+  // list holds this exact topic, and in most weeks only a handful of the tracked
+  // topics are rising anywhere. When none of the ranked countries qualifies, the
+  // weight was applied but scored zero everywhere: the order is identical to a
+  // search without a topic. Say that plainly — the momentum share printed in the
+  // weights above would otherwise read as if live trend data shaped the ranking.
+  const trendInert = !!res.weights.momentum && res.ranked.length > 0 && !res.ranked.some(r => r.risingHit);
+  $("method").innerHTML =
+    `<strong>How this ranking works:</strong> ${Object.entries(res.weights)
+      .map(([k, w]) => `${k} ${w}%`).join(" · ")}. ${esc(res.methodNote)}` +
+    (topicLabel && !topic ? ` <span class="risk">Topic “${esc($("f-topic").value)}” is not in the tracked registry, so no trend boost is applied.</span>` : "") +
+    (trendInert ? ` <span class="risk">No country in this search has rising attention for “${esc(topic[0])}” this week, so the momentum weight scored zero everywhere and did not change the order.</span>` : "");
+
+  $("rank-head").innerHTML =
+    `<th>#</th><th>Country</th><th>Score</th><th>Lead channel</th>` +
+    (langCol ? `<th>${esc(($("f-language").selectedOptions[0] || {}).textContent || "Language")}</th>` : "") +
+    `<th>Est. people reachable</th><th>Notes</th><th></th>`;
+
+  $("rank-body").innerHTML = res.top.map((r, i) => `
+    <tr>
+      <td>${i + 1}</td>
+      <td><strong>${r.flag ? esc(r.flag) + " " : ""}${esc(r.label || r.name)}</strong>
+        <div class="why">${esc(r.survey || "")}${r.constructNote ? " · " + esc(r.constructNote) : ""}</div></td>
+      <td><span class="scorebar"><i style="width:${Math.min(100, r.score)}%"></i></span>${r.score}</td>
+      <td>${esc(r.lead.name)} ${r.lead.effective}%${r.lead.capped ? " <span class='hint'>(capped at internet)</span>" : ""}</td>
+      ${langCol ? `<td>${r.langPct != null ? Math.round(r.langPct) + "%" : "<span class='hint'>no data</span>"}</td>` : ""}
+      <td>${r.reachPeople != null ? fmtPeople(r.reachPeople) : "n/a"}</td>
+      <td>${r.flags.length ? `<span class="risk">⚠ ${esc(r.flags.join("; "))}</span>` : `<span class="ok">no structural red flags</span>`}</td>
+      <td><a class="profile" href="index.html?country=${esc(r.iso)}" title="Open ${esc(r.label || r.name)}'s full profile on the map page">Profile ↗</a></td>
+    </tr>`).join("");
+
+  const byReason = {};
+  res.excluded.forEach(x => { (byReason[x.reason] = byReason[x.reason] || []).push(x.name); });
+  $("excluded").innerHTML = res.excluded.length
+    ? `<summary>Excluded: missing the required survey data (${res.excluded.length} countries; not ranked low)</summary>` +
+      Object.entries(byReason).map(([reason, names]) =>
+        `<p><strong>${esc(reason)} (${names.length}):</strong></p><ul>${names.map(n => `<li>${esc(n)}</li>`).join("")}</ul>`).join("")
+    : "";
+  $("excluded").style.display = res.excluded.length ? "block" : "none";
+
+  // Numbered footnotes, matching the AI Analyst page. Every column above is a
+  // figure a comms officer might quote, so the page has to say where each
+  // one came from — the surveys actually used in THIS result set are listed
+  // by name rather than a generic "various sources".
+  // Group by survey family: the per-country sample size ("… (n=1,014)") makes
+  // every Eurobarometer row a distinct string, which would print the same
+  // survey twenty times. The per-country n stays visible under each row.
+  const surveysUsed = [...new Set(res.top.map(r => r.survey).filter(Boolean)
+    .map(x => x.replace(/,?\s*weighted microdata\s*\(n=[\d,]+\)/i, "")
+               .replace(/\s*\(n=[\d,]+\)/i, "").trim()))].sort();
+  const notes = [
+    `Channel reach: the survey named under each country, ${surveysUsed.length ? surveysUsed.join("; ") : "none in this result set"}. Constructs differ between surveys and are not directly comparable; each row states its own.`,
+    `Internet penetration (used to cap digital reach): World Bank, data originally compiled by the ITU. <a href="https://data.worldbank.org/indicator/IT.NET.USER.ZS" target="_blank" rel="noopener noreferrer">Series ↗</a>`,
+    `Population (used for "est. people reachable"): World Bank. <a href="https://data.worldbank.org/indicator/SP.POP.TOTL" target="_blank" rel="noopener noreferrer">Series ↗</a>`,
+    `Language shares: Unicode CLDR territory data (speaker capability, not first language). <a href="https://cldr.unicode.org/" target="_blank" rel="noopener noreferrer">CLDR ↗</a>`,
+    `Press freedom and political status: Reporters Without Borders World Press Freedom Index and Freedom House Freedom in the World. <a href="https://rsf.org/en/index" target="_blank" rel="noopener noreferrer">RSF ↗</a> · <a href="https://freedomhouse.org/countries/freedom-world/scores" target="_blank" rel="noopener noreferrer">Freedom House ↗</a>`,
+  ];
+  if (res.weights && res.weights.momentum)
+    notes.push(`Topic momentum: Wikimedia Pageviews API, measured over the window stated in the Topic Explorer. <a href="topics.html">Topic Explorer</a>`);
+  notes.push(`Every figure above also appears, with its own citation and retrieval date, on that country's profile; open "Profile ↗" on any row.`);
+  $("sources").innerHTML = `<span class="fn-label">Sources</span><ol>${notes.map(n => `<li>${n}</li>`).join("")}</ol>`;
+
+  $("results").style.display = "block";
+  $("status").textContent = res.top.length
+    ? `Top ${res.top.length} of ${res.ranked.length} rankable countries. Scores are comparative within this search only.`
+    : "No countries in this scope have the required survey data for that combination. Try removing the channel or language filter.";
+}
+
+/* ---------- Toolbar: copy link, CSV export, print ---------- */
+$("copy-screen").addEventListener("click", async () => {
+  const b = $("copy-screen");
+  try { await navigator.clipboard.writeText(window.location.href); b.textContent = "Link copied ✓"; }
+  catch (e) { b.textContent = "Copy from the address bar"; }
+  setTimeout(() => { b.textContent = "Copy link to this screening"; }, 2500);
+});
+
+/* A cell that starts with = + - @ would execute as a formula in Excel —
+   same guard as the analyst's question log. */
+const csvCell = (v) => {
+  let t = String(v == null ? "" : v);
+  if (/^[=+\-@]/.test(t)) t = "'" + t;
+  return '"' + t.replace(/"/g, '""') + '"';
+};
+
+$("export-csv").addEventListener("click", () => {
+  if (!LAST_RES) return;               // toolbar is inside #results, but never trust that alone
+  const { res, language, langLabel } = LAST_RES;
+  const rows = [];
+  rows.push(["Audience Intelligence Atlas · market screening (decision support, not a final market selection)"]);
+  rows.push(["Weights", Object.entries(res.weights).map(([k, w]) => `${k} ${w}%`).join(" · ")]);
+  rows.push(["Method", res.methodNote]);
+  rows.push([]);
+  const head = ["rank", "country", "iso3", "score", "lead channel", "effective reach %", "reach capped at internet?"];
+  if (language) head.push(`${langLabel} speakers %`);
+  head.push("est. people reachable", "risk notes", "survey", "survey construct note");
+  rows.push(head);
+  res.ranked.forEach((r, i) => {
+    const row = [i + 1, r.name, r.iso, r.score, r.lead.name, r.lead.effective, r.lead.capped ? "yes" : "no"];
+    if (language) row.push(r.langPct != null ? Math.round(r.langPct) : "no data");
+    row.push(r.reachPeople != null ? r.reachPeople : "n/a",
+             r.flags.join("; ") || "none", r.survey || "", r.constructNote || "");
+    rows.push(row);
+  });
+  // The exclusions travel WITH the ranking — a spreadsheet missing them
+  // would silently look like a ranking of every country.
+  rows.push([]);
+  rows.push(["Excluded: missing the required survey data (not ranked low)"]);
+  rows.push(["country", "iso3", "reason"]);
+  res.excluded.forEach(x => rows.push([x.name, x.iso, x.reason]));
+  const csv = rows.map(r => r.map(csvCell).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  const url = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" }));
+  a.href = url;
+  a.download = "atlas-market-screening.csv";
+  a.click();
+  // Revoking in the same tick can cancel the download before the browser has
+  // read the blob; give it a moment, then release the memory.
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+});
+
+/* The exclusions are part of the result, not an appendix: a printout that
+   hid them would read as a ranking of every country. A <details> prints only
+   what is open, so it is opened for ANY print — the toolbar button and a
+   plain Ctrl/Cmd+P alike — and restored afterwards so the screen is unchanged. */
+let exclusionsWereOpen = false;
+window.addEventListener("beforeprint", () => {
+  const d = $("excluded");
+  exclusionsWereOpen = d.open;
+  d.open = true;
+});
+window.addEventListener("afterprint", () => { $("excluded").open = exclusionsWereOpen; });
+
+$("print-screen").addEventListener("click", () => { window.print(); });
+
+/* ---------- "Why is country X (not) here?" ---------- */
+function renderCheck() {
+  if (!LAST_RES) return;
+  // Accept whatever form the page itself shows: "Seychelles (SYC)" from
+  // the lists and autocomplete, the plain name, or the bare ISO3 code.
+  // The display convention added the code — the matcher must speak it too.
+  const stripCode = (s) => s.toLowerCase().replace(/\s*\([a-z]{3}\)\s*$/, "").trim();
+  const q = stripCode($("check-country").value);
+  const out = $("check-answer");
+  if (!q) { out.innerHTML = ""; return; }
+  const { res, language, langLabel } = LAST_RES;
+  const ri = res.ranked.findIndex(r => r.name.toLowerCase() === q || r.iso.toLowerCase() === q || stripCode(r.label || "") === q);
+  if (ri >= 0) {
+    const r = res.ranked[ri];
+    const parts = [];
+    parts.push(`<strong>${esc(r.label || r.name)}</strong> is ranked <strong>#${ri + 1}</strong> of ${res.ranked.length} with score ${r.score}.`);
+    const c = r.components || {};
+    const bits = [];
+    if (c.reach != null) bits.push(`${r.lead.name} reaches ${r.lead.effective}%${r.lead.capped ? " (capped at internet access)" : ""}`);
+    if (language && c.language != null) bits.push(`${esc(langLabel)} ${r.langPct != null ? Math.round(r.langPct) + "%" : "no data (scored 0, not excluded)"}`);
+    if (c.audience != null) bits.push(`audience-structure score ${Math.round(c.audience)}/100`);
+    if (c.momentum != null) bits.push(r.risingHit ? "topic currently rising here" : "no current rise in this topic here (momentum scored 0)");
+    if (c.openness != null) bits.push(`press-freedom openness ${Math.round(c.openness)}/100`);
+    parts.push(`<span class="why-row">Inputs: ${bits.join(" · ")}.</span>`);
+    if (r.activation) parts.push(`<span class="why-row"><strong>Activate via:</strong> ${esc(r.activation)} <em>(presence-ranked outlets; population-level structure — no per-channel demographics exist in any free source)</em></span>`);
+    if (r.flags.length) parts.push(`<span class="risk">⚠ ${esc(r.flags.join("; "))}</span>`);
+    parts.push(`<span class="hint">Survey: ${esc(r.survey || "n/a")}${r.constructNote ? " · " + esc(r.constructNote) : ""}</span>`);
+    out.innerHTML = parts.join("<br>");
+    return;
+  }
+  const ex = res.excluded.find(x => x.name.toLowerCase() === q || x.iso.toLowerCase() === q || stripCode(x.name) === q);
+  if (ex) {
+    out.innerHTML = `<strong>${esc(ex.name)} (${esc(ex.iso)})</strong> is <strong>not ranked</strong>: ${esc(ex.reason)}. ` +
+      `A country with no data is not a country that scored badly; it is excluded by name so the gap stays visible.`;
+    return;
+  }
+  out.innerHTML = `<span class="hint">Not part of this screening; it may be outside the selected region. Try the exact name from the lists above.</span>`;
+}
+$("check-country").addEventListener("input", renderCheck);
+$("check-country").addEventListener("change", renderCheck);
+
+/* ---------- Topic lens ----------
+ * A per-topic exploration card built entirely from files the site already
+ * publishes daily. Data loads lazily on the first tracked-topic match and is
+ * cached for the session; a fetch failure hides the lens and never touches
+ * the screening flow. Every string is escaped at interpolation (same policy
+ * as the rest of this page). */
+const LENS_LANG_NAMES = {en:"English", fr:"French", es:"Spanish", ar:"Arabic", pt:"Portuguese",
+  ru:"Russian", zh:"Chinese", hi:"Hindi", bn:"Bengali", id:"Indonesian", sw:"Swahili",
+  ha:"Hausa", am:"Amharic", ur:"Urdu", fa:"Persian", tr:"Turkish", vi:"Vietnamese",
+  th:"Thai", ja:"Japanese", de:"German", uk:"Ukrainian", ko:"Korean"};
+let LENS_DATA = null, LENS_LOADING = null;
+
+async function lensData() {
+  if (LENS_DATA) return LENS_DATA;
+  if (!LENS_LOADING) LENS_LOADING = (async () => {
+    const [ti, cr, cd, reg] = await Promise.all([
+      fetch("data/trends/topic_intelligence.json", { cache: "no-cache" }).then(r => r.json()),
+      fetch("data/trends/country_reading.json", { cache: "no-cache" }).then(r => r.json()),
+      fetch("data/countries.json", { cache: "no-cache" }).then(r => r.json()),
+      fetch("data/topics.json", { cache: "no-cache" }).then(r => r.json()),
+    ]);
+    const names = {};
+    for (const [iso3, rec] of Object.entries(cd || {}))
+      if (rec && rec.name) names[iso3] = rec.name;
+    LENS_DATA = {
+      ti,
+      reading: (cr && cr.countries) || {},
+      names,
+      topics: Object.fromEntries(((reg && reg.topics) || []).map(t => [t.qid, t])),
+      languages: (reg && reg.languages) || [],
+    };
+    return LENS_DATA;
+  })();
+  return LENS_LOADING;
+}
+
+/* Countries whose CURRENT measured most-read list contains one of this
+ * topic's own articles — presence in a top list, never a share. */
+function readingPresence(D, qid) {
+  const titles = (D.topics[qid] || {}).titles || {};
+  const hits = [];
+  for (const [iso3, rec] of Object.entries(D.reading)) {
+    if (!rec || rec.withheld) continue;
+    for (const a of rec.articles || []) {
+      const lang = String(a.project || "").split(".")[0];
+      if (titles[lang] && a.title === titles[lang])
+        hits.push({ iso3, name: D.names[iso3] || iso3, lang,
+                    views: a.views_ceil || 0, rank: a.rank, date: rec.date });
+    }
+  }
+  return hits.sort((a, b) => b.views - a.views);
+}
+
+function renderLens(D, qid) {
+  const el = $("topiclens");
+  const meta = D.topics[qid];
+  const t = (D.ti.topics || {})[qid];
+  const unscored = ((D.ti.topics_unscored || []).find(u => u.qid === qid));
+  if (!meta) { el.hidden = true; return; }
+
+  let head;
+  if (t) {
+    const pct = Math.round(t.global_velocity * 100);
+    const mom = t.momentum === "rising" || t.momentum === "falling" ? t.momentum : "steady";
+    const sym = mom === "rising" ? "▲" : mom === "falling" ? "▼" : "—";
+    const te = t.top_edition || {};
+    const drive = te.share >= 0.7 && LENS_LANG_NAMES[te.lang]
+      ? ` · driven ${Math.round(te.share * 100)}% by ${esc(LENS_LANG_NAMES[te.lang])} Wikipedia` : "";
+    const news = t.news_articles_7d != null
+      ? ` · ${t.news_articles_7d.toLocaleString()} news articles in 7 days (GDELT)` : "";
+    head = `<h2>${esc(meta.label_en)}<span class="tl-badge ${mom}">${sym} ${mom}</span></h2>
+      <div class="tl-sub">global attention ${pct >= 0 ? "+" : ""}${pct}% (7d vs prior 30d)${drive}${news}
+      · demand data through ${esc(t.as_of || D.ti.measured_as_of || "")}</div>`;
+  } else {
+    const why = unscored && unscored.reason === "stale"
+      ? "tracked, but its series hold no current data today"
+      : unscored && unscored.reason === "quarantined"
+      ? "tracked, but its traffic is currently flagged as non-organic and excluded"
+      : "tracked, but below the 25-views/day measurement floor today";
+    head = `<h2>${esc(meta.label_en)}<span class="tl-badge steady">not scored</span></h2>
+      <div class="tl-sub">${esc(why)}. The sections below show what the Atlas can still say.</div>`;
+  }
+
+  const reading = readingPresence(D, qid);
+  const readingRows = reading.slice(0, 8).map(h =>
+    `<tr><td>${esc(h.name)}</td><td>${esc(LENS_LANG_NAMES[h.lang] || h.lang)} article</td>
+     <td class="num">#${esc(h.rank)}</td><td class="num">≤${Number(h.views).toLocaleString()}</td>
+     <td class="num">${esc(h.date || "")}</td></tr>`).join("");
+  const readingBlock = readingRows
+    ? `<h3>Measurably among the most-read (Wikimedia, per country)</h3>
+       <table><tr><th>Country</th><th>Edition</th><th style="text-align:right">Rank</th>
+       <th style="text-align:right">Views (ceiling)</th><th style="text-align:right">List date</th></tr>
+       ${readingRows}</table>
+       <div class="tl-note">Directly measured: this topic's own article appears in these countries'
+       most-read Wikipedia pages. Presence in a top list, not a share; view counts are privacy
+       ceilings. Coverage is partial: Wikimedia withholds many countries.</div>`
+    : `<h3>Measurably among the most-read (Wikimedia, per country)</h3>
+       <div class="tl-note">Not currently in any published country's measured most-read list.
+       Normal for all but headline topics; the language-demand table is the steadier signal.</div>`;
+
+  let mediaBlock = "";
+  if (t && (t.media_intensity_by_country || []).length) {
+    const rows = t.media_intensity_by_country.slice(0, 8).map(c =>
+      `<tr><td>${esc(D.names[c.iso3] || c.iso3)}</td>
+       <td class="num">${Number(c.pct_of_country_news_volume).toFixed(1)}%</td></tr>`).join("");
+    mediaBlock = `<h3>Where media cover it most intensively (GDELT, 14d)</h3>
+      <table><tr><th>Outlet country</th><th style="text-align:right">% of that country's own news output</th></tr>${rows}</table>
+      <div class="tl-note">Coverage intensity, not volume: a small market covering the topic
+      heavily outranks a large one publishing more articles about it.</div>`;
+  }
+
+  let demandBlock = "";
+  if (t && Object.keys(t.demand_by_language || {}).length) {
+    const rows = Object.entries(t.demand_by_language).map(([l, st]) =>
+      `<tr><td>${esc(LENS_LANG_NAMES[l] || l)}</td>
+       <td class="num">${Math.round(st.weekly_daily_avg_views).toLocaleString()}</td>
+       <td class="num">${st.velocity >= 0 ? "+" : ""}${Math.round(st.velocity * 100)}%</td></tr>`).join("");
+    demandBlock = `<h3>Reading demand by language (what people look up)</h3>
+      <table><tr><th>Language</th><th style="text-align:right">Views/day (7d)</th>
+      <th style="text-align:right">Velocity</th></tr>${rows}</table>`;
+  }
+
+  const risingIn = Object.entries(D.ti.countries || {})
+    .filter(([, p]) => (p.rising_topics || []).some(r => r.qid === qid))
+    .map(([iso3, p]) => {
+      const r = p.rising_topics.find(x => x.qid === qid);
+      return { name: D.names[iso3] || iso3, v: r.velocity, lang: r.via_language };
+    })
+    .sort((a, b) => b.v - a.v);
+  const risingBlock = risingIn.length
+    ? `<h3>Rising in (language-weight attribution)</h3>
+       <div class="tl-note" style="margin-top:0">${risingIn.slice(0, 12).map(r =>
+         `${esc(r.label || r.name)} (+${Math.round(r.v * 100)}% via ${esc(LENS_LANG_NAMES[r.lang] || r.lang)})`).join(" · ")}</div>
+       <div class="tl-note">Heuristic: language-edition demand mapped to countries by
+       speaker-population weights: an approximation, not a measurement.</div>`
+    : "";
+
+  const have = Object.keys(meta.titles || {});
+  const missing = (D.languages || []).filter(l => !have.includes(l));
+  const coverageBlock = `<h3>Local-article availability</h3>
+    <div class="tl-note" style="margin-top:0">A dedicated article exists in
+    ${have.length} of ${(D.languages || []).length || 22} tracked language editions${missing.length
+      ? `; none in: ${missing.map(l => esc(LENS_LANG_NAMES[l] || l)).join(", ")}`
+      : ""}.
+    A missing edition means there is no local-language article to point that audience at.</div>`;
+
+  el.innerHTML = `${head}
+    <div class="tl-grid">
+      <div>${readingBlock}${risingBlock}</div>
+      <div>${demandBlock}${mediaBlock}</div>
+    </div>
+    ${coverageBlock}
+    <div class="tl-note">Sources: Wikimedia Pageviews API (CC0) for per-language demand and
+    per-country most-read lists; GDELT 2.0 for news coverage. All figures come from the same
+    published files the rest of the Atlas reads; nothing is fetched live.</div>`;
+  el.hidden = false;
+}
+
+async function maybeRenderLens() {
+  const raw = ($("f-topic").value || "").trim().toLowerCase();
+  const hit = raw && TOPIC_INDEX.find(([label]) => label.toLowerCase() === raw);
+  if (!hit) { $("topiclens").hidden = true; return; }
+  try {
+    const D = await lensData();
+    // the field may have changed while the data loaded — re-check before painting
+    const now = ($("f-topic").value || "").trim().toLowerCase();
+    const still = now && TOPIC_INDEX.find(([label]) => label.toLowerCase() === now);
+    if (still) renderLens(D, still[1]);
+  } catch (e) {
+    console.info("[finder] topic lens unavailable:", e.message);
+    $("topiclens").hidden = true;
+  }
+}
+$("f-topic").addEventListener("input", maybeRenderLens);
+$("f-topic").addEventListener("change", maybeRenderLens);
+
+function fmtPeople(v) {
+  return v >= 1e9 ? (v / 1e9).toFixed(2) + "B" : v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : Math.round(v / 1000) + "k";
+}
+</script>
+
+</body>
+</html>
