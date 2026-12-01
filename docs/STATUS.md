@@ -330,6 +330,20 @@ estimates for unknown scope (config/rules.yaml `scope`, config/ngo.yaml `scope_e
 To check by the owner: the thresholds of "Well-known / Mid-size / Small" (see numbers in CHANGELOG) and the
 estimated scopes on a few cards. NGOs have no "Size" (no open figure); only scope.
 
+## 01.12.2026: GDELT bulk-file probe (owner: "ja mach den gdelt test"; pain: activity wrongly shown as "no recent article")
+Probe: `.github/workflows/probe-gdelt-gkg.yml` + `pipeline/validate/probe_gdelt_gkg.py` (reads 7 days of GDELT GKG files,
+changes nothing). Result: technically easy (672 files, 2.5 GB, 41 s, no key) but thin: only 8,160 web domains in 7 days;
+**3,891 of 58,404 outlets (6.7 %) seen** (Europe 2.8 %, Asia 3.3 %, Africa 3.9 %, Americas 10 %); would correct only ~2,000
+"possibly inactive / no date" outlets. Topics: GDELT themes too coarse (no sport theme at all). NGOs: 556 of 18,063 names found,
+some wrong ("News Network"). Unknown domains: mostly aggregators / press-release sites. => not worth building as a main source.
+**Real cause of the owner's pain is in our own check:** `wd` ("website did not answer") is set for EVERY error. Of 15,647 errors
+5,454 are really dead (address does not exist / refused) but 6,042 are sites that answered and only block us (403/429/401: 4,692,
+certificate: 852, 5xx: 498), 1,607 timeouts, 1,598 "404", 946 other. Large outlets (Forbes, Business Standard, Vanguard, Arab News,
+ANI ...) carry "did not answer" although GDELT sees hundreds of their articles. "(no recent article found)" (4,431 outlets) only means
+the newest date found on the page is old (JS pages / no dates = absence of evidence). Proposal (owner to confirm): separate
+"blocked our visit (site exists)" from "address does not exist" and "unclear"; reword "no recent article found"; keep the filter
+"Hide ... did not answer" for dead ones only.
+
 ## Next steps (agreed order)
 1. ~~4d topics + UN profile~~ (built, owner checks it).
 2. **Topic keywords T1-T6** (above); the website check is part T3. **Website check** (owner prefers it as the long-term core): top 50 per country first, no AI:

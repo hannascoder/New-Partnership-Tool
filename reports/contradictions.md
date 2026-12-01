@@ -620,5 +620,5 @@ Shown as 'news outlet' + 'state-controlled' (State Media Monitor). Check if one 
 ## Fact-checkers without the fact-checking topic (0)
 
 
-## Website did not answer, but an article date is known (0)
+## Website address no longer exists, but an article date is known (0)
 

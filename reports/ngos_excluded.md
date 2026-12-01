@@ -903,7 +903,6 @@
 | ngo-ecosoc-609693 | ETNIA CONEXION GLOBAL A.C. | - | no country of the 195 in the sources |
 | ngo-ecosoc-695705 | EUROGAS - European Union of the Natural Gas Industry | - | no country of the 195 in the sources |
 | ngo-ecosoc-609695 | EUROPEAN TRAINING AND RESEARCH CENTER FOR HUMAN RIGHTS AND DEMOCRACY (ETC-GRAZ) | - | no country of the 195 in the sources |
-| ngo-ecosoc-609696 | EUROPEAN WIND ENERGY ASSOCIATION | - | no country of the 195 in the sources |
 | ngo-ecosoc-609698 | EXPLORA | - | no country of the 195 in the sources |
 | ngo-ecosoc-623373 | Eagle Hand International Foundation | - | no country of the 195 in the sources |
 | ngo-ecosoc-647592 | Eaglesworth Human Empowerment Foundation | - | no country of the 195 in the sources |
@@ -2543,7 +2542,7 @@
 | ngo-ecosoc-620877 | The Conrad Foundation | - | no country of the 195 in the sources |
 | ngo-ecosoc-48426 | The Crossing Land Education Center | - | no country of the 195 in the sources |
 | ngo-ecosoc-656655 | The Denis & Lenora Foretia Foundation Inc | - | no country of the 195 in the sources |
-| ngo-ungva-1053 | The Designation request for Ruby Rose Lawlor has been approved Youth RISE (Resource, Information, Support, Education) Limited | - | no country of the 195 in the sources |
+| ngo-ungva-1294 | The Designation request for Ruby Rose Lawlor has been approved Youth RISE (Resource, Information, Support, Education) Limited | - | no country of the 195 in the sources |
 | ngo-ecosoc-624752 | The Development Fund | - | no country of the 195 in the sources |
 | ngo-ecosoc-691047 | The Divine Ongweoweh for Yahweh | - | no country of the 195 in the sources |
 | ngo-ecosoc-600166 | The Ford Foundation | - | no country of the 195 in the sources |
@@ -2902,7 +2901,6 @@
 | ngo-wd-q6411128 | The King's University | CAN | not a classic NGO (Wikidata: church college) |
 | ngo-wd-q1391246 | FH Diakonie, Bielefeld | DEU | not a classic NGO (Wikidata: church college) |
 | ngo-wd-q1565761 | HOSI Linz | AUT | not a classic NGO (Wikidata: club) |
-| ngo-wd-q106311308 | Animal Rights Switzerland | CHE | not a classic NGO (Wikidata: club) |
 | ngo-wd-q47510201 | Athleten Deutschland | DEU | not a classic NGO (Wikidata: club) |
 | ngo-wd-q1008917 | Bundesverband Leseförderung | DEU | not a classic NGO (Wikidata: club) |
 | ngo-wd-q100743737 | Forum Queeres Archiv München e. V.– LGBTIQ* in History and Culture | DEU | not a classic NGO (Wikidata: club) |
@@ -3127,6 +3125,7 @@
 | ngo-wd-q20031587 | Southern Association for Women Historians | USA | not a classic NGO (Wikidata: professional association) |
 | ngo-wd-q12163964 | Ukrainian Medical Association of North America | USA | not a classic NGO (Wikidata: professional association) |
 | ngo-wd-q8031441 | Women in German | USA | not a classic NGO (Wikidata: professional association) |
+| ngo-ecosoc-609696 | EUROPEAN WIND ENERGY ASSOCIATION | BEL | not a classic NGO (Wikidata: regulatory college) |
 | ngo-wd-q24069172 | Deutscher Rat für Vogelschutz | DEU | not a classic NGO (Wikidata: regulatory college) |
 | ngo-wd-q20643349 | Academy of Medical Educators, United Kingdom | GBR | not a classic NGO (Wikidata: regulatory college) |
 | ngo-wd-q15994954 | British Orthopaedic Association | GBR | not a classic NGO (Wikidata: regulatory college) |
@@ -3178,6 +3177,7 @@
 | ngo-wd-q50413583 | Асоціація футболу інвалідів України | UKR | not a classic NGO (Wikidata: sports governing body) |
 | ngo-wd-q123755659 | International Gay Figure Skating Union | USA | not a classic NGO (Wikidata: sports governing body) |
 | ngo-wd-q5891423 | Halegatos | ESP | not a classic NGO (Wikidata: sports team) |
+| ngo-wd-q142174056 | Uganda Kuchus Aquatic Team | UGA | not a classic NGO (Wikidata: swim club) |
 | ngo-wd-q16982131 | Instituto para la Gobernanza Mundial | BEL | not a classic NGO (Wikidata: think tank) |
 | ngo-wd-q5062536 | Centre for Policy Dialogue | BGD | not a classic NGO (Wikidata: think tank) |
 | ngo-ecosoc-47731 | Liberty Institute | BRA | not a classic NGO (Wikidata: think tank) |
@@ -3262,9 +3262,9 @@
 | ngo-wd-q2513578 | Deutscher Verband für Kunstgeschichte | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q190854 | German Confederation of Skilled Crafts | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q1518474 | Gesellschaft für Informatik | DEU | not a classic NGO (Wikidata: trade association) |
-| ngo-wd-q1687728 | Mineralölwirtschaftsverband | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q190840 | Zentralverband Sanitär Heizung Klima | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q1282012 | eco - Association of the Internet Industry | DEU | not a classic NGO (Wikidata: trade association) |
+| ngo-wd-q1687728 | mineral oil industry association | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q23786249 | professional association for queer people in psychology | DEU | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q10551117 | Danish Women Workers' Union | DNK | not a classic NGO (Wikidata: trade association) |
 | ngo-wd-q11856466 | EMMA Finland | FIN | not a classic NGO (Wikidata: trade association) |

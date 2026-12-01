@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-01: websites that only block our check are no longer shown as "did not answer"
+- Owner's problem: outlets were shown as inactive or "did not answer" although they publish. Cause (found with the
+  GDELT test, see docs/STATUS.md): every failed website check counted as "did not answer". Of 15,647 failed checks
+  only 5,454 were really dead addresses; 6,042 were sites that answered and refused our automatic visit (HTTP 403 /
+  429, certificate or server errors).
+- Now three cases (`config/rules.yaml` automation `dead_errors`, `blocked_errors`; code `pipeline/shared/website_problem.py`):
+  "the web address no longer answers: the website may be closed" (dead), "the website blocks our automatic check: it
+  exists, but we could not read it" (blocked), "our last automatic check could not read the website" (everything else).
+- "(no recent article found)" now says "(no recent article date found on the website: this does not mean it is
+  inactive)"; the export note says "No recent article date found".
+- The box "Hide outlets whose website did not answer" is now "... whose website address no longer exists" and hides only
+  the dead addresses. (The automatic rule "hidden after 3 dead checks" is unchanged: it already counted only dead addresses.)
+
 ## 2026-11-30 (evening): "Start from a UN mail or text" - stage 2: who reported on it recently
 - After reading a text, the box offers the button "Check the news of the last 7 days". It asks the open news
   database GDELT (free, no key) for articles that contain the country and the strongest topic words found in

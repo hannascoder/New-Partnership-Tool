@@ -703,7 +703,7 @@
       ${aufull ? `<p class="row"><b>Target audience and why:</b></p><ul class="reasons">${aufull}</ul>` : ""}
       ${unfull ? `<p class="row"><b>UN profile and why</b> <span class="pending">(hints found automatically – please check)</span><b>:</b></p><ul class="reasons">${unfull}</ul>` : ""}
       ${row("Social media", social)}
-      ${o.lp ? `<p class="row pending">Latest article seen on the website: ${esc(o.lp)}${o.lp < activeSince() ? " (no recent article found)" : ""}</p>` : ""}
+      ${o.lp ? `<p class="row pending">Latest article seen on the website: ${esc(o.lp)}${o.lp < activeSince() ? " (no recent article date found on the website: this does not mean it is inactive)" : ""}</p>` : ""}
       <p class="row pending">Sources: ${esc(src)} · id ${esc(o.i)} · <a href="${esc(reportLink(o))}" target="_blank" rel="noopener">Report an error</a></p>`;
     return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
       <p class="meta">Based in: <b>${esc(k.name || o.c)}</b> (${esc(k.subregion || "")})${o.ng ? (activeText(o) ? " · " + activeText(o) : "") : " · " + reachText(o)}${!o.ng && scopeKnown(o) ? ` · ${esc(scopeText(o))}` : ""}</p>
@@ -716,7 +716,7 @@
       ${(o.un || []).length ? row("UN profile", esc(o.un.map((u) => lab(C.un_profile, u)).join(", "))) : ""}
       ${o.ms ? `<p class="row warn">ⓘ Not found in the sources at the last update. It will be removed at the next update unless it comes back.</p>` : ""}
       ${o.ww ? `<p class="row warn">⚠ Website may no longer belong to this outlet: ${esc(o.ww)}</p>` : ""}
-      ${site || contact ? `<p class="row">${site ? `<b>Website:</b> ${site}${o.wd ? ' <span class="warn">(did not answer at the last check)</span>' : ""}` : ""}${site && contact ? " · " : ""}${contact ? `<b>Contact:</b> ${contact}` : ""}</p>` : ""}
+      ${site || contact ? `<p class="row">${site ? `<b>Website:</b> ${site}${o.wd ? ' <span class="warn">(the web address no longer answers: the website may be closed)</span>' : o.wb ? ' <span class="pending">(the website blocks our automatic check: it exists, but we could not read it)</span>' : o.wu ? ' <span class="pending">(our last automatic check could not read the website)</span>' : ""}` : ""}${site && contact ? " · " : ""}${contact ? `<b>Contact:</b> ${contact}` : ""}</p>` : ""}
       ${recentRow}
       ${o._m && o._m.length ? `<span class="matches">Matches: ${esc(o._m.map(([k2, id, s]) => lab(k2 === "tp" ? C.topics : k2 === "au" ? C.audience : C.un_profile, id) + (k2 === "tp" && strengthOf(id, s) ? ` (${strengthOf(id, s)})` : "")).join(", "))}</span>` : ""}
       <div class="card-foot">${o.em && !o.ww ? `<button type="button" class="btn-quiet mail-btn" data-mail="${esc(o.i)}">✉ Send mail</button>` : o.cp && !o.ww ? `<a class="btn-quiet mail-btn" href="${esc(o.cp)}" target="_blank" rel="noopener">Open contact page ↗</a>` : ""}<label class="export-check"><input type="checkbox" class="export-box" data-id="${esc(o.i)}" ${inList ? "checked" : ""}> Export</label>
@@ -852,10 +852,10 @@
     if (o.ro) f.push("Only registered in ECOSOC (not checked by the UN)");
     if (o.gc && o.gc[1] && o.gc[1] !== "Active") f.push("UN Global Compact: " + o.gc[1]);
     if (o.s.length < 2 && !o.ng) f.push("Unverified");
-    if (o.wd) f.push("Website not reachable");
+    if (o.wd) f.push("Website address no longer exists");
     if (o.ww) f.push("Website may no longer belong to the outlet");
     if (o.ms) f.push("Not found in the sources at the last update");
-    if (o.lp && o.lp < activeSince()) f.push("No recent article (last " + o.lp + ")");
+    if (o.lp && o.lp < activeSince()) f.push("No recent article date found (last " + o.lp + ")");
     return f.join(", ");
   }
   function exportRow(o, countryFilter, topicFilter) {

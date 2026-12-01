@@ -199,8 +199,8 @@ def main():
                 and not any(t["value"] == "fact_checking" for t in o["cat"]["topics"])]
     con += ["", f"## Fact-checkers without the fact-checking topic ({len(spec_gen)})", ""]
     con += [f"- {o['name']} ({o['id']})" for o in spec_gen[:100]]
-    down_active = [o for o in outlets if o["cat"].get("website_status") == "error" and o.get("last_post")]
-    con += ["", f"## Website did not answer, but an article date is known ({len(down_active)})", ""]
+    down_active = [o for o in outlets if o["cat"].get("website_problem") == "dead" and o.get("last_post")]
+    con += ["", f"## Website address no longer exists, but an article date is known ({len(down_active)})", ""]
     con += [f"- {o['name']} ({o['id']})" for o in down_active[:100]]
     (rep / "contradictions.md").write_text("\n".join(con) + "\n", encoding="utf-8")
 

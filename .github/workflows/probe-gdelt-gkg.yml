@@ -1,0 +1,25 @@
+# One-off probe (owner 01.12.2026): can the free GDELT bulk files (GKG) tell which outlets are still active,
+# what they write about and which NGOs are named in the news? Reads site/data/*.json, changes nothing.
+# Report: in the log and in the run summary.
+name: Probe GDELT bulk files
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Full days to read (96 files per day)"
+        default: "7"
+  push:
+    branches: ["claude/**"]
+    paths:
+      - ".github/workflows/probe-gdelt-gkg.yml"
+      - "pipeline/validate/probe_gdelt_gkg.py"
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the GKG files and compare with the tool
+        run: python pipeline/validate/probe_gdelt_gkg.py "${{ github.event.inputs.days || '7' }}"
