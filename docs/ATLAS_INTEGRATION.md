@@ -40,3 +40,9 @@ bleiben nur in unserer geschützten Seite, nie in den öffentlichen Atlas-Dateie
 - **GitHub-Pages-Pfade**: Atlas wurde für GitHub Pages gebaut. Falls irgendwo absolute Pfade (`/data/...`) stecken, in A1 prüfen. Bisher gefunden: keine.
 - **60-Tage-Schlaf** von GitHub-Zeitplänen: der Atlas-"Watchdog" macht das schon, mitnehmen (A3).
 - Aktionsminuten: Repo ist öffentlich, also frei.
+
+## A6 - Umzug abschliessen (Entscheidungen des Owners, 01.12.2026)
+- **Alte Adresse** (`dgc-atlas-hanna-extension.hannacstevens.workers.dev`): bleibt als Seite **parallel online**, keine Umleitung (das neue Tool ist hinter Cloudflare Access, Besucher ohne Zugang kämen sonst nicht mehr in den Atlas). Später neu entscheiden.
+- **Alte Workflows** (7 im Repo `UN-Media-Consumption-Map-copy-2`): laufen noch **einige Tage parallel**. Danach prüfen, ob die geplanten Läufe hier grün sind (Actions-Liste: `Atlas - ...`, Ereignis `schedule`), dann im alten Repo einzeln ausschalten (Actions -> Workflow -> ⋯ -> Disable workflow), später das alte Repo archivieren (Settings -> Archive).
+- Solange beide laufen, nutzen beide denselben Media-Cloud-Key (doppelte Abrufe). Wenn der Press-Job wegen Limit rot wird: alte Workflows sofort ausschalten.
+- Prüfliste vor dem Ausschalten: Trend-Engine (täglich 16:05 UTC), Pulse (3x täglich), Code-Prüfung (täglich 12:00 UTC), Länder-Refresh (montags), jeweils mindestens ein geplanter Lauf grün; Issue #64 (Freedom House 2026) ist eine jährliche Handaufgabe, kein Fehler.
