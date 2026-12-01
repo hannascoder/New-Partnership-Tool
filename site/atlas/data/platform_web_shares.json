@@ -1,2073 +1,2070 @@
 {
  "_meta": {
-  "generated_at": "2026-11-30T21:17:00+00:00",
-  "window": "2026-08 to 2026-10 (3-month average)",
+  "generated_at": "2026-12-01T19:55:06+00:00",
+  "window": "2026-09 to 2026-11 (3-month average)",
   "source": "Statcounter GlobalStats (gs.statcounter.com), free CSV API",
   "method_note": "Share of social-platform REFERRALS to Statcounter-tracked websites. A real measured monthly signal, but web-referral based: app-first platforms (WhatsApp, TikTok, Telegram) barely refer web traffic and are mostly invisible here. Never read the top platform in this table as 'the country's leading platform'; the curated leading-platform field measures actual usage. Platforms under 0.5% share are dropped; small markets have thin tracker coverage.",
-  "country_count": 195
+  "country_count": 194
  },
  "countries": {
   "AFG": {
    "shares": {
-    "Facebook": 74.51,
-    "Twitter": 15.4,
-    "Instagram": 3.95,
-    "YouTube": 3.83,
-    "Pinterest": 1.2,
-    "reddit": 0.73
+    "Facebook": 73.39,
+    "Twitter": 17.11,
+    "Instagram": 3.82,
+    "YouTube": 3.81,
+    "Pinterest": 0.77,
+    "reddit": 0.64
    },
    "top_web_platform": "Facebook"
   },
   "AGO": {
    "shares": {
-    "Facebook": 66.36,
-    "YouTube": 16.72,
-    "Twitter": 5.69,
-    "Pinterest": 4.38,
-    "Instagram": 3.35,
-    "reddit": 1.73
+    "Facebook": 53.44,
+    "YouTube": 23.7,
+    "Twitter": 8.89,
+    "Pinterest": 5.24,
+    "Instagram": 4.26,
+    "reddit": 2.34
    },
    "top_web_platform": "Facebook"
   },
   "ALB": {
    "shares": {
-    "Facebook": 92.1,
-    "Instagram": 3.46,
-    "Twitter": 2.09,
-    "reddit": 0.91,
-    "Pinterest": 0.68
+    "Facebook": 90.61,
+    "Instagram": 4.55,
+    "Twitter": 2.36,
+    "reddit": 1.02,
+    "Pinterest": 0.66
    },
    "top_web_platform": "Facebook"
   },
   "AND": {
    "shares": {
-    "Facebook": 78.74,
-    "Twitter": 9.8,
-    "Instagram": 6.73,
-    "reddit": 1.66,
-    "Pinterest": 1.13,
-    "YouTube": 0.95
+    "Facebook": 77.01,
+    "Twitter": 11.71,
+    "Instagram": 6.48,
+    "reddit": 1.78,
+    "Pinterest": 1.07,
+    "YouTube": 1.01
    },
    "top_web_platform": "Facebook"
   },
   "ARE": {
    "shares": {
-    "Facebook": 74.38,
-    "Instagram": 8.45,
-    "Twitter": 7.4,
-    "YouTube": 6.78,
-    "Pinterest": 1.65,
+    "Facebook": 75.19,
+    "Twitter": 9.3,
+    "YouTube": 6.7,
+    "Instagram": 5.94,
+    "Pinterest": 1.55,
     "reddit": 0.79
    },
    "top_web_platform": "Facebook"
   },
   "ARG": {
    "shares": {
-    "Facebook": 79.58,
-    "YouTube": 9.74,
-    "Instagram": 7.58,
-    "Twitter": 1.4,
-    "LinkedIn": 0.73,
-    "Pinterest": 0.6
+    "Facebook": 80.23,
+    "YouTube": 10.66,
+    "Instagram": 6.35,
+    "Twitter": 1.38,
+    "LinkedIn": 0.61
    },
    "top_web_platform": "Facebook"
   },
   "ARM": {
    "shares": {
-    "YouTube": 65.02,
-    "Facebook": 19.15,
-    "Instagram": 4.86,
-    "Twitter": 4.85,
-    "Pinterest": 2.38,
-    "LinkedIn": 1.98
+    "YouTube": 66.56,
+    "Facebook": 17.3,
+    "Twitter": 5.73,
+    "Instagram": 4.53,
+    "Pinterest": 2.4,
+    "LinkedIn": 1.9
    },
    "top_web_platform": "YouTube"
   },
   "ATG": {
    "shares": {
-    "Facebook": 88.78,
-    "Instagram": 8.6,
-    "Pinterest": 0.94,
-    "Twitter": 0.79
+    "Facebook": 94.26,
+    "Instagram": 3.22,
+    "Twitter": 1.02,
+    "Pinterest": 0.8
    },
    "top_web_platform": "Facebook"
   },
   "AUS": {
    "shares": {
-    "Facebook": 72.27,
-    "Twitter": 8.01,
-    "Instagram": 6.64,
-    "Pinterest": 5.4,
-    "reddit": 4.36,
-    "YouTube": 2.53
+    "Facebook": 71.62,
+    "Twitter": 8.71,
+    "Instagram": 6.43,
+    "reddit": 5.01,
+    "Pinterest": 4.89,
+    "YouTube": 2.71
    },
    "top_web_platform": "Facebook"
   },
   "AUT": {
    "shares": {
-    "Facebook": 59.35,
-    "Twitter": 12.56,
-    "Instagram": 8.25,
-    "Pinterest": 7.98,
-    "reddit": 5.87,
-    "YouTube": 4.09
+    "Facebook": 58.31,
+    "Twitter": 13.52,
+    "Pinterest": 8.25,
+    "Instagram": 7.58,
+    "reddit": 6.56,
+    "YouTube": 4.07
    },
    "top_web_platform": "Facebook"
   },
   "AZE": {
    "shares": {
-    "Facebook": 30.62,
-    "YouTube": 30.44,
-    "Instagram": 11.08,
-    "Twitter": 10.96,
-    "Pinterest": 6.61,
-    "LinkedIn": 6.02
+    "YouTube": 38.64,
+    "Facebook": 28.79,
+    "Twitter": 9.88,
+    "Instagram": 8.84,
+    "Pinterest": 6.14,
+    "LinkedIn": 4.36
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "BDI": {
    "shares": {
-    "Facebook": 81.7,
-    "Twitter": 9.98,
-    "YouTube": 4.34,
-    "Instagram": 2.22,
-    "Pinterest": 1.27
+    "Facebook": 81.41,
+    "Twitter": 11.57,
+    "YouTube": 3.26,
+    "Instagram": 2.0,
+    "Pinterest": 1.07,
+    "reddit": 0.63
    },
    "top_web_platform": "Facebook"
   },
   "BEL": {
    "shares": {
-    "Facebook": 80.17,
-    "Instagram": 5.33,
-    "Pinterest": 5.08,
-    "Twitter": 4.44,
-    "YouTube": 1.96,
-    "reddit": 1.81
+    "Facebook": 77.95,
+    "Instagram": 5.9,
+    "Pinterest": 5.73,
+    "Twitter": 5.27,
+    "reddit": 2.18,
+    "YouTube": 1.87
    },
    "top_web_platform": "Facebook"
   },
   "BEN": {
    "shares": {
-    "Facebook": 61.62,
-    "Twitter": 31.58,
-    "YouTube": 3.0,
-    "Instagram": 1.52,
-    "Pinterest": 0.9,
-    "reddit": 0.73
+    "Facebook": 60.55,
+    "Twitter": 33.2,
+    "YouTube": 2.97,
+    "Instagram": 1.11,
+    "Pinterest": 0.77,
+    "reddit": 0.75
    },
    "top_web_platform": "Facebook"
   },
   "BFA": {
    "shares": {
-    "Facebook": 86.69,
-    "Twitter": 10.33,
-    "YouTube": 1.94
+    "Facebook": 85.03,
+    "Twitter": 11.26,
+    "YouTube": 2.55
    },
    "top_web_platform": "Facebook"
   },
   "BGD": {
    "shares": {
-    "Facebook": 75.87,
-    "YouTube": 18.71,
-    "Instagram": 2.27,
-    "Pinterest": 0.98,
-    "Twitter": 0.85
+    "Facebook": 71.78,
+    "YouTube": 21.68,
+    "Instagram": 1.94,
+    "Pinterest": 1.3,
+    "Twitter": 1.26,
+    "Tumblr": 1.14
    },
    "top_web_platform": "Facebook"
   },
   "BGR": {
    "shares": {
-    "Facebook": 97.1,
-    "Instagram": 1.36,
-    "YouTube": 1.15
+    "Facebook": 97.09,
+    "Instagram": 1.46,
+    "YouTube": 1.02
    },
    "top_web_platform": "Facebook"
   },
   "BHR": {
    "shares": {
-    "Facebook": 58.36,
-    "Instagram": 21.37,
-    "YouTube": 8.39,
-    "Twitter": 6.37,
-    "Pinterest": 3.87,
-    "reddit": 1.11
+    "Facebook": 61.29,
+    "Instagram": 16.66,
+    "YouTube": 10.3,
+    "Twitter": 6.94,
+    "Pinterest": 3.35,
+    "reddit": 1.06
    },
    "top_web_platform": "Facebook"
   },
   "BHS": {
    "shares": {
-    "Facebook": 90.51,
-    "Twitter": 5.14,
-    "Pinterest": 1.89,
-    "Instagram": 1.56
+    "Facebook": 91.04,
+    "Twitter": 5.09,
+    "Pinterest": 1.91,
+    "Instagram": 0.98,
+    "reddit": 0.51
    },
    "top_web_platform": "Facebook"
   },
   "BIH": {
    "shares": {
-    "Facebook": 88.06,
-    "Instagram": 5.35,
-    "Twitter": 2.24,
-    "YouTube": 1.8,
-    "Pinterest": 1.15,
-    "reddit": 1.13
+    "Facebook": 88.74,
+    "Instagram": 5.07,
+    "Twitter": 2.17,
+    "YouTube": 1.66,
+    "Pinterest": 1.16,
+    "reddit": 0.98
    },
    "top_web_platform": "Facebook"
   },
   "BLR": {
    "shares": {
-    "Facebook": 18.68,
-    "Twitter": 18.16,
-    "Pinterest": 16.67,
-    "reddit": 15.76,
-    "Instagram": 12.88,
-    "YouTube": 12.27
+    "Facebook": 23.35,
+    "Twitter": 19.48,
+    "Pinterest": 17.07,
+    "reddit": 13.03,
+    "YouTube": 11.27,
+    "Instagram": 11.21
    },
    "top_web_platform": "Facebook"
   },
   "BLZ": {
    "shares": {
-    "Facebook": 67.03,
-    "Twitter": 14.2,
-    "Pinterest": 9.35,
-    "Instagram": 4.86,
-    "reddit": 1.65,
-    "LinkedIn": 1.43
+    "Facebook": 66.89,
+    "Twitter": 14.77,
+    "Pinterest": 9.69,
+    "Instagram": 3.57,
+    "reddit": 2.23,
+    "LinkedIn": 1.35
    },
    "top_web_platform": "Facebook"
   },
   "BOL": {
    "shares": {
-    "Facebook": 75.22,
-    "YouTube": 12.63,
-    "Pinterest": 3.35,
-    "Instagram": 3.05,
-    "LinkedIn": 2.44,
-    "Twitter": 1.9
+    "Facebook": 72.24,
+    "YouTube": 15.69,
+    "Pinterest": 3.4,
+    "Twitter": 2.59,
+    "Instagram": 2.45,
+    "LinkedIn": 2.3
    },
    "top_web_platform": "Facebook"
   },
   "BRA": {
    "shares": {
-    "Facebook": 46.88,
-    "Instagram": 28.72,
-    "YouTube": 12.35,
-    "Twitter": 4.62,
-    "Pinterest": 3.55,
-    "reddit": 2.2
+    "Facebook": 53.39,
+    "Instagram": 25.03,
+    "YouTube": 10.9,
+    "Twitter": 4.68,
+    "Pinterest": 2.76,
+    "reddit": 1.74
    },
    "top_web_platform": "Facebook"
   },
   "BRB": {
    "shares": {
-    "Facebook": 73.56,
-    "Instagram": 14.74,
-    "Pinterest": 5.37,
-    "Twitter": 2.77,
-    "LinkedIn": 1.2,
-    "reddit": 1.15
+    "Facebook": 78.52,
+    "Instagram": 8.9,
+    "Pinterest": 5.4,
+    "Twitter": 3.39,
+    "reddit": 1.66,
+    "LinkedIn": 1.13
    },
    "top_web_platform": "Facebook"
   },
   "BRN": {
    "shares": {
-    "Instagram": 31.26,
-    "Facebook": 23.25,
-    "Pinterest": 16.62,
-    "reddit": 11.95,
-    "YouTube": 8.31,
-    "Twitter": 7.75
+    "Instagram": 27.6,
+    "Facebook": 27.45,
+    "Pinterest": 13.73,
+    "reddit": 13.01,
+    "Twitter": 9.07,
+    "YouTube": 8.51
    },
    "top_web_platform": "Instagram"
   },
   "BTN": {
    "shares": {
-    "Facebook": 73.54,
-    "Pinterest": 9.01,
-    "YouTube": 6.72,
-    "Twitter": 4.68,
-    "Instagram": 2.89,
-    "reddit": 2.7
+    "Facebook": 73.73,
+    "YouTube": 6.62,
+    "Twitter": 6.34,
+    "Pinterest": 4.74,
+    "Instagram": 4.29,
+    "reddit": 3.28
    },
    "top_web_platform": "Facebook"
   },
   "BWA": {
    "shares": {
-    "Facebook": 57.71,
-    "Twitter": 10.71,
-    "Pinterest": 9.95,
-    "YouTube": 8.05,
-    "Instagram": 4.71,
-    "reddit": 4.49
+    "Facebook": 64.16,
+    "Twitter": 11.24,
+    "Pinterest": 7.57,
+    "YouTube": 7.31,
+    "Instagram": 3.57,
+    "reddit": 3.17
    },
    "top_web_platform": "Facebook"
   },
   "CAF": {
    "shares": {
-    "Facebook": 83.72,
-    "Twitter": 13.74,
-    "YouTube": 1.56,
-    "Instagram": 0.57
+    "Facebook": 75.67,
+    "Twitter": 18.57,
+    "YouTube": 4.24,
+    "Instagram": 0.81
    },
    "top_web_platform": "Facebook"
   },
   "CAN": {
    "shares": {
-    "Facebook": 49.44,
-    "Twitter": 19.19,
-    "Pinterest": 10.64,
-    "reddit": 9.83,
-    "Instagram": 5.78,
-    "YouTube": 3.93
+    "Facebook": 48.69,
+    "Twitter": 18.97,
+    "reddit": 11.64,
+    "Pinterest": 10.37,
+    "Instagram": 5.35,
+    "YouTube": 4.04
    },
    "top_web_platform": "Facebook"
   },
   "CHE": {
    "shares": {
-    "Facebook": 56.37,
-    "Twitter": 19.68,
-    "Instagram": 8.89,
-    "Pinterest": 5.91,
-    "YouTube": 3.99,
-    "reddit": 3.44
+    "Facebook": 54.24,
+    "Twitter": 22.6,
+    "Instagram": 8.05,
+    "Pinterest": 5.7,
+    "reddit": 3.96,
+    "YouTube": 3.76
    },
    "top_web_platform": "Facebook"
   },
   "CHL": {
    "shares": {
-    "Facebook": 61.33,
-    "Instagram": 15.34,
-    "YouTube": 10.4,
-    "Pinterest": 4.38,
-    "Twitter": 3.97,
-    "reddit": 2.33
+    "Facebook": 63.51,
+    "YouTube": 14.26,
+    "Instagram": 11.87,
+    "Twitter": 3.74,
+    "Pinterest": 3.23,
+    "reddit": 1.75
    },
    "top_web_platform": "Facebook"
   },
   "CHN": {
    "shares": {
-    "Facebook": 41.18,
-    "Twitter": 34.6,
-    "Pinterest": 7.63,
-    "Instagram": 5.89,
-    "YouTube": 5.29,
-    "reddit": 2.4
+    "Facebook": 55.98,
+    "Twitter": 29.17,
+    "Pinterest": 4.9,
+    "YouTube": 3.56,
+    "Instagram": 3.15,
+    "reddit": 1.55
    },
    "top_web_platform": "Facebook"
   },
   "CIV": {
    "shares": {
-    "Facebook": 78.03,
-    "Twitter": 13.63,
-    "YouTube": 4.53,
-    "Instagram": 1.26,
-    "Pinterest": 1.14,
-    "LinkedIn": 0.69
+    "Facebook": 79.2,
+    "Twitter": 12.71,
+    "YouTube": 4.51,
+    "Pinterest": 1.36,
+    "Instagram": 0.83,
+    "reddit": 0.69
    },
    "top_web_platform": "Facebook"
   },
   "CMR": {
    "shares": {
-    "Facebook": 79.98,
-    "Twitter": 11.77,
-    "YouTube": 3.1,
-    "Instagram": 2.7,
-    "Pinterest": 1.11,
-    "LinkedIn": 0.72
+    "Facebook": 80.43,
+    "Twitter": 11.67,
+    "Instagram": 2.75,
+    "YouTube": 2.55,
+    "LinkedIn": 1.01,
+    "Pinterest": 0.96
    },
    "top_web_platform": "Facebook"
   },
   "COD": {
    "shares": {
-    "Facebook": 57.11,
-    "Twitter": 34.79,
-    "YouTube": 3.68,
-    "Instagram": 1.49,
-    "Pinterest": 1.39,
-    "LinkedIn": 0.77
+    "Facebook": 57.23,
+    "Twitter": 35.32,
+    "YouTube": 3.64,
+    "Instagram": 1.36,
+    "Pinterest": 1.3,
+    "LinkedIn": 0.63
    },
    "top_web_platform": "Facebook"
   },
   "COG": {
    "shares": {
-    "Facebook": 66.11,
-    "Twitter": 20.57,
-    "YouTube": 8.36,
-    "Pinterest": 2.0,
-    "Instagram": 1.22,
-    "reddit": 0.94
+    "Facebook": 64.83,
+    "Twitter": 22.2,
+    "YouTube": 8.45,
+    "Pinterest": 1.57,
+    "reddit": 1.16,
+    "Instagram": 0.93
    },
    "top_web_platform": "Facebook"
   },
   "COL": {
    "shares": {
-    "Facebook": 53.44,
-    "Instagram": 22.08,
-    "YouTube": 13.43,
-    "Twitter": 5.43,
-    "Pinterest": 2.53,
-    "LinkedIn": 2.0
+    "Facebook": 49.1,
+    "YouTube": 21.34,
+    "Instagram": 19.86,
+    "Twitter": 4.98,
+    "Pinterest": 2.07,
+    "LinkedIn": 1.8
    },
    "top_web_platform": "Facebook"
   },
   "COM": {
    "shares": {
-    "Facebook": 82.13,
-    "Twitter": 12.49,
-    "YouTube": 2.74,
-    "Instagram": 1.87,
-    "reddit": 0.64
+    "Facebook": 80.78,
+    "Twitter": 13.29,
+    "YouTube": 3.2,
+    "Instagram": 1.77,
+    "reddit": 0.55
    },
    "top_web_platform": "Facebook"
   },
   "CPV": {
    "shares": {
-    "Facebook": 83.65,
-    "Instagram": 7.19,
-    "YouTube": 2.66,
-    "Pinterest": 2.47,
-    "Twitter": 1.76,
-    "LinkedIn": 1.44
+    "Facebook": 82.64,
+    "Instagram": 6.7,
+    "YouTube": 3.97,
+    "Twitter": 2.76,
+    "Pinterest": 2.2,
+    "reddit": 1.27
    },
    "top_web_platform": "Facebook"
   },
   "CRI": {
    "shares": {
-    "Facebook": 74.93,
-    "Instagram": 11.31,
-    "YouTube": 5.51,
-    "Twitter": 3.37,
-    "Pinterest": 2.19,
-    "LinkedIn": 1.42
+    "Facebook": 69.95,
+    "Instagram": 11.5,
+    "YouTube": 9.8,
+    "Twitter": 4.0,
+    "Pinterest": 2.07,
+    "reddit": 1.34
    },
    "top_web_platform": "Facebook"
   },
   "CUB": {
    "shares": {
-    "Facebook": 89.78,
-    "YouTube": 3.47,
-    "Pinterest": 2.23,
-    "Instagram": 1.52,
-    "Twitter": 1.45,
-    "reddit": 1.2
+    "Facebook": 90.32,
+    "YouTube": 3.61,
+    "Pinterest": 1.85,
+    "Twitter": 1.43,
+    "Instagram": 1.31,
+    "reddit": 1.17
    },
    "top_web_platform": "Facebook"
   },
   "CYP": {
    "shares": {
-    "Facebook": 82.97,
-    "Instagram": 12.27,
-    "YouTube": 2.61,
-    "Twitter": 1.27
+    "Facebook": 80.23,
+    "Instagram": 15.78,
+    "YouTube": 1.88,
+    "Twitter": 1.36
    },
    "top_web_platform": "Facebook"
   },
   "CZE": {
    "shares": {
-    "Facebook": 67.59,
-    "Pinterest": 8.86,
-    "Twitter": 8.38,
-    "Instagram": 6.11,
-    "reddit": 4.02,
-    "YouTube": 3.7
+    "Facebook": 68.88,
+    "Twitter": 8.7,
+    "Pinterest": 8.09,
+    "Instagram": 5.7,
+    "YouTube": 4.19,
+    "reddit": 3.43
    },
    "top_web_platform": "Facebook"
   },
   "DEU": {
    "shares": {
-    "Facebook": 57.07,
-    "Twitter": 12.21,
-    "Instagram": 10.42,
-    "Pinterest": 7.6,
-    "reddit": 5.69,
-    "YouTube": 4.69
+    "Facebook": 60.97,
+    "Twitter": 12.0,
+    "Instagram": 8.74,
+    "Pinterest": 7.08,
+    "reddit": 5.47,
+    "YouTube": 3.91
    },
    "top_web_platform": "Facebook"
   },
   "DJI": {
    "shares": {
-    "Facebook": 40.69,
-    "Twitter": 28.18,
-    "YouTube": 15.85,
-    "Instagram": 9.67,
-    "Pinterest": 3.61,
-    "reddit": 1.86
+    "Twitter": 33.08,
+    "Facebook": 32.37,
+    "YouTube": 18.49,
+    "Instagram": 7.77,
+    "Pinterest": 5.36,
+    "reddit": 2.46
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "Twitter"
   },
   "DMA": {
    "shares": {
-    "Facebook": 85.23,
-    "Instagram": 4.6,
-    "Pinterest": 4.03,
-    "LinkedIn": 2.51,
-    "Twitter": 1.53,
-    "YouTube": 1.45
+    "Facebook": 87.29,
+    "Pinterest": 3.88,
+    "Instagram": 2.62,
+    "Twitter": 2.46,
+    "YouTube": 1.53,
+    "LinkedIn": 1.35
    },
    "top_web_platform": "Facebook"
   },
   "DNK": {
    "shares": {
-    "Facebook": 83.11,
-    "Instagram": 4.49,
-    "Pinterest": 4.22,
-    "Twitter": 3.34,
-    "reddit": 2.91,
-    "YouTube": 0.96
+    "Facebook": 80.92,
+    "Pinterest": 4.56,
+    "Instagram": 4.48,
+    "Twitter": 4.22,
+    "reddit": 3.95,
+    "YouTube": 1.01
    },
    "top_web_platform": "Facebook"
   },
   "DOM": {
    "shares": {
-    "Facebook": 84.0,
-    "Instagram": 6.04,
-    "YouTube": 4.54,
-    "Twitter": 2.86,
+    "Facebook": 81.93,
+    "Instagram": 7.0,
+    "YouTube": 5.36,
+    "Twitter": 3.13,
     "Pinterest": 0.99,
-    "LinkedIn": 0.98
+    "LinkedIn": 0.94
    },
    "top_web_platform": "Facebook"
   },
   "DZA": {
    "shares": {
-    "Facebook": 64.31,
-    "YouTube": 19.95,
-    "Instagram": 8.93,
-    "Twitter": 6.05
+    "Facebook": 53.18,
+    "YouTube": 30.24,
+    "Instagram": 8.77,
+    "Twitter": 6.84,
+    "Pinterest": 0.52
    },
    "top_web_platform": "Facebook"
   },
   "ECU": {
    "shares": {
-    "Facebook": 71.61,
-    "YouTube": 16.34,
-    "Instagram": 7.25,
-    "Pinterest": 1.97,
-    "LinkedIn": 1.18,
-    "Twitter": 1.07
+    "Facebook": 75.32,
+    "YouTube": 12.04,
+    "Instagram": 9.31,
+    "Pinterest": 1.33,
+    "Twitter": 0.89,
+    "LinkedIn": 0.76
    },
    "top_web_platform": "Facebook"
   },
   "EGY": {
    "shares": {
-    "Facebook": 71.6,
-    "YouTube": 18.77,
-    "Instagram": 4.83,
-    "Twitter": 3.66
+    "Facebook": 52.78,
+    "YouTube": 37.94,
+    "Instagram": 4.23,
+    "Twitter": 3.83,
+    "Pinterest": 0.5
    },
    "top_web_platform": "Facebook"
   },
   "ERI": {
    "shares": {
-    "reddit": 36.06,
-    "Facebook": 21.21,
-    "Instagram": 13.33,
+    "Facebook": 33.71,
+    "reddit": 22.73,
+    "Pinterest": 12.5,
     "Tumblr": 11.36,
-    "Twitter": 8.33,
-    "Pinterest": 6.67
+    "Instagram": 8.33,
+    "Twitter": 8.33
    },
-   "top_web_platform": "reddit"
+   "top_web_platform": "Facebook"
   },
   "ESP": {
    "shares": {
-    "Facebook": 89.03,
-    "Instagram": 5.19,
-    "Twitter": 2.63,
-    "YouTube": 1.16,
-    "Pinterest": 0.78,
-    "LinkedIn": 0.59
+    "Facebook": 89.24,
+    "Instagram": 4.55,
+    "Twitter": 3.01,
+    "Pinterest": 0.95,
+    "YouTube": 0.87,
+    "LinkedIn": 0.67
    },
    "top_web_platform": "Facebook"
   },
   "EST": {
    "shares": {
-    "Facebook": 73.27,
-    "YouTube": 9.24,
-    "Twitter": 6.36,
-    "Instagram": 4.38,
-    "reddit": 3.38,
-    "Pinterest": 2.26
+    "Facebook": 71.42,
+    "Twitter": 7.74,
+    "YouTube": 7.19,
+    "Instagram": 3.99,
+    "reddit": 3.92,
+    "Pinterest": 3.41
    },
    "top_web_platform": "Facebook"
   },
   "ETH": {
    "shares": {
-    "Facebook": 53.69,
-    "YouTube": 16.8,
-    "Twitter": 11.56,
-    "Instagram": 5.83,
-    "Pinterest": 5.15,
-    "LinkedIn": 4.43
+    "Facebook": 56.62,
+    "YouTube": 14.44,
+    "Twitter": 12.73,
+    "Pinterest": 4.73,
+    "Instagram": 4.54,
+    "LinkedIn": 4.46
    },
    "top_web_platform": "Facebook"
   },
   "FIN": {
    "shares": {
-    "Facebook": 52.81,
-    "Twitter": 16.17,
-    "reddit": 8.61,
-    "Instagram": 8.12,
-    "Pinterest": 7.94,
-    "YouTube": 4.02
+    "Facebook": 52.36,
+    "Twitter": 16.46,
+    "reddit": 9.03,
+    "Instagram": 8.25,
+    "Pinterest": 7.79,
+    "YouTube": 3.87
    },
    "top_web_platform": "Facebook"
   },
   "FJI": {
    "shares": {
-    "Facebook": 68.51,
-    "Instagram": 9.24,
-    "Twitter": 8.76,
-    "Pinterest": 7.9,
-    "reddit": 2.61,
-    "YouTube": 2.57
+    "Facebook": 66.56,
+    "Twitter": 9.96,
+    "Instagram": 9.73,
+    "Pinterest": 7.09,
+    "reddit": 4.11,
+    "YouTube": 2.15
    },
    "top_web_platform": "Facebook"
   },
   "FRA": {
    "shares": {
-    "Facebook": 71.58,
-    "Instagram": 7.97,
-    "Pinterest": 7.5,
-    "Twitter": 5.8,
-    "YouTube": 3.42,
-    "reddit": 2.16
+    "Facebook": 72.31,
+    "Twitter": 7.58,
+    "Pinterest": 7.17,
+    "Instagram": 6.62,
+    "YouTube": 2.82,
+    "reddit": 2.04
    },
    "top_web_platform": "Facebook"
   },
   "FSM": {
    "shares": {
-    "Facebook": 76.86,
-    "Twitter": 9.42,
-    "Pinterest": 7.88,
-    "YouTube": 3.0,
-    "Instagram": 2.65
+    "Facebook": 82.7,
+    "Pinterest": 6.4,
+    "Twitter": 5.47,
+    "Instagram": 3.14,
+    "reddit": 1.12,
+    "YouTube": 0.97
    },
    "top_web_platform": "Facebook"
   },
   "GAB": {
    "shares": {
-    "Facebook": 44.37,
-    "Twitter": 23.26,
-    "YouTube": 15.38,
-    "Pinterest": 7.62,
-    "reddit": 5.48,
-    "LinkedIn": 2.33
+    "Facebook": 54.32,
+    "Twitter": 22.69,
+    "YouTube": 14.26,
+    "Pinterest": 3.68,
+    "reddit": 2.97,
+    "LinkedIn": 1.14
    },
    "top_web_platform": "Facebook"
   },
   "GBR": {
    "shares": {
-    "Facebook": 68.17,
-    "Twitter": 11.0,
-    "Instagram": 7.45,
-    "reddit": 4.26,
-    "Pinterest": 3.64,
-    "YouTube": 3.36
+    "Facebook": 68.74,
+    "Twitter": 10.92,
+    "Instagram": 7.09,
+    "reddit": 4.79,
+    "Pinterest": 3.68,
+    "YouTube": 2.96
    },
    "top_web_platform": "Facebook"
   },
   "GEO": {
    "shares": {
-    "Facebook": 92.26,
-    "Instagram": 2.08,
-    "Twitter": 1.81,
-    "YouTube": 1.5,
-    "reddit": 0.86,
-    "Pinterest": 0.81
+    "Facebook": 94.98,
+    "Instagram": 1.66,
+    "Twitter": 1.09,
+    "YouTube": 0.79,
+    "Pinterest": 0.55
    },
    "top_web_platform": "Facebook"
   },
   "GHA": {
    "shares": {
-    "Facebook": 77.45,
-    "YouTube": 8.81,
-    "Instagram": 6.23,
-    "Pinterest": 3.01,
-    "Twitter": 2.56,
-    "LinkedIn": 1.08
+    "Facebook": 85.78,
+    "YouTube": 5.0,
+    "Instagram": 4.3,
+    "Twitter": 2.1,
+    "Pinterest": 1.66,
+    "LinkedIn": 0.59
    },
    "top_web_platform": "Facebook"
   },
   "GIN": {
    "shares": {
-    "Facebook": 79.71,
-    "Twitter": 16.64,
-    "YouTube": 1.96,
-    "Instagram": 0.74
+    "Facebook": 77.84,
+    "Twitter": 18.33,
+    "YouTube": 2.42,
+    "Pinterest": 0.59
    },
    "top_web_platform": "Facebook"
   },
   "GMB": {
    "shares": {
-    "Facebook": 55.54,
-    "YouTube": 19.87,
-    "Instagram": 11.99,
-    "Twitter": 8.44,
-    "Pinterest": 1.85,
-    "LinkedIn": 1.46
+    "Facebook": 60.83,
+    "YouTube": 18.29,
+    "Twitter": 8.78,
+    "Instagram": 8.54,
+    "Pinterest": 1.47,
+    "reddit": 1.2
    },
    "top_web_platform": "Facebook"
   },
   "GNB": {
    "shares": {
-    "Facebook": 84.77,
-    "YouTube": 6.75,
-    "Twitter": 3.6,
-    "Pinterest": 1.77,
-    "Instagram": 1.33,
-    "LinkedIn": 0.91
+    "Facebook": 81.95,
+    "YouTube": 7.41,
+    "Twitter": 5.86,
+    "Pinterest": 2.54,
+    "LinkedIn": 0.91,
+    "Instagram": 0.75
    },
    "top_web_platform": "Facebook"
   },
   "GNQ": {
    "shares": {
-    "Facebook": 44.76,
-    "Instagram": 22.84,
-    "YouTube": 14.27,
-    "Twitter": 7.36,
-    "reddit": 5.98,
-    "Pinterest": 3.71
+    "YouTube": 28.38,
+    "Instagram": 25.57,
+    "Facebook": 23.83,
+    "Pinterest": 7.88,
+    "reddit": 6.96,
+    "Twitter": 6.53
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "GRC": {
    "shares": {
-    "Facebook": 90.25,
-    "Instagram": 2.68,
-    "Twitter": 2.47,
-    "Pinterest": 1.93,
-    "YouTube": 1.77,
-    "reddit": 0.53
+    "Facebook": 86.63,
+    "Twitter": 3.46,
+    "Instagram": 3.34,
+    "Pinterest": 2.78,
+    "YouTube": 2.67,
+    "reddit": 0.68
    },
    "top_web_platform": "Facebook"
   },
   "GRD": {
    "shares": {
-    "Facebook": 74.43,
-    "Instagram": 8.96,
-    "Pinterest": 5.33,
-    "Twitter": 4.08,
-    "YouTube": 2.95,
-    "LinkedIn": 2.19
+    "Facebook": 78.17,
+    "Pinterest": 5.6,
+    "Instagram": 5.05,
+    "Twitter": 3.76,
+    "YouTube": 3.11,
+    "reddit": 2.11
    },
    "top_web_platform": "Facebook"
   },
   "GTM": {
    "shares": {
-    "Facebook": 46.97,
-    "YouTube": 43.47,
-    "Instagram": 3.73,
-    "Pinterest": 2.54,
-    "Twitter": 1.82,
-    "LinkedIn": 0.8
+    "YouTube": 55.09,
+    "Facebook": 35.76,
+    "Instagram": 2.91,
+    "Twitter": 2.44,
+    "Pinterest": 2.24,
+    "LinkedIn": 0.78
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "GUY": {
    "shares": {
-    "Facebook": 85.51,
-    "Pinterest": 5.73,
-    "Instagram": 3.22,
-    "Twitter": 2.03,
-    "YouTube": 1.4,
-    "reddit": 1.06
+    "Facebook": 83.25,
+    "Pinterest": 6.14,
+    "Instagram": 3.11,
+    "Twitter": 2.65,
+    "YouTube": 2.02,
+    "reddit": 1.72
    },
    "top_web_platform": "Facebook"
   },
   "HND": {
    "shares": {
-    "Facebook": 58.9,
-    "YouTube": 36.05,
-    "Instagram": 2.09,
-    "Pinterest": 1.34,
-    "LinkedIn": 0.79,
+    "YouTube": 49.2,
+    "Facebook": 46.61,
+    "Instagram": 1.74,
+    "Pinterest": 0.97,
+    "LinkedIn": 0.64,
     "Twitter": 0.53
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "HRV": {
    "shares": {
-    "Facebook": 65.63,
-    "YouTube": 16.22,
-    "Twitter": 5.79,
-    "Instagram": 4.96,
-    "Pinterest": 3.43,
-    "reddit": 3.03
+    "Facebook": 73.73,
+    "YouTube": 10.06,
+    "Twitter": 5.2,
+    "Instagram": 4.35,
+    "Pinterest": 3.32,
+    "reddit": 2.64
    },
    "top_web_platform": "Facebook"
   },
   "HTI": {
    "shares": {
-    "Facebook": 64.48,
-    "Twitter": 21.78,
-    "YouTube": 6.56,
-    "Pinterest": 2.98,
-    "Instagram": 2.36,
-    "LinkedIn": 1.37
+    "Facebook": 64.08,
+    "Twitter": 22.0,
+    "YouTube": 7.66,
+    "Pinterest": 2.48,
+    "Instagram": 1.79,
+    "LinkedIn": 1.34
    },
    "top_web_platform": "Facebook"
   },
   "HUN": {
    "shares": {
-    "Facebook": 91.46,
-    "YouTube": 5.46,
-    "Pinterest": 0.94,
-    "Instagram": 0.89,
-    "Twitter": 0.66
+    "Facebook": 90.03,
+    "YouTube": 6.9,
+    "Pinterest": 0.96,
+    "Instagram": 0.83,
+    "Twitter": 0.72
    },
    "top_web_platform": "Facebook"
   },
   "IDN": {
    "shares": {
-    "Facebook": 44.53,
-    "YouTube": 43.4,
-    "Instagram": 8.99,
-    "Twitter": 1.53,
-    "Pinterest": 0.92
+    "Facebook": 61.88,
+    "YouTube": 26.54,
+    "Instagram": 8.5,
+    "Twitter": 1.59,
+    "Pinterest": 0.85
    },
    "top_web_platform": "Facebook"
   },
   "IND": {
    "shares": {
-    "Facebook": 35.0,
-    "YouTube": 26.57,
-    "Instagram": 25.64,
-    "Twitter": 8.58,
-    "LinkedIn": 1.98,
-    "reddit": 1.07
+    "Facebook": 35.26,
+    "YouTube": 32.23,
+    "Instagram": 21.55,
+    "Twitter": 7.19,
+    "LinkedIn": 1.82,
+    "Pinterest": 0.98
    },
    "top_web_platform": "Facebook"
   },
   "IRL": {
    "shares": {
-    "Facebook": 90.88,
-    "Instagram": 4.56,
-    "Twitter": 2.4,
-    "YouTube": 1.01,
-    "reddit": 0.66
+    "Facebook": 88.81,
+    "Instagram": 6.55,
+    "Twitter": 2.39,
+    "YouTube": 0.93,
+    "reddit": 0.78
    },
    "top_web_platform": "Facebook"
   },
   "IRN": {
    "shares": {
-    "Instagram": 37.58,
-    "YouTube": 14.83,
-    "Pinterest": 14.04,
-    "LinkedIn": 13.21,
-    "Facebook": 7.52,
-    "Twitter": 7.15
+    "Instagram": 34.39,
+    "YouTube": 19.44,
+    "Pinterest": 13.25,
+    "LinkedIn": 10.49,
+    "Facebook": 9.21,
+    "Twitter": 6.85
    },
    "top_web_platform": "Instagram"
   },
   "IRQ": {
    "shares": {
-    "Facebook": 43.44,
-    "YouTube": 40.35,
-    "Instagram": 9.91,
-    "Twitter": 5.27,
-    "Pinterest": 0.6
+    "YouTube": 43.67,
+    "Facebook": 41.92,
+    "Instagram": 8.45,
+    "Twitter": 5.08,
+    "Pinterest": 0.52
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "ISL": {
    "shares": {
-    "Facebook": 59.23,
-    "Twitter": 15.71,
-    "Pinterest": 10.57,
-    "reddit": 6.88,
-    "Instagram": 3.96,
-    "YouTube": 1.97
+    "Facebook": 59.08,
+    "Twitter": 15.98,
+    "Pinterest": 10.23,
+    "reddit": 8.71,
+    "Instagram": 3.3,
+    "YouTube": 1.78
    },
    "top_web_platform": "Facebook"
   },
   "ISR": {
    "shares": {
-    "Facebook": 60.81,
-    "YouTube": 16.04,
-    "Twitter": 9.16,
-    "Instagram": 7.89,
-    "Pinterest": 3.64,
-    "reddit": 1.66
+    "Facebook": 56.21,
+    "YouTube": 19.71,
+    "Twitter": 10.49,
+    "Instagram": 7.34,
+    "Pinterest": 3.83,
+    "reddit": 1.71
    },
    "top_web_platform": "Facebook"
   },
   "ITA": {
    "shares": {
-    "Facebook": 77.87,
-    "Instagram": 8.74,
-    "Pinterest": 4.0,
-    "Twitter": 3.75,
-    "YouTube": 3.29,
-    "reddit": 1.5
+    "Facebook": 77.46,
+    "Instagram": 9.32,
+    "Pinterest": 4.22,
+    "Twitter": 4.12,
+    "YouTube": 2.63,
+    "reddit": 1.45
    },
    "top_web_platform": "Facebook"
   },
   "JAM": {
    "shares": {
-    "Facebook": 59.02,
-    "Instagram": 20.49,
-    "YouTube": 6.15,
-    "LinkedIn": 4.89,
-    "Pinterest": 4.63,
-    "Twitter": 3.64
+    "Facebook": 48.98,
+    "Instagram": 21.93,
+    "YouTube": 9.92,
+    "LinkedIn": 6.15,
+    "Pinterest": 5.93,
+    "Twitter": 5.34
    },
    "top_web_platform": "Facebook"
   },
   "JOR": {
    "shares": {
-    "Facebook": 98.67,
-    "YouTube": 0.57
+    "Facebook": 98.27,
+    "YouTube": 1.03
    },
    "top_web_platform": "Facebook"
   },
   "JPN": {
    "shares": {
-    "Twitter": 55.87,
-    "Instagram": 19.92,
-    "Facebook": 13.91,
-    "Pinterest": 3.53,
-    "YouTube": 2.9,
-    "reddit": 1.85
+    "Twitter": 55.6,
+    "Instagram": 19.53,
+    "Facebook": 15.71,
+    "YouTube": 2.94,
+    "Pinterest": 2.79,
+    "reddit": 1.91
    },
    "top_web_platform": "Twitter"
   },
   "KAZ": {
    "shares": {
-    "YouTube": 21.36,
-    "Facebook": 20.83,
-    "Instagram": 20.82,
-    "Twitter": 16.95,
-    "reddit": 9.21,
-    "Pinterest": 7.3
+    "YouTube": 31.55,
+    "Facebook": 18.74,
+    "Instagram": 17.57,
+    "Twitter": 15.0,
+    "reddit": 7.55,
+    "Pinterest": 6.66
    },
    "top_web_platform": "YouTube"
   },
   "KEN": {
    "shares": {
-    "Facebook": 30.62,
-    "YouTube": 23.09,
-    "Instagram": 16.74,
-    "Twitter": 16.66,
-    "Pinterest": 5.27,
-    "LinkedIn": 5.14
+    "Facebook": 38.45,
+    "YouTube": 19.25,
+    "Twitter": 18.41,
+    "Instagram": 11.88,
+    "Pinterest": 4.84,
+    "LinkedIn": 4.68
    },
    "top_web_platform": "Facebook"
   },
   "KGZ": {
    "shares": {
-    "Instagram": 36.99,
-    "Facebook": 23.21,
-    "Twitter": 15.22,
-    "YouTube": 7.81,
-    "Pinterest": 7.55,
-    "reddit": 6.6
+    "Instagram": 54.34,
+    "Facebook": 18.84,
+    "Twitter": 10.75,
+    "YouTube": 6.39,
+    "Pinterest": 5.28,
+    "reddit": 2.99
    },
    "top_web_platform": "Instagram"
   },
   "KHM": {
    "shares": {
-    "Facebook": 58.25,
-    "YouTube": 22.19,
-    "Pinterest": 7.08,
-    "Twitter": 6.76,
-    "Instagram": 2.75,
-    "reddit": 2.35
+    "Facebook": 50.86,
+    "YouTube": 28.41,
+    "Twitter": 8.24,
+    "Pinterest": 6.9,
+    "reddit": 3.08,
+    "Instagram": 1.93
    },
    "top_web_platform": "Facebook"
   },
   "KIR": {
    "shares": {
-    "Facebook": 89.5,
-    "Pinterest": 4.45,
-    "reddit": 2.97,
-    "YouTube": 2.56,
-    "Instagram": 0.52
+    "Facebook": 84.49,
+    "YouTube": 6.25,
+    "Pinterest": 4.81,
+    "Instagram": 2.28,
+    "reddit": 2.17
    },
    "top_web_platform": "Facebook"
   },
   "KNA": {
    "shares": {
-    "Facebook": 83.84,
-    "Instagram": 13.43,
-    "Pinterest": 0.94,
-    "YouTube": 0.59,
-    "Twitter": 0.57
+    "Facebook": 85.01,
+    "Instagram": 11.36,
+    "Twitter": 1.36,
+    "Pinterest": 1.12,
+    "YouTube": 0.52
    },
    "top_web_platform": "Facebook"
   },
   "KOR": {
    "shares": {
-    "YouTube": 74.25,
-    "Facebook": 9.23,
-    "Twitter": 7.6,
-    "Instagram": 4.07,
-    "Pinterest": 2.42,
-    "reddit": 1.7
+    "YouTube": 78.05,
+    "Facebook": 8.54,
+    "Twitter": 5.74,
+    "Instagram": 3.62,
+    "Pinterest": 2.0,
+    "reddit": 1.47
    },
    "top_web_platform": "YouTube"
   },
   "KWT": {
    "shares": {
-    "Facebook": 70.22,
-    "Instagram": 17.1,
-    "YouTube": 5.71,
-    "Twitter": 4.44,
-    "Pinterest": 1.54,
-    "reddit": 0.62
+    "Facebook": 70.72,
+    "Instagram": 13.86,
+    "YouTube": 8.67,
+    "Twitter": 4.7,
+    "Pinterest": 1.29
    },
    "top_web_platform": "Facebook"
   },
   "LAO": {
    "shares": {
-    "YouTube": 68.56,
-    "Facebook": 27.64,
-    "Twitter": 2.57,
-    "Pinterest": 0.52
+    "YouTube": 63.28,
+    "Facebook": 31.21,
+    "Twitter": 3.96,
+    "Pinterest": 0.52,
+    "reddit": 0.51
    },
    "top_web_platform": "YouTube"
   },
   "LBN": {
    "shares": {
-    "Facebook": 54.35,
-    "Instagram": 17.63,
-    "YouTube": 14.15,
-    "Twitter": 10.5,
-    "Pinterest": 2.08,
-    "reddit": 0.76
+    "Facebook": 56.27,
+    "YouTube": 18.54,
+    "Twitter": 11.12,
+    "Instagram": 10.95,
+    "Pinterest": 2.03,
+    "reddit": 0.67
    },
    "top_web_platform": "Facebook"
   },
   "LBR": {
    "shares": {
-    "Facebook": 82.81,
-    "YouTube": 7.72,
-    "Twitter": 2.9,
-    "Pinterest": 2.61,
-    "Instagram": 1.79,
-    "reddit": 1.23
+    "Facebook": 85.04,
+    "YouTube": 5.72,
+    "Pinterest": 3.11,
+    "Twitter": 2.98,
+    "Instagram": 1.29,
+    "reddit": 1.02
    },
    "top_web_platform": "Facebook"
   },
   "LBY": {
    "shares": {
-    "Facebook": 65.12,
-    "YouTube": 23.84,
-    "Twitter": 5.94,
-    "Instagram": 4.31
+    "Facebook": 73.53,
+    "YouTube": 18.48,
+    "Twitter": 4.6,
+    "Instagram": 2.76
    },
    "top_web_platform": "Facebook"
   },
   "LCA": {
    "shares": {
-    "Facebook": 78.46,
-    "Instagram": 13.73,
-    "Pinterest": 3.6,
-    "LinkedIn": 1.41,
-    "Twitter": 1.12,
-    "YouTube": 0.94
+    "Facebook": 81.69,
+    "Instagram": 9.77,
+    "Pinterest": 3.9,
+    "Twitter": 1.48,
+    "LinkedIn": 1.13,
+    "reddit": 1.03
    },
    "top_web_platform": "Facebook"
   },
   "LIE": {
    "shares": {
-    "Facebook": 36.7,
-    "Twitter": 32.68,
-    "Pinterest": 15.83,
-    "reddit": 4.93,
-    "Instagram": 4.38,
-    "YouTube": 3.06
+    "Twitter": 45.49,
+    "Facebook": 29.13,
+    "Pinterest": 12.67,
+    "reddit": 4.61,
+    "Instagram": 3.66,
+    "YouTube": 2.29
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "Twitter"
   },
   "LKA": {
    "shares": {
-    "Facebook": 87.53,
-    "YouTube": 9.7,
-    "Pinterest": 0.96,
-    "Twitter": 0.69
+    "Facebook": 91.53,
+    "YouTube": 6.24,
+    "Pinterest": 0.72,
+    "Twitter": 0.62
    },
    "top_web_platform": "Facebook"
   },
   "LSO": {
    "shares": {
-    "Facebook": 58.08,
-    "YouTube": 10.78,
-    "Pinterest": 10.26,
-    "Instagram": 8.58,
-    "LinkedIn": 6.17,
-    "Twitter": 4.15
+    "Facebook": 62.17,
+    "Pinterest": 8.41,
+    "YouTube": 8.25,
+    "Instagram": 7.1,
+    "Twitter": 6.18,
+    "LinkedIn": 6.15
    },
    "top_web_platform": "Facebook"
   },
   "LTU": {
    "shares": {
-    "Facebook": 81.42,
-    "Twitter": 5.52,
-    "Pinterest": 3.91,
-    "YouTube": 3.16,
-    "reddit": 2.86,
-    "Instagram": 2.36
+    "Facebook": 71.22,
+    "Twitter": 10.09,
+    "Pinterest": 6.37,
+    "reddit": 4.3,
+    "YouTube": 3.88,
+    "Instagram": 2.98
    },
    "top_web_platform": "Facebook"
   },
   "LUX": {
    "shares": {
-    "Facebook": 55.58,
-    "Twitter": 23.17,
-    "Pinterest": 6.39,
-    "Instagram": 5.12,
-    "reddit": 4.72,
-    "YouTube": 2.41
+    "Facebook": 53.37,
+    "Twitter": 26.26,
+    "Pinterest": 6.03,
+    "reddit": 5.49,
+    "Instagram": 4.54,
+    "YouTube": 2.22
    },
    "top_web_platform": "Facebook"
   },
   "LVA": {
    "shares": {
-    "Facebook": 70.66,
-    "Twitter": 17.57,
-    "Pinterest": 3.36,
-    "Instagram": 3.24,
-    "reddit": 2.26,
-    "YouTube": 1.95
+    "Facebook": 69.66,
+    "Twitter": 18.0,
+    "Pinterest": 3.71,
+    "Instagram": 3.53,
+    "reddit": 2.18,
+    "YouTube": 1.99
    },
    "top_web_platform": "Facebook"
   },
   "MAR": {
    "shares": {
-    "Facebook": 47.41,
-    "YouTube": 26.76,
-    "Instagram": 20.53,
-    "Twitter": 3.66,
-    "Pinterest": 0.83
+    "Facebook": 52.7,
+    "YouTube": 24.64,
+    "Instagram": 17.33,
+    "Twitter": 3.82,
+    "Pinterest": 0.78
    },
    "top_web_platform": "Facebook"
   },
   "MCO": {
    "shares": {
-    "Twitter": 61.8,
-    "Facebook": 25.99,
-    "Instagram": 4.68,
-    "Pinterest": 4.64,
-    "reddit": 1.47,
-    "YouTube": 0.79
+    "Twitter": 64.11,
+    "Facebook": 25.16,
+    "Pinterest": 4.47,
+    "Instagram": 3.7,
+    "reddit": 1.42,
+    "LinkedIn": 0.55
    },
    "top_web_platform": "Twitter"
   },
   "MDA": {
    "shares": {
-    "Facebook": 85.33,
-    "Twitter": 3.48,
-    "Instagram": 3.11,
-    "Pinterest": 2.94,
-    "YouTube": 2.63,
-    "reddit": 1.61
+    "Facebook": 81.97,
+    "Twitter": 4.98,
+    "YouTube": 3.98,
+    "Pinterest": 3.37,
+    "Instagram": 3.07,
+    "reddit": 1.74
    },
    "top_web_platform": "Facebook"
   },
   "MDG": {
    "shares": {
-    "Facebook": 72.13,
-    "Twitter": 21.41,
-    "YouTube": 3.38,
-    "Pinterest": 1.12,
-    "reddit": 0.7,
-    "LinkedIn": 0.69
+    "Facebook": 73.1,
+    "Twitter": 19.88,
+    "YouTube": 3.69,
+    "Pinterest": 1.28,
+    "reddit": 0.93,
+    "LinkedIn": 0.64
    },
    "top_web_platform": "Facebook"
   },
   "MDV": {
    "shares": {
-    "Facebook": 77.6,
-    "Pinterest": 5.87,
-    "Instagram": 5.79,
-    "Twitter": 4.54,
-    "YouTube": 2.38,
-    "reddit": 2.32
+    "Facebook": 83.04,
+    "Instagram": 5.18,
+    "Pinterest": 4.04,
+    "Twitter": 3.61,
+    "reddit": 1.72,
+    "YouTube": 1.31
    },
    "top_web_platform": "Facebook"
   },
   "MEX": {
    "shares": {
-    "Facebook": 80.61,
-    "YouTube": 9.05,
-    "Instagram": 4.18,
-    "Twitter": 3.23,
-    "Pinterest": 1.63,
-    "reddit": 0.83
+    "Facebook": 83.69,
+    "YouTube": 7.22,
+    "Instagram": 3.78,
+    "Twitter": 2.75,
+    "Pinterest": 1.45,
+    "reddit": 0.74
    },
    "top_web_platform": "Facebook"
   },
   "MHL": {
    "shares": {
-    "Facebook": 52.79,
-    "Pinterest": 17.34,
-    "Twitter": 15.17,
-    "YouTube": 7.04,
-    "Instagram": 5.24,
-    "reddit": 1.42
+    "Facebook": 49.3,
+    "Pinterest": 14.95,
+    "Twitter": 14.04,
+    "reddit": 11.97,
+    "YouTube": 6.87,
+    "Instagram": 2.34
    },
    "top_web_platform": "Facebook"
   },
   "MKD": {
    "shares": {
-    "Facebook": 96.29,
-    "Instagram": 2.29,
+    "Facebook": 96.59,
+    "Instagram": 1.97,
     "Twitter": 0.63
    },
    "top_web_platform": "Facebook"
   },
   "MLI": {
    "shares": {
-    "Facebook": 77.15,
-    "Twitter": 15.69,
-    "YouTube": 4.99,
-    "Instagram": 0.95,
-    "Pinterest": 0.64
+    "Facebook": 74.9,
+    "Twitter": 16.25,
+    "YouTube": 6.75,
+    "Instagram": 0.75,
+    "Pinterest": 0.68
    },
    "top_web_platform": "Facebook"
   },
   "MLT": {
    "shares": {
-    "Facebook": 72.25,
-    "Instagram": 7.17,
-    "Twitter": 6.67,
-    "LinkedIn": 4.94,
-    "Pinterest": 4.93,
-    "YouTube": 2.2
+    "Facebook": 69.34,
+    "Twitter": 8.89,
+    "Instagram": 7.66,
+    "Pinterest": 5.52,
+    "LinkedIn": 4.6,
+    "reddit": 1.96
    },
    "top_web_platform": "Facebook"
   },
   "MMR": {
    "shares": {
-    "Facebook": 57.52,
-    "YouTube": 17.23,
-    "Pinterest": 15.84,
-    "Twitter": 3.79,
-    "reddit": 3.22,
-    "LinkedIn": 1.88
+    "Facebook": 44.73,
+    "YouTube": 24.05,
+    "Pinterest": 18.35,
+    "Twitter": 5.57,
+    "reddit": 4.31,
+    "LinkedIn": 2.25
    },
    "top_web_platform": "Facebook"
   },
   "MNE": {
    "shares": {
-    "Facebook": 71.88,
-    "Instagram": 9.47,
-    "Twitter": 7.99,
-    "YouTube": 4.41,
-    "Pinterest": 2.87,
-    "reddit": 2.39
+    "Facebook": 71.99,
+    "Instagram": 8.85,
+    "Twitter": 7.53,
+    "YouTube": 5.26,
+    "Pinterest": 2.98,
+    "reddit": 2.52
    },
    "top_web_platform": "Facebook"
   },
   "MNG": {
    "shares": {
-    "Facebook": 56.51,
-    "Twitter": 12.93,
-    "Pinterest": 12.38,
-    "YouTube": 8.26,
-    "Instagram": 5.85,
-    "reddit": 3.61
+    "Facebook": 64.18,
+    "Pinterest": 11.45,
+    "Twitter": 9.11,
+    "YouTube": 6.62,
+    "Instagram": 6.08,
+    "reddit": 2.28
    },
    "top_web_platform": "Facebook"
   },
   "MOZ": {
    "shares": {
-    "Facebook": 75.33,
-    "YouTube": 9.53,
-    "Pinterest": 4.75,
-    "Twitter": 3.81,
-    "Instagram": 3.67,
-    "LinkedIn": 1.38
+    "Facebook": 73.44,
+    "YouTube": 10.68,
+    "Twitter": 4.63,
+    "Pinterest": 4.35,
+    "Instagram": 3.65,
+    "reddit": 1.67
    },
    "top_web_platform": "Facebook"
   },
   "MRT": {
    "shares": {
-    "Facebook": 51.55,
-    "YouTube": 31.59,
-    "Twitter": 10.91,
-    "Instagram": 5.21
+    "Facebook": 51.31,
+    "YouTube": 34.61,
+    "Twitter": 10.02,
+    "Instagram": 3.17,
+    "Pinterest": 0.58
    },
    "top_web_platform": "Facebook"
   },
   "MUS": {
    "shares": {
-    "Facebook": 80.75,
-    "Twitter": 5.34,
-    "Pinterest": 4.05,
-    "reddit": 2.79,
-    "YouTube": 2.75,
-    "Instagram": 2.37
+    "Facebook": 81.64,
+    "Twitter": 6.31,
+    "Pinterest": 4.07,
+    "YouTube": 2.58,
+    "Instagram": 2.41,
+    "reddit": 2.17
    },
    "top_web_platform": "Facebook"
   },
   "MWI": {
    "shares": {
-    "Facebook": 81.59,
-    "YouTube": 5.03,
-    "Pinterest": 4.06,
-    "Twitter": 3.19,
-    "Instagram": 2.75,
-    "reddit": 1.86
+    "Facebook": 87.76,
+    "Twitter": 2.96,
+    "YouTube": 2.81,
+    "Pinterest": 2.7,
+    "Instagram": 1.5,
+    "reddit": 1.18
    },
    "top_web_platform": "Facebook"
   },
   "MYS": {
    "shares": {
-    "Facebook": 78.53,
-    "YouTube": 6.93,
-    "Twitter": 4.24,
-    "Instagram": 4.2,
-    "Pinterest": 3.3,
-    "reddit": 1.93
+    "Facebook": 77.27,
+    "YouTube": 9.94,
+    "Twitter": 4.43,
+    "Instagram": 3.08,
+    "Pinterest": 2.73,
+    "reddit": 1.8
    },
    "top_web_platform": "Facebook"
   },
   "NAM": {
    "shares": {
-    "Facebook": 68.07,
-    "Pinterest": 11.37,
-    "Instagram": 6.48,
-    "Twitter": 5.55,
-    "YouTube": 5.17,
-    "reddit": 1.62
+    "Facebook": 71.89,
+    "Pinterest": 10.04,
+    "Instagram": 6.03,
+    "Twitter": 4.82,
+    "YouTube": 4.41,
+    "reddit": 1.41
    },
    "top_web_platform": "Facebook"
   },
   "NER": {
    "shares": {
-    "Facebook": 80.54,
-    "Twitter": 14.35,
-    "YouTube": 3.27,
-    "Instagram": 0.93
+    "Facebook": 79.0,
+    "Twitter": 15.28,
+    "YouTube": 4.18,
+    "Instagram": 0.51
    },
    "top_web_platform": "Facebook"
   },
   "NGA": {
    "shares": {
-    "Facebook": 85.04,
-    "Instagram": 4.69,
-    "Twitter": 3.92,
-    "YouTube": 3.67,
-    "Pinterest": 1.09,
-    "LinkedIn": 1.06
+    "Facebook": 86.69,
+    "Instagram": 3.81,
+    "Twitter": 3.81,
+    "YouTube": 3.49,
+    "LinkedIn": 0.94,
+    "Pinterest": 0.83
    },
    "top_web_platform": "Facebook"
   },
   "NIC": {
    "shares": {
-    "Facebook": 63.81,
-    "YouTube": 19.42,
-    "LinkedIn": 4.93,
-    "Instagram": 4.22,
-    "Twitter": 3.47,
-    "Pinterest": 2.23
+    "Facebook": 57.15,
+    "YouTube": 27.49,
+    "LinkedIn": 5.62,
+    "Twitter": 3.64,
+    "Instagram": 2.57,
+    "Pinterest": 1.99
    },
    "top_web_platform": "Facebook"
   },
   "NLD": {
    "shares": {
-    "Facebook": 72.02,
-    "Instagram": 8.43,
-    "Twitter": 7.78,
-    "Pinterest": 5.05,
-    "reddit": 3.35,
-    "YouTube": 2.14
+    "Facebook": 68.57,
+    "Twitter": 9.05,
+    "Instagram": 8.7,
+    "Pinterest": 5.99,
+    "reddit": 4.15,
+    "YouTube": 2.35
    },
    "top_web_platform": "Facebook"
   },
   "NOR": {
    "shares": {
-    "Facebook": 70.21,
-    "Pinterest": 16.74,
-    "Twitter": 5.16,
-    "Instagram": 3.94,
-    "reddit": 2.32,
-    "YouTube": 1.05
+    "Facebook": 71.69,
+    "Pinterest": 15.17,
+    "Twitter": 5.41,
+    "Instagram": 3.61,
+    "reddit": 2.69,
+    "YouTube": 0.99
    },
    "top_web_platform": "Facebook"
   },
   "NPL": {
    "shares": {
-    "Facebook": 91.75,
-    "Twitter": 5.05,
-    "YouTube": 1.85,
-    "Instagram": 0.68
+    "Facebook": 92.39,
+    "Twitter": 5.57,
+    "Instagram": 0.74,
+    "YouTube": 0.59
    },
    "top_web_platform": "Facebook"
   },
   "NRU": {
    "shares": {
-    "Facebook": 64.96,
-    "Pinterest": 18.37,
-    "reddit": 6.94,
+    "Facebook": 67.99,
+    "reddit": 9.97,
+    "Pinterest": 6.25,
+    "YouTube": 6.06,
     "Instagram": 5.56,
-    "Twitter": 2.08,
     "LinkedIn": 2.08
    },
    "top_web_platform": "Facebook"
   },
   "NZL": {
    "shares": {
-    "Facebook": 69.18,
-    "Pinterest": 7.4,
-    "Twitter": 6.68,
-    "reddit": 5.71,
-    "YouTube": 5.04,
-    "Instagram": 4.79
+    "Facebook": 68.43,
+    "Twitter": 7.8,
+    "reddit": 6.6,
+    "Pinterest": 6.39,
+    "YouTube": 5.33,
+    "Instagram": 4.63
    },
    "top_web_platform": "Facebook"
   },
   "OMN": {
    "shares": {
-    "Facebook": 59.08,
-    "Instagram": 21.64,
-    "YouTube": 12.97,
-    "Twitter": 4.11,
-    "Pinterest": 1.62
+    "Facebook": 58.41,
+    "Instagram": 20.26,
+    "YouTube": 15.63,
+    "Twitter": 3.85,
+    "Pinterest": 1.39
    },
    "top_web_platform": "Facebook"
   },
   "PAK": {
    "shares": {
-    "Facebook": 87.78,
-    "YouTube": 4.5,
-    "Instagram": 4.09,
-    "Twitter": 2.99
+    "Facebook": 86.57,
+    "Instagram": 5.96,
+    "YouTube": 3.97,
+    "Twitter": 3.03
    },
    "top_web_platform": "Facebook"
   },
   "PAN": {
    "shares": {
-    "Facebook": 39.71,
-    "Instagram": 29.33,
-    "Twitter": 10.15,
-    "YouTube": 9.7,
-    "Pinterest": 5.53,
-    "LinkedIn": 2.76
+    "Facebook": 43.08,
+    "Instagram": 25.51,
+    "YouTube": 14.26,
+    "Twitter": 8.98,
+    "Pinterest": 4.01,
+    "LinkedIn": 1.99
    },
    "top_web_platform": "Facebook"
   },
   "PER": {
    "shares": {
-    "Facebook": 62.39,
-    "YouTube": 11.0,
-    "Pinterest": 7.89,
-    "Instagram": 7.22,
-    "Twitter": 5.55,
-    "LinkedIn": 2.72
+    "Facebook": 63.04,
+    "YouTube": 11.43,
+    "Pinterest": 7.85,
+    "Twitter": 6.4,
+    "Instagram": 6.11,
+    "reddit": 2.46
    },
    "top_web_platform": "Facebook"
   },
   "PHL": {
    "shares": {
-    "Facebook": 80.64,
-    "YouTube": 11.52,
-    "Instagram": 2.17,
-    "Pinterest": 2.08,
-    "reddit": 1.57,
-    "Twitter": 1.12
+    "Facebook": 79.69,
+    "YouTube": 13.88,
+    "Instagram": 1.83,
+    "Pinterest": 1.66,
+    "reddit": 1.17,
+    "Twitter": 0.96
    },
    "top_web_platform": "Facebook"
   },
   "PLW": {
    "shares": {
-    "Facebook": 64.33,
-    "Twitter": 11.38,
-    "Pinterest": 8.25,
-    "YouTube": 6.88,
-    "reddit": 3.89,
-    "Instagram": 3.67
+    "Facebook": 70.18,
+    "Twitter": 10.69,
+    "Pinterest": 7.5,
+    "reddit": 5.18,
+    "YouTube": 3.35,
+    "Instagram": 3.09
    },
    "top_web_platform": "Facebook"
   },
   "PNG": {
    "shares": {
-    "Facebook": 52.46,
-    "YouTube": 31.74,
-    "Pinterest": 5.74,
-    "reddit": 3.82,
-    "Twitter": 3.29,
-    "Instagram": 1.96
+    "Facebook": 48.66,
+    "YouTube": 35.04,
+    "Pinterest": 5.08,
+    "Twitter": 4.58,
+    "reddit": 3.15,
+    "Instagram": 1.88
    },
    "top_web_platform": "Facebook"
   },
   "POL": {
    "shares": {
-    "Facebook": 74.99,
-    "YouTube": 7.7,
-    "Instagram": 6.27,
-    "Twitter": 5.01,
-    "Pinterest": 2.66,
-    "reddit": 2.45
+    "Facebook": 78.06,
+    "Twitter": 6.12,
+    "YouTube": 5.7,
+    "Instagram": 4.85,
+    "Pinterest": 2.39,
+    "reddit": 2.14
    },
    "top_web_platform": "Facebook"
   },
-  "PRK": {
-   "shares": {
-    "Twitter": 33.33
-   },
-   "top_web_platform": "Twitter"
-  },
   "PRT": {
    "shares": {
-    "Facebook": 79.98,
-    "Instagram": 8.59,
-    "YouTube": 5.8,
-    "Twitter": 2.63,
-    "Pinterest": 1.26,
-    "reddit": 1.14
+    "Facebook": 81.25,
+    "Instagram": 7.95,
+    "YouTube": 4.32,
+    "Twitter": 3.23,
+    "Pinterest": 1.37,
+    "reddit": 1.34
    },
    "top_web_platform": "Facebook"
   },
   "PRY": {
    "shares": {
-    "Facebook": 90.48,
-    "Instagram": 3.72,
-    "YouTube": 2.25,
-    "Twitter": 1.69,
-    "Pinterest": 0.74,
-    "LinkedIn": 0.55
+    "Facebook": 83.15,
+    "YouTube": 12.6,
+    "Instagram": 2.44,
+    "Twitter": 0.99
    },
    "top_web_platform": "Facebook"
   },
   "PSE": {
    "shares": {
-    "Facebook": 96.29,
-    "YouTube": 1.68,
-    "Instagram": 1.44
+    "Facebook": 95.15,
+    "YouTube": 2.88,
+    "Instagram": 1.32,
+    "Twitter": 0.52
    },
    "top_web_platform": "Facebook"
   },
   "QAT": {
    "shares": {
-    "Facebook": 79.31,
-    "Twitter": 6.19,
-    "Instagram": 5.83,
-    "YouTube": 4.95,
-    "Pinterest": 2.39,
-    "reddit": 0.75
+    "Facebook": 77.31,
+    "YouTube": 7.33,
+    "Twitter": 6.8,
+    "Instagram": 4.89,
+    "Pinterest": 2.35,
+    "reddit": 0.82
    },
    "top_web_platform": "Facebook"
   },
   "ROU": {
    "shares": {
-    "Facebook": 87.93,
-    "YouTube": 6.34,
-    "Instagram": 4.24,
-    "Twitter": 0.86
+    "Facebook": 89.41,
+    "YouTube": 5.09,
+    "Instagram": 4.04,
+    "Twitter": 0.81
    },
    "top_web_platform": "Facebook"
   },
   "RUS": {
    "shares": {
-    "Pinterest": 29.86,
-    "reddit": 21.3,
-    "Facebook": 17.98,
-    "YouTube": 14.95,
-    "VKontakte": 6.47,
-    "Instagram": 3.18
+    "Facebook": 31.25,
+    "Pinterest": 26.61,
+    "reddit": 15.35,
+    "YouTube": 12.33,
+    "VKontakte": 5.17,
+    "Twitter": 3.53
    },
-   "top_web_platform": "Pinterest"
+   "top_web_platform": "Facebook"
   },
   "RWA": {
    "shares": {
-    "Facebook": 38.74,
-    "Instagram": 17.72,
-    "YouTube": 12.95,
-    "Twitter": 12.44,
-    "Pinterest": 7.97,
-    "LinkedIn": 6.68
+    "Facebook": 43.87,
+    "YouTube": 12.93,
+    "Twitter": 12.6,
+    "Instagram": 11.77,
+    "Pinterest": 8.59,
+    "LinkedIn": 6.65
    },
    "top_web_platform": "Facebook"
   },
   "SAU": {
    "shares": {
-    "Facebook": 55.79,
-    "YouTube": 21.5,
-    "Instagram": 11.45,
-    "Twitter": 9.52,
-    "Pinterest": 0.85
+    "Facebook": 54.05,
+    "YouTube": 27.09,
+    "Twitter": 9.28,
+    "Instagram": 8.16,
+    "Pinterest": 0.69
    },
    "top_web_platform": "Facebook"
   },
   "SDN": {
    "shares": {
-    "Twitter": 46.78,
-    "Facebook": 40.7,
-    "YouTube": 9.23,
-    "Instagram": 3.05
+    "Twitter": 51.47,
+    "Facebook": 31.82,
+    "YouTube": 13.86,
+    "Instagram": 2.53
    },
    "top_web_platform": "Twitter"
   },
   "SEN": {
    "shares": {
-    "Facebook": 57.23,
-    "YouTube": 25.37,
-    "Twitter": 12.69,
-    "Instagram": 2.29,
-    "Pinterest": 1.53
+    "Facebook": 68.52,
+    "Twitter": 13.95,
+    "YouTube": 13.0,
+    "Instagram": 1.95,
+    "Pinterest": 1.61,
+    "LinkedIn": 0.52
    },
    "top_web_platform": "Facebook"
   },
   "SGP": {
    "shares": {
-    "Facebook": 39.19,
-    "Twitter": 31.63,
-    "YouTube": 7.79,
-    "Instagram": 7.35,
-    "reddit": 6.2,
-    "Pinterest": 5.15
+    "Facebook": 37.58,
+    "Twitter": 36.1,
+    "reddit": 6.72,
+    "YouTube": 6.7,
+    "Instagram": 6.54,
+    "Pinterest": 4.31
    },
    "top_web_platform": "Facebook"
   },
   "SLB": {
    "shares": {
-    "Facebook": 70.66,
-    "YouTube": 11.23,
-    "Pinterest": 9.34,
-    "reddit": 3.7,
-    "Twitter": 2.62,
-    "Instagram": 2.45
+    "Facebook": 69.6,
+    "YouTube": 10.66,
+    "Pinterest": 9.66,
+    "reddit": 5.05,
+    "Twitter": 2.83,
+    "Instagram": 1.98
    },
    "top_web_platform": "Facebook"
   },
   "SLE": {
    "shares": {
-    "Facebook": 72.11,
-    "YouTube": 14.67,
-    "Twitter": 4.24,
-    "Instagram": 3.03,
-    "Pinterest": 2.94,
-    "reddit": 1.48
+    "Facebook": 78.73,
+    "YouTube": 9.9,
+    "Twitter": 4.67,
+    "Pinterest": 2.42,
+    "Instagram": 1.88,
+    "reddit": 1.44
    },
    "top_web_platform": "Facebook"
   },
   "SLV": {
    "shares": {
-    "Facebook": 62.06,
-    "YouTube": 20.64,
-    "Instagram": 7.0,
-    "Twitter": 3.88,
-    "Pinterest": 2.86,
-    "LinkedIn": 2.28
+    "Facebook": 44.36,
+    "YouTube": 40.87,
+    "Instagram": 5.19,
+    "Twitter": 4.09,
+    "Pinterest": 2.42,
+    "LinkedIn": 1.92
    },
    "top_web_platform": "Facebook"
   },
   "SMR": {
    "shares": {
-    "Facebook": 72.99,
-    "Instagram": 10.9,
-    "Pinterest": 7.01,
-    "Twitter": 4.17,
-    "YouTube": 2.43,
-    "reddit": 1.79
+    "Facebook": 71.55,
+    "Instagram": 10.64,
+    "Pinterest": 9.02,
+    "Twitter": 3.83,
+    "YouTube": 2.07,
+    "reddit": 1.5
    },
    "top_web_platform": "Facebook"
   },
   "SOM": {
    "shares": {
-    "Facebook": 50.25,
-    "YouTube": 28.27,
-    "Twitter": 14.0,
-    "Instagram": 3.34,
-    "Pinterest": 1.87,
-    "reddit": 1.18
+    "Facebook": 50.06,
+    "YouTube": 29.81,
+    "Twitter": 15.2,
+    "Instagram": 2.22,
+    "Pinterest": 1.01,
+    "reddit": 1.01
    },
    "top_web_platform": "Facebook"
   },
   "SRB": {
    "shares": {
-    "Facebook": 74.74,
-    "Instagram": 15.65,
-    "Twitter": 4.87,
-    "YouTube": 1.57,
-    "reddit": 1.41,
-    "Pinterest": 1.26
+    "Facebook": 75.18,
+    "Instagram": 14.75,
+    "Twitter": 5.21,
+    "YouTube": 1.83,
+    "reddit": 1.45,
+    "Pinterest": 1.15
    },
    "top_web_platform": "Facebook"
   },
   "SSD": {
    "shares": {
-    "Facebook": 57.34,
-    "Twitter": 26.97,
-    "YouTube": 11.01,
-    "Instagram": 1.6,
-    "LinkedIn": 1.48,
-    "Pinterest": 1.16
+    "Facebook": 67.17,
+    "Twitter": 20.7,
+    "YouTube": 9.03,
+    "Instagram": 0.99,
+    "LinkedIn": 0.93,
+    "Pinterest": 0.66
    },
    "top_web_platform": "Facebook"
   },
   "STP": {
    "shares": {
-    "Facebook": 69.39,
-    "YouTube": 15.31,
-    "Instagram": 7.37,
-    "reddit": 3.63,
-    "Pinterest": 1.93,
-    "LinkedIn": 1.27
+    "Facebook": 66.8,
+    "YouTube": 21.03,
+    "reddit": 5.34,
+    "Instagram": 3.89,
+    "Twitter": 1.1,
+    "Pinterest": 0.93
    },
    "top_web_platform": "Facebook"
   },
   "SUR": {
    "shares": {
-    "Facebook": 85.59,
-    "Instagram": 4.47,
-    "Pinterest": 2.87,
-    "YouTube": 2.27,
-    "Twitter": 1.97,
-    "reddit": 1.45
+    "Facebook": 85.86,
+    "Instagram": 3.2,
+    "Pinterest": 2.97,
+    "Twitter": 2.48,
+    "YouTube": 2.36,
+    "reddit": 1.95
    },
    "top_web_platform": "Facebook"
   },
   "SVK": {
    "shares": {
-    "Facebook": 89.61,
-    "Instagram": 3.95,
-    "Pinterest": 1.87,
-    "Twitter": 1.53,
-    "YouTube": 1.16,
-    "LinkedIn": 0.94
+    "Facebook": 87.53,
+    "Instagram": 4.22,
+    "YouTube": 2.58,
+    "Pinterest": 2.04,
+    "Twitter": 1.67,
+    "LinkedIn": 1.05
    },
    "top_web_platform": "Facebook"
   },
   "SVN": {
    "shares": {
-    "Facebook": 62.74,
-    "Twitter": 11.08,
-    "Instagram": 9.86,
-    "Pinterest": 5.84,
-    "YouTube": 4.78,
-    "reddit": 3.67
+    "Facebook": 61.61,
+    "Twitter": 12.95,
+    "Instagram": 8.94,
+    "Pinterest": 6.32,
+    "YouTube": 4.39,
+    "reddit": 4.23
    },
    "top_web_platform": "Facebook"
   },
   "SWE": {
    "shares": {
-    "Facebook": 68.47,
-    "Instagram": 20.54,
-    "Twitter": 5.43,
-    "Pinterest": 1.53,
-    "reddit": 1.44,
-    "YouTube": 1.43
+    "Facebook": 67.12,
+    "Instagram": 20.83,
+    "Twitter": 5.92,
+    "reddit": 1.86,
+    "Pinterest": 1.69,
+    "YouTube": 1.58
    },
    "top_web_platform": "Facebook"
   },
   "SWZ": {
    "shares": {
-    "Facebook": 60.01,
-    "Pinterest": 10.3,
-    "Twitter": 8.56,
-    "LinkedIn": 5.96,
-    "YouTube": 5.76,
-    "Instagram": 5.56
+    "Facebook": 69.85,
+    "Pinterest": 9.09,
+    "Twitter": 6.53,
+    "YouTube": 5.71,
+    "Instagram": 3.74,
+    "LinkedIn": 2.95
    },
    "top_web_platform": "Facebook"
   },
   "SYC": {
    "shares": {
-    "Facebook": 69.14,
-    "Twitter": 15.79,
-    "Instagram": 6.55,
-    "Pinterest": 3.47,
-    "YouTube": 2.91,
-    "reddit": 1.39
+    "Facebook": 78.53,
+    "Twitter": 12.91,
+    "Instagram": 4.06,
+    "Pinterest": 1.96,
+    "YouTube": 1.33,
+    "reddit": 0.83
    },
    "top_web_platform": "Facebook"
   },
   "SYR": {
    "shares": {
-    "Facebook": 71.07,
-    "Instagram": 14.78,
-    "YouTube": 11.14,
-    "Twitter": 2.78
+    "Facebook": 56.65,
+    "YouTube": 22.11,
+    "Instagram": 17.25,
+    "Twitter": 3.69
    },
    "top_web_platform": "Facebook"
   },
   "TCD": {
    "shares": {
-    "Facebook": 64.18,
-    "Twitter": 18.49,
-    "YouTube": 12.84,
-    "Instagram": 4.22
+    "Facebook": 64.8,
+    "Twitter": 16.21,
+    "YouTube": 16.16,
+    "Instagram": 2.46
    },
    "top_web_platform": "Facebook"
   },
   "TGO": {
    "shares": {
-    "Facebook": 66.96,
-    "Twitter": 15.56,
-    "YouTube": 9.84,
-    "Pinterest": 3.05,
-    "Instagram": 2.37,
-    "reddit": 1.04
+    "Facebook": 66.29,
+    "Twitter": 16.99,
+    "YouTube": 10.26,
+    "Pinterest": 2.72,
+    "Instagram": 1.73,
+    "reddit": 1.11
    },
    "top_web_platform": "Facebook"
   },
   "THA": {
    "shares": {
-    "Facebook": 66.41,
-    "YouTube": 20.94,
-    "Twitter": 6.55,
-    "Instagram": 4.13,
-    "Pinterest": 1.15,
+    "Facebook": 63.87,
+    "YouTube": 26.84,
+    "Twitter": 4.89,
+    "Instagram": 2.71,
+    "Pinterest": 0.93,
     "reddit": 0.56
    },
    "top_web_platform": "Facebook"
   },
   "TJK": {
    "shares": {
-    "Facebook": 40.3,
-    "Instagram": 27.78,
-    "Twitter": 15.36,
-    "YouTube": 7.63,
-    "Pinterest": 5.45,
-    "reddit": 2.68
+    "Facebook": 47.01,
+    "Instagram": 25.58,
+    "Twitter": 13.71,
+    "YouTube": 5.51,
+    "Pinterest": 4.79,
+    "reddit": 2.56
    },
    "top_web_platform": "Facebook"
   },
   "TKM": {
    "shares": {
-    "Twitter": 50.8,
-    "Pinterest": 22.87,
-    "Facebook": 21.49,
-    "LinkedIn": 3.21,
-    "Instagram": 1.63
+    "Twitter": 44.26,
+    "Facebook": 40.1,
+    "Pinterest": 13.47,
+    "LinkedIn": 1.59,
+    "Instagram": 0.58
    },
    "top_web_platform": "Twitter"
   },
   "TLS": {
    "shares": {
-    "Facebook": 89.39,
-    "YouTube": 4.84,
-    "Twitter": 2.04,
-    "Pinterest": 1.97,
-    "Instagram": 1.24
+    "Facebook": 91.85,
+    "YouTube": 4.22,
+    "Twitter": 1.33,
+    "Pinterest": 1.32,
+    "reddit": 0.64,
+    "Instagram": 0.61
    },
    "top_web_platform": "Facebook"
   },
   "TON": {
    "shares": {
-    "Facebook": 82.05,
-    "Pinterest": 4.81,
-    "reddit": 4.22,
-    "YouTube": 3.71,
-    "Twitter": 3.08,
-    "Instagram": 2.13
+    "Facebook": 79.78,
+    "reddit": 4.25,
+    "YouTube": 4.17,
+    "Instagram": 4.01,
+    "Twitter": 3.96,
+    "Pinterest": 3.83
    },
    "top_web_platform": "Facebook"
   },
   "TTO": {
    "shares": {
-    "Facebook": 88.63,
-    "Instagram": 6.32,
-    "Pinterest": 1.99,
-    "YouTube": 0.98,
-    "Twitter": 0.71,
-    "LinkedIn": 0.69
+    "Facebook": 85.59,
+    "Instagram": 8.33,
+    "Pinterest": 2.42,
+    "Twitter": 1.09,
+    "YouTube": 0.99,
+    "reddit": 0.75
    },
    "top_web_platform": "Facebook"
   },
   "TUN": {
    "shares": {
-    "Facebook": 77.54,
-    "YouTube": 12.0,
-    "Instagram": 6.25,
-    "Twitter": 2.33,
-    "LinkedIn": 0.9,
-    "Pinterest": 0.57
+    "Facebook": 79.67,
+    "YouTube": 11.88,
+    "Instagram": 4.11,
+    "Twitter": 2.41,
+    "LinkedIn": 1.0,
+    "Pinterest": 0.6
    },
    "top_web_platform": "Facebook"
   },
   "TUR": {
    "shares": {
-    "Facebook": 68.52,
-    "Instagram": 16.0,
-    "YouTube": 9.81,
-    "Twitter": 3.7,
-    "Pinterest": 0.99,
-    "reddit": 0.54
+    "Facebook": 64.81,
+    "Instagram": 14.99,
+    "YouTube": 14.34,
+    "Twitter": 3.9,
+    "Pinterest": 1.07
    },
    "top_web_platform": "Facebook"
   },
   "TUV": {
    "shares": {
-    "Facebook": 58.48,
-    "Pinterest": 24.14,
-    "Instagram": 6.67,
-    "reddit": 5.95,
-    "Twitter": 3.57,
-    "YouTube": 1.19
+    "Facebook": 70.98,
+    "Pinterest": 22.35,
+    "Instagram": 6.67
    },
    "top_web_platform": "Facebook"
   },
   "TZA": {
    "shares": {
-    "YouTube": 43.55,
-    "Facebook": 32.83,
-    "Instagram": 11.06,
-    "Pinterest": 5.18,
-    "Twitter": 3.42,
-    "reddit": 2.39
+    "YouTube": 40.02,
+    "Facebook": 35.12,
+    "Instagram": 8.85,
+    "Twitter": 7.37,
+    "Pinterest": 4.85,
+    "reddit": 2.48
    },
    "top_web_platform": "YouTube"
   },
   "UGA": {
    "shares": {
-    "YouTube": 30.55,
-    "Twitter": 27.21,
-    "Facebook": 12.73,
-    "Instagram": 11.51,
-    "Pinterest": 10.91,
-    "LinkedIn": 3.84
+    "Twitter": 30.62,
+    "YouTube": 23.03,
+    "Facebook": 18.07,
+    "Instagram": 11.29,
+    "Pinterest": 10.55,
+    "LinkedIn": 3.2
    },
-   "top_web_platform": "YouTube"
+   "top_web_platform": "Twitter"
   },
   "UKR": {
    "shares": {
-    "YouTube": 71.57,
-    "Facebook": 19.35,
-    "Instagram": 3.98,
-    "Pinterest": 1.81,
-    "Twitter": 1.54,
-    "reddit": 1.23
+    "YouTube": 69.35,
+    "Facebook": 20.75,
+    "Instagram": 4.2,
+    "Pinterest": 2.06,
+    "Twitter": 1.82,
+    "reddit": 1.4
    },
    "top_web_platform": "YouTube"
   },
   "URY": {
    "shares": {
-    "Facebook": 68.87,
-    "Instagram": 24.73,
-    "YouTube": 3.58,
-    "Twitter": 1.21,
-    "Pinterest": 0.78
+    "Facebook": 72.6,
+    "Instagram": 23.05,
+    "Twitter": 1.58,
+    "YouTube": 1.18,
+    "Pinterest": 0.74
    },
    "top_web_platform": "Facebook"
   },
   "USA": {
    "shares": {
-    "Facebook": 62.69,
-    "Twitter": 15.96,
-    "Pinterest": 6.67,
-    "reddit": 5.63,
-    "Instagram": 5.17,
-    "YouTube": 2.97
+    "Facebook": 61.88,
+    "Twitter": 15.91,
+    "reddit": 7.54,
+    "Pinterest": 6.45,
+    "Instagram": 4.73,
+    "YouTube": 2.68
    },
    "top_web_platform": "Facebook"
   },
   "UZB": {
    "shares": {
-    "Instagram": 45.61,
-    "Twitter": 20.39,
-    "Facebook": 13.85,
-    "YouTube": 7.29,
-    "Pinterest": 7.23,
-    "reddit": 3.83
+    "Instagram": 61.25,
+    "Twitter": 13.64,
+    "Facebook": 12.69,
+    "Pinterest": 4.86,
+    "YouTube": 4.65,
+    "reddit": 1.79
    },
    "top_web_platform": "Instagram"
   },
   "VAT": {
    "shares": {
-    "Facebook": 68.75,
-    "Twitter": 20.13,
-    "Instagram": 11.11
+    "Facebook": 64.31,
+    "Twitter": 19.02,
+    "Instagram": 11.11,
+    "reddit": 5.56
    },
    "top_web_platform": "Facebook"
   },
   "VCT": {
    "shares": {
-    "Facebook": 74.61,
-    "Instagram": 8.68,
-    "Pinterest": 5.18,
-    "YouTube": 4.05,
-    "Twitter": 3.61,
-    "LinkedIn": 2.54
+    "Facebook": 78.34,
+    "Pinterest": 6.05,
+    "Instagram": 4.54,
+    "YouTube": 3.67,
+    "Twitter": 3.49,
+    "LinkedIn": 1.98
    },
    "top_web_platform": "Facebook"
   },
   "VEN": {
    "shares": {
-    "Facebook": 64.62,
-    "YouTube": 18.12,
-    "Instagram": 8.35,
-    "Twitter": 3.29,
-    "Pinterest": 2.35,
-    "LinkedIn": 1.82
+    "Facebook": 63.5,
+    "YouTube": 16.12,
+    "Instagram": 8.84,
+    "Twitter": 5.1,
+    "Pinterest": 2.98,
+    "LinkedIn": 1.8
    },
    "top_web_platform": "Facebook"
   },
   "VNM": {
    "shares": {
-    "Facebook": 48.51,
-    "YouTube": 39.36,
-    "Twitter": 4.9,
-    "Pinterest": 3.76,
-    "reddit": 1.44,
-    "Instagram": 1.28
+    "YouTube": 44.8,
+    "Facebook": 42.41,
+    "Twitter": 6.26,
+    "Pinterest": 3.34,
+    "reddit": 1.29,
+    "Instagram": 1.14
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "VUT": {
    "shares": {
-    "Facebook": 70.78,
-    "Twitter": 8.46,
-    "Pinterest": 6.7,
-    "reddit": 4.37,
-    "Instagram": 3.5,
-    "LinkedIn": 2.91
+    "Facebook": 72.99,
+    "Pinterest": 6.77,
+    "Twitter": 6.59,
+    "Instagram": 5.56,
+    "reddit": 3.9,
+    "LinkedIn": 2.54
    },
    "top_web_platform": "Facebook"
   },
   "WSM": {
    "shares": {
-    "Facebook": 77.04,
-    "Pinterest": 11.36,
-    "Instagram": 4.72,
-    "Twitter": 4.06,
-    "YouTube": 1.62,
-    "reddit": 1.19
+    "Facebook": 74.37,
+    "Pinterest": 11.96,
+    "Instagram": 6.93,
+    "Twitter": 3.96,
+    "reddit": 1.44,
+    "YouTube": 1.34
    },
    "top_web_platform": "Facebook"
   },
   "YEM": {
    "shares": {
-    "Facebook": 44.77,
-    "YouTube": 30.25,
-    "Instagram": 15.41,
-    "Twitter": 9.02
+    "YouTube": 38.85,
+    "Facebook": 36.05,
+    "Instagram": 13.31,
+    "Twitter": 11.11
    },
-   "top_web_platform": "Facebook"
+   "top_web_platform": "YouTube"
   },
   "ZAF": {
    "shares": {
-    "Facebook": 71.26,
-    "Pinterest": 7.22,
-    "YouTube": 6.57,
-    "Instagram": 4.75,
-    "Twitter": 4.4,
-    "LinkedIn": 4.26
+    "Facebook": 71.49,
+    "Pinterest": 6.91,
+    "YouTube": 6.21,
+    "Twitter": 5.75,
+    "Instagram": 4.15,
+    "LinkedIn": 3.94
    },
    "top_web_platform": "Facebook"
   },
   "ZMB": {
    "shares": {
-    "Facebook": 59.61,
-    "YouTube": 13.41,
-    "Pinterest": 8.37,
-    "Twitter": 6.6,
-    "Instagram": 5.85,
-    "reddit": 3.44
+    "Facebook": 65.35,
+    "YouTube": 10.1,
+    "Pinterest": 7.51,
+    "Twitter": 6.87,
+    "Instagram": 5.0,
+    "reddit": 2.98
    },
    "top_web_platform": "Facebook"
   },
   "ZWE": {
    "shares": {
-    "Facebook": 55.76,
-    "YouTube": 13.53,
-    "Twitter": 9.95,
-    "Pinterest": 9.02,
-    "Instagram": 5.39,
-    "LinkedIn": 3.54
+    "Facebook": 63.67,
+    "Twitter": 9.79,
+    "YouTube": 9.63,
+    "Pinterest": 8.07,
+    "Instagram": 3.56,
+    "LinkedIn": 2.99
    },
    "top_web_platform": "Facebook"
   }
