@@ -573,7 +573,7 @@ const ATTRIBUTES = {
                 source: "RSF World Press Freedom Index 2025" },
   netfreedom: { label: "Internet freedom (FOTN, 0–100)", unit: "/100", get: f => f.fotn,
                 words: ["internet freedom", "online freedom", "censorship", "internet censorship"],
-                source: "Freedom House FOTN 2025 (70 countries)" },
+                source: "Freedom House FOTN 2026 (37 countries; 2025 edition for 34 others)" },
   polfreedom: { label: "Political freedom (Freedom House, 0–100)", unit: "/100", get: f => f.polFreedom,
                 words: ["political freedom", "political rights", "civil liberties", "freedom in the world",
                         "how free", "democracy score", "democratic freedom", "freest", "authoritarian",
