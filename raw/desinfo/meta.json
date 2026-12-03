@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-01T23:29:52Z",
-  "records": 1479,
+  "fetched_at": "2026-12-03T04:36:09Z",
+  "records": 1516,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 319,
-      "requests": 1952,
+      "items": 346,
+      "requests": 2021,
       "errors": [],
       "max_age_days": 14
     },
@@ -105,8 +105,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -121,8 +121,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 61,
-      "failed": 1,
+      "ok": 62,
+      "failed": 0,
       "known": 175
     }
   }

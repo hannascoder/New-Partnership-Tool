@@ -1,7 +1,7 @@
 {
   "source": "un_content",
-  "fetched_at": "2026-12-01T23:34:54Z",
-  "records": 1923,
+  "fetched_at": "2026-12-03T04:41:45Z",
+  "records": 1813,
   "status": {
     "UN News (en)": {
       "ok": true,
@@ -115,7 +115,7 @@
       "ok": false,
       "items": 0,
       "url": "https://www.unep.org/rss.xml",
-      "error": "failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 403: Forbidden) (searched on 2026-11-18, next search later)"
+      "error": "failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later)"
     },
     "UNESCO (en)": {
       "ok": false,
@@ -136,10 +136,10 @@
       "error": "failed after 2 tries: https://www.undp.org/rss.xml (HTTP Error 403: Forbidden) (searched on 2026-11-18, next search later)"
     },
     "UN Women (en)": {
-      "ok": true,
-      "items": 50,
+      "ok": false,
+      "items": 0,
       "url": "https://www.unwomen.org/en/rss-feeds/news",
-      "error": ""
+      "error": "failed after 2 tries: https://www.unwomen.org/en/rss-feeds/news (HTTP Error 403: Forbidden) (searched on 2026-11-18, next search later)"
     },
     "IOM (en)": {
       "ok": false,
@@ -190,10 +190,10 @@
       "error": ""
     },
     "UN News: women (en)": {
-      "ok": true,
-      "items": 30,
+      "ok": false,
+      "items": 0,
       "url": "https://news.un.org/feed/subscribe/en/news/topic/women/feed/rss.xml",
-      "error": ""
+      "error": "not well-formed (invalid token): line 54, column 166"
     },
     "UN News: economic-development (en)": {
       "ok": true,
@@ -358,10 +358,10 @@
       "error": ""
     },
     "UN News: un-affairs (fr)": {
-      "ok": true,
-      "items": 30,
+      "ok": false,
+      "items": 0,
       "url": "https://news.un.org/feed/subscribe/fr/news/topic/un-affairs/feed/rss.xml",
-      "error": ""
+      "error": "no items (searched on -, next search later)"
     },
     "UN News: sdgs (fr)": {
       "ok": true,
