@@ -1,0 +1,51 @@
+# Rules for the page "UN Video releases" (site/releases.html), owner 04.12.2026. Plan: docs/RELEASES_PLAN.md.
+# The page reads the UN Video mails IN THE BROWSER (nothing leaves it). pipeline/build/releases.py checks this
+# file and writes site/data/releases.json (the page loads that file).
+
+# --- what the page shows -------------------------------------------------------------------------------------
+# "Released" starts with the last N days; the from/to date fields on the page can change that (owner).
+default_days: 14
+
+# --- words that mark the parts of a mail ---------------------------------------------------------------------
+daily_heading: "UN VIDEO UPDATE"            # every daily mail (one video)
+list_heading: "UPCOMING UN VIDEO RELEASES"  # the bi-weekly list
+looking_ahead_heading: "LOOKING AHEAD"      # last part of the list: bullets without a date
+# the mail text of the daily mail ends here
+footer_markers:
+  - "Translations are AI-generated"
+  - "UN Video creates content"
+# lines that belong to the print header / footer of a printed mail (PDF) and are not content
+noise_lines:
+  - '^\d+ of \d+$'
+  - '^(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day, [A-Z][a-z]+ \d{1,2}, \d{4} at '
+  - '^(Betre\S*|Datum|Von|An|Subject|Date|From|To):'
+  - '^Download the video$'
+# names on the publication buttons of the daily mail
+publication_labels:
+  - "UN Web TV"
+  - "UN YouTube"
+  - "UN News"
+  - "UNifeed"
+  - "UN Photo"
+
+# --- the type of a video (NEWS / FEATURE / EXPLAINER ...) ---------------------------------------------------
+# Daily mails say it. The bi-weekly list does not: it is guessed ONLY from clear words in the title
+# (owner: "ok"), first match wins; no match = no type shown.
+type_guess:
+  - { pattern: '(?i)\bexplainer\b|\b5 facts\b', type: EXPLAINER }
+# a short extra line under the title in the list (e.g. "Curtain-raiser") is shown as the type label
+list_label_max_words: 4
+
+# --- matching a list entry with the daily mail of the same video ---------------------------------------------
+# Titles differ a lot between list and mail, so words of title + description are compared (rare words count
+# more) and the dates must be close.
+merge:
+  window_days: 7        # list date and mail date may differ by this many days
+  min_score: 0.34       # share of the rarer words of the shorter text that both texts have
+  title_words: 2        # OR: this many title words in common
+  min_word_length: 4
+  stopwords: [about, after, also, around, been, before, being, both, because, from, have, here, into, just, like,
+              more, most, other, over, said, some, such, than, that, their, them, then, there, these, they,
+              this, through, those, very, were, what, when, where, which, while, will, with, would, your, video,
+              videos, united, nations, week, explainer, feature, news, release, contact, comes, next, last,
+              whose, each, many, every, between, around, across, within, years, year, make, makes, made]

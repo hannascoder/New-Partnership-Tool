@@ -2,6 +2,11 @@
 
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
+## UN Video releases page (04.12.2026)
+Plan and the owner's decisions: `docs/RELEASES_PLAN.md` (steps R1-R4). **R1 built 04.12.2026** (page, reading of both mail kinds,
+cards, Released / Coming soon by date, merge, date filter); waiting for the owner's check. Done when: the 5 daily mails and the list give the
+right cards in the right frames. Next: R2 recommendations + export, R3 mails per partner (.eml), R4 forwarding + private storage.
+
 ## Next feature (24.11.2026): Get feedback
 Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built 24.11.2026 (demo data), waiting for the owner's check; then F1b.
 

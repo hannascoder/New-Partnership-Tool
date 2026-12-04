@@ -17,3 +17,4 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python pipeline/validate/check_config.py
+      - run: python pipeline/build/releases.py

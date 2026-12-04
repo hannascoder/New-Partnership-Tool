@@ -561,7 +561,7 @@ def main():
     # scripts and styles get the build time as version, so browsers load the new ones after an update
     import re as _re
     ver = config["built"].replace(" ", "").replace(":", "")
-    for idx in (ROOT / "site" / "index.html", ROOT / "site" / "ngos.html"):  # media page and NGO page
+    for idx in (ROOT / "site" / "index.html", ROOT / "site" / "ngos.html", ROOT / "site" / "releases.html"):  # media, NGO and releases page
         if not idx.exists():
             continue
         html = idx.read_text(encoding="utf-8")
@@ -571,6 +571,8 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import dropin
     dropin.build()
+    import releases  # settings of the page "UN Video releases" (config/releases.yaml)
+    releases.build()
     sizes = ", ".join(f"{f} {(data / f).stat().st_size / 1e6:.1f} MB" for f in files)
     print(f"site/data: {len(out)} outlets in {len(files)} files ({sizes}); {len(ngo_out)} NGOs in {len(nfiles)} files")
 
