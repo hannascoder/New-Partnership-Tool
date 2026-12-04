@@ -89,3 +89,9 @@ saves after every change (version check; on a conflict it takes the colleague's 
 Without the binding (not set up / local test) the page works in the browser as before. **Switch-on needs one thing from the owner:** create a KV namespace
 in the Cloudflare dashboard and give the ID; it goes into `wrangler.jsonc` as `kv_namespaces` (not yet added, a wrong id would stop the publishing).
 R4b (later): mail forwarding (Gmail + Apps Script posts new mails to the Worker, which reads them with the same rules).
+
+## R4b (built 04.12.2026): automatic forwarding
+Flow: Outlook rule forwards the UN Video mails -> mail box (Gmail) -> filter puts the label "UN-Video" -> Apps Script `tools/releases-mail-forward.gs` (every 5 min)
+POSTs the raw mail to the Worker (`/api/releases/ingest`, with a Cloudflare Access service token) -> the mail waits in KV (`inbox:...`, 60 days) ->
+the next time anybody opens the Releases page it reads the mails with the same rules as the drop box, merges them into the shared list and clears them.
+The drop box stays as fallback. Needs: KV (R4a), the mail box address, a Cloudflare Access service token + a Service Auth policy for the site (owner clicks, guided).

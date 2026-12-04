@@ -341,3 +341,6 @@ Easier to use
 
 ## 2026-12-04 (R4a)
 - Releases page: videos can be kept in a private shared store (Cloudflare KV via the Worker) so colleagues see the same list; works in the browser alone until the store is switched on.
+
+## 2026-12-04 (R4b)
+- Releases: mail inbox in the Worker (`/api/releases/ingest`, `inbox`, `inbox/clear`), page reads forwarded mails on opening; Apps Script `tools/releases-mail-forward.gs`.

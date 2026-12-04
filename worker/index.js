@@ -78,9 +78,43 @@ export async function releases(request, env) {
   return json(next);
 }
 
+// ---- Mail inbox (R4b): a Google Apps Script in the mail box POSTs every UN Video mail (raw .eml) to /api/releases/ingest.
+// The mails wait in KV ("inbox:...") until a page reads them with the same rules as the drop box and clears them.
+// Access: a Cloudflare Access service token (the script) or a normal login (the page); see docs/RELEASES_PLAN.md R4b.
+const MAX_MAIL = 3 * 1024 * 1024;
+export async function inbox(request, env, path) {
+  if (!env.RELEASES) return json({ error: "not_configured" }, 503);
+  if (path === "ingest" && request.method === "POST") {
+    const raw = await request.text();
+    if (!raw.trim()) return json({ error: "empty" }, 400);
+    if (raw.length > MAX_MAIL) return json({ error: "too_big" }, 413);
+    const key = "inbox:" + Date.now().toString().padStart(14, "0") + "-" + Math.random().toString(36).slice(2, 8);
+    await env.RELEASES.put(key, raw, { expirationTtl: 60 * 60 * 24 * 60 });   // unread mails vanish after 60 days
+    return json({ ok: true, key });
+  }
+  if (path === "inbox" && request.method === "GET") {
+    const l = await env.RELEASES.list({ prefix: "inbox:", limit: 20 });
+    const mails = [];
+    for (const k of l.keys) { const raw = await env.RELEASES.get(k.name); if (raw) mails.push({ key: k.name, raw }); }
+    return json({ mails, more: !l.list_complete });
+  }
+  if (path === "inbox/clear" && request.method === "POST") {
+    const body = await request.json().catch(() => ({}));
+    const keys = (Array.isArray(body.keys) ? body.keys : []).filter((k) => typeof k === "string" && k.startsWith("inbox:"));
+    for (const k of keys) await env.RELEASES.delete(k);
+    return json({ cleared: keys.length });
+  }
+  return json({ error: "not_found" }, 404);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/releases/")) {
+      const local = ["localhost", "127.0.0.1"].includes(url.hostname);
+      if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);
+      try { return await inbox(request, env, url.pathname.slice("/api/releases/".length)); } catch (e) { return json({ error: "failed", detail: String(e.message || e) }, 500); }
+    }
     if (url.pathname === "/api/releases") {
       const local = ["localhost", "127.0.0.1"].includes(url.hostname);
       if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);

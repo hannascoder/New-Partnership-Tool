@@ -364,6 +364,19 @@
       return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return { seed: Array.isArray(l) ? l : [] }; }, function () { return {}; });
     });
   }
+  /* Mail inbox (R4b): mails forwarded by the script in the mail box wait in the private store; read them here with the same rules. */
+  function readInbox() {
+    if (!shared.on) return;
+    fetch("/api/releases/inbox", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.mails || !j.mails.length) return;
+      var list = [], keys = [];
+      j.mails.forEach(function (m) {
+        try { var e = P.readEml(m.raw); list.push({ name: "forwarded mail", text: e.text, subject: e.subject, links: e.links }); keys.push(m.key); } catch (e) {}
+      });
+      if (list.length) addParsed(list);
+      if (keys.length) fetch("/api/releases/inbox/clear", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ keys: keys }) });
+    }, function () {});
+  }
   function init(start) {
     start = start || {};
     items = start.shared ? start.shared : load();
@@ -389,7 +402,7 @@
       ready = true;
       return computeAll(function (t) { lt.textContent = t; });
     }).catch(function (e) { ready = false; $("relNote").textContent = "The partner lists could not be loaded (" + e.message + "). The videos are shown without partner suggestions. Reload the page to try again."; })
-      .then(function () { $("relLoader").remove(); $("relFrames").hidden = false; draw(); });
+      .then(function () { $("relLoader").remove(); $("relFrames").hidden = false; draw(); readInbox(); });
     window.PFR = { items: function () { return items; }, cfg: cfg, add: addParsed, draw: draw };   // for tests and the next steps
   }
   fetch("data/releases.json").then(function (r) { return r.json(); }).then(function (c) { cfg = c; return firstVisit(); }).then(init)
