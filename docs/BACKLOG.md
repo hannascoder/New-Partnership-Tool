@@ -50,3 +50,5 @@ Same filters as media (country, region, topics, language); NGOs only get a new o
 - "Wrong topic?" link on every card; the owner decides.
 - Excel export of the keyword lists for review.
 - Target audience: Wikidata "intended public" (P2360); audience words on About pages (T3).
+
+- **One export-row code** (04.12.2026): `site/assets/releases-match.js` has a copy of `exportRow` from `finder.js`. Move both into one shared file (e.g. `finder-rows.js`) so a change in the export columns is made once.

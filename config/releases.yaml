@@ -49,3 +49,33 @@ merge:
               this, through, those, very, were, what, when, where, which, while, will, with, would, your, video,
               videos, united, nations, week, explainer, feature, news, release, contact, comes, next, last,
               whose, each, many, every, between, around, across, within, years, year, make, makes, made]
+
+# --- recommendations (step R2, owner 04.12.2026) -------------------------------------------------------------------
+# For every video the tool reads country and topics from title + description (same rules as "Start from a UN mail
+# or text", config/dropin.yaml) and ranks media and NGOs. Computed in the browser every time, so the lists follow the
+# data and the other videos.
+recommend:
+  max_media: 10
+  max_ngo: 10
+  addon_max: 5            # "reporting on it right now" (GDELT): at most this many extra media, on a button click
+  max_per_country: 3      # when the video names no country: at most this many from one country (variety)
+  max_per_named_country: 6    # ... and from a country the video is about (the rest: outlets that reach it, variety)
+  topic_points: { 1: 4, 2: 3, 3: 1 }     # topic strength 1 main focus / 2 own section / 3 covers it
+  topic_rank_weight: [1, 0.6, 0.4]       # first, second, third topic found in the video
+  country_based: 5        # outlet is based in a country the video is about
+  country_reach: 3        # outlet reaches it (broadcast area) / NGO is active there
+  country_region: 1.5     # outlet is based in the same UN sub-region as a country of the video (e.g. Western Asia)
+  language_match: 1       # outlet language is one of the video languages (English + subtitles)
+  language_subtitle: 1.5  # ... a non-English subtitle language: this much instead
+  language_unknown: -0.5  # outlet without language information
+  tier_bonus: { well_known: -0.5, mid: 0.5, small: 0.5, mini: 0, micro: 0 }   # owner: not always the biggest outlets
+  prominence_weight: 0.1  # media only: a little credit for better-known outlets (field p, 0.25-7)
+  topic_only_factor: 0.5  # the video names a country: partners with only the topic count half
+  country_only_factor: 0.6   # ... partners with only the country count 60 %
+  contact: 1              # has an e-mail address or contact page
+  verified: 0.5           # found in 2 or more sources
+  active: 0.5             # recent article date found
+  un_partner: 1           # NGO: existing UN partner (ECOSOC status or UN Geneva)
+  min_score: 2            # below this a partner is not suggested (fewer than 10 is fine)
+# names of subtitle languages in the mails that differ from the language list
+language_aliases: { kiswahili: swa, swahili: swa, chinese: zho, mandarin: zho, farsi: fas, persian: fas }

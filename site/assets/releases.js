@@ -62,7 +62,7 @@
       items = m.items; added += m.added; updated += m.updated; merged += m.merged; seen += r.items.length;
     });
     var saved = save();
-    draw();
+    refresh();
     var parts = [seen + " video" + (seen === 1 ? "" : "s") + " read: " + added + " new" + (updated ? ", " + updated + " already known (updated)" : "") + (merged ? ", " + merged + " matched with the other kind of mail" : "") + "."];
     if (bad.length) parts.push("Not recognised as a UN Video mail: " + bad.join(", ") + ".");
     if (!saved) parts.push("The browser could not store the videos; they are lost when you close this page.");
@@ -81,6 +81,28 @@
     });
   }
 
+  /* ---------- partner lists (releases-match.js) ---------- */
+  var M = window.PartnerReleasesMatch, ready = false, RES = {}, EXTRA = {}, ALSO = {}, ADDON_MSG = {};
+  function recKey(it) { return it.id + "|" + it.title + "|" + (it.subtitles || []).join(","); }
+  function tick() { return new Promise(function (r) { setTimeout(r, 0); }); }
+  function computeAll(progress) {   // one video after the other, so the page stays usable
+    var todo = items.filter(function (it) { return !RES[it.id] || RES[it.id].key !== recKey(it); }), n = 0;
+    var chain = Promise.resolve();
+    todo.forEach(function (it) {
+      chain = chain.then(tick).then(function () {
+        var r = M.recommend(it, cfg.recommend); r.key = recKey(it); RES[it.id] = r; n++;
+        if (progress) progress("Finding partners for the videos (" + n + " of " + todo.length + ") …");
+      });
+    });
+    return chain.then(function () {
+      ALSO = {};   // partner id -> titles of the videos it is suggested for
+      items.forEach(function (it) {
+        var r = RES[it.id]; if (!r) return;
+        r.media.concat(r.ngos).forEach(function (c) { (ALSO[c.o.i] || (ALSO[c.o.i] = [])).push(it); });
+      });
+    });
+  }
+
   /* ---------- drawing ---------- */
   function fromDate() { return $("relFrom").value || P.addDays(today, -(cfg.default_days || 14)); }
   function toDate() { return $("relTo").value || ""; }
@@ -93,60 +115,115 @@
     if (to && it.date > to) return false;
     return true;
   }
-  function row(dl, k, v) {
-    if (v == null || v === "" || (v.nodeType == null && Array.isArray(v) && !v.length)) return;
-    dl.appendChild(el("dt", "", k)); var dd = el("dd"); if (v.nodeType) dd.appendChild(v); else dd.textContent = Array.isArray(v) ? v.join(", ") : v; dl.appendChild(dd);
+  function linkTo(href, text) { var a = el("a", "", text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; }
+  function partnerRow(o, why, it, note, url) {
+    var i = M.info(o), li = el("li", "rel-p");
+    var l1 = el("div", "rel-p1"); l1.appendChild(el("b", "", i.name)); l1.appendChild(el("span", "rel-p-c", i.country)); li.appendChild(l1);
+    var texts = (why || []).map(M.whyText).filter(Boolean);
+    if (note) texts.push(note);
+    if (texts.length) li.appendChild(el("div", "rel-p2", texts.join(" · ")));
+    var l3 = el("div", "rel-p3"), parts = [];
+    if (i.email) { var a = el("a", "", i.email); a.href = "mailto:" + i.email; parts.push(a); }
+    else if (i.contact && /^https?:/i.test(i.contact)) parts.push(linkTo(i.contact, "Contact page"));
+    if (i.website && /^https?:|^[\w.-]+\.[a-z]{2,}/i.test(i.website)) parts.push(linkTo(/^https?:/i.test(i.website) ? i.website : "http://" + i.website, "Website"));
+    if (url && /^https?:/i.test(url)) parts.push(linkTo(url, "Article"));
+    parts.forEach(function (x, k) { if (k) l3.appendChild(document.createTextNode(" · ")); l3.appendChild(x); });
+    var also = (ALSO[o.i] || []).filter(function (v) { return v.id !== it.id; });
+    if (also.length) l3.appendChild(el("span", "rel-also", (parts.length ? " · " : "") + "Also suggested for: " + also.slice(0, 3).map(function (v) { return v.title.length > 40 ? v.title.slice(0, 38) + "…" : v.title; }).join("; ") + (also.length > 3 ? " (+" + (also.length - 3) + ")" : "")));
+    if (l3.childNodes.length) li.appendChild(l3);
+    return li;
+  }
+  function partnerBox(it, kind) {   // kind: "media" | "ngos"
+    var res = RES[it.id], d = el("details", "rel-pbox");
+    var list = res ? res[kind] : [], extra = kind === "media" ? (EXTRA[it.id] || []) : [];
+    var s = el("summary", "", (kind === "media" ? "Media" : "NGOs") + (res ? " (" + (list.length + extra.length) + ")" : ""));
+    d.appendChild(s);
+    if (!res) { d.appendChild(el("p", "hint", "The partner lists are not available (the data could not be loaded).")); return d; }
+    var ul = el("ul", "rel-plist");
+    list.forEach(function (c) { ul.appendChild(partnerRow(c.o, c.why, it)); });
+    extra.forEach(function (x) { ul.appendChild(partnerRow(x.o, [["recent", x.note]], it, "", x.url)); });
+    if (!list.length && !extra.length) ul.appendChild(el("li", "rel-empty", "No " + (kind === "media" ? "outlet" : "NGO") + " fits this video well enough."));
+    d.appendChild(ul);
+    if (kind === "media") {
+      var box = el("div", "rel-addon"), b = el("button", "btn-quiet", "Also: outlets reporting on it right now (live)"); b.type = "button";
+      var msg = el("span", "hint", ADDON_MSG[it.id] || "");
+      b.addEventListener("click", function () {
+        b.disabled = true; msg.textContent = " Asking the open news database GDELT … (a few seconds)";
+        M.addon(it, res, cfg.recommend).then(function (r) {
+          EXTRA[it.id] = r.list; ADDON_MSG[it.id] = r.list.length ? "" : " Nothing new found: no other outlet of the lists wrote about it in the last 7 days.";
+          d.dataset.open = "1"; draw();
+        }, function (e) { msg.textContent = " " + e.message; b.disabled = false; });
+      });
+      box.appendChild(b); box.appendChild(msg); box.appendChild(el("p", "hint", "Sends only search words (country and topic words) to gdeltproject.org from your browser, not the text of the video."));
+      d.appendChild(box);
+    }
+    return d;
+  }
+  function exportBox(it) {
+    var res = RES[it.id], d = el("details", "rel-exp"); d.appendChild(el("summary", "", "Export"));
+    var row = el("div", "rel-exp-row");
+    [["pdf", "PDF"], ["xlsx", "Excel"], ["docx", "Word"]].forEach(function (f) {
+      var b = el("button", "btn-quiet", f[1]); b.type = "button";
+      b.addEventListener("click", function () {
+        var what = { media: $("relShowMedia").checked, ngos: $("relShowNgo").checked };
+        if (!what.media && !what.ngos) { say("Tick Media or NGOs to export.", true); return; }
+        var old = b.textContent; b.textContent = "…"; b.disabled = true;
+        window.PartnerExport.download(f[0], M.exportList(it, res, what, EXTRA[it.id]), { orientation: $("relPortrait").checked ? "portrait" : "landscape" })
+          .catch(function (e) { say("The file could not be made (" + (e && e.message || "unknown error") + ").", true); })
+          .then(function () { b.textContent = old; b.disabled = false; });
+      });
+      row.appendChild(b);
+    });
+    d.appendChild(row);
+    return d;
   }
   function card(it) {
     var li = el("li", "rel-card"), st = P.status(it, today);
+    li.dataset.vid = it.id;
     var top = el("div", "rel-top");
     top.appendChild(el("span", "rel-type", it.type || it.typeLabel || "Video"));
-    var d = el("span", "rel-date" + (it.date ? "" : " tbd"), it.date ? P.niceDate(it.date) : "Date: TBD");
-    top.appendChild(d);
+    top.appendChild(el("span", "rel-date" + (it.date ? "" : " tbd"), it.date ? P.niceDate(it.date) : "Date: TBD"));
     if (st === "coming" && it.date) { var n = P.daysBetween(it.date, today); top.appendChild(el("span", "rel-src", "in " + n + " day" + (n === 1 ? "" : "s"))); }
-    top.appendChild(el("span", "rel-src", it.source === "both" ? "Daily mail + list" : it.source === "daily" ? "Daily mail" : "List"));
+    top.appendChild(el("span", "rel-src", it.source === "both" ? "Mail + list" : it.source === "daily" ? "Mail" : "List"));
     if (it.occasion) top.appendChild(el("span", "rel-src", it.occasion));
+    var rm = el("button", "rel-x", "×"); rm.type = "button"; rm.title = "Remove this video"; rm.setAttribute("aria-label", "Remove this video");
+    rm.addEventListener("click", function () { items = items.filter(function (x) { return x !== it && x.id !== it.id; }); delete RES[it.id]; save(); draw(); });
+    top.appendChild(rm);
     li.appendChild(top);
     li.appendChild(el("h4", "", it.title));
-    if (it.description) li.appendChild(el("p", "rel-desc", it.description));
-    var dl = el("dl", "rel-rows");
-    row(dl, "Length", (it.lengths || []).join(" and "));
-    row(dl, "Format", (it.formats || []).join(" + "));
-    row(dl, "Subtitles", it.subtitles || []);
-    if (it.links && it.links.length) {
-      var span = el("span");
-      it.links.forEach(function (l, i) {
-        if (i) span.appendChild(document.createTextNode(", "));
-        if (l.url && /^https?:/i.test(l.url)) { var a = el("a", "", l.label); a.href = l.url; a.target = "_blank"; a.rel = "noopener"; span.appendChild(a); }
-        else span.appendChild(document.createTextNode(l.label));
-      });
-      row(dl, "Published on", span);
+    if (it.description) {
+      var ds = el("p", "rel-desc", it.description); ds.title = "Click to read all";
+      ds.addEventListener("click", function () { ds.classList.toggle("open"); });
+      li.appendChild(ds);
     }
+    var facts = [(it.lengths || []).join(" + "), (it.formats || []).join(" + "), (it.subtitles || []).length ? "Subtitles: " + it.subtitles.join(", ") : ""].filter(Boolean);
+    var meta = el("p", "rel-meta"); if (facts.length) meta.appendChild(document.createTextNode(facts.join(" · ")));
+    (it.links || []).forEach(function (l, k) {
+      meta.appendChild(document.createTextNode((facts.length || k ? " · " : "")));
+      if (l.url && /^https?:/i.test(l.url)) meta.appendChild(linkTo(l.url, l.label)); else meta.appendChild(document.createTextNode(l.label));
+    });
     var c = it.contact || {};
     if (c.email || c.name) {
-      var cs = el("span");
-      if (c.name) cs.appendChild(document.createTextNode(c.name + (c.email ? " – " : "")));
-      if (c.email) { var ma = el("a", "", c.email); ma.href = "mailto:" + c.email; cs.appendChild(ma); }
-      row(dl, "Contact", cs);
+      meta.appendChild(document.createTextNode(meta.childNodes.length ? " · Contact: " : "Contact: "));
+      if (c.name) meta.appendChild(document.createTextNode(c.name + (c.email ? " " : "")));
+      if (c.email) { var ma = el("a", "", c.email); ma.href = "mailto:" + c.email; meta.appendChild(ma); }
     }
-    if (it.listTitle && it.listTitle !== it.title) row(dl, "Title in the list", it.listTitle + (it.listDate ? " (planned " + P.niceDate(it.listDate) + ")" : ""));
-    li.appendChild(dl);
-    if (st === "released" && !it.fromDaily) li.appendChild(el("p", "rel-warn", "Only the list was read so far: length, format and links are missing until the daily mail of this video is added."));
+    if (meta.childNodes.length) li.appendChild(meta);
+    if (it.listTitle && it.listTitle !== it.title) li.appendChild(el("p", "rel-meta", "Title in the list: " + it.listTitle + (it.listDate ? " (planned " + P.niceDate(it.listDate) + ")" : "")));
+    if (st === "released" && !it.fromDaily) li.appendChild(el("p", "rel-warn", "Only the list was read: length, format and links are missing until the daily mail is added."));
     else if (st === "released" && it.fromDaily && !(it.links && it.links.length)) li.appendChild(el("p", "rel-warn", "The mail has no publication link yet."));
-    if (st === "coming" && !it.date) li.appendChild(el("p", "rel-warn", "No release date yet (TBD)."));
-    var stubs = el("div", "rel-stubs");
-    ["Partners (max. 10 media)", "NGOs (max. 10)"].forEach(function (t) {
-      var dt = el("details"); dt.appendChild(el("summary", "", t)); dt.appendChild(el("p", "hint", "Recommendations follow in the next step (R2).")); stubs.appendChild(dt);
-    });
-    li.appendChild(stubs);
-    var act = el("div", "rel-actions"), rm = el("button", "btn-quiet", "Remove this video"); rm.type = "button";
-    rm.addEventListener("click", function () { items = items.filter(function (x) { return x !== it && x.id !== it.id; }); save(); draw(); });
-    act.appendChild(rm); li.appendChild(act);
+    var res = RES[it.id];
+    if (res) { var rt = M.readText(res.read); li.appendChild(el("p", "rel-meta rel-read", rt ? "Partners chosen for: " + rt : "No country or topic found in the text: no partners suggested.")); }
+    var boxes = el("div", "rel-pboxes");
+    if ($("relShowMedia").checked) boxes.appendChild(partnerBox(it, "media"));
+    if ($("relShowNgo").checked) boxes.appendChild(partnerBox(it, "ngos"));
+    if (res && boxes.childNodes.length) boxes.appendChild(exportBox(it));
+    if (boxes.childNodes.length) li.appendChild(boxes);
     return li;
   }
   function fill(ul, list, emptyText) {
     ul.textContent = "";
-    if (!list.length) { var li = el("li", "rel-empty", emptyText); ul.appendChild(li); return; }
+    if (!list.length) { ul.appendChild(el("li", "rel-empty", emptyText)); return; }
     list.forEach(function (it) { ul.appendChild(card(it)); });
   }
   function drawTypes() {
@@ -160,17 +237,29 @@
     });
   }
   function draw() {
-    var rel = [], com = [];
+    var rel = [], com = [], openIds = {};
+    Array.prototype.forEach.call(document.querySelectorAll(".rel-card"), function (c) {   // keep opened lists open
+      Array.prototype.forEach.call(c.querySelectorAll("details.rel-pbox"), function (d, k) { if (d.open) openIds[c.dataset.vid + "|" + k] = 1; });
+    });
     items.forEach(function (it) { if (!visible(it)) return; (P.status(it, today) === "released" ? rel : com).push(it); });
     rel.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : a.title < b.title ? -1 : 1; });
     com.sort(function (a, b) { if (!a.date && !b.date) return 0; if (!a.date) return 1; if (!b.date) return -1; return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     fill($("relReleased"), rel, items.length ? "No released video in this date range." : "Nothing yet. Add the daily mails above.");
     fill($("relComing"), com, items.length ? "No upcoming video in this date range." : "Nothing yet. Add the bi-weekly list above: its upcoming videos appear here.");
+    Array.prototype.forEach.call(document.querySelectorAll(".rel-card"), function (c) {
+      Array.prototype.forEach.call(c.querySelectorAll("details.rel-pbox"), function (d, k) { if (openIds[c.dataset.vid + "|" + k] || (d.dataset.open === "1")) d.open = true; });
+    });
     $("relN1").textContent = "(" + rel.length + ")"; $("relN2").textContent = "(" + com.length + ")";
     $("relClear").hidden = !items.length;
     drawTypes();
     var def = !$("relTo").value && $("relFrom").value === P.addDays(today, -(cfg.default_days || 14));
     $("relNote").textContent = def ? "Released shows the last " + (cfg.default_days || 14) + " days. Change “From” and “To” to look further back." : "";
+  }
+  /* after new videos were added: find their partners, then draw */
+  function refresh() {
+    draw();
+    if (!ready) return Promise.resolve();
+    return computeAll(function (t) { $("relNote").textContent = t; }).then(draw);
   }
 
   /* First visit only: show the example videos (data/releases-seed.json, see docs/RELEASES_PLAN.md).
@@ -196,7 +285,14 @@
     ["dragleave", "drop"].forEach(function (ev) { dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.remove("over"); }); });
     dz.addEventListener("drop", function (e) { if (e.dataTransfer && e.dataTransfer.files.length) readAll(e.dataTransfer.files, ""); });
     $("relClearText").addEventListener("click", function () { $("relText").value = ""; $("relFiles").value = ""; say(""); });
-    draw();
+    ["relShowMedia", "relShowNgo"].forEach(function (id) { $(id).addEventListener("change", draw); });
+    // the yellow partner pages are shown while the partner lists load; then the frames appear
+    var lt = $("relLoaderText");
+    M.load(function (t) { lt.textContent = t; }).then(function () {
+      ready = true;
+      return computeAll(function (t) { lt.textContent = t; });
+    }).catch(function (e) { ready = false; $("relNote").textContent = "The partner lists could not be loaded (" + e.message + "). The videos are shown without partner suggestions. Reload the page to try again."; })
+      .then(function () { $("relLoader").remove(); $("relFrames").hidden = false; draw(); });
     window.PFR = { items: function () { return items; }, cfg: cfg, add: addParsed, draw: draw };   // for tests and the next steps
   }
   fetch("data/releases.json").then(function (r) { return r.json(); }).then(function (c) { cfg = c; return firstVisit(); }).then(init)

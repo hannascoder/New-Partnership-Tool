@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Partner Finder – UN Video releases</title>
-<link rel="stylesheet" href="assets/atlas.css">
-<link rel="stylesheet" href="assets/finder.css">
-<link rel="stylesheet" href="assets/releases.css">
+<link rel="stylesheet" href="assets/atlas.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/finder.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/releases.css?v=2026-12-04b">
 </head>
 <body data-mode="releases">
 <a class="skip-link" href="#relResults">Skip to results</a>
@@ -59,24 +59,47 @@
     <label>To <input type="date" id="relTo"></label>
     <button class="btn-quiet" id="relReset" type="button">Last 14 days</button>
     <span class="rel-types" id="relTypes" role="group" aria-label="Type"></span>
+    <span class="rel-show" role="group" aria-label="Show partners"><b>Show</b>
+      <label><input type="checkbox" id="relShowMedia" checked> Media</label>
+      <label><input type="checkbox" id="relShowNgo" checked> NGOs</label>
+      <label title="Export files in portrait format"><input type="checkbox" id="relPortrait"> Portrait export</label></span>
     <span class="rel-spacer"></span>
     <button class="btn-quiet" id="relClear" type="button" hidden>Remove all videos</button>
   </section>
   <p class="hint" id="relNote"></p>
 
   <div id="relResults">
-    <section class="rel-frame" aria-labelledby="relH1">
-      <h3 id="relH1">Released <span class="rel-count" id="relN1"></span></h3>
-      <ul class="rel-cards" id="relReleased"></ul>
-    </section>
-    <section class="rel-frame" aria-labelledby="relH2">
-      <h3 id="relH2">Coming soon <span class="rel-count" id="relN2"></span></h3>
-      <ul class="rel-cards" id="relComing"></ul>
-    </section>
+    <div class="loader sketch" id="relLoader">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="pb-wobble" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="1" result="n"><animate attributeName="seed" values="1;4;7;10" dur="0.5s" calcMode="discrete" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+      <div class="pb-stage" aria-hidden="true"><div class="pb-book">
+          <div class="pb-back pb-back-l"></div><div class="pb-back pb-back-r"></div>
+          <div class="pb-page pb-l"></div><div class="pb-page pb-r"></div>
+          <div class="pb-leaf" style="--i:0"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+          <div class="pb-leaf" style="--i:1"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+          <div class="pb-leaf" style="--i:2"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+          <div class="pb-leaf" style="--i:3"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+          <div class="pb-leaf" style="--i:4"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+          <div class="pb-leaf" style="--i:5"><div class="pb-face pb-page"></div><div class="pb-face pb-page pb-face-back"></div></div>
+      </div></div>
+      <p class="pb-text" id="relLoaderText" role="status" aria-live="polite">Loading the partner lists …</p>
+    </div>
+    <div class="rel-frames" id="relFrames" hidden>
+      <section class="rel-frame" aria-labelledby="relH1">
+        <h3 id="relH1">Released <span class="rel-count" id="relN1"></span></h3>
+        <ul class="rel-cards" id="relReleased"></ul>
+      </section>
+      <section class="rel-frame" aria-labelledby="relH2">
+        <h3 id="relH2">Coming soon <span class="rel-count" id="relN2"></span></h3>
+        <ul class="rel-cards" id="relComing"></ul>
+      </section>
+    </div>
   </div>
-  <p class="hint">The videos are kept in this browser only (the mails are internal and are not stored on the website).</p>
+  <p class="hint">The videos are kept in this browser only. Partner lists are computed here from the same data as the Media and NGO pages; they change when the data or your videos change.</p>
 </main>
-<script src="assets/releases-parse.js"></script>
-<script src="assets/releases.js"></script>
+<script src="assets/finder-dropin.js?v=2026-12-04b"></script>
+<script src="assets/finder-export.js?v=2026-12-04b"></script>
+<script src="assets/releases-parse.js?v=2026-12-04b"></script>
+<script src="assets/releases-match.js?v=2026-12-04b"></script>
+<script src="assets/releases.js?v=2026-12-04b"></script>
 </body>
 </html>
