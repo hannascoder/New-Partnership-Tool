@@ -173,20 +173,22 @@
     $("relNote").textContent = def ? "Released shows the last " + (cfg.default_days || 14) + " days. Change “From” and “To” to look further back." : "";
   }
 
-  /* First visit only: show the videos whose date is already reached (public, already published); see docs/RELEASES_PLAN.md */
+  /* First visit only: show the example videos (data/releases-seed.json, see docs/RELEASES_PLAN.md).
+     Also when an earlier visit stored an EMPTY list (e.g. after a text that was not recognised); not after "Remove all videos". */
+  var SEEDED = "pf-releases-seeded";
   function firstVisit() {
-    var had = false; try { had = localStorage.getItem(KEY) !== null; } catch (e) { had = true; }
-    if (had) return Promise.resolve([]);
+    var skip = false; try { skip = localStorage.getItem(SEEDED) !== null || load().length > 0; } catch (e) { skip = true; }
+    if (skip) return Promise.resolve([]);
     return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return Array.isArray(l) ? l : []; }, function () { return []; });
   }
   function init(seed) {
     items = load();
-    if (!items.length && seed && seed.length) { items = seed; save(); }
+    if (!items.length && seed && seed.length) { items = seed; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} }
     $("relFrom").value = P.addDays(today, -(cfg.default_days || 14));
     $("relReset").textContent = "Last " + (cfg.default_days || 14) + " days";
     ["relFrom", "relTo"].forEach(function (id) { $(id).addEventListener("change", draw); });
     $("relReset").addEventListener("click", function () { $("relFrom").value = P.addDays(today, -(cfg.default_days || 14)); $("relTo").value = ""; draw(); });
-    $("relClear").addEventListener("click", function () { if (confirm("Remove all videos from this browser?")) { items = []; save(); draw(); say(""); } });
+    $("relClear").addEventListener("click", function () { if (confirm("Remove all videos from this browser?")) { items = []; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} draw(); say(""); } });
     $("relRead").addEventListener("click", function () { readAll($("relFiles").files, $("relText").value); });
     $("relFiles").addEventListener("change", function () { if (this.files.length) readAll(this.files, $("relText").value); });
     var dz = $("relDrop");
