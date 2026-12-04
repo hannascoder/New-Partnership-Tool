@@ -65,3 +65,8 @@ sentence (two variants: with / without "long-term content partnership"); "With t
 - Preview link: Released = link from the mail (YouTube / Web TV); Coming soon = yellow gap `[link]`.
 - Type of list items: guessed only from clear title words (config/releases.yaml `type_guess`).
 - The bi-weekly list is a mail (pasted text or PDF); the owner drops it every 2 weeks if forwarding does not work.
+
+## Example data on first visit (04.12.2026)
+`site/data/releases-seed.json` = one-time example (generated once from the owner's first mails): only videos whose date is reached
+(already public). Future and undated list entries stay out of the repository (public); they live in the owner's browser until R4
+(private storage). Not part of the automatic update; R4 replaces it.

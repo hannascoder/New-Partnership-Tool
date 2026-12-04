@@ -2,17 +2,20 @@
 .rel-wrap { max-width: 1100px; margin: 0 auto; padding: 16px; }
 .rel-h { margin: 4px 0 6px; }
 .rel-intro { font-size: 13px; margin-top: 0; }
-.rel-add { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 16px; margin: 12px 0; }
-.rel-add summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
-.rel-add-body { padding: 8px 0 8px; }
-.rel-drop { border: 2px dashed var(--border); border-radius: var(--radius); padding: 14px; text-align: center; background: var(--bg); }
+.rel-add { border-left: 4px solid var(--un-blue); margin: 10px 0 12px; }
+.rel-add > summary { padding: 9px 0; }
+.rel-add-grid { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 10px; align-items: stretch; }
+.rel-add textarea { resize: vertical; min-height: 72px; }
+.rel-drop { border: 2px dashed var(--border); border-radius: var(--r-sm); padding: 8px 10px; text-align: center; background: var(--bg);
+            display: flex; flex-direction: column; justify-content: center; gap: 2px; font-size: 13px; }
 .rel-drop.over { border-color: var(--un-blue); background: var(--accent-soft); }
-.rel-drop p { margin: 4px 0; }
-.rel-file { color: var(--un-blue-dark); text-decoration: underline; cursor: pointer; }
+.rel-drop .hint { margin: 0; }
+.rel-file { color: var(--un-blue-dark); text-decoration: underline; cursor: pointer; font-size: 13px; }
 .rel-file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .rel-file:focus-within { outline: 2px solid var(--un-blue-ink); outline-offset: 2px; }
-.rel-add textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 13px; padding: 8px; border: 1px solid var(--border); border-radius: var(--r-sm); }
-.rel-add-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+.rel-add .dropin-actions { align-items: center; flex-wrap: wrap; }
+.rel-add > .hint { margin: 8px 0 0; }
+@media (max-width: 700px) { .rel-add-grid { grid-template-columns: 1fr; } }
 .rel-msg { font-size: 13px; }
 .rel-msg.bad { color: var(--danger); }
 .rel-bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; background: var(--surface); border: 1px solid var(--border);
