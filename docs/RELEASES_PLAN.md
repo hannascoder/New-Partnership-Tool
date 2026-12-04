@@ -1,6 +1,6 @@
 # Releases page: "New and upcoming UN Video releases" (plan, owner 04.12.2026)
 
-Status: R1 built 04.12.2026 (see CHANGELOG). R2-R4 not built yet.
+Status: R1 and R2 built 04.12.2026 (see CHANGELOG). R3-R4 not built yet.
 
 ## Idea
 A subpage of the media area (own page `site/releases.html`, linked from the Media page; NOT a third switch at the top).
@@ -71,3 +71,10 @@ sentence (two variants: with / without "long-term content partnership"); "With t
 The owner agreed (04.12.2026) that this list may be in the public repository, so it contains future and undated entries too.
 This is a one-off decision for this list: later lists and mails stay out of the repository until R4 (private storage).
 Not part of the automatic update; R4 replaces it.
+
+## R2 (built 04.12.2026): how the lists are made
+Owner's wishes: layout with Released and Coming soon side by side, slimmer boxes, the yellow pages as loading screen, 10 media + 10 NGOs,
+Media / NGO tick boxes, export, "also suggested for", live add-on 2-5 media (GDELT). Rules and numbers: `config/releases.yaml` `recommend`.
+Done when: the owner finds the lists sensible for several real videos (they are tunable in the config, no code change).
+Idea for R3 (from the owner's UNIFIL mails): the personal sentence of the mail can name the partner's country as a troop-contributing
+country; a config table keyword -> countries (e.g. UNIFIL -> IDN, MYS, IND, GHA ...) could also raise such partners in the list.

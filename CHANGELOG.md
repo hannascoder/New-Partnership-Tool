@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-04 (evening): UN Video releases, step R2 = partner recommendations + export
+- Layout: **Released** and **Coming soon** now stand side by side (one column on small screens); cards are much slimmer
+  (description 2 lines, one line of facts, three small boxes in a row: Media, NGOs, Export).
+- While the partner lists load, the yellow "DGC Partner Pages" book of the media page is shown (with the progress).
+- Every video gets up to **10 media and 10 NGOs** (`site/assets/releases-match.js`, settings `config/releases.yaml` `recommend`):
+  country and topics are read from title + description with the rules of "Start from a UN mail or text"; ranking by topic
+  strength, country (based in > reaches / active in > same UN sub-region), language (English + the subtitle languages of the
+  mail; an outlet that cannot use any of them is left out), a little credit for mid-size outlets (not only the biggest),
+  contact, verified, active, existing UN partner (NGOs). State-controlled media, non-news channels and dead websites are left out;
+  one entry per website; at most 3 per country (6 from the country the video is about). Fewer than 10 is fine.
+- Each card says "Partners chosen for: ..." (what was found in the text) and each partner why it fits. A partner that is
+  suggested for several videos shows "Also suggested for: ...". Lists are computed in the browser each time, so they follow the
+  data and the other videos.
+- Tick boxes **Media / NGOs** at the top; **Export** per video as PDF, Excel or Word (same columns as the other pages; media and
+  NGOs in one file; "Portrait export" box).
+- Button "Also: outlets reporting on it right now (live)": up to 5 extra media that wrote about it in the last 7 days (GDELT,
+  only search words are sent; same rules as stage 2 of "Start from a UN mail or text").
+- Open: the export-row code is a copy of the one in `finder.js` (to be merged into one file later, see docs/BACKLOG.md); the
+  quality of the lists depends on the topic data (some small outlets are classed as specialists).
+
 ## 2026-12-04: new page "UN Video releases" (step R1 of docs/RELEASES_PLAN.md)
 - `site/releases.html`: second page under Media (line "Search media | New & upcoming UN Video releases" under the header).
   Two frames, **Released** and **Coming soon**; every video is a card (type, date, title, description, length, format,
