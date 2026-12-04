@@ -245,12 +245,12 @@
     // title and description
     var title = "", desc = "", ti = 0;
     if (subjTitle) {
-      var acc = "";
+      var acc = "", found = false;
       for (ti = 0; ti < block.length; ti++) {
         acc += (acc ? " " : "") + block[ti];
-        if (sameText(dedupeRepeat(acc), subjTitle)) { ti++; break; }
-        if (ti === block.length - 1) ti = 0;   // no line group fits the subject: nothing is cut off
+        if (sameText(dedupeRepeat(acc), subjTitle)) { ti++; found = true; break; }
       }
+      if (!found) ti = 0;   // no line group fits the subject: nothing is cut off (was an endless loop)
       title = subjTitle;
       desc = block.slice(ti).join(" ");
     } else if (block.length) {

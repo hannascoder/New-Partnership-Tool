@@ -344,3 +344,4 @@ Easier to use
 
 ## 2026-12-04 (R4b)
 - Releases: mail inbox in the Worker (`/api/releases/ingest`, `inbox`, `inbox/clear`), page reads forwarded mails on opening; Apps Script `tools/releases-mail-forward.gs`.
+- Fixed an endless loop in the daily-mail reader when the subject line did not match any line of the mail.
