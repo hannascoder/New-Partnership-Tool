@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-03T04:36:09Z  |  items in the site data: 9480
+Fetched: 2026-12-04T05:54:25Z  |  items in the site data: 9690
 
 ## Google Fact Check Tools API
-- {'items': 346, 'requests': 2021, 'errors': [], 'max_age_days': 14}
+- {'items': 326, 'requests': 1927, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,8 +13,8 @@ Fetched: 2026-12-03T04:36:09Z  |  items in the site data: 9480
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | yes | 20 |  |
-| BOOM | yes | 4 |  |
+| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
+| BOOM | yes | 5 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
@@ -33,12 +33,12 @@ Fetched: 2026-12-03T04:36:09Z  |  items in the site data: 9480
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-03T04:41:45Z | UN articles in the last 12 months: 2443
+Fetched: 2026-12-04T06:01:43Z | UN articles in the last 12 months: 2488
 
 | Source | Works | Items | Note |
 |---|---|---|---|
 | UN News (en) | yes | 30 |  |
-| UN News (fr) | yes | 30 |  |
+| UN News (fr) | NO | 0 | not well-formed (invalid token): line 54, column 166 |
 | UN News (es) | yes | 30 |  |
 | UN News (ar) | yes | 30 |  |
 | UN News (ru) | yes | 30 |  |
@@ -48,7 +48,7 @@ Fetched: 2026-12-03T04:41:45Z | UN articles in the last 12 months: 2443
 | UN News (sw) | yes | 30 |  |
 | UN Verified (en) | NO | 0 | failed after 2 tries: https://shareverified.org/feed/ (<urlopen error [Errno -2] Name or service not known>) (searched on 2026-11-17, next search later) |
 | UN Press (en) | yes | 10 |  |
-| WHO (en) | yes | 83 |  |
+| WHO (en) | NO | 0 | failed after 2 tries: https://www.who.int/rss (HTTP Error 404: Not Found) |
 | WHO (es) | yes | 25 |  |
 | WHO (fr) | yes | 25 |  |
 | UNICEF (en) | NO | 0 | failed after 2 tries: https://www.unicef.org/press-releases/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-17, next search later) |
@@ -68,7 +68,7 @@ Fetched: 2026-12-03T04:41:45Z | UN articles in the last 12 months: 2443
 | UN News: migrants-and-refugees (en) | yes | 30 |  |
 | UN News: peace-and-security (en) | yes | 30 |  |
 | UN News: human-rights (en) | yes | 30 |  |
-| UN News: women (en) | NO | 0 | not well-formed (invalid token): line 54, column 166 |
+| UN News: women (en) | yes | 30 |  |
 | UN News: economic-development (en) | yes | 30 |  |
 | UN News: law-and-crime-prevention (en) | yes | 30 |  |
 | UN News: culture-and-education (en) | yes | 30 |  |
@@ -96,7 +96,7 @@ Fetched: 2026-12-03T04:41:45Z | UN articles in the last 12 months: 2443
 | UN News: economic-development (fr) | yes | 30 |  |
 | UN News: law-and-crime-prevention (fr) | yes | 30 |  |
 | UN News: culture-and-education (fr) | yes | 30 |  |
-| UN News: un-affairs (fr) | NO | 0 | no items (searched on -, next search later) |
+| UN News: un-affairs (fr) | yes | 30 |  |
 | UN News: sdgs (fr) | yes | 30 |  |
 | UN News: climate-change (pt) | yes | 30 |  |
 | UN News: health (pt) | yes | 30 |  |

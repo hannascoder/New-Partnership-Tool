@@ -1,7 +1,7 @@
 {
   "source": "un_content",
-  "fetched_at": "2026-12-03T04:41:45Z",
-  "records": 1813,
+  "fetched_at": "2026-12-04T06:01:43Z",
+  "records": 1760,
   "status": {
     "UN News (en)": {
       "ok": true,
@@ -10,10 +10,10 @@
       "error": ""
     },
     "UN News (fr)": {
-      "ok": true,
-      "items": 30,
+      "ok": false,
+      "items": 0,
       "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml",
-      "error": ""
+      "error": "not well-formed (invalid token): line 54, column 166"
     },
     "UN News (es)": {
       "ok": true,
@@ -70,10 +70,10 @@
       "error": ""
     },
     "WHO (en)": {
-      "ok": true,
-      "items": 83,
+      "ok": false,
+      "items": 0,
       "url": "https://www.who.int/rss-feeds/news-english.xml",
-      "error": ""
+      "error": "failed after 2 tries: https://www.who.int/rss (HTTP Error 404: Not Found)"
     },
     "WHO (es)": {
       "ok": true,
@@ -190,10 +190,10 @@
       "error": ""
     },
     "UN News: women (en)": {
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 30,
       "url": "https://news.un.org/feed/subscribe/en/news/topic/women/feed/rss.xml",
-      "error": "not well-formed (invalid token): line 54, column 166"
+      "error": ""
     },
     "UN News: economic-development (en)": {
       "ok": true,
@@ -358,10 +358,10 @@
       "error": ""
     },
     "UN News: un-affairs (fr)": {
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 30,
       "url": "https://news.un.org/feed/subscribe/fr/news/topic/un-affairs/feed/rss.xml",
-      "error": "no items (searched on -, next search later)"
+      "error": ""
     },
     "UN News: sdgs (fr)": {
       "ok": true,

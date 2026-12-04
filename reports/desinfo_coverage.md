@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **82 of 195**. Items without a country: 1033. Topics with items: 174 of 183.
+Countries with at least one fact-check: **82 of 195**. Items without a country: 1035. Topics with items: 174 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,62 +8,62 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1212
-- India: 939
-- United States of America: 810
-- Ireland: 558
-- Brazil: 524
-- Czechia: 329
-- France: 325
-- Bangladesh: 243
-- Philippines: 203
-- Israel: 192
-- United Kingdom of Great Britain and Northern Ireland: 187
-- Austria: 171
+- Spain: 1235
+- India: 949
+- United States of America: 827
+- Ireland: 595
+- Brazil: 528
+- Czechia: 349
+- France: 326
+- Bangladesh: 263
+- Israel: 205
+- Philippines: 201
+- United Kingdom of Great Britain and Northern Ireland: 191
+- Austria: 181
+- Tunisia: 158
 - Bolivia (Plurinational State of): 151
-- Tunisia: 148
-- Ukraine: 141
-- Ecuador: 139
-- Australia: 135
-- Colombia: 134
+- Ukraine: 146
+- Ecuador: 140
+- Australia: 134
+- Colombia: 133
+- Nigeria: 118
 - Syrian Arab Republic: 115
-- Venezuela (Bolivarian Republic of): 114
-- Nigeria: 111
+- Venezuela (Bolivarian Republic of): 113
 - Portugal: 111
-- Republic of Korea: 105
-- Thailand: 105
-- Mexico: 103
-- Chile: 89
-- Serbia: 85
-- Greece: 73
+- Republic of Korea: 106
+- Thailand: 106
+- Mexico: 105
+- Chile: 90
+- Serbia: 86
+- Greece: 78
 - Sri Lanka: 69
+- Democratic Republic of the Congo: 52
 - Japan: 52
-- Democratic Republic of the Congo: 51
 - Nepal: 50
+- Albania: 47
 - Poland: 47
+- Türkiye: 46
 - North Macedonia: 46
 - Malta: 45
-- Albania: 43
-- Türkiye: 42
-- Guatemala: 35
+- Guatemala: 36
+- Argentina: 34
 - Jordan: 34
-- Argentina: 33
-- Indonesia: 32
-- State of Palestine: 30
+- Indonesia: 33
+- State of Palestine: 31
 - Germany: 26
+- Honduras: 25
 - Sweden: 24
-- Honduras: 22
+- Slovenia: 21
+- Ghana: 20
 - Cyprus: 20
-- Slovenia: 20
 - Latvia: 20
-- Ghana: 19
 - Peru: 19
-- Togo: 17
+- Togo: 18
 - Iran (Islamic Republic of): 15
 - Canada: 10
 - Liberia: 10
+- Malaysia: 9
 - Libya: 9
-- Malaysia: 8
 - China: 6
 - Saudi Arabia: 5
 - Egypt: 4
