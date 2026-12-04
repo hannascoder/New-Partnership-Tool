@@ -160,6 +160,23 @@
     rd.topics.forEach((t) => bits.push(lab(C.topics, t.id)));
     return bits.join(" · ");
   }
+
+  /* values for the mail of one partner (see releases-mail.js, config/releases_mail.yaml) */
+  function mailInfo(video, rd, o, T) {
+    const C = CFG.categories, low = (t) => String(t).toLowerCase();
+    const vt = rd.topics.map((t) => t.id), own = (o.tp || []).map((t) => t[0]);
+    const topicId = vt.find((t) => own.indexOf(t) >= 0) || vt[0] || "";
+    const topic = topicId ? low(lab(C.topics, topicId)) : "";
+    const cc = rd.countries.indexOf(o.c) >= 0 ? o.c : rd.countries[0];
+    const country = cc ? cname(cc) : "";
+    const A = T.angle_templates || {};
+    const fill = (t) => t.replace("{topic}", topic).replace("{country}", country);
+    const angle = topic && country ? fill(A.country_topic) : topic ? fill(A.topic) : country ? fill(A.country) : "";
+    const phrase = [topic, country && "in " + country].filter(Boolean).join(" ") || "";
+    const max = T.subject_max_title || 70;
+    const subjectTopic = video.title.length <= max ? video.title : (topic || country || video.title);
+    return { angle: angle, topicPhrase: phrase, subjectTopic: subjectTopic };
+  }
   const info = (o) => ({
     id: o.i, name: o.n, country: cname(o.c), ng: !!o.ng, email: o.em || "", contact: o.cp || "", website: o.ww ? "" : o.w || "",
     languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "),
@@ -261,5 +278,5 @@
     return { query: q, list: list.slice(0, S.addon_max).map((x) => ({ o: x.o, note: "Wrote about it recently: " + (x.title || x.url) + (x.date ? " (" + x.date + ")" : ""), url: x.url })) };
   }
 
-  window.PartnerReleasesMatch = { load, recommend, info, whyText, readText, exportList, addon, cfg: () => CFG };
+  window.PartnerReleasesMatch = { load, recommend, info, whyText, readText, mailInfo, exportList, addon, cfg: () => CFG };
 })();

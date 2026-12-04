@@ -334,3 +334,7 @@ Easier to use
 
 ## 2026-11-03 – 2026-11-05
 - Steps 0–3: private repository and login, configuration, data sources, merging.
+
+## 2026-12-04 (R3)
+- Releases page: mail draft per video and partner (preview, .eml download, copy, ZIP of all); template in `config/releases_mail.yaml`.
+- Releases page: the "Contact: name e-mail" line was removed from the video cards.

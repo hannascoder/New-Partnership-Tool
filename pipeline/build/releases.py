@@ -2,7 +2,7 @@
 
     python pipeline/build/releases.py
 
-Reads  config/releases.yaml
+Reads  config/releases.yaml, config/releases_mail.yaml (mail template; goes into the key "mail")
 Writes site/data/releases.json  (loaded by site/assets/releases.js)
 
 Also called by pipeline/build/site_data.py, so the automatic update keeps it in step. Stops with a clear
@@ -34,6 +34,16 @@ def build():
             errors.append(f"releases.yaml: '{key}' is missing")
     if errors:
         sys.exit("\n".join(errors))
+    mail = yaml.safe_load(open(CFG / "releases_mail.yaml", encoding="utf-8"))
+    for key in ("subject", "body", "terms_url", "kinds", "type_words", "angle_templates"):
+        if key not in mail:
+            errors.append(f"releases_mail.yaml: '{key}' is missing")
+    for name in ("media", "ngo"):
+        if name not in (mail.get("kinds") or {}):
+            errors.append(f"releases_mail.yaml: kinds.{name} is missing")
+    if errors:
+        sys.exit("\n".join(errors))
+    rules["mail"] = mail
     out = ROOT / "site" / "data" / "releases.json"
     json.dump(rules, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return out

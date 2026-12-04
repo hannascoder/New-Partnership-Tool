@@ -1,0 +1,58 @@
+# Mail template for the page "UN Video releases": one mail per video and partner (owner, 04.12.2026).
+# Built from the owner's UNIFIL examples. English only. No recipient (the sender adds it). Everything the tool cannot
+# know is a yellow gap in [brackets]; the yellow sentences without brackets (==...==) are prefilled but meant to be checked.
+# Markup:  {name}  filled in by the tool (list below)   [text]  yellow gap, brackets stay   ==text==  yellow, no brackets
+#          **text**  bold   <<text|address>>  link
+# Placeholders: {type_word} {title} {length} {languages} {description} {link} {hook} {topic_phrase} {support} {angle}
+#               {licence} {run} {terms} (the terms link) ; {subject_topic} only in the subject.
+# Edit freely; keep the {...} names. Paragraphs are separated by an empty line, lines starting with "• " are a list.
+
+subject: "Free to license: new UN {type_word} on {subject_topic}"
+subject_max_title: 70      # a longer title is replaced by the topic in the subject
+
+# the terms of use (owner 04.12.2026: stays the WeTransfer link; the text is the link)
+terms_url: "https://we.tl/t-vYApDiN6Ghe4L9AS"
+terms_text: "Terms and Conditions for short-term use of UN media content"
+
+# the word for the kind of video (type in the mail of UN Video)
+type_words: { NEWS: video, FEATURE: feature, EXPLAINER: explainer, default: video }
+
+# what differs between media and NGOs
+kinds:
+  media:
+    support: "your coverage of"
+    licence: "broadcast, web and social media"
+  ngo:
+    support: "your work on"
+    licence: "web, social media, newsletters and events"
+
+# {hook} = the occasion if the list names one, else a yellow gap
+hook_gap: "[occasion or news moment, e.g. the International Day of …]"
+# {angle}: why THIS partner (its country and the topic); yellow because it is a guess
+angle_templates:
+  country_topic: "{topic} in {country}"
+  topic: "{topic}"
+  country: "{country}"
+  fallback: "[what this partner covers]"
+link_gap: "[link]"
+
+body: |
+  Dear [Salesforce contact name],
+
+  {hook}To support {support} {topic_phrase}, we are offering a new {type_word}, free of charge.
+
+  **{title}** ({length}{languages})
+
+  {description}
+
+  ==We thought it could be a good fit for {support} {angle}.==
+
+  **How to use it**
+
+  • Preview and download: {link}
+  • Free one-time license for {licence}
+  • Please review our {terms} first. By using the video, you accept these terms. You don’t need to send a separate acknowledgment.
+
+  If you have questions, plan to run the {type_word}, ==or would like to discuss a long-term content partnership with the United Nations,== just reply to this email. We’d be glad to hear from you.
+
+  With thanks,
