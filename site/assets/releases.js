@@ -1,5 +1,5 @@
 /* Page "UN Video releases": add UN Video mails, show them as cards in two frames (Released / Coming soon).
-   Reading rules: assets/releases-parse.js + data/releases.json (config/releases.yaml). Videos are kept in this browser only. */
+   Reading rules: assets/releases-parse.js + data/releases.json (config/releases.yaml). Videos are kept in this browser, and in the shared private store when the Worker has it (R4a). */
 (function () {
   "use strict";
   var P = window.PartnerReleasesParse, KEY = "pf-releases-v1", cfg = null, items = [], today = P.todayISO();
@@ -8,7 +8,36 @@
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function load() { try { var v = JSON.parse(localStorage.getItem(KEY) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(items)); return true; } catch (e) { return false; } }
+  function save() { shared.push(); try { localStorage.setItem(KEY, JSON.stringify(items)); return true; } catch (e) { return false; } }
+  /* Shared list (R4): the Worker keeps the videos in a private store so all colleagues see the same cards.
+     Without the Worker (local test, not set up) everything stays in this browser as before. */
+  var shared = {
+    on: false, v: 0, seeded: false, timer: 0, busy: false, again: false,
+    get: function () {
+      return fetch("/api/releases", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !Array.isArray(j.items)) return null; shared.on = true; shared.v = j.v; shared.seeded = !!j.seeded; return j;
+      }, function () { return null; });
+    },
+    push: function () {
+      if (!shared.on) return;
+      clearTimeout(shared.timer); shared.timer = setTimeout(shared.send, 600);
+    },
+    send: function () {
+      if (shared.busy) { shared.again = true; return; }
+      shared.busy = true; shared.again = false;
+      var body = JSON.stringify({ v: shared.v, seeded: true, items: items });
+      fetch("/api/releases", { method: "PUT", headers: { "content-type": "application/json" }, body: body }).then(function (r) {
+        return r.json().then(function (j) { return { status: r.status, j: j }; });
+      }).then(function (x) {
+        if (x.status === 200) { shared.v = x.j.v; shared.seeded = true; }
+        else if (x.status === 409 && x.j.state) {   // someone else saved first: take their list, keep nothing silently
+          shared.v = x.j.state.v; items = x.j.state.items; try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {}
+          refresh(); say("A colleague changed the list at the same time. The page now shows the shared list; please add your mail again.", true);
+        } else say("The shared list could not be saved (" + (x.j && x.j.error || x.status) + "). It is kept in this browser.", true);
+      }, function () { say("The shared list could not be saved (no connection). It is kept in this browser.", true); })
+        .then(function () { shared.busy = false; if (shared.again) shared.send(); });
+    }
+  };
   function say(text, bad) { var m = $("relMsg"); m.textContent = text; m.className = "rel-msg" + (bad ? " bad" : ""); }
 
   /* ---------- reading ---------- */
@@ -323,18 +352,29 @@
      Also when an earlier visit stored an EMPTY list (e.g. after a text that was not recognised); not after "Remove all videos". */
   var SEEDED = "pf-releases-seeded";
   function firstVisit() {
-    var skip = false; try { skip = localStorage.getItem(SEEDED) !== null || load().length > 0; } catch (e) { skip = true; }
-    if (skip) return Promise.resolve([]);
-    return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return Array.isArray(l) ? l : []; }, function () { return []; });
+    return shared.get().then(function (st) {
+      if (st) {   // shared list available: it is the truth; the example videos only when nobody ever used the page
+        if (st.items.length) return { shared: st.items };
+        if (st.seeded) return { shared: [] };
+        try { if (load().length) return {}; } catch (e) {}   // videos kept in this browser before: they become the shared list
+        return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return { seed: Array.isArray(l) ? l : [] }; }, function () { return { seed: [] }; });
+      }
+      var skip = false; try { skip = localStorage.getItem(SEEDED) !== null || load().length > 0; } catch (e) { skip = true; }
+      if (skip) return {};
+      return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return { seed: Array.isArray(l) ? l : [] }; }, function () { return {}; });
+    });
   }
-  function init(seed) {
-    items = load();
-    if (!items.length && seed && seed.length) { items = seed; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} }
+  function init(start) {
+    start = start || {};
+    items = start.shared ? start.shared : load();
+    if (start.shared) { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {} }
+    else if (!items.length && start.seed && start.seed.length) { items = start.seed; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} }
+    else if (shared.on && items.length) save();   // first fill of the shared list
     $("relFrom").value = P.addDays(today, -(cfg.default_days || 14));
     $("relReset").textContent = "Last " + (cfg.default_days || 14) + " days";
     ["relFrom", "relTo"].forEach(function (id) { $(id).addEventListener("change", draw); });
     $("relReset").addEventListener("click", function () { $("relFrom").value = P.addDays(today, -(cfg.default_days || 14)); $("relTo").value = ""; draw(); });
-    $("relClear").addEventListener("click", function () { if (confirm("Remove all videos from this browser?")) { items = []; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} draw(); say(""); } });
+    $("relClear").addEventListener("click", function () { if (confirm(shared.on ? "Remove all videos for everyone who uses this page?" : "Remove all videos from this browser?")) { items = []; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} draw(); say(""); } });
     $("relRead").addEventListener("click", function () { readAll($("relFiles").files, $("relText").value); });
     $("relFiles").addEventListener("change", function () { if (this.files.length) readAll(this.files, $("relText").value); });
     var dz = $("relDrop");

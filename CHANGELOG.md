@@ -338,3 +338,6 @@ Easier to use
 ## 2026-12-04 (R3)
 - Releases page: mail draft per video and partner (preview, .eml download, copy, ZIP of all); template in `config/releases_mail.yaml`.
 - Releases page: the "Contact: name e-mail" line was removed from the video cards.
+
+## 2026-12-04 (R4a)
+- Releases page: videos can be kept in a private shared store (Cloudflare KV via the Worker) so colleagues see the same list; works in the browser alone until the store is switched on.

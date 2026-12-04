@@ -81,3 +81,11 @@ country; a config table keyword -> countries (e.g. UNIFIL -> IDN, MYS, IND, GHA 
 
 ## R3 (built 04.12.2026): mail per partner
 Button "Mail" on every partner: preview (yellow = check / fill in), "Download draft (.eml)" (X-Unsent, plain + HTML, opens in Outlook as a draft, no recipient), "Copy mail". "Mails (.zip)" in the Export box = one .eml per partner of the ticked lists. Template: `config/releases_mail.yaml`; code: `site/assets/releases-mail.js`. The contact line (name + e-mail of the UN Video contact) is no longer shown on the cards (owner, 04.12.2026).
+
+## R4a (built 04.12.2026): shared list ("Weg B")
+Owner: first B (drop box stays, but the read videos are stored privately and shared), later A (automatic forwarding via Gmail + Apps Script).
+The Worker (`worker/index.js`, `/api/releases`, behind Cloudflare Access) keeps `{v, seeded, items}` in the KV store (binding `RELEASES`). The page reads it on load,
+saves after every change (version check; on a conflict it takes the colleague's list and says so). Only the read videos are stored, not the mails.
+Without the binding (not set up / local test) the page works in the browser as before. **Switch-on needs one thing from the owner:** create a KV namespace
+in the Cloudflare dashboard and give the ID; it goes into `wrangler.jsonc` as `kv_namespaces` (not yet added, a wrong id would stop the publishing).
+R4b (later): mail forwarding (Gmail + Apps Script posts new mails to the Worker, which reads them with the same rules).
