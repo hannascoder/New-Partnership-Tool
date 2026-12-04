@@ -67,6 +67,7 @@ sentence (two variants: with / without "long-term content partnership"); "With t
 - The bi-weekly list is a mail (pasted text or PDF); the owner drops it every 2 weeks if forwarding does not work.
 
 ## Example data on first visit (04.12.2026)
-`site/data/releases-seed.json` = one-time example (generated once from the owner's first mails): only videos whose date is reached
-(already public). Future and undated list entries stay out of the repository (public); they live in the owner's browser until R4
-(private storage). Not part of the automatic update; R4 replaces it.
+`site/data/releases-seed.json` = one-time example (generated once from the owner's first mails and the bi-weekly list of December 2026).
+The owner agreed (04.12.2026) that this list may be in the public repository, so it contains future and undated entries too.
+This is a one-off decision for this list: later lists and mails stay out of the repository until R4 (private storage).
+Not part of the automatic update; R4 replaces it.
