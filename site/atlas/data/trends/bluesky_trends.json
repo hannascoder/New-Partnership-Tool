@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-04T06:20:10+00:00",
+ "retrieved_at": "2026-12-04T11:15:37+00:00",
  "date": "2026-12-04",
  "trends": [
   {
-   "topic": "01a997283543",
-   "display_name": "Musk says many people seem like NPCs",
+   "topic": "e7936acd4bdd",
+   "display_name": "Jensen Huang's Senate testimony",
    "rank": 1,
-   "post_count": 657,
-   "category": "science-tech",
-   "started": "2026-12-04",
-   "new": true
-  },
-  {
-   "topic": "4f9ecd3d7ac5",
-   "display_name": "Bluesky Wrapped 2026",
-   "rank": 2,
-   "post_count": 8798,
-   "category": "science-tech",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "f051b396c2d4",
-   "display_name": "Nvidia and Trump ties debated",
-   "rank": 3,
-   "post_count": 137,
+   "post_count": 1612,
    "category": "politics",
    "started": "2026-12-03",
    "new": true
   },
   {
+   "topic": "f37ce8f8664f",
+   "display_name": "Incident reported at Sarov nuclear center",
+   "rank": 2,
+   "post_count": 303,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 3",
+   "rank": 3,
+   "post_count": 3811,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
+  },
+  {
+   "topic": "4f9ecd3d7ac5",
+   "display_name": "Bluesky Wrapped 2026",
+   "rank": 4,
+   "post_count": 8964,
+   "category": "science-tech",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "01a997283543",
+   "display_name": "Musk says many people seem like NPCs",
+   "rank": 5,
+   "post_count": 815,
+   "category": "science-tech",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "c52e540c8482",
+   "display_name": "Dispatch season 2 announced",
+   "rank": 6,
+   "post_count": 103,
+   "category": "entertainment",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "9a8d3b89eaf4",
+   "display_name": "NSA urges post-quantum encryption shift",
+   "rank": 7,
+   "post_count": 4400,
+   "category": "science-tech",
+   "started": "2026-11-29",
+   "new": false
+  },
+  {
+   "topic": "00fbbcfbde85",
+   "display_name": "GTA VI's Jason and Lucia",
+   "rank": 8,
+   "post_count": 6031,
+   "category": "entertainment",
+   "started": "2026-11-25",
+   "new": false
+  },
+  {
+   "topic": "532c40cb24d1",
+   "display_name": "David Jason denies online rumors",
+   "rank": 9,
+   "post_count": 307,
+   "category": "entertainment",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "be100b4545f9",
+   "display_name": "Warren Buffett dies at 96",
+   "rank": 10,
+   "post_count": 4395,
+   "category": "business",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
    "topic": "b1956d7f7359",
    "display_name": "Labour plans wider BBC licence fee",
-   "rank": 4,
-   "post_count": 672,
+   "rank": 11,
+   "post_count": 837,
    "category": "politics",
+   "started": "2026-12-02",
+   "new": false
+  },
+  {
+   "topic": "eecf5d7b03b0",
+   "display_name": "Medicare for All and universal healthcare",
+   "rank": 12,
+   "post_count": 2022,
+   "category": "politics",
+   "started": "2026-11-22",
+   "new": false
+  },
+  {
+   "topic": "b464215f54db",
+   "display_name": "Carney says Canada will miss climate targets",
+   "rank": 13,
+   "post_count": 618,
+   "category": "politics",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "b32885e88db9",
+   "display_name": "ICE detention center conditions",
+   "rank": 14,
+   "post_count": 332,
+   "category": "politics",
+   "started": "2026-12-02",
+   "new": true
+  },
+  {
+   "topic": "a3a60f1afccf",
+   "display_name": "Name a quote from Star Trek",
+   "rank": 15,
+   "post_count": 461,
+   "category": "entertainment",
    "started": "2026-12-02",
    "new": false
   },
   {
    "topic": "62d26dc0b57e",
    "display_name": "Zelda: Ocarina of Time remake",
-   "rank": 5,
-   "post_count": 553,
+   "rank": 16,
+   "post_count": 573,
    "category": "entertainment",
    "started": "2026-11-28",
    "new": false
   },
   {
-   "topic": "e8c214304f07",
-   "display_name": "Avengers: Doomsday surprise characters reported",
-   "rank": 6,
-   "post_count": 3061,
-   "category": "entertainment",
-   "started": "2026-11-25",
-   "new": false
-  },
-  {
-   "topic": "711a19a7a242",
-   "display_name": "Advent calendar day 3",
-   "rank": 7,
-   "post_count": 3714,
-   "category": "culture",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "ce4e76e5cd90",
-   "display_name": "UK Christmas Day TV schedule",
-   "rank": 8,
-   "post_count": 139,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "134024c7bac4",
-   "display_name": "Record El Niño drives global heat",
-   "rank": 9,
-   "post_count": 119,
-   "category": "science-tech",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "2833fe578505",
-   "display_name": "Renaming John Wayne Airport",
-   "rank": 10,
-   "post_count": 2322,
-   "category": "culture",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "b464215f54db",
-   "display_name": "Carney says Canada will miss climate targets",
-   "rank": 11,
-   "post_count": 588,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "6a27ce676985",
-   "display_name": "Winter storm floods Gaza tents",
-   "rank": 12,
-   "post_count": 3154,
-   "category": "politics",
-   "started": "2026-11-17",
-   "new": false
-  },
-  {
-   "topic": "e7936acd4bdd",
-   "display_name": "Jensen Huang's Senate testimony",
-   "rank": 13,
-   "post_count": 1132,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "e2a69c6a8630",
-   "display_name": "Arson at West Bank churches",
-   "rank": 14,
-   "post_count": 1307,
-   "category": "politics",
-   "started": "2026-11-30",
-   "new": false
-  },
-  {
-   "topic": "eda1c21a28aa",
-   "display_name": "Trump issues new wave of pardons",
-   "rank": 15,
-   "post_count": 552,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "11071608d1cf",
-   "display_name": "Russia strikes Kyiv shopping center",
-   "rank": 16,
-   "post_count": 3694,
-   "category": "politics",
-   "started": "2026-11-30",
-   "new": false
-  },
-  {
-   "topic": "532c40cb24d1",
-   "display_name": "David Jason denies online rumors",
+   "topic": "68567f362007",
+   "display_name": "Musk's USAID cuts and child deaths",
    "rank": 17,
-   "post_count": 267,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 18,
-   "post_count": 1718,
-   "category": "entertainment",
-   "started": "2026-11-24",
+   "post_count": 3827,
+   "category": "politics",
+   "started": "2026-11-27",
    "new": false
   },
   {
    "topic": "edc38b84271c",
    "display_name": "Harry Potter crew flies trans flag",
-   "rank": 19,
-   "post_count": 686,
+   "rank": 18,
+   "post_count": 736,
    "category": "entertainment",
    "started": "2026-12-03",
    "new": false
   },
   {
-   "topic": "8da15c7389a2",
-   "display_name": "Congress energy permitting overhaul vote",
-   "rank": 20,
-   "post_count": 2452,
+   "topic": "6dcf4da0ca36",
+   "display_name": "US military conflict with Iran",
+   "rank": 19,
+   "post_count": 337,
    "category": "politics",
-   "started": "2026-11-30",
-   "new": false
+   "started": "2026-12-02",
+   "new": true
   },
   {
-   "topic": "46dcc1342a92",
-   "display_name": "Mamdani promotes NYC film production",
-   "rank": 21,
-   "post_count": 184,
-   "category": "politics",
-   "started": "2026-12-03",
+   "topic": "e8c214304f07",
+   "display_name": "Avengers: Doomsday surprise characters reported",
+   "rank": 20,
+   "post_count": 3109,
+   "category": "entertainment",
+   "started": "2026-11-25",
    "new": false
   },
   {
    "topic": "bb38da16a219",
    "display_name": "Rockefeller Center tree lighting",
-   "rank": 22,
-   "post_count": 270,
+   "rank": 21,
+   "post_count": 295,
    "category": "culture",
    "started": "2026-12-03",
    "new": false
   },
   {
-   "topic": "448761a872d2",
-   "display_name": "MLB locks out players",
-   "rank": 23,
-   "post_count": 1174,
-   "category": "sports",
-   "started": "2026-12-02",
+   "topic": "c41cac00dd2e",
+   "display_name": "Toby Fox's wife and child",
+   "rank": 22,
+   "post_count": 103,
+   "category": "entertainment",
+   "started": "2026-12-04",
    "new": true
   },
   {
-   "topic": "6dcf4da0ca36",
-   "display_name": "US military conflict with Iran",
+   "topic": "6cd529504917",
+   "display_name": "Trump family crypto token crash",
+   "rank": 23,
+   "post_count": 3906,
+   "category": "politics",
+   "started": "2026-11-28",
+   "new": false
+  },
+  {
+   "topic": "100977dc23e2",
+   "display_name": "Ohio Charlie Kirk Day bill",
    "rank": 24,
-   "post_count": 312,
+   "post_count": 138,
    "category": "politics",
    "started": "2026-12-02",
    "new": true
   },
   {
-   "topic": "d030e6a68124",
-   "display_name": "Dune: Part Three premiere",
+   "topic": "0b7ef2a7938a",
+   "display_name": "Pantone names Aqua Splash color of the year",
    "rank": 25,
-   "post_count": 418,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": false
+   "post_count": 538,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
   }
  ],
  "history": {
@@ -589,21 +589,34 @@
    "Carney says Canada will miss climate targets",
    "Congress energy permitting overhaul vote",
    "David Jason denies online rumors",
+   "Dispatch season 2 announced",
    "Dune: Part Three premiere",
+   "GTA VI's Jason and Lucia",
    "Harry Potter crew flies trans flag",
+   "ICE detention center conditions",
+   "Incident reported at Sarov nuclear center",
    "Jensen Huang's Senate testimony",
    "Labour plans wider BBC licence fee",
    "MLB locks out players",
    "Mamdani promotes NYC film production",
+   "Medicare for All and universal healthcare",
    "Musk says many people seem like NPCs",
+   "Musk's USAID cuts and child deaths",
+   "NSA urges post-quantum encryption shift",
+   "Name a quote from Star Trek",
    "Nvidia and Trump ties debated",
+   "Ohio Charlie Kirk Day bill",
+   "Pantone names Aqua Splash color of the year",
    "Record El Niño drives global heat",
    "Renaming John Wayne Airport",
    "Rockefeller Center tree lighting",
    "Russia strikes Kyiv shopping center",
+   "Toby Fox's wife and child",
+   "Trump family crypto token crash",
    "Trump issues new wave of pardons",
    "UK Christmas Day TV schedule",
    "US military conflict with Iran",
+   "Warren Buffett dies at 96",
    "Winter storm floods Gaza tents",
    "Zelda: Ocarina of Time remake"
   ]
