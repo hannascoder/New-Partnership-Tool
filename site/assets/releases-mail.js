@@ -11,14 +11,15 @@
 
   /* inline markup -> runs: [{t, y: yellow, b: bold, href}] */
   function runs(s) {
-    const out = [], re = /\*\*(.+?)\*\*|==(.+?)==|\[([^\]]+)\]|<<(.+?)\|(.+?)>>/g;
+    const out = [], re = /\{\{(.+?)\}\}|\*\*(.+?)\*\*|==(.+?)==|\[([^\]]+)\]|<<(.+?)\|(.+?)>>/g;
     let i = 0, m;
     while ((m = re.exec(s))) {
       if (m.index > i) out.push({ t: s.slice(i, m.index) });
-      if (m[1] != null) out.push({ t: m[1], b: 1 });
-      else if (m[2] != null) out.push({ t: m[2], y: 1 });
-      else if (m[3] != null) out.push({ t: "[" + m[3] + "]", y: 1 });
-      else out.push({ t: m[4], href: m[5] });
+      if (m[1] != null) out.push({ t: m[1] });
+      else if (m[2] != null) out.push({ t: m[2], b: 1 });
+      else if (m[3] != null) out.push({ t: m[3], y: 1 });
+      else if (m[4] != null) out.push({ t: "[" + m[4] + "]", y: 1 });
+      else out.push({ t: m[5], href: m[6] });
       i = re.lastIndex;
     }
     if (i < s.length) out.push({ t: s.slice(i) });
@@ -35,7 +36,7 @@
     const K = T.kinds[ctx.kind] || T.kinds.media;
     const typeWord = T.type_words[ctx.type] || T.type_words.default || "video";
     const link = ctx.link && ctx.link.url ? `<<${ctx.link.url}|${ctx.link.url}>>`
-      : (ctx.link && ctx.link.labels && ctx.link.labels.length ? `[link – ${ctx.link.labels.join(", ")}]` : T.link_gap || "[link]");
+      : (ctx.link && ctx.link.labels && ctx.link.labels.length ? `{{[link – ${ctx.link.labels.join(", ")}]}}` : "{{" + (T.link_gap || "[link]") + "}}");
     const hook = ctx.occasion ? clean(T.hook_occasion ? T.hook_occasion.replace("{occasion}", ctx.occasion) : ctx.occasion + " is coming up. ") : (T.hook_gap || "") + (T.hook_gap ? ". " : "");
     const A = T.angle_templates || {};
     const angle = ctx.angle || A.fallback || "[what this partner covers]";
