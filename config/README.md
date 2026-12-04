@@ -11,6 +11,7 @@ change, the check `Check config` runs by itself and tells you if something is wr
 | `languages.csv` | 7,027 living languages (ISO 639-3). The 9 language buttons have a number in `button` (1-9 = display order) | Only `name` and `button`. The rest is generated |
 | `rules.yaml` | Rules that assign categories ("member of X → topic Y"). Empty until step 4 | Yes |
 | `dropin.yaml` | Rules for "Start from a UN mail or text": lines of a mail to skip, words for each format, extra topic words, place names per country (adjective, capital, regions, UN missions), how many suggestions | Yes |
+| `releases.yaml` | Rules for the page "UN Video releases": default days, words that mark the parts of a UN Video mail, type guess, matching of list entry and daily mail | Yes |
 | `../overrides.csv` | Hand corrections for single outlets. They always win | Yes |
 
 ## Regions

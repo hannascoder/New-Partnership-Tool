@@ -1,0 +1,45 @@
+/* "UN Video releases" page. Tokens come from atlas.css; header/nav from finder.css */
+.rel-wrap { max-width: 1100px; margin: 0 auto; padding: 16px; }
+.rel-h { margin: 4px 0 6px; }
+.rel-intro { font-size: 13px; margin-top: 0; }
+.rel-add { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 16px; margin: 12px 0; }
+.rel-add summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+.rel-add-body { padding: 8px 0 8px; }
+.rel-drop { border: 2px dashed var(--border); border-radius: var(--radius); padding: 14px; text-align: center; background: var(--bg); }
+.rel-drop.over { border-color: var(--un-blue); background: var(--accent-soft); }
+.rel-drop p { margin: 4px 0; }
+.rel-file { color: var(--un-blue-dark); text-decoration: underline; cursor: pointer; }
+.rel-file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.rel-file:focus-within { outline: 2px solid var(--un-blue-ink); outline-offset: 2px; }
+.rel-add textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 13px; padding: 8px; border: 1px solid var(--border); border-radius: var(--r-sm); }
+.rel-add-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+.rel-msg { font-size: 13px; }
+.rel-msg.bad { color: var(--danger); }
+.rel-bar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; background: var(--surface); border: 1px solid var(--border);
+           border-radius: var(--radius); padding: 8px 14px; font-size: 13px; }
+.rel-bar input[type=date] { font: inherit; padding: 4px 6px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); color: var(--ink); }
+.rel-spacer { flex: 1; }
+.rel-types { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.rel-frame { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 8px 16px 14px; margin: 14px 0; }
+.rel-frame h3 { margin: 6px 0 10px; font-size: 18px; }
+.rel-count { font-weight: 400; font-size: 13px; color: var(--muted); margin-left: 6px; }
+.rel-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.rel-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; background: var(--bg); }
+.rel-top { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 12px; }
+.rel-type { font-weight: 700; letter-spacing: .5px; color: var(--un-blue-ink); text-transform: uppercase; }
+.rel-date { font-weight: 600; }
+.rel-date.tbd { color: var(--warn); }
+.rel-src { color: var(--muted); border: 1px solid var(--border); border-radius: var(--r-pill); padding: 0 8px; }
+.rel-card h4 { margin: 6px 0 4px; font-size: 16px; }
+.rel-desc { margin: 4px 0 8px; font-size: 13px; }
+.rel-rows { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; font-size: 13px; margin: 0; }
+.rel-rows dt { color: var(--muted); }
+.rel-rows dd { margin: 0; }
+.rel-rows a { color: var(--un-blue-dark); }
+.rel-warn { font-size: 12px; color: var(--warn); margin: 6px 0 0; }
+.rel-stubs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.rel-stubs details { flex: 1 1 220px; border: 1px dashed var(--border); border-radius: var(--r-sm); padding: 4px 10px; font-size: 13px; }
+.rel-stubs summary { cursor: pointer; color: var(--muted); }
+.rel-actions { display: flex; justify-content: flex-end; margin-top: 6px; }
+.rel-empty { font-size: 13px; color: var(--muted); padding: 6px 2px; }
+@media (max-width: 600px) { .rel-rows { grid-template-columns: 1fr; } .rel-rows dt { margin-top: 4px; } }

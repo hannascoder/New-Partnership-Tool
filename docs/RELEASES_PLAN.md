@@ -1,6 +1,6 @@
 # Releases page: "New and upcoming UN Video releases" (plan, owner 04.12.2026)
 
-Status: PLAN ONLY, nothing built yet. Build only after the owner confirms the open points at the end.
+Status: R1 built 04.12.2026 (see CHANGELOG). R2-R4 not built yet.
 
 ## Idea
 A subpage of the media area (own page `site/releases.html`, linked from the Media page; NOT a third switch at the top).
@@ -56,3 +56,12 @@ sentence (two variants: with / without "long-term content partnership"); "With t
 - **R2** recommendations (10 media, 10 NGOs, add-on, "also recommended for") + export.
 - **R3** mail per partner (`.eml` download, ZIP for all, copy / Outlook / Gmail as on the other pages).
 - **R4** (last) automatic forwarding + private storage so colleagues see the same data.
+
+## Answers of the owner (04.12.2026), additions
+- Mail: ALL mails get the sentence about a long-term content partnership; it is highlighted yellow so it can be changed or
+  deleted. The terms link stays the WeTransfer link (text "Terms and Conditions for short-term use of UN media content",
+  link behind it). No recipient (the sender adds it). Subject always "Free to license: new UN video on <fitting>".
+- Personal sentence "good fit for your coverage of ...": prefilled from the partner's country / topic, yellow, stays.
+- Preview link: Released = link from the mail (YouTube / Web TV); Coming soon = yellow gap `[link]`.
+- Type of list items: guessed only from clear title words (config/releases.yaml `type_guess`).
+- The bi-weekly list is a mail (pasted text or PDF); the owner drops it every 2 weeks if forwarding does not work.

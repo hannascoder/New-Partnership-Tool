@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-04: new page "UN Video releases" (step R1 of docs/RELEASES_PLAN.md)
+- `site/releases.html`: second page under Media (line "Search media | New & upcoming UN Video releases" under the header).
+  Two frames, **Released** and **Coming soon**; every video is a card (type, date, title, description, length, format,
+  subtitle languages, publication links, contact). Date filter from-to (default: last 14 days), type buttons, "Remove" per video.
+- Input: drop or choose files (.eml, .pdf, .txt, .html) or paste text. Reads the daily "UN VIDEO UPDATE" and the bi-weekly
+  list "UPCOMING UN VIDEO RELEASES" (incl. "LOOKING AHEAD" = no date) by rules in the browser (`site/assets/releases-parse.js`,
+  settings `config/releases.yaml` -> `site/data/releases.json` via `pipeline/build/releases.py`). PDFs are read with pdf.js
+  (self-hosted in `site/assets/vendor/pdfjs-3.11.174/`, Apache-2.0).
+- A video moves from Coming soon to Released when its date is reached. List entry and daily mail of the same video are
+  matched by title/description words + date (+-7 days) and become one card (daily mail wins). A new list replaces the
+  pending entries of the old one.
+- Kept in the browser only (the mails are internal; the repository is public). Partner/NGO recommendations, export, mail
+  drafts and automatic forwarding follow in R2-R4 (the cards show closed "Partners" / "NGOs" boxes as placeholders).
+- Tested with the 5 UN Video PDFs, the list, an HTML .eml and pasted text.
+
 ## 2026-12-01: websites that only block our check are no longer shown as "did not answer"
 - Owner's problem: outlets were shown as inactive or "did not answer" although they publish. Cause (found with the
   GDELT test, see docs/STATUS.md): every failed website check counted as "did not answer". Of 15,647 failed checks

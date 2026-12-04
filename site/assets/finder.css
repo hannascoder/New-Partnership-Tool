@@ -251,3 +251,10 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .dropin-sub { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--un-blue-dark); }
 .dropin-recent code { font-size: 11px; word-break: break-word; }
 .row.recent { background: var(--accent-soft); border-radius: var(--r-sm); padding: 3px 8px; }
+
+/* second line under the header on the media pages: search | UN Video releases (04.12.2026) */
+.subnav { display: flex; gap: 4px; max-width: 1400px; margin: 0 auto; padding: 8px 16px 0; flex-wrap: wrap; }
+.subnav a { padding: 6px 14px; border: 1px solid var(--border); border-radius: var(--r-pill); background: var(--surface);
+            color: var(--un-blue-ink); text-decoration: none; font-size: 13px; font-weight: 600; }
+.subnav a[aria-current="page"] { background: var(--un-blue-dark); border-color: var(--un-blue-dark); color: #fff; }
+.subnav a:focus-visible { outline: 2px solid var(--un-blue-ink); outline-offset: 2px; }

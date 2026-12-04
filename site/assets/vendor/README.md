@@ -17,3 +17,7 @@ names print correctly. Limit: Arabic and Chinese names may not render in the PDF
 | `patrick-hand.woff2` | Patrick Hand, latin 400 (via @fontsource/patrick-hand) | 5.0.13 | 2024 | SIL Open Font License 1.1 | `licenses/patrick-hand-OFL.txt` |
 
 Patrick Hand is the handwritten font of the hand-drawn loading book (finder.css, "Loading" section).
+
+| `pdfjs-3.11.174/pdf.min.js`, `pdf.worker.min.js` | pdf.js (pdfjs-dist) | 3.11.174 | 2023 | Apache-2.0 | `licenses/pdfjs.txt` |
+
+pdf.js reads the text of dropped PDF mails on the page "UN Video releases" (loaded only when a PDF is dropped; the file never leaves the browser).
