@@ -165,7 +165,7 @@
     rel.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : a.title < b.title ? -1 : 1; });
     com.sort(function (a, b) { if (!a.date && !b.date) return 0; if (!a.date) return 1; if (!b.date) return -1; return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     fill($("relReleased"), rel, items.length ? "No released video in this date range." : "Nothing yet. Add the daily mails above.");
-    fill($("relComing"), com, items.length ? "No upcoming video in this date range." : "Nothing yet. Add the bi-weekly list above.");
+    fill($("relComing"), com, items.length ? "No upcoming video in this date range." : "Nothing yet. Add the bi-weekly list above: its upcoming videos appear here.");
     $("relN1").textContent = "(" + rel.length + ")"; $("relN2").textContent = "(" + com.length + ")";
     $("relClear").hidden = !items.length;
     drawTypes();
@@ -173,23 +173,32 @@
     $("relNote").textContent = def ? "Released shows the last " + (cfg.default_days || 14) + " days. Change “From” and “To” to look further back." : "";
   }
 
-  function init() {
+  /* First visit only: show the example videos (data/releases-seed.json, see docs/RELEASES_PLAN.md).
+     Also when an earlier visit stored an EMPTY list (e.g. after a text that was not recognised); not after "Remove all videos". */
+  var SEEDED = "pf-releases-seeded";
+  function firstVisit() {
+    var skip = false; try { skip = localStorage.getItem(SEEDED) !== null || load().length > 0; } catch (e) { skip = true; }
+    if (skip) return Promise.resolve([]);
+    return fetch("data/releases-seed.json").then(function (r) { return r.json(); }).then(function (l) { return Array.isArray(l) ? l : []; }, function () { return []; });
+  }
+  function init(seed) {
     items = load();
+    if (!items.length && seed && seed.length) { items = seed; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} }
     $("relFrom").value = P.addDays(today, -(cfg.default_days || 14));
     $("relReset").textContent = "Last " + (cfg.default_days || 14) + " days";
     ["relFrom", "relTo"].forEach(function (id) { $(id).addEventListener("change", draw); });
     $("relReset").addEventListener("click", function () { $("relFrom").value = P.addDays(today, -(cfg.default_days || 14)); $("relTo").value = ""; draw(); });
-    $("relClear").addEventListener("click", function () { if (confirm("Remove all videos from this browser?")) { items = []; save(); draw(); say(""); } });
+    $("relClear").addEventListener("click", function () { if (confirm("Remove all videos from this browser?")) { items = []; save(); try { localStorage.setItem(SEEDED, "1"); } catch (e) {} draw(); say(""); } });
     $("relRead").addEventListener("click", function () { readAll($("relFiles").files, $("relText").value); });
     $("relFiles").addEventListener("change", function () { if (this.files.length) readAll(this.files, $("relText").value); });
     var dz = $("relDrop");
     ["dragenter", "dragover"].forEach(function (ev) { dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.add("over"); }); });
     ["dragleave", "drop"].forEach(function (ev) { dz.addEventListener(ev, function (e) { e.preventDefault(); dz.classList.remove("over"); }); });
     dz.addEventListener("drop", function (e) { if (e.dataTransfer && e.dataTransfer.files.length) readAll(e.dataTransfer.files, ""); });
-    if (items.length) $("relAdd").open = false;
+    $("relClearText").addEventListener("click", function () { $("relText").value = ""; $("relFiles").value = ""; say(""); });
     draw();
     window.PFR = { items: function () { return items; }, cfg: cfg, add: addParsed, draw: draw };   // for tests and the next steps
   }
-  fetch("data/releases.json").then(function (r) { return r.json(); }).then(function (c) { cfg = c; init(); })
+  fetch("data/releases.json").then(function (r) { return r.json(); }).then(function (c) { cfg = c; return firstVisit(); }).then(init)
     .catch(function () { say("The reading rules could not be loaded (data/releases.json). Reload the page.", true); });
 })();

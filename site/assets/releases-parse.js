@@ -419,6 +419,9 @@
     incoming.forEach(function (inc) {
       var same = items.filter(function (x) { return x.id === inc.id || (x.source === inc.source && sameText(x.title, inc.title) && x.date === inc.date); })[0];
       if (same) { var keep = same.addedAt; Object.assign(same, inc); same.addedAt = keep; res.updated++; return; }
+      // the same list entry again: its video is already a merged card (listTitle remembers the list title)
+      var again = inc.source === "list" ? items.filter(function (x) { return x.listTitle && sameText(x.listTitle, inc.title); })[0] : null;
+      if (again) { res.updated++; return; }
       // look for the twin from the other source
       var best = null;
       items.forEach(function (x) {

@@ -31,22 +31,28 @@
 
 <main class="rel-wrap">
   <h2 class="rel-h">New and upcoming UN Video releases</h2>
-  <p class="hint rel-intro">Add the daily “UN VIDEO UPDATE” mails and the bi-weekly list of upcoming videos. The tool reads them in your browser by rules (no AI, nothing is sent anywhere). Videos move from <b>Coming soon</b> to <b>Released</b> by themselves when their date is reached.</p>
+  <p class="hint rel-intro">Videos move from <b>Coming soon</b> to <b>Released</b> by themselves when their date is reached.</p>
 
-  <details class="rel-add" id="relAdd" open>
-    <summary>Add mails</summary>
-    <div class="rel-add-body">
-      <div class="rel-drop" id="relDrop">
-        <p><b>Drop files here</b> (.eml, .pdf, .txt, .html) or <label class="rel-file">choose files<input type="file" id="relFiles" multiple accept=".eml,.pdf,.txt,.html,.htm,.md,message/rfc822,application/pdf,text/plain,text/html"></label></p>
-        <p class="hint">Several files at once are fine, for example all daily mails of a week and the bi-weekly list.</p>
+  <!-- same box as "Start from a UN mail or text" on the media page (finder.css .dropin), made slimmer and always open -->
+  <details class="dropin rel-add" id="relAdd" open>
+    <summary>Add a UN Video mail or the bi-weekly list</summary>
+    <div class="rel-add-grid">
+      <div>
+        <label class="visually-hidden" for="relText">Text of the mail</label>
+        <textarea id="relText" rows="3" spellcheck="false" placeholder="Paste the text of a UN VIDEO UPDATE or of the list UPCOMING UN VIDEO RELEASES here …"></textarea>
       </div>
-      <label class="field" for="relText">… or paste the text of a mail</label>
-      <textarea id="relText" rows="6" placeholder="Paste a UN VIDEO UPDATE or the list UPCOMING UN VIDEO RELEASES here"></textarea>
-      <div class="rel-add-actions">
-        <button class="btn-primary" id="relRead" type="button">Read</button>
-        <span class="rel-msg" id="relMsg" role="status" aria-live="polite"></span>
+      <div class="rel-drop" id="relDrop">
+        <b>Drop files here</b>
+        <span class="hint">.eml, .pdf, .txt, .html – several at once</span>
+        <label class="rel-file">or choose files<input type="file" id="relFiles" multiple accept=".eml,.pdf,.txt,.html,.htm,.md,message/rfc822,application/pdf,text/plain,text/html"></label>
       </div>
     </div>
+    <div class="dropin-actions">
+      <button type="button" class="btn-primary" id="relRead">Add to the page</button>
+      <button type="button" class="btn-quiet" id="relClearText">Clear</button>
+      <span class="rel-msg" id="relMsg" role="status" aria-live="polite"></span>
+    </div>
+    <p class="hint">Read in your browser by rules, no AI; nothing is sent anywhere. The daily mails fill <b>Released</b>, the bi-weekly list fills <b>Coming soon</b>.</p>
   </details>
 
   <section class="rel-bar" aria-label="Filter">
