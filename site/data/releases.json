@@ -104,5 +104,51 @@
    "makes",
    "made"
   ]
+ },
+ "recommend": {
+  "max_media": 10,
+  "max_ngo": 10,
+  "addon_max": 5,
+  "max_per_country": 3,
+  "max_per_named_country": 6,
+  "topic_points": {
+   "1": 4,
+   "2": 3,
+   "3": 1
+  },
+  "topic_rank_weight": [
+   1,
+   0.6,
+   0.4
+  ],
+  "country_based": 5,
+  "country_reach": 3,
+  "country_region": 1.5,
+  "language_match": 1,
+  "language_subtitle": 1.5,
+  "language_unknown": -0.5,
+  "tier_bonus": {
+   "well_known": -0.5,
+   "mid": 0.5,
+   "small": 0.5,
+   "mini": 0,
+   "micro": 0
+  },
+  "prominence_weight": 0.1,
+  "topic_only_factor": 0.5,
+  "country_only_factor": 0.6,
+  "contact": 1,
+  "verified": 0.5,
+  "active": 0.5,
+  "un_partner": 1,
+  "min_score": 2
+ },
+ "language_aliases": {
+  "kiswahili": "swa",
+  "swahili": "swa",
+  "chinese": "zho",
+  "mandarin": "zho",
+  "farsi": "fas",
+  "persian": "fas"
  }
 }
