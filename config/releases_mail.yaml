@@ -1,6 +1,7 @@
 # Mail template for the page "UN Video releases": one mail per video and partner (owner, 04.12.2026).
 # Built from the owner's UNIFIL examples. English only. No recipient (the sender adds it). Everything the tool cannot
-# know is a yellow gap in [brackets]; the yellow sentences without brackets (==...==) are prefilled but meant to be checked.
+# know is a gap in [brackets]. Owner 04.12.2026: only TWO places are yellow: the greeting "[Salesforce contact name]" and the
+# sentence "We thought it could be a good fit ..." (==...==, prefilled, to be checked). Everything else is plain text.
 # Markup:  {name}  filled in by the tool (list below)   [text]  yellow gap, brackets stay   ==text==  yellow, no brackets
 #          **text**  bold   <<text|address>>  link
 # Placeholders: {type_word} {title} {length} {languages} {description} {link} {hook} {topic_phrase} {support} {angle}
@@ -26,15 +27,15 @@ kinds:
     support: "your work on"
     licence: "web, social media, newsletters and events"
 
-# {hook} = the occasion if the list names one, else a yellow gap
-hook_gap: "[occasion or news moment, e.g. the International Day of …]"
+# {hook} = the occasion if the list names one, else nothing
+hook_gap: ""
 # {angle}: why THIS partner (its country and the topic); yellow because it is a guess
 angle_templates:
   country_topic: "{topic} in {country}"
   topic: "{topic}"
   country: "{country}"
   fallback: "[what this partner covers]"
-link_gap: "[link]"
+link_gap: "[link]"      # plain (not yellow) when a video has no link yet
 
 body: |
   Dear [Salesforce contact name],
@@ -53,6 +54,6 @@ body: |
   • Free one-time license for {licence}
   • Please review our {terms} first. By using the video, you accept these terms. You don’t need to send a separate acknowledgment.
 
-  If you have questions, plan to run the {type_word}, ==or would like to discuss a long-term content partnership with the United Nations,== just reply to this email. We’d be glad to hear from you.
+  If you have questions, plan to run the {type_word}, or would like to discuss a long-term content partnership with the United Nations, just reply to this email. We’d be glad to hear from you.
 
   With thanks,

@@ -57,9 +57,35 @@ async function contacts(env) {
   return json({ source: "sheet", contacts: rowsToObjects(j.values) });
 }
 
+// ---- UN Video releases, shared list (R4, owner 04.12.2026): the page keeps the read videos in the private
+// Cloudflare KV store (binding RELEASES, key "state") so all colleagues see the same cards. Only the READ videos are
+// stored (title, date, description, links ...), not the mails. State: { v: number, seeded: bool, items: [] }.
+// PUT needs the version the page last saw; otherwise 409 (someone else changed the list meanwhile).
+const MAX_BYTES = 5 * 1024 * 1024;
+export async function releases(request, env) {
+  if (!env.RELEASES) return json({ error: "not_configured" }, 503);
+  const cur = (await env.RELEASES.get("state", "json")) || { v: 0, seeded: false, items: [] };
+  if (request.method === "GET") return json(cur);
+  if (request.method !== "PUT") return json({ error: "method" }, 405);
+  const text = await request.text();
+  if (text.length > MAX_BYTES) return json({ error: "too_big" }, 413);
+  let body;
+  try { body = JSON.parse(text); } catch (e) { return json({ error: "bad_json" }, 400); }
+  if (!body || !Array.isArray(body.items)) return json({ error: "bad_body" }, 400);
+  if (Number(body.v) !== cur.v) return json({ error: "conflict", state: cur }, 409);
+  const next = { v: cur.v + 1, seeded: !!(body.seeded || cur.seeded), items: body.items };
+  await env.RELEASES.put("state", JSON.stringify(next));
+  return json(next);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/releases") {
+      const local = ["localhost", "127.0.0.1"].includes(url.hostname);
+      if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);
+      try { return await releases(request, env); } catch (e) { return json({ error: "failed", detail: String(e.message || e) }, 500); }
+    }
     if (url.pathname === "/api/contacts") {
       const local = ["localhost", "127.0.0.1"].includes(url.hostname);
       if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);
