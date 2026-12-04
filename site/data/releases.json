@@ -150,5 +150,36 @@
   "mandarin": "zho",
   "farsi": "fas",
   "persian": "fas"
+ },
+ "mail": {
+  "subject": "Free to license: new UN {type_word} on {subject_topic}",
+  "subject_max_title": 70,
+  "terms_url": "https://we.tl/t-vYApDiN6Ghe4L9AS",
+  "terms_text": "Terms and Conditions for short-term use of UN media content",
+  "type_words": {
+   "NEWS": "video",
+   "FEATURE": "feature",
+   "EXPLAINER": "explainer",
+   "default": "video"
+  },
+  "kinds": {
+   "media": {
+    "support": "your coverage of",
+    "licence": "broadcast, web and social media"
+   },
+   "ngo": {
+    "support": "your work on",
+    "licence": "web, social media, newsletters and events"
+   }
+  },
+  "hook_gap": "[occasion or news moment, e.g. the International Day of …]",
+  "angle_templates": {
+   "country_topic": "{topic} in {country}",
+   "topic": "{topic}",
+   "country": "{country}",
+   "fallback": "[what this partner covers]"
+  },
+  "link_gap": "[link]",
+  "body": "Dear [Salesforce contact name],\n\n{hook}To support {support} {topic_phrase}, we are offering a new {type_word}, free of charge.\n\n**{title}** ({length}{languages})\n\n{description}\n\n==We thought it could be a good fit for {support} {angle}.==\n\n**How to use it**\n\n• Preview and download: {link}\n• Free one-time license for {licence}\n• Please review our {terms} first. By using the video, you accept these terms. You don’t need to send a separate acknowledgment.\n\nIf you have questions, plan to run the {type_word}, ==or would like to discuss a long-term content partnership with the United Nations,== just reply to this email. We’d be glad to hear from you.\n\nWith thanks,\n"
  }
 }

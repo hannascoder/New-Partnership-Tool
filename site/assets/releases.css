@@ -66,3 +66,10 @@
 .rel-add .dropin-actions { align-items: center; flex-wrap: wrap; }
 .rel-add > .hint { margin: 6px 0 0; }
 @media (max-width: 700px) { .rel-add-grid { grid-template-columns: 1fr; } }
+
+/* mail dialog (R3) */
+.rel-mailbtn{margin-left:auto;padding:1px 8px;font-size:.8rem}
+.rel-dlg{max-width:680px;width:92vw;border:1px solid #bbb;border-radius:8px;padding:16px}
+.rel-mailbody{max-height:50vh;overflow:auto;border:1px solid #ddd;padding:8px 12px;font-size:.92rem;background:#fff}
+.rel-mailbody p{margin:0 0 10px}.rel-mailbody mark{background:#ff0}
+.rel-dlg-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}.rel-dlg-row form{margin:0}

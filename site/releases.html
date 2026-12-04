@@ -97,10 +97,23 @@
   </div>
   <p class="hint">The videos are kept in this browser only. Partner lists are computed here from the same data as the Media and NGO pages; they change when the data or your videos change.</p>
 </main>
+<dialog id="relMailDlg" class="rel-dlg">
+  <h2 id="relMailTitle">Mail</h2>
+  <p class="hint">Draft without recipient. Yellow = please check or fill in.</p>
+  <p><b>Subject:</b> <span id="relMailSubject"></span></p>
+  <div id="relMailBody" class="rel-mailbody"></div>
+  <div class="rel-dlg-row">
+    <button type="button" class="btn" id="relMailDl">Download draft (.eml)</button>
+    <button type="button" class="btn-quiet" id="relMailCopy">Copy mail</button>
+    <form method="dialog"><button class="btn-quiet">Close</button></form>
+    <span class="hint" id="relMailMsg"></span>
+  </div>
+</dialog>
 <script src="assets/finder-dropin.js?v=2026-12-04b"></script>
 <script src="assets/finder-export.js?v=2026-12-04b"></script>
 <script src="assets/releases-parse.js?v=2026-12-04b"></script>
 <script src="assets/releases-match.js?v=2026-12-04b"></script>
+<script src="assets/releases-mail.js?v=2026-12-04c"></script>
 <script src="assets/releases.js?v=2026-12-04b"></script>
 </body>
 </html>

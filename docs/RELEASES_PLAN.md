@@ -1,6 +1,6 @@
 # Releases page: "New and upcoming UN Video releases" (plan, owner 04.12.2026)
 
-Status: R1 and R2 built 04.12.2026 (see CHANGELOG). R3-R4 not built yet.
+Status: R1-R3 built 04.12.2026 (see CHANGELOG). R4 not built yet.
 
 ## Idea
 A subpage of the media area (own page `site/releases.html`, linked from the Media page; NOT a third switch at the top).
@@ -78,3 +78,6 @@ Media / NGO tick boxes, export, "also suggested for", live add-on 2-5 media (GDE
 Done when: the owner finds the lists sensible for several real videos (they are tunable in the config, no code change).
 Idea for R3 (from the owner's UNIFIL mails): the personal sentence of the mail can name the partner's country as a troop-contributing
 country; a config table keyword -> countries (e.g. UNIFIL -> IDN, MYS, IND, GHA ...) could also raise such partners in the list.
+
+## R3 (built 04.12.2026): mail per partner
+Button "Mail" on every partner: preview (yellow = check / fill in), "Download draft (.eml)" (X-Unsent, plain + HTML, opens in Outlook as a draft, no recipient), "Copy mail". "Mails (.zip)" in the Export box = one .eml per partner of the ticked lists. Template: `config/releases_mail.yaml`; code: `site/assets/releases-mail.js`. The contact line (name + e-mail of the UN Video contact) is no longer shown on the cards (owner, 04.12.2026).

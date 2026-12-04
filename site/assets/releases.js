@@ -116,9 +116,58 @@
     return true;
   }
   function linkTo(href, text) { var a = el("a", "", text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; }
+  var MAIL = window.PartnerReleasesMail;
+  function mailFor(it, o) {
+    var res = RES[it.id], T = cfg.mail, mi = M.mailInfo(it, res.read, o, T), ng = !!o.ng;
+    var links = (it.links || []).filter(function (l) { return l.url; });
+    var lens = it.lengths || [], subs = (it.subtitles || []).filter(function (x) { return !/^english$/i.test(x); }), langs = ["English"].concat(subs.length ? ["subtitles: " + subs.join(", ")] : []);
+    return MAIL.compose(T, {
+      kind: ng ? "ngo" : "media", type: it.type, title: it.title, length: lens[0] || "", languages: langs.join("; "),
+      description: it.description, occasion: it.occasion || "",
+      link: links.length ? { url: links[0].url } : { labels: [] },
+      topicPhrase: mi.topicPhrase, subjectTopic: mi.subjectTopic, angle: mi.angle
+    });
+  }
+  function mailFile(it, o, msg) { return MAIL.fileName(((it.date || "tbd") + "_" + it.title).slice(0, 40) + "_" + o.n, 90) + ".eml"; }
+  function saveBlob(name, bytes, type) {
+    var url = URL.createObjectURL(new Blob([bytes], { type: type })), a = document.createElement("a");
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  }
+  function runsNode(rs) {
+    var f = document.createDocumentFragment();
+    rs.forEach(function (r) {
+      var n = r.href ? linkTo(r.href, r.t) : document.createTextNode(r.t);
+      if (r.b) { var b = el("b"); b.appendChild(n); n = b; }
+      if (r.y) { var y = el("mark"); y.appendChild(n); n = y; }
+      f.appendChild(n);
+    });
+    return f;
+  }
+  function openMail(it, o) {
+    var dlg = $("relMailDlg"), msg = mailFor(it, o), body = $("relMailBody");
+    $("relMailTitle").textContent = "Mail to " + o.n;
+    $("relMailSubject").textContent = msg.subject;
+    body.textContent = "";
+    msg.blocks.forEach(function (b) {
+      if (b.list) { var ul = el("ul"); b.list.forEach(function (l) { var li = el("li"); li.appendChild(runsNode(l)); ul.appendChild(li); }); body.appendChild(ul); }
+      else { var p = el("p"); p.appendChild(runsNode(b.p)); body.appendChild(p); }
+    });
+    $("relMailDl").onclick = function () { saveBlob(mailFile(it, o, msg), MAIL.toEml(msg), "message/rfc822"); };
+    $("relMailCopy").onclick = function () {
+      var html = MAIL.toHtml(msg), plain = MAIL.toPlain(msg), done = function () { $("relMailMsg").textContent = "Copied. Paste it into a new mail."; };
+      try {
+        if (window.ClipboardItem) navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([plain], { type: "text/plain" }) })]).then(done, function () { navigator.clipboard.writeText(plain).then(done); });
+        else navigator.clipboard.writeText(plain).then(done);
+      } catch (e) { $("relMailMsg").textContent = "Copying is not possible here. Use the download."; }
+    };
+    $("relMailMsg").textContent = "";
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  }
   function partnerRow(o, why, it, note, url) {
     var i = M.info(o), li = el("li", "rel-p");
-    var l1 = el("div", "rel-p1"); l1.appendChild(el("b", "", i.name)); l1.appendChild(el("span", "rel-p-c", i.country)); li.appendChild(l1);
+    var l1 = el("div", "rel-p1"); l1.appendChild(el("b", "", i.name)); l1.appendChild(el("span", "rel-p-c", i.country)); var mb = el("button", "btn-quiet rel-mailbtn", "Mail"); mb.type = "button"; mb.title = "Mail draft for this video and partner";
+    mb.addEventListener("click", function () { openMail(it, o); }); l1.appendChild(mb); li.appendChild(l1);
     var texts = (why || []).map(M.whyText).filter(Boolean);
     if (note) texts.push(note);
     if (texts.length) li.appendChild(el("div", "rel-p2", texts.join(" · ")));
@@ -174,6 +223,20 @@
       });
       row.appendChild(b);
     });
+    var zb = el("button", "btn-quiet", "Mails (.zip)"); zb.type = "button"; zb.title = "One mail draft (.eml) per partner of the ticked lists";
+    zb.addEventListener("click", function () {
+      var what = { media: $("relShowMedia").checked, ngos: $("relShowNgo").checked }, files = [], seen = {};
+      if (!what.media && !what.ngos) { say("Tick Media or NGOs to export.", true); return; }
+      var add = function (c) {
+        var nm = mailFile(it, c.o), k = nm, n = 2; while (seen[k]) k = nm.replace(/\.eml$/, "_" + (n++) + ".eml");
+        seen[k] = 1; files.push({ name: k, text: MAIL.toEml(mailFor(it, c.o)) });
+      };
+      if (what.media) res.media.forEach(add);
+      if (what.ngos) res.ngos.forEach(add);
+      if (!files.length) { say("No partners to make mails for.", true); return; }
+      saveBlob(MAIL.fileName(it.title, 40) + "_mails.zip", MAIL.zip(files), "application/zip");
+    });
+    row.appendChild(zb);
     d.appendChild(row);
     return d;
   }
@@ -202,12 +265,6 @@
       meta.appendChild(document.createTextNode((facts.length || k ? " · " : "")));
       if (l.url && /^https?:/i.test(l.url)) meta.appendChild(linkTo(l.url, l.label)); else meta.appendChild(document.createTextNode(l.label));
     });
-    var c = it.contact || {};
-    if (c.email || c.name) {
-      meta.appendChild(document.createTextNode(meta.childNodes.length ? " · Contact: " : "Contact: "));
-      if (c.name) meta.appendChild(document.createTextNode(c.name + (c.email ? " " : "")));
-      if (c.email) { var ma = el("a", "", c.email); ma.href = "mailto:" + c.email; meta.appendChild(ma); }
-    }
     if (meta.childNodes.length) li.appendChild(meta);
     if (it.listTitle && it.listTitle !== it.title) li.appendChild(el("p", "rel-meta", "Title in the list: " + it.listTitle + (it.listDate ? " (planned " + P.niceDate(it.listDate) + ")" : "")));
     if (st === "released" && !it.fromDaily) li.appendChild(el("p", "rel-warn", "Only the list was read: length, format and links are missing until the daily mail is added."));
