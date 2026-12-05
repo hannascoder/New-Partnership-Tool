@@ -5,7 +5,7 @@
   "license": "CC BY-NC-SA 4.0 — NON-COMMERCIAL. Integrated 2026-08-11 for the Atlas as a non-profit product (Chief's decision). If the Atlas ever becomes part of a paid or revenue-generating offering, this layer must be removed — see the fetcher docstring for the removal checklist.",
   "method_note": "Volunteer-run OONI Probe measurements of NEWS-category sites over a trailing 28-day window. confirmed = fingerprint-matched blocking (the strong signal); anomalies are consistent-with-blocking but weaker and are never headlined. Measurement volume follows volunteer presence, NOT censorship: a country with no measurements is unknown, never clean. No rates or percentages are derived — counts only, with the measurement total always alongside.",
   "window_days": 28,
-  "generated_at": "2026-12-04T23:22:30+00:00",
+  "generated_at": "2026-12-05T22:57:31+00:00",
   "coverage": {
    "countries_with_measurements": 162,
    "countries_with_confirmed_blocking": 34,
@@ -15,2604 +15,2604 @@
  "countries": {
   "AFG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 21978,
+   "measurements": 21247,
    "confirmed": 0,
-   "anomalies": 1881,
-   "ok": 17109,
-   "failures": 2988,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1764,
+   "ok": 16349,
+   "failures": 3134,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "AGO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 445,
+   "measurements": 425,
    "confirmed": 0,
-   "anomalies": 22,
-   "ok": 409,
+   "anomalies": 21,
+   "ok": 390,
    "failures": 14,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ALB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2955,
+   "measurements": 2848,
    "confirmed": 0,
-   "anomalies": 93,
-   "ok": 2806,
-   "failures": 56,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 87,
+   "ok": 2709,
+   "failures": 52,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "AND": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "ARE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 13420,
-   "confirmed": 126,
-   "anomalies": 1579,
-   "ok": 11272,
-   "failures": 443,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 13180,
+   "confirmed": 124,
+   "anomalies": 1559,
+   "ok": 11052,
+   "failures": 445,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ARG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 30066,
+   "measurements": 29555,
    "confirmed": 0,
-   "anomalies": 884,
-   "ok": 28827,
-   "failures": 355,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 874,
+   "ok": 28334,
+   "failures": 347,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ARM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 21883,
+   "measurements": 21575,
    "confirmed": 0,
-   "anomalies": 560,
-   "ok": 21055,
-   "failures": 268,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 554,
+   "ok": 20757,
+   "failures": 264,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ATG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "AUS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 49883,
+   "measurements": 50338,
    "confirmed": 0,
-   "anomalies": 847,
-   "ok": 48220,
-   "failures": 816,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 861,
+   "ok": 48663,
+   "failures": 814,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "AUT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 43299,
+   "measurements": 43315,
    "confirmed": 0,
-   "anomalies": 2401,
-   "ok": 40136,
-   "failures": 762,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 2422,
+   "ok": 40119,
+   "failures": 774,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "AZE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 7094,
+   "measurements": 7103,
    "confirmed": 0,
-   "anomalies": 742,
-   "ok": 6198,
-   "failures": 154,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=AZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 755,
+   "ok": 6195,
+   "failures": 153,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=AZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BDI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "BEL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 71494,
+   "measurements": 71654,
    "confirmed": 25,
-   "anomalies": 1409,
-   "ok": 68831,
-   "failures": 1229,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1441,
+   "ok": 68949,
+   "failures": 1239,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BEN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 492,
+   "measurements": 562,
    "confirmed": 0,
    "anomalies": 15,
-   "ok": 465,
-   "failures": 12,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 534,
+   "failures": 13,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BFA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 19052,
+   "measurements": 19263,
    "confirmed": 0,
-   "anomalies": 786,
-   "ok": 16557,
-   "failures": 1709,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 792,
+   "ok": 16882,
+   "failures": 1589,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BGD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 44150,
+   "measurements": 44446,
    "confirmed": 0,
-   "anomalies": 1230,
-   "ok": 41630,
-   "failures": 1290,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1245,
+   "ok": 41909,
+   "failures": 1292,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BGR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 10713,
+   "measurements": 10689,
    "confirmed": 0,
-   "anomalies": 370,
-   "ok": 10181,
+   "anomalies": 378,
+   "ok": 10149,
    "failures": 162,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BHR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2726,
+   "measurements": 2832,
    "confirmed": 0,
-   "anomalies": 145,
-   "ok": 2549,
+   "anomalies": 151,
+   "ok": 2649,
    "failures": 32,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BHS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "BIH": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 101,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 39,
    "failures": 62,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BLR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 30609,
+   "measurements": 30754,
    "confirmed": 0,
-   "anomalies": 5496,
-   "ok": 24363,
-   "failures": 750,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 5533,
+   "ok": 24482,
+   "failures": 739,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BLZ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 1,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 1,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BOL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1061,
+   "measurements": 1050,
    "confirmed": 0,
    "anomalies": 56,
-   "ok": 980,
+   "ok": 969,
    "failures": 25,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BRA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 262924,
+   "measurements": 262781,
    "confirmed": 1,
-   "anomalies": 14007,
-   "ok": 243263,
-   "failures": 5653,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 14178,
+   "ok": 243068,
+   "failures": 5534,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BRB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "BRN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 89,
    "confirmed": 0,
    "anomalies": 1,
    "ok": 88,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BTN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 33,
+   "measurements": 17,
    "confirmed": 0,
    "anomalies": 0,
-   "ok": 28,
+   "ok": 12,
    "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "BWA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 1,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 1,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=BW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=BW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CAF": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CF&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "CAN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 114487,
-   "confirmed": 202,
-   "anomalies": 2962,
-   "ok": 109236,
-   "failures": 2087,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 114372,
+   "confirmed": 207,
+   "anomalies": 2952,
+   "ok": 109106,
+   "failures": 2107,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CHE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 32360,
+   "measurements": 31941,
    "confirmed": 0,
-   "anomalies": 1242,
-   "ok": 30602,
-   "failures": 516,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1223,
+   "ok": 30220,
+   "failures": 498,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CHL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 14134,
+   "measurements": 14176,
    "confirmed": 0,
-   "anomalies": 401,
-   "ok": 13382,
-   "failures": 351,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 411,
+   "ok": 13406,
+   "failures": 359,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CHN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 16495,
-   "confirmed": 31,
-   "anomalies": 4396,
-   "ok": 8656,
-   "failures": 3412,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 15699,
+   "confirmed": 30,
+   "anomalies": 4230,
+   "ok": 8308,
+   "failures": 3131,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CIV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4397,
+   "measurements": 4363,
    "confirmed": 0,
-   "anomalies": 189,
-   "ok": 3904,
+   "anomalies": 175,
+   "ok": 3884,
    "failures": 304,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CMR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 74670,
+   "measurements": 73977,
    "confirmed": 0,
-   "anomalies": 4590,
-   "ok": 67596,
-   "failures": 2484,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 4545,
+   "ok": 66910,
+   "failures": 2522,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "COD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 23265,
+   "measurements": 23547,
    "confirmed": 0,
-   "anomalies": 630,
-   "ok": 21088,
-   "failures": 1547,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 610,
+   "ok": 21434,
+   "failures": 1503,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "COG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "COL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 25113,
+   "measurements": 25723,
    "confirmed": 0,
-   "anomalies": 511,
-   "ok": 24090,
-   "failures": 512,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 518,
+   "ok": 24691,
+   "failures": 514,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "COM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 5,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 5,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CPV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "CRI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1524,
+   "measurements": 1430,
    "confirmed": 0,
    "anomalies": 22,
-   "ok": 1483,
+   "ok": 1389,
    "failures": 19,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CUB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4455,
+   "measurements": 4316,
    "confirmed": 0,
-   "anomalies": 1685,
-   "ok": 1394,
-   "failures": 1376,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1626,
+   "ok": 1356,
+   "failures": 1334,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CYP": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 9695,
+   "measurements": 9517,
    "confirmed": 0,
-   "anomalies": 565,
-   "ok": 8960,
-   "failures": 170,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 519,
+   "ok": 8829,
+   "failures": 169,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "CZE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 26693,
+   "measurements": 25981,
    "confirmed": 3,
-   "anomalies": 1568,
-   "ok": 24505,
-   "failures": 617,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=CZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1495,
+   "ok": 23893,
+   "failures": 590,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=CZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "DEU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 326393,
-   "confirmed": 24,
-   "anomalies": 17099,
-   "ok": 300142,
-   "failures": 9128,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 325879,
+   "confirmed": 16,
+   "anomalies": 17093,
+   "ok": 299632,
+   "failures": 9138,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "DJI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 6,
    "confirmed": 0,
    "anomalies": 1,
    "ok": 5,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "DMA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "DNK": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 11844,
+   "measurements": 12701,
    "confirmed": 1,
-   "anomalies": 711,
-   "ok": 10959,
-   "failures": 173,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 739,
+   "ok": 11774,
+   "failures": 187,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "DOM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 3495,
+   "measurements": 3731,
    "confirmed": 0,
-   "anomalies": 55,
-   "ok": 3394,
-   "failures": 46,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 62,
+   "ok": 3618,
+   "failures": 51,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "DZA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 16205,
+   "measurements": 16355,
    "confirmed": 0,
-   "anomalies": 1864,
-   "ok": 14025,
-   "failures": 316,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=DZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1867,
+   "ok": 14146,
+   "failures": 342,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=DZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ECU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 12355,
+   "measurements": 12321,
    "confirmed": 0,
-   "anomalies": 308,
-   "ok": 11903,
-   "failures": 144,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=EC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 297,
+   "ok": 11888,
+   "failures": 136,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=EC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "EGY": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 41203,
+   "measurements": 50919,
    "confirmed": 0,
-   "anomalies": 8314,
-   "ok": 31184,
-   "failures": 1705,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=EG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 10023,
+   "ok": 38938,
+   "failures": 1958,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=EG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ERI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 21,
+   "measurements": 33,
    "confirmed": 0,
-   "anomalies": 2,
-   "ok": 14,
-   "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ER&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 5,
+   "ok": 19,
+   "failures": 9,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ER&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ESP": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 226768,
+   "measurements": 225722,
    "confirmed": 0,
-   "anomalies": 7960,
-   "ok": 215458,
-   "failures": 3350,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ES&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 7978,
+   "ok": 214404,
+   "failures": 3340,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ES&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "EST": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 8528,
+   "measurements": 8607,
    "confirmed": 0,
    "anomalies": 514,
-   "ok": 7781,
-   "failures": 233,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=EE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 7859,
+   "failures": 234,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=EE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ETH": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 9112,
+   "measurements": 9294,
    "confirmed": 0,
-   "anomalies": 493,
-   "ok": 8388,
-   "failures": 231,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ET&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 501,
+   "ok": 8578,
+   "failures": 215,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ET&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "FIN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 24159,
-   "confirmed": 10,
-   "anomalies": 1274,
-   "ok": 22514,
+   "measurements": 24143,
+   "confirmed": 11,
+   "anomalies": 1306,
+   "ok": 22465,
    "failures": 361,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=FI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=FI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "FJI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=FJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=FJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "FRA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 142887,
+   "measurements": 142552,
    "confirmed": 0,
-   "anomalies": 11646,
-   "ok": 127154,
-   "failures": 4087,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=FR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 11696,
+   "ok": 126673,
+   "failures": 4183,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=FR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "FSM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=FM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=FM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "GAB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 321,
+   "measurements": 322,
    "confirmed": 0,
    "anomalies": 7,
-   "ok": 304,
+   "ok": 305,
    "failures": 10,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GBR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 137511,
+   "measurements": 137923,
    "confirmed": 6,
-   "anomalies": 3757,
-   "ok": 130424,
-   "failures": 3324,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 3790,
+   "ok": 130783,
+   "failures": 3344,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GEO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 24848,
+   "measurements": 24600,
    "confirmed": 0,
-   "anomalies": 515,
-   "ok": 24079,
-   "failures": 254,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 520,
+   "ok": 23830,
+   "failures": 250,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GHA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2609,
+   "measurements": 2596,
    "confirmed": 0,
-   "anomalies": 48,
-   "ok": 2458,
+   "anomalies": 47,
+   "ok": 2446,
    "failures": 103,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GIN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6287,
+   "measurements": 6090,
    "confirmed": 0,
-   "anomalies": 247,
-   "ok": 5908,
-   "failures": 132,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 235,
+   "ok": 5727,
+   "failures": 128,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GMB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 6,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 6,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GNB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "GNQ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GQ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GQ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "GRC": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 49792,
+   "measurements": 48026,
    "confirmed": 0,
-   "anomalies": 1512,
-   "ok": 47508,
-   "failures": 772,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1483,
+   "ok": 45803,
+   "failures": 740,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GRD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 98,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 98,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GTM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 277,
+   "measurements": 326,
    "confirmed": 0,
    "anomalies": 14,
-   "ok": 254,
-   "failures": 9,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 302,
+   "failures": 10,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "GUY": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 357,
+   "measurements": 355,
    "confirmed": 0,
-   "anomalies": 21,
-   "ok": 333,
+   "anomalies": 20,
+   "ok": 332,
    "failures": 3,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=GY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=GY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "HND": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 860,
+   "measurements": 825,
    "confirmed": 0,
    "anomalies": 25,
-   "ok": 818,
-   "failures": 17,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=HN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 782,
+   "failures": 18,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=HN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "HRV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2884,
+   "measurements": 2930,
    "confirmed": 0,
-   "anomalies": 133,
-   "ok": 2695,
-   "failures": 56,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=HR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 144,
+   "ok": 2722,
+   "failures": 64,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=HR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "HTI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 466,
    "confirmed": 0,
    "anomalies": 7,
    "ok": 451,
    "failures": 8,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=HT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=HT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "HUN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 23523,
+   "measurements": 23169,
    "confirmed": 0,
-   "anomalies": 743,
-   "ok": 22290,
-   "failures": 490,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=HU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 739,
+   "ok": 21958,
+   "failures": 472,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=HU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "IDN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 92590,
-   "confirmed": 1432,
-   "anomalies": 4412,
-   "ok": 84300,
-   "failures": 2446,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ID&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 94003,
+   "confirmed": 1440,
+   "anomalies": 4401,
+   "ok": 85681,
+   "failures": 2481,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ID&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "IND": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 131166,
-   "confirmed": 1491,
-   "anomalies": 3924,
-   "ok": 123287,
-   "failures": 2464,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 131713,
+   "confirmed": 1502,
+   "anomalies": 4034,
+   "ok": 123692,
+   "failures": 2485,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "IRL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 18859,
+   "measurements": 18939,
    "confirmed": 0,
-   "anomalies": 492,
-   "ok": 18089,
+   "anomalies": 501,
+   "ok": 18160,
    "failures": 278,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "IRN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 62677,
-   "confirmed": 11065,
-   "anomalies": 10875,
-   "ok": 38248,
-   "failures": 2489,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 61610,
+   "confirmed": 10784,
+   "anomalies": 10631,
+   "ok": 37751,
+   "failures": 2444,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "IRQ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 26094,
+   "measurements": 26000,
    "confirmed": 7,
-   "anomalies": 1462,
-   "ok": 23899,
-   "failures": 726,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IQ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1453,
+   "ok": 23819,
+   "failures": 721,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IQ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ISL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2098,
+   "measurements": 1938,
    "confirmed": 0,
-   "anomalies": 29,
-   "ok": 2043,
-   "failures": 26,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 28,
+   "ok": 1885,
+   "failures": 25,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ISR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 13014,
+   "measurements": 13095,
    "confirmed": 0,
-   "anomalies": 800,
-   "ok": 12033,
-   "failures": 181,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 802,
+   "ok": 12109,
+   "failures": 184,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ITA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 83237,
+   "measurements": 83708,
    "confirmed": 0,
-   "anomalies": 2576,
-   "ok": 79498,
-   "failures": 1163,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=IT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 2612,
+   "ok": 79912,
+   "failures": 1184,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=IT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "JAM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1898,
+   "measurements": 1883,
    "confirmed": 0,
-   "anomalies": 36,
-   "ok": 1835,
-   "failures": 27,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=JM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 35,
+   "ok": 1822,
+   "failures": 26,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=JM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "JOR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6559,
+   "measurements": 6849,
    "confirmed": 0,
-   "anomalies": 386,
-   "ok": 6015,
-   "failures": 158,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=JO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 408,
+   "ok": 6279,
+   "failures": 162,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=JO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "JPN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 21126,
+   "measurements": 21131,
    "confirmed": 0,
-   "anomalies": 374,
-   "ok": 20426,
-   "failures": 326,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=JP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 378,
+   "ok": 20425,
+   "failures": 328,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=JP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KAZ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 41150,
+   "measurements": 41394,
    "confirmed": 0,
-   "anomalies": 7448,
-   "ok": 32275,
-   "failures": 1427,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 7514,
+   "ok": 32445,
+   "failures": 1435,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KEN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 27863,
+   "measurements": 28111,
    "confirmed": 0,
-   "anomalies": 671,
-   "ok": 26739,
-   "failures": 453,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 687,
+   "ok": 26943,
+   "failures": 481,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KGZ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4619,
+   "measurements": 4319,
    "confirmed": 0,
-   "anomalies": 138,
-   "ok": 4417,
-   "failures": 64,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 110,
+   "ok": 4146,
+   "failures": 63,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KHM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 13783,
+   "measurements": 13651,
    "confirmed": 29,
-   "anomalies": 1031,
-   "ok": 11341,
-   "failures": 1382,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 971,
+   "ok": 11157,
+   "failures": 1494,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KIR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "KNA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "KOR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 18169,
-   "confirmed": 330,
-   "anomalies": 1313,
-   "ok": 16208,
-   "failures": 318,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 17500,
+   "confirmed": 323,
+   "anomalies": 1286,
+   "ok": 15575,
+   "failures": 316,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "KWT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 657,
+   "measurements": 628,
    "confirmed": 0,
-   "anomalies": 24,
-   "ok": 615,
+   "anomalies": 21,
+   "ok": 589,
    "failures": 18,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LAO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 1,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 1,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LBN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1363,
+   "measurements": 1319,
    "confirmed": 0,
-   "anomalies": 30,
-   "ok": 1007,
-   "failures": 326,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 29,
+   "ok": 984,
+   "failures": 306,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LBR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 670,
+   "measurements": 690,
    "confirmed": 0,
-   "anomalies": 48,
-   "ok": 616,
+   "anomalies": 49,
+   "ok": 635,
    "failures": 6,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LBY": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6424,
+   "measurements": 6362,
    "confirmed": 0,
    "anomalies": 174,
-   "ok": 6089,
-   "failures": 161,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 6028,
+   "failures": 160,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LCA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 593,
+   "measurements": 649,
    "confirmed": 0,
    "anomalies": 5,
-   "ok": 576,
-   "failures": 12,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 633,
+   "failures": 11,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LIE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "LKA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4954,
+   "measurements": 4974,
    "confirmed": 0,
-   "anomalies": 127,
-   "ok": 4716,
-   "failures": 111,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 123,
+   "ok": 4741,
+   "failures": 110,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LSO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 334,
+   "measurements": 336,
    "confirmed": 0,
-   "anomalies": 1,
-   "ok": 329,
+   "anomalies": 2,
+   "ok": 330,
    "failures": 4,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LTU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 5822,
+   "measurements": 5869,
    "confirmed": 1,
-   "anomalies": 412,
-   "ok": 5313,
+   "anomalies": 414,
+   "ok": 5358,
    "failures": 96,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LUX": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 9552,
+   "measurements": 9578,
    "confirmed": 0,
-   "anomalies": 547,
-   "ok": 8861,
-   "failures": 144,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 551,
+   "ok": 8882,
+   "failures": 145,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "LVA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 13607,
+   "measurements": 13363,
    "confirmed": 0,
-   "anomalies": 720,
-   "ok": 12649,
-   "failures": 238,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=LV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 712,
+   "ok": 12417,
+   "failures": 234,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=LV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MAR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 16751,
+   "measurements": 16491,
    "confirmed": 0,
-   "anomalies": 472,
-   "ok": 15924,
-   "failures": 355,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 459,
+   "ok": 15669,
+   "failures": 363,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MCO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "MDA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 14353,
+   "measurements": 14290,
    "confirmed": 0,
-   "anomalies": 914,
-   "ok": 13290,
-   "failures": 149,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 924,
+   "ok": 13216,
+   "failures": 150,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MDG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 98,
+   "measurements": 41,
    "confirmed": 0,
    "anomalies": 1,
-   "ok": 94,
-   "failures": 3,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 38,
+   "failures": 2,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MDV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1261,
+   "measurements": 1170,
    "confirmed": 0,
-   "anomalies": 19,
-   "ok": 1223,
-   "failures": 19,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 18,
+   "ok": 1132,
+   "failures": 20,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MEX": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 83253,
+   "measurements": 82897,
    "confirmed": 1,
-   "anomalies": 1728,
-   "ok": 80352,
-   "failures": 1172,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MX&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1743,
+   "ok": 79982,
+   "failures": 1171,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MX&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MHL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "MKD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4835,
+   "measurements": 4731,
    "confirmed": 0,
-   "anomalies": 43,
-   "ok": 4739,
-   "failures": 53,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 47,
+   "ok": 4633,
+   "failures": 51,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MLI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 20,
+   "measurements": 18,
    "confirmed": 0,
    "anomalies": 0,
-   "ok": 20,
+   "ok": 18,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ML&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ML&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MLT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 710,
+   "measurements": 691,
    "confirmed": 0,
    "anomalies": 51,
-   "ok": 644,
+   "ok": 625,
    "failures": 15,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MMR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 8676,
-   "confirmed": 145,
-   "anomalies": 1535,
-   "ok": 6756,
-   "failures": 240,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 9139,
+   "confirmed": 151,
+   "anomalies": 1608,
+   "ok": 7126,
+   "failures": 254,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MNE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 425,
+   "measurements": 428,
    "confirmed": 10,
    "anomalies": 3,
-   "ok": 407,
+   "ok": 410,
    "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ME&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ME&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MNG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 1,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 1,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MOZ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 734,
+   "measurements": 733,
    "confirmed": 0,
    "anomalies": 10,
-   "ok": 713,
+   "ok": 712,
    "failures": 11,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MRT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 430,
+   "measurements": 414,
    "confirmed": 0,
    "anomalies": 22,
-   "ok": 403,
+   "ok": 387,
    "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MUS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 3807,
+   "measurements": 3938,
    "confirmed": 0,
-   "anomalies": 78,
-   "ok": 3679,
-   "failures": 50,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 80,
+   "ok": 3806,
+   "failures": 52,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MWI": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1025,
+   "measurements": 1108,
    "confirmed": 0,
-   "anomalies": 10,
-   "ok": 517,
-   "failures": 498,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 13,
+   "ok": 568,
+   "failures": 527,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "MYS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 49282,
-   "confirmed": 322,
-   "anomalies": 1082,
-   "ok": 46914,
-   "failures": 964,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=MY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 49424,
+   "confirmed": 325,
+   "anomalies": 1099,
+   "ok": 47046,
+   "failures": 954,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=MY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NAM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 201,
    "confirmed": 0,
    "anomalies": 8,
    "ok": 190,
    "failures": 3,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NER": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "NGA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 7567,
+   "measurements": 7617,
    "confirmed": 0,
-   "anomalies": 554,
-   "ok": 6621,
+   "anomalies": 560,
+   "ok": 6665,
    "failures": 392,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NIC": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 161,
    "confirmed": 0,
    "anomalies": 1,
    "ok": 152,
    "failures": 8,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NLD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 79721,
-   "confirmed": 82,
-   "anomalies": 4737,
-   "ok": 73357,
-   "failures": 1545,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 79173,
+   "confirmed": 81,
+   "anomalies": 4695,
+   "ok": 72881,
+   "failures": 1516,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NOR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 30859,
+   "measurements": 30508,
    "confirmed": 0,
-   "anomalies": 693,
-   "ok": 29689,
-   "failures": 477,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 688,
+   "ok": 29345,
+   "failures": 475,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NPL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 4240,
    "confirmed": 0,
    "anomalies": 48,
    "ok": 4125,
    "failures": 67,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "NRU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "NZL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 16863,
+   "measurements": 16329,
    "confirmed": 0,
-   "anomalies": 397,
-   "ok": 15873,
-   "failures": 593,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=NZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 392,
+   "ok": 15350,
+   "failures": 587,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=NZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "OMN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 4266,
    "confirmed": 0,
-   "anomalies": 169,
-   "ok": 4036,
+   "anomalies": 168,
+   "ok": 4037,
    "failures": 61,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=OM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=OM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PAK": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 67714,
+   "measurements": 68762,
    "confirmed": 0,
-   "anomalies": 6771,
-   "ok": 58531,
-   "failures": 2412,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 6837,
+   "ok": 59592,
+   "failures": 2333,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PAN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 630,
+   "measurements": 636,
    "confirmed": 0,
-   "anomalies": 12,
-   "ok": 611,
+   "anomalies": 11,
+   "ok": 618,
    "failures": 7,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PER": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 3782,
+   "measurements": 3714,
    "confirmed": 0,
-   "anomalies": 143,
-   "ok": 3521,
+   "anomalies": 145,
+   "ok": 3451,
    "failures": 118,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PHL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 46832,
+   "measurements": 46335,
    "confirmed": 0,
-   "anomalies": 803,
-   "ok": 45016,
-   "failures": 1013,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 789,
+   "ok": 44548,
+   "failures": 998,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PLW": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "PNG": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 139,
    "confirmed": 0,
    "anomalies": 6,
    "ok": 128,
    "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "POL": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 97109,
+   "measurements": 98236,
    "confirmed": 1,
-   "anomalies": 2112,
-   "ok": 93246,
-   "failures": 1750,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 2129,
+   "ok": 94323,
+   "failures": 1783,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PRK": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=KP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=KP&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "PRT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 23889,
+   "measurements": 23898,
    "confirmed": 0,
-   "anomalies": 1164,
-   "ok": 22067,
+   "anomalies": 1191,
+   "ok": 22049,
    "failures": 658,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PRY": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 4799,
+   "measurements": 5012,
    "confirmed": 0,
-   "anomalies": 66,
-   "ok": 4663,
-   "failures": 70,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 70,
+   "ok": 4868,
+   "failures": 74,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "PSE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2484,
+   "measurements": 2287,
    "confirmed": 0,
-   "anomalies": 87,
-   "ok": 2368,
-   "failures": 29,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=PS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 80,
+   "ok": 2182,
+   "failures": 25,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=PS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "QAT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 1590,
    "confirmed": 0,
    "anomalies": 57,
    "ok": 1514,
    "failures": 19,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=QA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=QA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ROU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 13454,
+   "measurements": 13371,
    "confirmed": 3,
-   "anomalies": 479,
-   "ok": 12746,
-   "failures": 226,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=RO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 468,
+   "ok": 12655,
+   "failures": 245,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=RO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "RUS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 1572691,
-   "confirmed": 92588,
-   "anomalies": 545582,
-   "ok": 890454,
-   "failures": 44067,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=RU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 1579404,
+   "confirmed": 92553,
+   "anomalies": 548805,
+   "ok": 893618,
+   "failures": 44428,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=RU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "RWA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 423,
+   "measurements": 390,
    "confirmed": 0,
    "anomalies": 8,
-   "ok": 408,
-   "failures": 7,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=RW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 373,
+   "failures": 9,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=RW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SAU": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 24057,
-   "confirmed": 2292,
-   "anomalies": 2018,
-   "ok": 18165,
-   "failures": 1582,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 23494,
+   "confirmed": 2262,
+   "anomalies": 1984,
+   "ok": 17707,
+   "failures": 1541,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SDN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 4,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 4,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SEN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6181,
+   "measurements": 5984,
    "confirmed": 0,
-   "anomalies": 174,
-   "ok": 5877,
-   "failures": 130,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 173,
+   "ok": 5687,
+   "failures": 124,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SGP": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 19347,
+   "measurements": 19483,
    "confirmed": 25,
-   "anomalies": 377,
-   "ok": 18664,
+   "anomalies": 389,
+   "ok": 18788,
    "failures": 281,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SLB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SB&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "SLE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2346,
+   "measurements": 2479,
    "confirmed": 0,
-   "anomalies": 88,
-   "ok": 2186,
-   "failures": 72,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 92,
+   "ok": 2314,
+   "failures": 73,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SLV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 12684,
+   "measurements": 13000,
    "confirmed": 0,
-   "anomalies": 185,
-   "ok": 12276,
-   "failures": 223,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 187,
+   "ok": 12585,
+   "failures": 228,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SMR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "SOM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 863,
+   "measurements": 864,
    "confirmed": 0,
    "anomalies": 49,
-   "ok": 796,
+   "ok": 797,
    "failures": 18,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SRB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 9633,
+   "measurements": 9772,
    "confirmed": 0,
-   "anomalies": 122,
-   "ok": 9382,
-   "failures": 129,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=RS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 124,
+   "ok": 9518,
+   "failures": 130,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=RS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SSD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "STP": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ST&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ST&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "SUR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 788,
    "confirmed": 0,
    "anomalies": 11,
    "ok": 764,
    "failures": 13,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SVK": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 5946,
+   "measurements": 6387,
    "confirmed": 0,
-   "anomalies": 203,
-   "ok": 5621,
-   "failures": 122,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 208,
+   "ok": 6052,
+   "failures": 127,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SK&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SVN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 8406,
+   "measurements": 8399,
    "confirmed": 0,
-   "anomalies": 420,
-   "ok": 7815,
-   "failures": 171,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 425,
+   "ok": 7802,
+   "failures": 172,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SI&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SWE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 54801,
+   "measurements": 55503,
    "confirmed": 1,
-   "anomalies": 1634,
-   "ok": 52260,
-   "failures": 906,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1668,
+   "ok": 52888,
+   "failures": 946,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SWZ": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "SYC": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 120,
+   "measurements": 137,
    "confirmed": 0,
    "anomalies": 8,
-   "ok": 107,
+   "ok": 124,
    "failures": 5,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "SYR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 20917,
+   "measurements": 20419,
    "confirmed": 0,
-   "anomalies": 1159,
-   "ok": 18821,
-   "failures": 937,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=SY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1150,
+   "ok": 18309,
+   "failures": 960,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=SY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TCD": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 3,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 3,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TD&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TGO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6296,
+   "measurements": 6281,
    "confirmed": 0,
-   "anomalies": 323,
-   "ok": 5734,
-   "failures": 239,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 338,
+   "ok": 5705,
+   "failures": 238,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "THA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 26116,
-   "confirmed": 140,
-   "anomalies": 571,
-   "ok": 25112,
-   "failures": 293,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 25063,
+   "confirmed": 141,
+   "anomalies": 575,
+   "ok": 24078,
+   "failures": 269,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TH&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TJK": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 499,
    "confirmed": 0,
    "anomalies": 13,
    "ok": 480,
    "failures": 6,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TJ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TKM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "TLS": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 894,
+   "measurements": 900,
    "confirmed": 0,
-   "anomalies": 36,
-   "ok": 843,
+   "anomalies": 37,
+   "ok": 848,
    "failures": 15,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TL&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TON": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TO&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "TTO": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 463,
    "confirmed": 0,
    "anomalies": 7,
    "ok": 445,
    "failures": 11,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TT&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TUN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2614,
+   "measurements": 2510,
    "confirmed": 0,
-   "anomalies": 168,
-   "ok": 2335,
-   "failures": 111,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 159,
+   "ok": 2243,
+   "failures": 108,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TUR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 119502,
-   "confirmed": 3583,
-   "anomalies": 4113,
-   "ok": 108903,
-   "failures": 2903,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 119574,
+   "confirmed": 3557,
+   "anomalies": 4136,
+   "ok": 108974,
+   "failures": 2907,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TR&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "TUV": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TV&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "TZA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 8207,
+   "measurements": 8180,
    "confirmed": 0,
-   "anomalies": 256,
-   "ok": 7794,
-   "failures": 157,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=TZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 254,
+   "ok": 7771,
+   "failures": 155,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=TZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "UGA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 5571,
+   "measurements": 5863,
    "confirmed": 0,
-   "anomalies": 223,
-   "ok": 5261,
-   "failures": 87,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=UG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 237,
+   "ok": 5538,
+   "failures": 88,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=UG&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "UKR": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 81604,
+   "measurements": 81273,
    "confirmed": 41,
-   "anomalies": 11588,
-   "ok": 66264,
-   "failures": 3711,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=UA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 11666,
+   "ok": 65924,
+   "failures": 3642,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=UA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "URY": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 2762,
+   "measurements": 2826,
    "confirmed": 0,
-   "anomalies": 27,
-   "ok": 2694,
-   "failures": 41,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=UY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 28,
+   "ok": 2753,
+   "failures": 45,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=UY&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "USA": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 660074,
-   "confirmed": 8,
-   "anomalies": 10636,
-   "ok": 631316,
-   "failures": 18114,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=US&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "measurements": 660633,
+   "confirmed": 10,
+   "anomalies": 10709,
+   "ok": 631700,
+   "failures": 18214,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=US&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "UZB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 11057,
+   "measurements": 11260,
    "confirmed": 0,
-   "anomalies": 1022,
-   "ok": 9650,
-   "failures": 385,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=UZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1056,
+   "ok": 9836,
+   "failures": 368,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=UZ&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "VAT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=VA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=VA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "VCT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=VC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=VC&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "VEN": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 522917,
+   "measurements": 527414,
    "confirmed": 0,
-   "anomalies": 41584,
-   "ok": 465276,
-   "failures": 16057,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=VE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 41796,
+   "ok": 469353,
+   "failures": 16265,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=VE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "VNM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 17964,
+   "measurements": 17947,
    "confirmed": 1,
-   "anomalies": 1492,
-   "ok": 16001,
-   "failures": 470,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=VN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 1499,
+   "ok": 15971,
+   "failures": 476,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=VN&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "VUT": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 139,
+   "measurements": 140,
    "confirmed": 0,
    "anomalies": 7,
-   "ok": 129,
+   "ok": 130,
    "failures": 3,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=VU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=VU&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "WSM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
    "measurements": 0,
    "confirmed": 0,
    "anomalies": 0,
    "ok": 0,
    "failures": 0,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=WS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04",
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=WS&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05",
    "no_measurements": true,
    "note": "No OONI measurements from this country in the window — volunteer coverage, not evidence of an open internet."
   },
   "YEM": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 9908,
+   "measurements": 9876,
    "confirmed": 0,
-   "anomalies": 975,
-   "ok": 8342,
-   "failures": 591,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=YE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 913,
+   "ok": 8380,
+   "failures": 583,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=YE&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ZAF": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 11617,
+   "measurements": 11653,
    "confirmed": 0,
-   "anomalies": 303,
-   "ok": 11050,
-   "failures": 264,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 302,
+   "ok": 11079,
+   "failures": 272,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZA&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ZMB": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 6496,
+   "measurements": 6162,
    "confirmed": 1,
    "anomalies": 302,
-   "ok": 5986,
-   "failures": 207,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "ok": 5657,
+   "failures": 202,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZM&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   },
   "ZWE": {
    "window": {
-    "start": "2026-11-06",
-    "end": "2026-12-03"
+    "start": "2026-11-07",
+    "end": "2026-12-04"
    },
-   "measurements": 12186,
+   "measurements": 11932,
    "confirmed": 0,
-   "anomalies": 707,
-   "ok": 10964,
-   "failures": 515,
-   "retrieved": "2026-12-04",
-   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-06 to 2026-12-03 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-04"
+   "anomalies": 694,
+   "ok": 10728,
+   "failures": 510,
+   "retrieved": "2026-12-05",
+   "source": "OONI aggregation API | web_connectivity vs Citizen Lab NEWS list, 2026-11-07 to 2026-12-04 | https://api.ooni.io/api/v1/aggregation?probe_cc=ZW&test_name=web_connectivity&category_code=NEWS | retrieved 2026-12-05"
   }
  }
 }

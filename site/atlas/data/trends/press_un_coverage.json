@@ -8,7 +8,7 @@
   "window_days": 7,
   "lag_days": 2,
   "min_stories": 100,
-  "generated_at": "2026-12-04T23:15:59+00:00",
+  "generated_at": "2026-12-05T22:51:16+00:00",
   "coverage": {
    "countries_with_share": 173,
    "countries_share_withheld_low_volume": 22,
@@ -1237,46 +1237,46 @@
   },
   "BRA": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 57584,
-   "stories_un": 397,
+   "stories_total": 43698,
+   "stories_un": 629,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 46,
-     "total": 7451
-    },
-    {
-     "date": "2026-10-21",
+     "date": "2026-11-27",
      "un": 92,
-     "total": 7477
+     "total": 6979
     },
     {
-     "date": "2026-10-22",
-     "un": 70,
-     "total": 7357
+     "date": "2026-11-28",
+     "un": 66,
+     "total": 4188
     },
     {
-     "date": "2026-10-23",
-     "un": 63,
-     "total": 7492
+     "date": "2026-11-29",
+     "un": 40,
+     "total": 3758
     },
     {
-     "date": "2026-10-24",
-     "un": 39,
-     "total": 5250
+     "date": "2026-11-30",
+     "un": 82,
+     "total": 6678
     },
     {
-     "date": "2026-10-25",
-     "un": 31,
-     "total": 8576
+     "date": "2026-12-01",
+     "un": 134,
+     "total": 7141
     },
     {
-     "date": "2026-10-26",
-     "un": 56,
-     "total": 13981
+     "date": "2026-12-02",
+     "un": 100,
+     "total": 7753
+    },
+    {
+     "date": "2026-12-03",
+     "un": 115,
+     "total": 7201
     }
    ],
    "collection": {
@@ -1284,9 +1284,9 @@
     "name": "Brazil - National",
     "source_count": 171
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Brazil - National’ (id 34412257) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 0.69
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Brazil - National’ (id 34412257) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 1.44
   },
   "BRB": {
    "window": {
@@ -1503,46 +1503,46 @@
   },
   "CAF": {
    "window": {
-    "start": "2026-10-19",
-    "end": "2026-10-25"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 86,
-   "stories_un": 4,
+   "stories_total": 81,
+   "stories_un": 5,
    "daily": [
     {
-     "date": "2026-10-19",
-     "un": 0,
-     "total": 22
-    },
-    {
-     "date": "2026-10-20",
-     "un": 0,
-     "total": 16
-    },
-    {
-     "date": "2026-10-21",
-     "un": 2,
+     "date": "2026-11-27",
+     "un": 1,
      "total": 19
     },
     {
-     "date": "2026-10-22",
-     "un": 1,
-     "total": 12
+     "date": "2026-11-28",
+     "un": 0,
+     "total": 0
     },
     {
-     "date": "2026-10-23",
-     "un": 1,
-     "total": 10
-    },
-    {
-     "date": "2026-10-24",
+     "date": "2026-11-29",
      "un": 0,
      "total": 7
     },
     {
-     "date": "2026-10-25",
+     "date": "2026-11-30",
+     "un": 2,
+     "total": 15
+    },
+    {
+     "date": "2026-12-01",
+     "un": 1,
+     "total": 7
+    },
+    {
+     "date": "2026-12-02",
      "un": 0,
-     "total": 0
+     "total": 15
+    },
+    {
+     "date": "2026-12-03",
+     "un": 1,
+     "total": 18
     }
    ],
    "collection": {
@@ -1550,10 +1550,10 @@
     "name": "Central African Republic - National",
     "source_count": 21
    },
-   "retrieved": "2026-10-27",
-   "source": "Media Cloud national collection ‘Central African Republic - National’ (id 38379433) | UN-phrase share of stories 2026-10-19 to 2026-10-25 | https://search.mediacloud.org/ | retrieved 2026-10-27",
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Central African Republic - National’ (id 38379433) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
    "share_withheld": true,
-   "low_volume_note": "Only 86 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
+   "low_volume_note": "Only 81 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
   },
   "CAN": {
    "window": {
@@ -1875,46 +1875,46 @@
   },
   "COD": {
    "window": {
-    "start": "2026-10-19",
-    "end": "2026-10-25"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 1353,
-   "stories_un": 64,
+   "stories_total": 1127,
+   "stories_un": 59,
    "daily": [
     {
-     "date": "2026-10-19",
-     "un": 5,
-     "total": 185
-    },
-    {
-     "date": "2026-10-20",
+     "date": "2026-11-27",
      "un": 12,
-     "total": 216
+     "total": 192
     },
     {
-     "date": "2026-10-21",
+     "date": "2026-11-28",
+     "un": 7,
+     "total": 138
+    },
+    {
+     "date": "2026-11-29",
+     "un": 2,
+     "total": 120
+    },
+    {
+     "date": "2026-11-30",
+     "un": 12,
+     "total": 162
+    },
+    {
+     "date": "2026-12-01",
      "un": 8,
-     "total": 197
+     "total": 171
     },
     {
-     "date": "2026-10-22",
-     "un": 13,
-     "total": 212
+     "date": "2026-12-02",
+     "un": 10,
+     "total": 177
     },
     {
-     "date": "2026-10-23",
-     "un": 18,
-     "total": 242
-    },
-    {
-     "date": "2026-10-24",
-     "un": 4,
-     "total": 157
-    },
-    {
-     "date": "2026-10-25",
-     "un": 4,
-     "total": 144
+     "date": "2026-12-03",
+     "un": 8,
+     "total": 167
     }
    ],
    "collection": {
@@ -1922,52 +1922,52 @@
     "name": "Congo, The Democratic Republic of the - National",
     "source_count": 67
    },
-   "retrieved": "2026-10-27",
-   "source": "Media Cloud national collection ‘Congo, The Democratic Republic of the - National’ (id 34412042) | UN-phrase share of stories 2026-10-19 to 2026-10-25 | https://search.mediacloud.org/ | retrieved 2026-10-27",
-   "share_pct": 4.73
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Congo, The Democratic Republic of the - National’ (id 34412042) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 5.24
   },
   "COG": {
    "window": {
-    "start": "2026-10-19",
-    "end": "2026-10-25"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 376,
-   "stories_un": 2,
+   "stories_total": 535,
+   "stories_un": 13,
    "daily": [
     {
-     "date": "2026-10-19",
-     "un": 0,
-     "total": 69
+     "date": "2026-11-27",
+     "un": 1,
+     "total": 53
     },
     {
-     "date": "2026-10-20",
+     "date": "2026-11-28",
+     "un": 3,
+     "total": 79
+    },
+    {
+     "date": "2026-11-29",
      "un": 0,
+     "total": 82
+    },
+    {
+     "date": "2026-11-30",
+     "un": 1,
      "total": 62
     },
     {
-     "date": "2026-10-21",
+     "date": "2026-12-01",
      "un": 1,
-     "total": 47
+     "total": 81
     },
     {
-     "date": "2026-10-22",
-     "un": 1,
-     "total": 42
+     "date": "2026-12-02",
+     "un": 7,
+     "total": 124
     },
     {
-     "date": "2026-10-23",
+     "date": "2026-12-03",
      "un": 0,
-     "total": 57
-    },
-    {
-     "date": "2026-10-24",
-     "un": 0,
-     "total": 46
-    },
-    {
-     "date": "2026-10-25",
-     "un": 0,
-     "total": 53
+     "total": 54
     }
    ],
    "collection": {
@@ -1975,9 +1975,9 @@
     "name": "Congo - National",
     "source_count": 10
    },
-   "retrieved": "2026-10-27",
-   "source": "Media Cloud national collection ‘Congo - National’ (id 34412281) | UN-phrase share of stories 2026-10-19 to 2026-10-25 | https://search.mediacloud.org/ | retrieved 2026-10-27",
-   "share_pct": 0.53
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Congo - National’ (id 34412281) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 2.43
   },
   "COL": {
    "window": {
@@ -2034,44 +2034,44 @@
   },
   "COM": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 23,
-   "stories_un": 0,
+   "stories_total": 26,
+   "stories_un": 3,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 0,
-     "total": 3
-    },
-    {
-     "date": "2026-10-21",
-     "un": 0,
-     "total": 2
-    },
-    {
-     "date": "2026-10-22",
-     "un": 0,
-     "total": 4
-    },
-    {
-     "date": "2026-10-23",
+     "date": "2026-11-27",
      "un": 0,
      "total": 5
     },
     {
-     "date": "2026-10-24",
-     "un": 0,
-     "total": 4
+     "date": "2026-11-28",
+     "un": 1,
+     "total": 3
     },
     {
-     "date": "2026-10-25",
+     "date": "2026-11-29",
      "un": 0,
      "total": 2
     },
     {
-     "date": "2026-10-26",
+     "date": "2026-11-30",
+     "un": 1,
+     "total": 4
+    },
+    {
+     "date": "2026-12-01",
+     "un": 0,
+     "total": 4
+    },
+    {
+     "date": "2026-12-02",
+     "un": 1,
+     "total": 5
+    },
+    {
+     "date": "2026-12-03",
      "un": 0,
      "total": 3
     }
@@ -2081,53 +2081,53 @@
     "name": "Comoros - National",
     "source_count": 6
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Comoros - National’ (id 38379588) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Comoros - National’ (id 38379588) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
    "share_withheld": true,
-   "low_volume_note": "Only 23 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
+   "low_volume_note": "Only 26 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
   },
   "CPV": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 10982,
-   "stories_un": 138,
+   "stories_total": 10082,
+   "stories_un": 149,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 25,
-     "total": 1738
+     "date": "2026-11-27",
+     "un": 14,
+     "total": 1810
     },
     {
-     "date": "2026-10-21",
-     "un": 26,
-     "total": 1732
-    },
-    {
-     "date": "2026-10-22",
-     "un": 15,
-     "total": 1655
-    },
-    {
-     "date": "2026-10-23",
-     "un": 17,
-     "total": 1765
-    },
-    {
-     "date": "2026-10-24",
-     "un": 13,
-     "total": 1189
-    },
-    {
-     "date": "2026-10-25",
+     "date": "2026-11-28",
      "un": 9,
-     "total": 1149
+     "total": 1106
     },
     {
-     "date": "2026-10-26",
+     "date": "2026-11-29",
+     "un": 10,
+     "total": 1023
+    },
+    {
+     "date": "2026-11-30",
+     "un": 22,
+     "total": 1571
+    },
+    {
+     "date": "2026-12-01",
+     "un": 31,
+     "total": 1197
+    },
+    {
+     "date": "2026-12-02",
      "un": 33,
-     "total": 1754
+     "total": 1661
+    },
+    {
+     "date": "2026-12-03",
+     "un": 30,
+     "total": 1714
     }
    ],
    "collection": {
@@ -2135,9 +2135,9 @@
     "name": "Cabo Verde - National",
     "source_count": 10
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Cabo Verde - National’ (id 38379418) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 1.26
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Cabo Verde - National’ (id 38379418) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 1.48
   },
   "CRI": {
    "window": {
@@ -2194,46 +2194,46 @@
   },
   "CUB": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 4850,
-   "stories_un": 582,
+   "stories_total": 4680,
+   "stories_un": 298,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 86,
-     "total": 740
+     "date": "2026-11-27",
+     "un": 39,
+     "total": 701
     },
     {
-     "date": "2026-10-21",
-     "un": 121,
-     "total": 730
+     "date": "2026-11-28",
+     "un": 45,
+     "total": 580
     },
     {
-     "date": "2026-10-22",
-     "un": 107,
-     "total": 771
+     "date": "2026-11-29",
+     "un": 26,
+     "total": 491
     },
     {
-     "date": "2026-10-23",
-     "un": 88,
-     "total": 718
+     "date": "2026-11-30",
+     "un": 33,
+     "total": 704
     },
     {
-     "date": "2026-10-24",
-     "un": 68,
-     "total": 603
-    },
-    {
-     "date": "2026-10-25",
-     "un": 48,
-     "total": 549
-    },
-    {
-     "date": "2026-10-26",
+     "date": "2026-12-01",
      "un": 64,
-     "total": 739
+     "total": 773
+    },
+    {
+     "date": "2026-12-02",
+     "un": 45,
+     "total": 667
+    },
+    {
+     "date": "2026-12-03",
+     "un": 46,
+     "total": 764
     }
    ],
    "collection": {
@@ -2241,52 +2241,52 @@
     "name": "Cuba - National",
     "source_count": 65
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Cuba - National’ (id 34412184) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 12.0
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Cuba - National’ (id 34412184) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 6.37
   },
   "CYP": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 7013,
-   "stories_un": 153,
+   "stories_total": 6986,
+   "stories_un": 87,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 35,
-     "total": 1107
+     "date": "2026-11-27",
+     "un": 11,
+     "total": 1080
     },
     {
-     "date": "2026-10-21",
-     "un": 28,
-     "total": 1157
+     "date": "2026-11-28",
+     "un": 8,
+     "total": 635
     },
     {
-     "date": "2026-10-22",
-     "un": 19,
-     "total": 1106
-    },
-    {
-     "date": "2026-10-23",
-     "un": 23,
-     "total": 1093
-    },
-    {
-     "date": "2026-10-24",
-     "un": 18,
-     "total": 712
-    },
-    {
-     "date": "2026-10-25",
+     "date": "2026-11-29",
      "un": 9,
-     "total": 732
+     "total": 693
     },
     {
-     "date": "2026-10-26",
-     "un": 21,
-     "total": 1106
+     "date": "2026-11-30",
+     "un": 18,
+     "total": 1137
+    },
+    {
+     "date": "2026-12-01",
+     "un": 11,
+     "total": 1205
+    },
+    {
+     "date": "2026-12-02",
+     "un": 16,
+     "total": 1140
+    },
+    {
+     "date": "2026-12-03",
+     "un": 14,
+     "total": 1096
     }
    ],
    "collection": {
@@ -2294,52 +2294,52 @@
     "name": "Cyprus - National",
     "source_count": 62
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Cyprus - National’ (id 34412239) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 2.18
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Cyprus - National’ (id 34412239) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 1.25
   },
   "CZE": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 8801,
+   "stories_total": 7981,
    "stories_un": 1,
    "daily": [
     {
-     "date": "2026-10-20",
+     "date": "2026-11-27",
      "un": 0,
-     "total": 1580
+     "total": 1219
     },
     {
-     "date": "2026-10-21",
+     "date": "2026-11-28",
+     "un": 0,
+     "total": 746
+    },
+    {
+     "date": "2026-11-29",
+     "un": 0,
+     "total": 839
+    },
+    {
+     "date": "2026-11-30",
+     "un": 0,
+     "total": 1357
+    },
+    {
+     "date": "2026-12-01",
+     "un": 0,
+     "total": 1350
+    },
+    {
+     "date": "2026-12-02",
      "un": 1,
-     "total": 1511
+     "total": 1303
     },
     {
-     "date": "2026-10-22",
+     "date": "2026-12-03",
      "un": 0,
-     "total": 1428
-    },
-    {
-     "date": "2026-10-23",
-     "un": 0,
-     "total": 1342
-    },
-    {
-     "date": "2026-10-24",
-     "un": 0,
-     "total": 790
-    },
-    {
-     "date": "2026-10-25",
-     "un": 0,
-     "total": 831
-    },
-    {
-     "date": "2026-10-26",
-     "un": 0,
-     "total": 1319
+     "total": 1167
     }
    ],
    "collection": {
@@ -2347,8 +2347,8 @@
     "name": "Czechia - National",
     "source_count": 85
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Czechia - National’ (id 34412292) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Czechia - National’ (id 34412292) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
    "share_pct": 0.01
   },
   "DEU": {
@@ -2406,46 +2406,46 @@
   },
   "DJI": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 57,
-   "stories_un": 3,
+   "stories_total": 26,
+   "stories_un": 4,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 0,
-     "total": 12
-    },
-    {
-     "date": "2026-10-21",
+     "date": "2026-11-27",
      "un": 1,
-     "total": 11
+     "total": 5
     },
     {
-     "date": "2026-10-22",
+     "date": "2026-11-28",
      "un": 0,
-     "total": 8
+     "total": 0
     },
     {
-     "date": "2026-10-23",
+     "date": "2026-11-29",
      "un": 0,
-     "total": 2
+     "total": 3
     },
     {
-     "date": "2026-10-24",
-     "un": 1,
-     "total": 8
-    },
-    {
-     "date": "2026-10-25",
-     "un": 0,
+     "date": "2026-11-30",
+     "un": 2,
      "total": 4
     },
     {
-     "date": "2026-10-26",
+     "date": "2026-12-01",
      "un": 1,
-     "total": 12
+     "total": 8
+    },
+    {
+     "date": "2026-12-02",
+     "un": 0,
+     "total": 3
+    },
+    {
+     "date": "2026-12-03",
+     "un": 0,
+     "total": 3
     }
    ],
    "collection": {
@@ -2453,10 +2453,10 @@
     "name": "Djibouti - National",
     "source_count": 7
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Djibouti - National’ (id 34412350) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Djibouti - National’ (id 34412350) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
    "share_withheld": true,
-   "low_volume_note": "Only 57 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
+   "low_volume_note": "Only 26 stories monitored in this window (below the 100-story floor) — too few to quote a share honestly."
   },
   "DMA": {
    "window": {
@@ -2513,46 +2513,46 @@
   },
   "DNK": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 8781,
-   "stories_un": 4,
+   "stories_total": 9651,
+   "stories_un": 2,
    "daily": [
     {
-     "date": "2026-10-20",
+     "date": "2026-11-27",
      "un": 0,
-     "total": 1482
+     "total": 1476
     },
     {
-     "date": "2026-10-21",
+     "date": "2026-11-28",
+     "un": 0,
+     "total": 876
+    },
+    {
+     "date": "2026-11-29",
+     "un": 0,
+     "total": 1031
+    },
+    {
+     "date": "2026-11-30",
+     "un": 0,
+     "total": 1471
+    },
+    {
+     "date": "2026-12-01",
      "un": 1,
-     "total": 1448
+     "total": 1622
     },
     {
-     "date": "2026-10-22",
-     "un": 2,
-     "total": 1418
-    },
-    {
-     "date": "2026-10-23",
+     "date": "2026-12-02",
      "un": 1,
-     "total": 1383
+     "total": 1592
     },
     {
-     "date": "2026-10-24",
+     "date": "2026-12-03",
      "un": 0,
-     "total": 858
-    },
-    {
-     "date": "2026-10-25",
-     "un": 0,
-     "total": 879
-    },
-    {
-     "date": "2026-10-26",
-     "un": 0,
-     "total": 1313
+     "total": 1583
     }
    ],
    "collection": {
@@ -2560,52 +2560,52 @@
     "name": "Denmark - National",
     "source_count": 88
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Denmark - National’ (id 34412412) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 0.05
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Denmark - National’ (id 34412412) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 0.02
   },
   "DOM": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 10886,
-   "stories_un": 405,
+   "stories_total": 11090,
+   "stories_un": 403,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 68,
-     "total": 1850
+     "date": "2026-11-27",
+     "un": 45,
+     "total": 1671
     },
     {
-     "date": "2026-10-21",
-     "un": 62,
-     "total": 1741
+     "date": "2026-11-28",
+     "un": 48,
+     "total": 902
     },
     {
-     "date": "2026-10-22",
-     "un": 65,
-     "total": 1861
+     "date": "2026-11-29",
+     "un": 34,
+     "total": 915
     },
     {
-     "date": "2026-10-23",
-     "un": 56,
-     "total": 1586
+     "date": "2026-11-30",
+     "un": 51,
+     "total": 1973
     },
     {
-     "date": "2026-10-24",
-     "un": 36,
-     "total": 896
-    },
-    {
-     "date": "2026-10-25",
-     "un": 42,
-     "total": 1006
-    },
-    {
-     "date": "2026-10-26",
+     "date": "2026-12-01",
      "un": 76,
-     "total": 1946
+     "total": 1852
+    },
+    {
+     "date": "2026-12-02",
+     "un": 56,
+     "total": 1909
+    },
+    {
+     "date": "2026-12-03",
+     "un": 93,
+     "total": 1868
     }
    ],
    "collection": {
@@ -2613,52 +2613,52 @@
     "name": "Dominican Republic - National",
     "source_count": 88
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Dominican Republic - National’ (id 34412198) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 3.72
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Dominican Republic - National’ (id 34412198) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 3.63
   },
   "DZA": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 1795,
-   "stories_un": 87,
+   "stories_total": 1937,
+   "stories_un": 92,
    "daily": [
     {
-     "date": "2026-10-20",
-     "un": 6,
-     "total": 276
+     "date": "2026-11-27",
+     "un": 7,
+     "total": 238
     },
     {
-     "date": "2026-10-21",
-     "un": 5,
-     "total": 304
+     "date": "2026-11-28",
+     "un": 7,
+     "total": 249
     },
     {
-     "date": "2026-10-22",
-     "un": 18,
-     "total": 228
+     "date": "2026-11-29",
+     "un": 17,
+     "total": 284
     },
     {
-     "date": "2026-10-23",
-     "un": 12,
-     "total": 187
+     "date": "2026-11-30",
+     "un": 11,
+     "total": 288
     },
     {
-     "date": "2026-10-24",
-     "un": 18,
-     "total": 233
+     "date": "2026-12-01",
+     "un": 11,
+     "total": 297
     },
     {
-     "date": "2026-10-25",
-     "un": 12,
-     "total": 275
+     "date": "2026-12-02",
+     "un": 15,
+     "total": 334
     },
     {
-     "date": "2026-10-26",
-     "un": 16,
-     "total": 292
+     "date": "2026-12-03",
+     "un": 24,
+     "total": 247
     }
    ],
    "collection": {
@@ -2666,52 +2666,52 @@
     "name": "Algeria - National",
     "source_count": 99
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Algeria - National’ (id 34412286) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 4.85
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Algeria - National’ (id 34412286) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 4.75
   },
   "ECU": {
    "window": {
-    "start": "2026-10-20",
-    "end": "2026-10-26"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 7244,
-   "stories_un": 82,
+   "stories_total": 5223,
+   "stories_un": 80,
    "daily": [
     {
-     "date": "2026-10-20",
+     "date": "2026-11-27",
+     "un": 12,
+     "total": 837
+    },
+    {
+     "date": "2026-11-28",
+     "un": 8,
+     "total": 442
+    },
+    {
+     "date": "2026-11-29",
      "un": 7,
-     "total": 1204
+     "total": 685
     },
     {
-     "date": "2026-10-21",
-     "un": 22,
-     "total": 1228
+     "date": "2026-11-30",
+     "un": 12,
+     "total": 845
     },
     {
-     "date": "2026-10-22",
-     "un": 11,
-     "total": 1265
+     "date": "2026-12-01",
+     "un": 8,
+     "total": 785
     },
     {
-     "date": "2026-10-23",
-     "un": 14,
-     "total": 1097
+     "date": "2026-12-02",
+     "un": 12,
+     "total": 830
     },
     {
-     "date": "2026-10-24",
-     "un": 13,
-     "total": 657
-    },
-    {
-     "date": "2026-10-25",
-     "un": 5,
-     "total": 665
-    },
-    {
-     "date": "2026-10-26",
-     "un": 10,
-     "total": 1128
+     "date": "2026-12-03",
+     "un": 21,
+     "total": 799
     }
    ],
    "collection": {
@@ -2719,9 +2719,9 @@
     "name": "Ecuador - National",
     "source_count": 86
    },
-   "retrieved": "2026-10-28",
-   "source": "Media Cloud national collection ‘Ecuador - National’ (id 34412279) | UN-phrase share of stories 2026-10-20 to 2026-10-26 | https://search.mediacloud.org/ | retrieved 2026-10-28",
-   "share_pct": 1.13
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Ecuador - National’ (id 34412279) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 1.53
   },
   "EGY": {
    "window": {
@@ -10002,46 +10002,46 @@
   },
   "VNM": {
    "window": {
-    "start": "2026-10-19",
-    "end": "2026-10-25"
+    "start": "2026-11-27",
+    "end": "2026-12-03"
    },
-   "stories_total": 24469,
-   "stories_un": 741,
+   "stories_total": 24918,
+   "stories_un": 565,
    "daily": [
     {
-     "date": "2026-10-19",
-     "un": 151,
-     "total": 3741
+     "date": "2026-11-27",
+     "un": 26,
+     "total": 3717
     },
     {
-     "date": "2026-10-20",
-     "un": 153,
-     "total": 3739
+     "date": "2026-11-28",
+     "un": 54,
+     "total": 3215
     },
     {
-     "date": "2026-10-21",
-     "un": 82,
-     "total": 3919
+     "date": "2026-11-29",
+     "un": 38,
+     "total": 2705
     },
     {
-     "date": "2026-10-22",
-     "un": 101,
-     "total": 3862
+     "date": "2026-11-30",
+     "un": 107,
+     "total": 3690
     },
     {
-     "date": "2026-10-23",
-     "un": 117,
-     "total": 3826
+     "date": "2026-12-01",
+     "un": 130,
+     "total": 3821
     },
     {
-     "date": "2026-10-24",
-     "un": 105,
-     "total": 2975
+     "date": "2026-12-02",
+     "un": 120,
+     "total": 3911
     },
     {
-     "date": "2026-10-25",
-     "un": 32,
-     "total": 2407
+     "date": "2026-12-03",
+     "un": 90,
+     "total": 3859
     }
    ],
    "collection": {
@@ -10049,9 +10049,9 @@
     "name": "Viet Nam - National",
     "source_count": 180
    },
-   "retrieved": "2026-10-27",
-   "source": "Media Cloud national collection ‘Viet Nam - National’ (id 34412246) | UN-phrase share of stories 2026-10-19 to 2026-10-25 | https://search.mediacloud.org/ | retrieved 2026-10-27",
-   "share_pct": 3.03
+   "retrieved": "2026-12-05",
+   "source": "Media Cloud national collection ‘Viet Nam - National’ (id 34412246) | UN-phrase share of stories 2026-11-27 to 2026-12-03 | https://search.mediacloud.org/ | retrieved 2026-12-05",
+   "share_pct": 2.27
   },
   "VUT": {
    "window": {
