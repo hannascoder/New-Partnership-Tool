@@ -6,293 +6,236 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-05T22:40:36+00:00",
- "date": "2026-12-05",
+ "retrieved_at": "2026-12-06T03:28:33+00:00",
+ "date": "2026-12-06",
  "trends": [
-  {
-   "topic": "3bcd3221da47",
-   "display_name": "Texas vs. Georgia SEC Championship",
-   "rank": 1,
-   "post_count": 121,
-   "category": "sports",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "7fc7ed85a872",
-   "display_name": "Pete Hegseth's Iran war conduct",
-   "rank": 2,
-   "post_count": 293,
-   "category": "politics",
-   "started": "2026-12-04",
-   "new": true
-  },
   {
    "topic": "1d8e3e647589",
    "display_name": "Televised firing squad execution",
-   "rank": 3,
-   "post_count": 156,
+   "rank": 1,
+   "post_count": 671,
    "category": "politics",
    "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Rockefeller Center tree lighting",
-   "rank": 4,
-   "post_count": 575,
-   "category": "culture",
-   "started": "2026-12-03",
    "new": false
   },
   {
    "topic": "c41cac00dd2e",
    "display_name": "Toby Fox's wife and child",
-   "rank": 5,
-   "post_count": 1363,
+   "rank": 2,
+   "post_count": 1582,
    "category": "entertainment",
    "started": "2026-12-04",
    "new": false
-  },
-  {
-   "topic": "4b3a86d32299",
-   "display_name": "Zendaya's Dune: Part 3 press tour look",
-   "rank": 6,
-   "post_count": 457,
-   "category": "entertainment",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "c9634d91195a",
-   "display_name": "Unseasonably warm December weather",
-   "rank": 7,
-   "post_count": 220,
-   "category": "science-tech",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "f84384b2cd5d",
-   "display_name": "AI-generated games flood storefronts",
-   "rank": 8,
-   "post_count": 444,
-   "category": "science-tech",
-   "started": "2026-12-04",
-   "new": true
-  },
-  {
-   "topic": "e91b9e15d194",
-   "display_name": "Bird photography",
-   "rank": 9,
-   "post_count": 7110,
-   "category": "culture",
-   "started": "2026-11-11",
-   "new": false
-  },
-  {
-   "topic": "32fec4bbad52",
-   "display_name": "Richest 0.01% hold record wealth share",
-   "rank": 10,
-   "post_count": 810,
-   "category": "business",
-   "started": "2026-12-04",
-   "new": false
-  },
-  {
-   "topic": "0752e68b003c",
-   "display_name": "Russia's record troop losses in Ukraine",
-   "rank": 11,
-   "post_count": 137,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "165cd243d619",
-   "display_name": "Nidal Hasan execution filming",
-   "rank": 12,
-   "post_count": 227,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "5a7827b7a6b5",
-   "display_name": "RFK Jr. blames Biden for measles",
-   "rank": 13,
-   "post_count": 719,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE plans social media monitoring",
-   "rank": 14,
-   "post_count": 5810,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "d3a6d2725e0e",
-   "display_name": "Nidal Hasan Supreme Court appeal",
-   "rank": 15,
-   "post_count": 1277,
-   "category": "politics",
-   "started": "2026-12-02",
-   "new": true
-  },
-  {
-   "topic": "7899221d307a",
-   "display_name": "Israel's military campaign in Gaza",
-   "rank": 16,
-   "post_count": 756,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "2b5fdde0c7cb",
-   "display_name": "Forest renamed after John Wayne",
-   "rank": 17,
-   "post_count": 889,
-   "category": "politics",
-   "started": "2026-12-04",
-   "new": true
-  },
-  {
-   "topic": "c250d8af6ac6",
-   "display_name": "Post on working with conservatives",
-   "rank": 18,
-   "post_count": 619,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
   },
   {
    "topic": "8121ca7beba7",
    "display_name": "ICE officer shoots man in San Antonio",
-   "rank": 19,
-   "post_count": 559,
+   "rank": 3,
+   "post_count": 651,
    "category": "politics",
    "started": "2026-12-05",
-   "new": true
+   "new": false
   },
   {
-   "topic": "0f5e7c637cc6",
-   "display_name": "Jensen Huang's China device testimony",
-   "rank": 20,
-   "post_count": 2380,
-   "category": "business",
-   "started": "2026-12-04",
-   "new": true
-  },
-  {
-   "topic": "e8c214304f07",
-   "display_name": "Avengers: Doomsday new teaser",
-   "rank": 21,
-   "post_count": 3954,
+   "topic": "00fbbcfbde85",
+   "display_name": "GTA VI's Jason and Lucia",
+   "rank": 4,
+   "post_count": 6298,
    "category": "entertainment",
    "started": "2026-11-25",
    "new": false
   },
   {
-   "topic": "518ea0c5b83d",
-   "display_name": "Winter sunset photos",
-   "rank": 22,
-   "post_count": 762,
+   "topic": "8f89afc48b15",
+   "display_name": "Netflix's Pride and Prejudice series",
+   "rank": 5,
+   "post_count": 705,
+   "category": "entertainment",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Unseasonably warm December weather",
+   "rank": 6,
+   "post_count": 360,
+   "category": "science-tech",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "19497d257211",
+   "display_name": "College football conference title games",
+   "rank": 7,
+   "post_count": 312,
+   "category": "sports",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "f84384b2cd5d",
+   "display_name": "AI-generated games flood storefronts",
+   "rank": 8,
+   "post_count": 567,
+   "category": "science-tech",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 5",
+   "rank": 9,
+   "post_count": 4467,
    "category": "culture",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "066457aac953",
+   "display_name": "Skydance plans Warner Bros. layoffs",
+   "rank": 10,
+   "post_count": 577,
+   "category": "business",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "35621cc2baa0",
+   "display_name": "Chinese chef dies after subway attack",
+   "rank": 11,
+   "post_count": 230,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "d3a6d2725e0e",
+   "display_name": "Hegseth's reaction to Hasan execution",
+   "rank": 12,
+   "post_count": 2056,
+   "category": "politics",
    "started": "2026-12-02",
+   "new": true
+  },
+  {
+   "topic": "f8a461416de0",
+   "display_name": "Brooke Rollins defends SNAP cuts",
+   "rank": 13,
+   "post_count": 834,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "7899221d307a",
+   "display_name": "Israel's military campaign in Gaza",
+   "rank": 14,
+   "post_count": 814,
+   "category": "politics",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "e4478c87e2fc",
+   "display_name": "ICE plans social media monitoring",
+   "rank": 15,
+   "post_count": 5949,
+   "category": "politics",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "e8c214304f07",
+   "display_name": "Avengers: Doomsday crossover meme",
+   "rank": 16,
+   "post_count": 4031,
+   "category": "entertainment",
+   "started": "2026-11-25",
+   "new": true
+  },
+  {
+   "topic": "0752e68b003c",
+   "display_name": "Russia's record troop losses in Ukraine",
+   "rank": 17,
+   "post_count": 253,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "a56eadca42c5",
+   "display_name": "Data center ballot measures",
+   "rank": 18,
+   "post_count": 11978,
+   "category": "politics",
+   "started": "2026-10-29",
+   "new": false
+  },
+  {
+   "topic": "5a7827b7a6b5",
+   "display_name": "RFK Jr. blames Biden for measles",
+   "rank": 19,
+   "post_count": 847,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "4b3a86d32299",
+   "display_name": "Zendaya's Dune: Part 3 press tour look",
+   "rank": 20,
+   "post_count": 576,
+   "category": "entertainment",
+   "started": "2026-12-05",
    "new": false
   },
   {
    "topic": "bba4417f7f84",
    "display_name": "Fortnite event features Drake concert",
-   "rank": 23,
-   "post_count": 164,
+   "rank": 21,
+   "post_count": 242,
    "category": "entertainment",
    "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "711a19a7a242",
-   "display_name": "Advent calendar day 5",
-   "rank": 24,
-   "post_count": 4424,
-   "category": "culture",
-   "started": "2026-12-01",
-   "new": true
-  },
-  {
-   "topic": "8f89afc48b15",
-   "display_name": "Netflix's Pride and Prejudice series",
-   "rank": 25,
-   "post_count": 645,
-   "category": "entertainment",
-   "started": "2026-12-03",
    "new": false
+  },
+  {
+   "topic": "100e2bcf-4b4c-4726-8b69-c39c9449359d",
+   "display_name": "Michael Caine dies",
+   "rank": 22,
+   "post_count": 4833,
+   "category": "entertainment",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "9a8d3b89eaf4",
+   "display_name": "NSA urges post-quantum encryption shift",
+   "rank": 23,
+   "post_count": 5055,
+   "category": "science-tech",
+   "started": "2026-11-29",
+   "new": false
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 24,
+   "post_count": 2150,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "3161ee6674cf",
+   "display_name": "Aircraft drop leaflets over Havana",
+   "rank": 25,
+   "post_count": 163,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": true
   }
  ],
  "history": {
-  "2026-11-29": [
-   "AI may threaten encryption",
-   "Alanis Morissette uses ChatGPT for parenting",
-   "Alleged abuse in ICE detention",
-   "Anthropic's Claude AI outage and use",
-   "Avengers: Doomsday fan theories",
-   "BAAJA permitting reform bill",
-   "Bird photography",
-   "Blade Runner 2099 series premiere",
-   "Burnham's UK-EU deal",
-   "Calls to release Epstein files",
-   "Chiefs bench Harrison Butker",
-   "Data center ballot measures",
-   "Deportees stuck on ICE plane",
-   "EPA finds no Iowa contamination",
-   "Earthquake off Manhattan Beach",
-   "Elon Musk's government subsidies",
-   "Everton vs. Liverpool derby",
-   "Flash flood risk for Southern California",
-   "Forbes publishes \"Dirty 30\" list",
-   "GTA VI's Jason and Lucia",
-   "Gaza families' donation appeals",
-   "Hexed underperforms at box office",
-   "Hobbies women find attractive",
-   "Hunger Games' Thanksgiving box office",
-   "Iran Starlink use allegations",
-   "MAGA group recruits for \"cold civil war\"",
-   "Macy's Thanksgiving Day Parade",
-   "Man secretly records dates for AI",
-   "McCarthy's ice cream sandwich interview",
-   "Medicare for All and universal healthcare",
-   "Mike Love dies at 85",
-   "Millions of children lose SNAP",
-   "Musk's USAID cuts and child deaths",
-   "NBC pulls ad on Israel aid",
-   "NFL Week 12 Sunday games",
-   "Netanyahu offers Eisenkot rotation deal",
-   "New Umineko anime announced",
-   "Nvidia reinstates Jensen Huang",
-   "Ohio State vs. Michigan",
-   "Rick Rubin's AI creativity comments",
-   "Spain heads to snap election",
-   "Taiwan holds local elections",
-   "Texas governor election",
-   "Thanksgiving Day celebrations",
-   "Thanksgiving storm knocks out power",
-   "Trump family crypto token crash",
-   "Trump renames AI \"Super Intelligence\"",
-   "Trump's agenda after midterm elections",
-   "UK may extend TV license to streamers",
-   "Uber driver Mohamed Yusuf dies",
-   "Ukraine claims Libya warship sinking",
-   "Van Hollen challenges Schumer",
-   "Victoria holds state election",
-   "Wolqotd royal lineage prompt",
-   "Zelda: Ocarina of Time remake"
-  ],
   "2026-11-30": [
    "AI may threaten encryption",
    "Alleged abuse in ICE detention",
@@ -647,6 +590,33 @@
    "Winter sunset photos",
    "Zendaya's Dune: Part 3 press tour look",
    "Zohran Mamdani's NYC administration"
+  ],
+  "2026-12-06": [
+   "AI-generated games flood storefronts",
+   "Advent calendar day 5",
+   "Aircraft drop leaflets over Havana",
+   "Avengers: Doomsday crossover meme",
+   "Boreen daily trivia scores",
+   "Brooke Rollins defends SNAP cuts",
+   "Chinese chef dies after subway attack",
+   "College football conference title games",
+   "Data center ballot measures",
+   "Fortnite event features Drake concert",
+   "GTA VI's Jason and Lucia",
+   "Hegseth's reaction to Hasan execution",
+   "ICE officer shoots man in San Antonio",
+   "ICE plans social media monitoring",
+   "Israel's military campaign in Gaza",
+   "Michael Caine dies",
+   "NSA urges post-quantum encryption shift",
+   "Netflix's Pride and Prejudice series",
+   "RFK Jr. blames Biden for measles",
+   "Russia's record troop losses in Ukraine",
+   "Skydance plans Warner Bros. layoffs",
+   "Televised firing squad execution",
+   "Toby Fox's wife and child",
+   "Unseasonably warm December weather",
+   "Zendaya's Dune: Part 3 press tour look"
   ]
  }
 }
