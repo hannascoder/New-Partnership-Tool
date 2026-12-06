@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-05T14:03:11Z  |  items in the site data: 9948
+Fetched: 2026-12-06T14:12:29Z  |  items in the site data: 10073
 
 ## Google Fact Check Tools API
-- {'items': 330, 'requests': 1821, 'errors': [], 'max_age_days': 14}
+- {'items': 349, 'requests': 1954, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -24,7 +24,7 @@ Fetched: 2026-12-05T14:03:11Z  |  items in the site data: 9948
 | Correctiv | yes | 1 |  |
 | Les Surligneurs / AFP Factuel | NO |  | failed after 2 tries: https://factuel.afp.com/rss.xml (HTTP Error 403: Forbidden) |
 | PesaCheck | NO |  | failed after 2 tries: https://pesacheck.org/feed (HTTP Error 403: Forbidden) |
-| Dubawa | yes | 10 |  |
+| Dubawa | NO |  | failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type) |
 | Fatabyyano | yes | 10 |  |
 | Colombiacheck | NO |  | failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden) |
 | Chequeado | yes | 50 |  |
@@ -33,7 +33,7 @@ Fetched: 2026-12-05T14:03:11Z  |  items in the site data: 9948
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-05T14:08:49Z | UN articles in the last 12 months: 2572
+Fetched: 2026-12-06T14:18:07Z | UN articles in the last 12 months: 2584
 
 | Source | Works | Items | Note |
 |---|---|---|---|

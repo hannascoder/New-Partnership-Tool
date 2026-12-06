@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-05T14:03:11Z",
-  "records": 1491,
+  "fetched_at": "2026-12-06T14:12:29Z",
+  "records": 1457,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 330,
-      "requests": 1821,
+      "items": 349,
+      "requests": 1954,
       "errors": [],
       "max_age_days": 14
     },
@@ -95,8 +95,8 @@
         "url": "https://pesacheck.org/feed"
       },
       "Dubawa": {
-        "ok": true,
-        "items": 10,
+        "ok": false,
+        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -121,8 +121,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 61,
-      "failed": 1,
+      "ok": 57,
+      "failed": 5,
       "known": 175
     }
   }
