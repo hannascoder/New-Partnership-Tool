@@ -1,0 +1,43 @@
+# Salesforce-only entries: finds website, contact, language and topics (step S2b, owner 07.12.2026).
+# Needs the repository secret SF_PASSPHRASE (the same passphrase that unlocks the list on the website).
+# The log of this PUBLIC repository must never show names: enrich.py prints counts only.
+# Start: Actions -> "Salesforce enrich" -> Run workflow (it also starts when enrich.py or this file changes on the
+# development branch). A run that hits the time limit continues where it stopped when started again.
+name: Salesforce enrich
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/serene-hawking-7w7z5u"]
+    paths: ["pipeline/salesforce/enrich.py", ".github/workflows/salesforce-enrich.yml", "site/data/partners-extra.enc.json"]
+permissions:
+  contents: write
+concurrency:
+  group: salesforce-enrich
+  cancel-in-progress: false
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml cryptography openpyxl
+      - name: Find websites, contacts and topics
+        env:
+          SF_PASSPHRASE: ${{ secrets.SF_PASSPHRASE }}
+          SF_MINUTES: "300"
+        run: |
+          if [ -z "$SF_PASSPHRASE" ]; then echo "::notice::The secret SF_PASSPHRASE is not set yet (repository Settings > Secrets and variables > Actions). Add it, then re-run this workflow."; exit 0; fi
+          python pipeline/salesforce/enrich.py
+      - name: Save (encrypted file only)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/partners-enrich.enc.json || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "chore(salesforce): enrichment of the Salesforce-only entries (encrypted)"
+          for i in 1 2 3 4; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*10)); done
+          exit 1

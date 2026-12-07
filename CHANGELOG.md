@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-07 (night): Salesforce step S2b = all statuses + enrichment run
+- All Salesforce statuses except Duplicate / Administrative are added now: 1,844 entries in total (was 1,016 Current only). 611 accounts are listed as "not added / unsure" in the owner's Excel (not media, no country, status Duplicate / Administrative ...), to be looked at later.
+- New workflow `.github/workflows/salesforce-enrich.yml` + `pipeline/salesforce/enrich.py`: for every Salesforce-only entry it searches Wikidata (name + country must fit), then reads the website with the same
+  website check as for all outlets (e-mail, contact page, social media, page language, last article) and the same topic keywords. Result: `site/data/partners-enrich.enc.json` (encrypted, merged in the browser).
+  Needs the repository secret `SF_PASSPHRASE`. The log is public, so only counts are printed. Tested here with simulated answers only (Wikidata is blocked in the cloud session); the first real run will show the real hit rate.
+- Cards: topic reasons may be plain text (not only table codes); languages carry "(estimate ...)" until a real language is found.
+
 ## 2026-12-07 (later): Salesforce step S2a = decisions, entries only in Salesforce, export column
 - The 67 "check" cases decided by the owner (`config/salesforce_decisions.csv`, ids only): 42 yes (the name as written in Salesforce replaces the public name on the card), 25 no.
 - 1,016 Salesforce accounts with status **Current** that are not in the tool now appear as entries of their own (media page), encrypted in `site/data/partners-extra.enc.json`.

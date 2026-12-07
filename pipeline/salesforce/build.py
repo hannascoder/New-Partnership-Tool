@@ -150,7 +150,7 @@ def encrypt(obj, passphrase):
 
 
 # ---- accounts that are not in the tool: added as entries of their own (owner 07.12.2026, step S2) ----
-EXTRA_STATUSES = {"Current"}          # first Current, later the others (owner 07.12.2026)
+SKIP_STATUSES = {"Duplicate", "Administrative"}   # all other statuses are added (owner 07.12.2026: Current first, then the rest)
 NOT_MEDIA_TYPES = {"UN Office", "Mission", "Airline", "Academia", "Private sector", "Distributor", "IFE Content Distributor", "Internal",
                    "Content Service Provider (CSP)"}
 MEDIA_TYPES = {"Broadcaster", "Online News Platform", "Radio", "Streaming Video", "News Aggregator", "Media Group", "Streaming Audio",
@@ -189,7 +189,7 @@ def make_extra(s, langs, lang_codes):
         if rx.search(s["name"]) and c not in ch:
             ch.append(c)
     e = {"i": extra_id(s["name"], iso), "n": s["name"], "c": iso or "", "p": 0.1, "r": 99999, "s": ["salesforce"], "sz": 5,
-         "l": [l for l in langs.get(iso, []) if l in lang_codes], "sfr": s["region"]}
+         "l": [l for l in langs.get(iso, []) if l in lang_codes], "le": 1, "sfr": s["region"]}
     if ch:
         e["ch"] = ch
     e["o"] = ["news_agency" if s["type"] == "News Agency" else "news_outlet", None]
@@ -216,7 +216,10 @@ def main():
     lang_codes = {r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8"))}
     extras, unclassified, seen = [], [], set()
     for s in sf:
-        if s["tier"] != "no" or s["status"] not in EXTRA_STATUSES:
+        if s["tier"] != "no":
+            continue
+        if s["status"] in SKIP_STATUSES:
+            unclassified.append((s, "status " + s["status"] + " (not added)"))
             continue
         why = classify_extra(s)
         if why != "media":

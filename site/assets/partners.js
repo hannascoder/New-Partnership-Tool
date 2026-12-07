@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   const KEY = "pf-sf-passphrase";
-  let ENC = null, ENCX = null, row = null;
+  let ENC = null, ENCX = null, ENCE = null, row = null;
   const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
   async function decrypt(pass, enc) {
@@ -44,7 +44,16 @@
 
   async function unlock(data, pass) {
     window.PF_SF = data.p;
-    if (ENCX) { try { window.PF_SF_EXTRA = (await decrypt(pass, ENCX)).items; } catch (e) { /* extras optional */ } }
+    if (ENCX) {
+      try {
+        const items = (await decrypt(pass, ENCX)).items;
+        let enr = {};
+        if (ENCE) { try { enr = (await decrypt(pass, ENCE)).e || {}; } catch (e) { /* enrichment optional */ } }
+        // pipeline/salesforce/enrich.py found website, contact, topics ...: null removes a field
+        items.forEach((it) => { const x = enr[it.i]; if (x) Object.keys(x).forEach((k) => { if (x[k] === null) delete it[k]; else it[k] = x[k]; }); });
+        window.PF_SF_EXTRA = items;
+      } catch (e) { /* extras optional */ }
+    }
     const n = Object.keys(data.p).length;
     const sel = ["any:Only Salesforce partners", "Current:Only current Salesforce partners", "none:Not in Salesforce (hide partners)"];
     row.innerHTML = `<label>Salesforce <select id="sf-filter"><option value="">Show all</option>${sel.map((x) => { const [v, l] = x.split(":"); return `<option value="${v}">${l}</option>`; }).join("")}</select></label><span class="sfmsg" title="Matched by name and country. Salesforce partners are listed first among equal matches.">${n} in Salesforce · </span><button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
@@ -57,7 +66,7 @@
   async function start() {
     if (!window.crypto || !crypto.subtle) return;  // needs https; the live site has it
     let r;
-    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); const rx = await fetch("data/partners-extra.enc.json", { cache: "no-cache" }); if (rx.ok) ENCX = await rx.json(); } catch (e) { return; }
+    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); const rx = await fetch("data/partners-extra.enc.json", { cache: "no-cache" }); if (rx.ok) ENCX = await rx.json(); const re = await fetch("data/partners-enrich.enc.json", { cache: "no-cache" }); if (re.ok) ENCE = await re.json(); } catch (e) { return; }
     if (!mount()) return;
     let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
     if (saved) { try { await unlock(await decrypt(saved), saved); return; } catch (e) { /* changed passphrase: ask again */ } }

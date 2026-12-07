@@ -544,7 +544,7 @@
       const e = tpEntry(o, id); if (!e || e[2] < 0) return "no topic in the sources: general news";
       const t = CFG.categories.topics.find((x) => x.id === id) || {};
       const subs = (e[3] || []).map((s) => ((t.subtopics || []).find((x) => x.id === s) || {}).label).filter(Boolean);
-      return (strengthOf(id, e[1]) ? strengthOf(id, e[1]) + ": " : "") + (CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
+      return (strengthOf(id, e[1]) ? strengthOf(id, e[1]) + ": " : "") + (typeof e[2] === "string" ? e[2] : CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
     }
     if (kind === "au") return CFG.why[o.aw[o.au.indexOf(id)]] || "";
     return CFG.why[o.uw[o.un.indexOf(id)]] || "";
@@ -554,7 +554,7 @@
     const e = tpEntry(o, id); if (!e || e[2] < 0) return "no topic in the sources: counted as general news";
     const t = CFG.categories.topics.find((x) => x.id === id) || {};
     const subs = (e[3] || []).map((x) => ((t.subtopics || []).find((y) => y.id === x) || {}).label).filter(Boolean);
-    return (CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
+    return (typeof e[2] === "string" ? e[2] : CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
   }
   const fold = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -679,7 +679,7 @@
   function card(o) {
     const C = CFG.categories, k = CFG.countryName[o.c] || {};
     const chans = (o.ch || []).map((c) => (C.channel.find((x) => x.id === c) || {}).label || c).join(", ");
-    const langs = ((o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>") + (o.sfr != null && o.l ? " <span class='pending'>(estimate: official language(s) of the country)</span>" : "");
+    const langs = ((o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>") + (o.le && o.l ? " <span class='pending'>(estimate: official language(s) of the country)</span>" : "");
     const src = o.s.map((s) => CFG.source_labels[s] || s).join(", ");
     const social = Object.entries(o.so || {}).map(([k2, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k2)}</a>`).join(" · ");
     const verified = o.s.length >= 2 ? '<span class="badge verified" title="Listed by 2 or more independent sources">verified</span>' : '<span class="badge unverified" title="Listed by one source only">1 source</span>';
