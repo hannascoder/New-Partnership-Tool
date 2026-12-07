@@ -192,10 +192,13 @@ def enrich_one(item, lang_by_qid, matcher, iso1):
 
 
 def main():
-    pw = os.environ.get("SF_PASSPHRASE")
+    pw = (os.environ.get("SF_PASSPHRASE") or "").strip()  # a pasted secret often has a trailing space / line break
     if not pw:
         sys.exit("SF_PASSPHRASE is not set")
-    items = decrypt(json.load(open(DATA / "partners-extra.enc.json")), pw)["items"]
+    try:
+        items = decrypt(json.load(open(DATA / "partners-extra.enc.json")), pw)["items"]
+    except Exception:
+        sys.exit("The passphrase in the secret SF_PASSPHRASE does not open the Salesforce file (typo? the passphrase must be exactly the one used on the website).")
     path = DATA / "partners-enrich.enc.json"
     done = decrypt(json.load(open(path)), pw)["e"] if path.exists() else {}
     cutoff = (date.today() - timedelta(days=RECHECK_DAYS)).isoformat()

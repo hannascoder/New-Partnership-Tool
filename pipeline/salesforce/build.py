@@ -198,7 +198,7 @@ def make_extra(s, langs, lang_codes):
 
 def main():
     report, out = Path(sys.argv[1]), Path(sys.argv[2] if len(sys.argv) > 2 else ROOT / "private")
-    pw = os.environ.get("SF_PASSPHRASE")
+    pw = (os.environ.get("SF_PASSPHRASE") or "").strip()
     if not pw or len(pw) < 12:
         sys.exit("Set SF_PASSPHRASE (at least 12 characters).")
     cn, names = load_countries()
