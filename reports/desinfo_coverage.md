@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **83 of 195**. Items without a country: 1040. Topics with items: 174 of 183.
+Countries with at least one fact-check: **83 of 195**. Items without a country: 1061. Topics with items: 175 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,56 +8,56 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1269
-- India: 966
-- United States of America: 845
-- Ireland: 667
-- Brazil: 540
-- Czechia: 386
+- Spain: 1276
+- India: 978
+- United States of America: 851
+- Ireland: 705
+- Brazil: 542
+- Czechia: 406
 - France: 330
-- Bangladesh: 291
-- Israel: 224
+- Bangladesh: 304
+- Israel: 238
+- Austria: 217
 - Philippines: 206
-- Austria: 200
-- United Kingdom of Great Britain and Northern Ireland: 193
-- Tunisia: 178
+- United Kingdom of Great Britain and Northern Ireland: 194
+- Tunisia: 188
 - Bolivia (Plurinational State of): 157
-- Ukraine: 151
+- Ukraine: 152
+- Nigeria: 149
 - Ecuador: 143
-- Nigeria: 134
 - Colombia: 134
 - Australia: 133
-- Syrian Arab Republic: 116
-- Venezuela (Bolivarian Republic of): 112
-- Thailand: 111
-- Portugal: 111
-- Republic of Korea: 109
+- Syrian Arab Republic: 119
+- Venezuela (Bolivarian Republic of): 113
+- Thailand: 112
+- Portugal: 112
+- Republic of Korea: 110
 - Mexico: 104
+- Serbia: 95
 - Chile: 92
-- Serbia: 91
-- Greece: 81
-- Sri Lanka: 71
+- Greece: 83
+- Sri Lanka: 72
+- North Macedonia: 60
 - Democratic Republic of the Congo: 58
-- Japan: 53
-- Albania: 52
-- North Macedonia: 52
+- Albania: 56
+- Japan: 55
+- Türkiye: 54
 - Nepal: 51
-- Türkiye: 50
 - Poland: 47
 - Malta: 45
-- Guatemala: 37
-- Honduras: 36
-- Jordan: 35
+- Honduras: 41
+- Guatemala: 38
+- Jordan: 36
+- State of Palestine: 34
 - Argentina: 33
 - Indonesia: 33
-- State of Palestine: 31
 - Germany: 26
+- Slovenia: 24
 - Sweden: 24
-- Slovenia: 22
 - Latvia: 22
+- Ghana: 21
 - Togo: 21
 - Peru: 20
-- Ghana: 20
 - Cyprus: 20
 - Iran (Islamic Republic of): 15
 - Canada: 10
@@ -99,7 +99,7 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 | Africa | 54 | 15 | 34 | 20 |
 | Americas | 35 | 18 | 25 | 10 |
 | Asia | 48 | 26 | 41 | 6 |
-| Europe | 44 | 19 | 34 | 9 |
+| Europe | 44 | 19 | 36 | 8 |
 | Oceania | 14 | 5 | 6 | 8 |
 
 **Africa: countries with no data at all:** Angola, Botswana, Burundi, Cabo Verde, Central African Republic, Chad, Comoros, Djibouti, Equatorial Guinea, Eswatini, Gabon, Guinea-Bissau, Lesotho, Malawi, Mauritius, Namibia, Sao Tome and Principe, Seychelles, United Republic of Tanzania, Zimbabwe
@@ -108,10 +108,10 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 **Asia: countries with no data at all:** Brunei Darussalam, Georgia, Lao People's Democratic Republic, Mongolia, Timor-Leste, Turkmenistan
 
-**Europe: countries with no data at all:** Bosnia and Herzegovina, Iceland, Liechtenstein, Lithuania, Luxembourg, Monaco, Montenegro, San Marino, Slovakia
+**Europe: countries with no data at all:** Bosnia and Herzegovina, Iceland, Liechtenstein, Lithuania, Luxembourg, Monaco, San Marino, Slovakia
 
 **Oceania: countries with no data at all:** Kiribati, Marshall Islands, Micronesia, Palau, Samoa, Tonga, Tuvalu, Vanuatu
 
 ## Topics without any item
 
-Biodiversity loss, Blockchain, Desertification, Distance education, Electronic waste, Microfinance, Ocean acidification, United Nations High Commissioner for Refugees, Universal Declaration of Human Rights
+Biodiversity loss, Blockchain, Desertification, Electronic waste, Microfinance, Ocean acidification, United Nations High Commissioner for Refugees, Universal Declaration of Human Rights

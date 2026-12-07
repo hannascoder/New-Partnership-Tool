@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-06T14:12:29Z",
-  "records": 1457,
+  "fetched_at": "2026-12-07T16:36:12Z",
+  "records": 1524,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 349,
-      "requests": 1954,
+      "items": 366,
+      "requests": 2014,
       "errors": [],
       "max_age_days": 14
     },
@@ -46,7 +46,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 5,
+        "items": 2,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -95,8 +95,8 @@
         "url": "https://pesacheck.org/feed"
       },
       "Dubawa": {
-        "ok": false,
-        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
+        "ok": true,
+        "items": 10,
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -121,9 +121,9 @@
       }
     },
     "discovered_feeds": {
-      "ok": 57,
-      "failed": 5,
-      "known": 175
+      "ok": 61,
+      "failed": 1,
+      "known": 177
     }
   }
 }
