@@ -6,13 +6,14 @@
 (function () {
   "use strict";
   const KEY = "pf-sf-passphrase";
-  let ENC = null, row = null;
+  let ENC = null, ENCX = null, row = null;
   const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
-  async function decrypt(pass) {
+  async function decrypt(pass, enc) {
+    enc = enc || ENC;
     const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
-    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(ENC.salt), iterations: ENC.iter, hash: "SHA-256" }, k, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
-    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(ENC.iv) }, key, b64(ENC.ct));
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(enc.salt), iterations: enc.iter, hash: "SHA-256" }, k, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(enc.iv) }, key, b64(enc.ct));
     return JSON.parse(new TextDecoder().decode(plain));
   }
 
@@ -32,7 +33,7 @@
       const go = async () => {
         const v = row.querySelector("#sfPass").value.trim();
         if (!v) return;
-        try { unlock(await decrypt(v)); try { localStorage.setItem(KEY, v); } catch (e) { /* private window */ } }
+        try { await unlock(await decrypt(v), v); try { localStorage.setItem(KEY, v); } catch (e) { /* private window */ } }
         catch (e) { showLock("Wrong passphrase."); }
       };
       row.querySelector("#sfGo").addEventListener("click", go);
@@ -41,11 +42,12 @@
     });
   }
 
-  function unlock(data) {
+  async function unlock(data, pass) {
     window.PF_SF = data.p;
+    if (ENCX) { try { window.PF_SF_EXTRA = (await decrypt(pass, ENCX)).items; } catch (e) { /* extras optional */ } }
     const n = Object.keys(data.p).length;
     const sel = ["any:Only Salesforce partners", "Current:Only current Salesforce partners", "none:Not in Salesforce (hide partners)"];
-    row.innerHTML = `<label>Salesforce <select id="sf-filter"><option value="">Show all</option>${sel.map((x) => { const [v, l] = x.split(":"); return `<option value="${v}">${l}</option>`; }).join("")}</select></label><span class="sfmsg" title="Matched by name and country. Salesforce partners are listed first among equal matches.">${n} matched · </span><button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
+    row.innerHTML = `<label>Salesforce <select id="sf-filter"><option value="">Show all</option>${sel.map((x) => { const [v, l] = x.split(":"); return `<option value="${v}">${l}</option>`; }).join("")}</select></label><span class="sfmsg" title="Matched by name and country. Salesforce partners are listed first among equal matches.">${n} in Salesforce · </span><button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
     const h = new URLSearchParams(location.hash.slice(1)).get("sf");
     if (h) row.querySelector("#sf-filter").value = h;
     row.querySelector("#sfLockBtn").addEventListener("click", () => { try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ } location.reload(); });
@@ -55,10 +57,10 @@
   async function start() {
     if (!window.crypto || !crypto.subtle) return;  // needs https; the live site has it
     let r;
-    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); } catch (e) { return; }
+    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); const rx = await fetch("data/partners-extra.enc.json", { cache: "no-cache" }); if (rx.ok) ENCX = await rx.json(); } catch (e) { return; }
     if (!mount()) return;
     let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
-    if (saved) { try { unlock(await decrypt(saved)); return; } catch (e) { /* changed passphrase: ask again */ } }
+    if (saved) { try { await unlock(await decrypt(saved), saved); return; } catch (e) { /* changed passphrase: ask again */ } }
     showLock("");
   }
   start();

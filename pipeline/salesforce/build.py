@@ -15,7 +15,7 @@ Matching = name + country only (the report has no website). Tiers: "yes" (same n
 "check" (similar) -> only in the Excel for a manual decision (decisions can go into
 config/salesforce_decisions.csv, which is NOT private: ids only, no names).
 """
-import base64, collections, csv, difflib, json, os, re, secrets, sys, unicodedata
+import base64, collections, csv, difflib, hashlib, json, os, re, secrets, sys, unicodedata
 from pathlib import Path
 
 import openpyxl
@@ -135,6 +135,7 @@ def apply_decisions(sf):
     d = {(r["salesforce_row"], r["tool_id"]): r["decision"] for r in csv.DictReader(open(p, encoding="utf-8"))}
     for s in sf:
         if s["tier"] == "check" and (str(s["row"]), s["m"]["id"]) in d:
+            s["rename"] = True
             s["tier"] = "yes" if d[(str(s["row"]), s["m"]["id"])] == "yes" else "no"
             if s["tier"] == "no":
                 s["m"] = None
@@ -146,6 +147,53 @@ def encrypt(obj, passphrase):
     ct = AESGCM(key).encrypt(iv, json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode(), None)
     b = lambda x: base64.b64encode(x).decode()
     return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "salt": b(salt), "iv": b(iv), "ct": b(ct)}
+
+
+# ---- accounts that are not in the tool: added as entries of their own (owner 07.12.2026, step S2) ----
+EXTRA_STATUSES = {"Current"}          # first Current, later the others (owner 07.12.2026)
+NOT_MEDIA_TYPES = {"UN Office", "Mission", "Airline", "Academia", "Private sector", "Distributor", "IFE Content Distributor", "Internal",
+                   "Content Service Provider (CSP)"}
+MEDIA_TYPES = {"Broadcaster", "Online News Platform", "Radio", "Streaming Video", "News Aggregator", "Media Group", "Streaming Audio",
+               "News Agency", "Online Radio"}
+MEDIA_WORDS = re.compile(r"radio|rádio|\btv\b|tele|televis|\bfm\b|\bam\b|news|noticias|notícias|press|prensa|diario|times|post|journal|daily|tribune|herald|media|"
+                         r"broadcast|canal|rtv|channel|network|magazin|revista|gazette|cadena|emisora|voz\b|voice|stereo|estéreo|\d{2,3}[.,]\d\s*fm|"
+                         r"\b[kwxy][a-z]{2,3}\b|diffusion|rundfunk|omroep|nyheter|zeitung|jornal|folha|periodico|periódico|agency|agencia|agence|express|observer|review|"
+                         r"\bnet\b|online|digital|studio|production|film|video|vision|visión|podcast|music|sound|audio|stream", re.I)
+NGO_WORDS = re.compile(r"foundation|fundaci|association|asociaci|associa|organi[sz]ation|organizaci|institute|instituto|ngo\b|\bong\b|charity|council|society|church|iglesia|"
+                       r"university|universidad|universit|college|school|ministry|ministerio|government|department|commission|comisi", re.I)
+CHANNEL_WORDS = [("radio", re.compile(r"radio|rádio|\bfm\b|\bam\b|emisora|stereo|estéreo", re.I)), ("tv", re.compile(r"\btv\b|tele|televis|canal|\bvision|visión", re.I))]
+CHANNEL_BY_TYPE = {"Radio": ["radio"], "Online Radio": ["radio", "website"], "Streaming Audio": ["website"], "Online News Platform": ["website"],
+                   "News Aggregator": ["website"], "Streaming Video": ["website"], "News Agency": ["website"]}
+
+
+def extra_id(name, iso):
+    return "sf-" + hashlib.sha1(f"{norm(name)}|{iso or ''}".encode()).hexdigest()[:8]
+
+
+def classify_extra(s):
+    """-> 'media' or a reason why the account fits no media category (reported to the owner)."""
+    t = s["type"]
+    if t in NOT_MEDIA_TYPES:
+        return f"type {t}"
+    if t in MEDIA_TYPES:
+        return "media"
+    if NGO_WORDS.search(s["name"]) and not re.search(r"radio|tv\b|television|news|noticias|fm\b", s["name"], re.I):
+        return "looks like an organisation / institution (not media)"
+    return "media" if MEDIA_WORDS.search(s["name"]) else "no media word in the name, type unknown"
+
+
+def make_extra(s, langs, lang_codes):
+    iso = s["iso"]
+    ch = list(CHANNEL_BY_TYPE.get(s["type"], []))
+    for c, rx in CHANNEL_WORDS:
+        if rx.search(s["name"]) and c not in ch:
+            ch.append(c)
+    e = {"i": extra_id(s["name"], iso), "n": s["name"], "c": iso or "", "p": 0.1, "r": 99999, "s": ["salesforce"], "sz": 5,
+         "l": [l for l in langs.get(iso, []) if l in lang_codes], "sfr": s["region"]}
+    if ch:
+        e["ch"] = ch
+    e["o"] = ["news_agency" if s["type"] == "News Agency" else "news_outlet", None]
+    return e
 
 
 def main():
@@ -160,9 +208,36 @@ def main():
     flags = {}
     for s in sf:
         if s["tier"] in ("yes", "probable") and s["m"]["id"] not in flags:
-            flags[s["m"]["id"]] = [s["status"], s["name"]]
+            flags[s["m"]["id"]] = [s["status"], s["name"]] + ([1] if s.get("rename") else [])
         elif s["tier"] in ("yes", "probable") and s["status"] == "Current":
             flags[s["m"]["id"]][0] = "Current"  # several accounts for one outlet: Current wins
+    # accounts that are not in the tool
+    langs = {r["iso3"]: r["official_languages"].split(";") for r in csv.DictReader(open(ROOT / "config" / "official_languages.csv", encoding="utf-8"))}
+    lang_codes = {r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8"))}
+    extras, unclassified, seen = [], [], set()
+    for s in sf:
+        if s["tier"] != "no" or s["status"] not in EXTRA_STATUSES:
+            continue
+        why = classify_extra(s)
+        if why != "media":
+            unclassified.append((s, why))
+            continue
+        if not s["iso"]:
+            unclassified.append((s, "country missing or not recognised"))
+            continue
+        e = make_extra(s, langs, lang_codes)
+        if e["i"] in seen:
+            continue
+        seen.add(e["i"]); extras.append(e)
+        flags[e["i"]] = [s["status"], s["name"]]
+    (ROOT / "site" / "data" / "partners-extra.enc.json").write_text(json.dumps(encrypt({"items": extras}, pw)), encoding="utf-8")
+    out.mkdir(parents=True, exist_ok=True)
+    wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Passen in keine Kategorie"
+    ws.append(["SF-Status", "Account Name", "Type (Salesforce)", "Region (Salesforce)", "Land (Salesforce)", "Grund"])
+    for s, why in unclassified:
+        ws.append([s["status"], s["name"], s["type"], s["region"], s["country"], why])
+    wb.save(out / "Passen_in_keine_Kategorie.xlsx")
+    print(len(extras), "new entries added;", len(unclassified), "fit no category")
     enc = encrypt({"built": "2026-12-07", "p": flags}, pw)
     (ROOT / "site" / "data" / "partners.enc.json").write_text(json.dumps(enc), encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)

@@ -12,13 +12,13 @@
   let NOTE = "Orientation only. Please confirm that an outlet is active before contacting it.";
   // landscape: one column per field
   let COLS = [
-    ["name", "Name", 24], ["type", "Type", 18], ["country", "Country", 16], ["reaches", "Reaches", 20],
+    ["name", "Name", 24], ["salesforce", "Salesforce", 14], ["type", "Type", 18], ["country", "Country", 16], ["reaches", "Reaches", 20],
     ["scope", "Scope", 17], ["size", "Size", 14], ["languages", "Languages", 18], ["channels", "Channels", 16], ["ownership", "Ownership", 19],
     ["topic", "Topic", 14], ["audience", "Target audience", 14], ["unProfile", "UN profile", 13], ["memberOf", "Member of", 14], ["website", "Website", 20],
     ["contact", "Contact", 19], ["social", "Social media", 16], ["notes", "Notes", 20]];
   // portrait: the same fields grouped into five columns (labels inside the cell)
   let GROUPS = {
-    outlet: [["name", ""], ["type", "Type"], ["country", "Country"], ["scope", "Scope"], ["size", "Size"], ["ownership", "Ownership"]],
+    outlet: [["name", ""], ["salesforce", "Salesforce"], ["type", "Type"], ["country", "Country"], ["scope", "Scope"], ["size", "Size"], ["ownership", "Ownership"]],
     reach: [["reaches", "Reaches"], ["languages", "Languages"], ["channels", "Channels"], ["topic", "Topic"],
             ["audience", "Target audience"], ["unProfile", "UN profile"], ["memberOf", "Member of"]],
     more: [["social", "Social media"], ["notes", "Notes"]]};

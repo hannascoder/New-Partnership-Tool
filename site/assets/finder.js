@@ -18,7 +18,21 @@
   /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
   let SF = window.PF_SF || null;
   const sfOf = (o) => (SF && SF[o.i]) || null;
-  document.addEventListener("pf-sf", () => { SF = window.PF_SF; if (CFG) apply(); });
+  const sfStatus = (o) => (sfOf(o) ? sfOf(o)[0] : "");
+  /* entries that exist only in Salesforce (window.PF_SF_EXTRA, decrypted by partners.js) join the list; for matched entries
+     the name as it is written in Salesforce replaces the public name (flag [2] in PF_SF) */
+  let extrasDone = false;
+  function mergeSf() {
+    SF = window.PF_SF || null;
+    if (!SF || !CFG) return;
+    if (!extrasDone && window.PF_SF_EXTRA) {
+      const mine = window.PF_SF_EXTRA.filter((o) => !!o.ng === (MODE === "ngo"));
+      ALL.push(...expand(mine, CFG.codes || {}));
+      extrasDone = true;
+    }
+    ALL.forEach((o) => { const v = SF[o.i]; if (v && v[2] && o.n !== v[1]) { o.n = v[1]; o._q = o._k = null; } });
+  }
+  document.addEventListener("pf-sf", () => { if (CFG) { mergeSf(); apply(); } });
   document.addEventListener("change", (e) => { if (e.target && e.target.id === "sf-filter") { S.sf = e.target.value; if (CFG) apply(); } });
   let CFG, ALL = [], shown = 0, current = [], nMatch = 0, DEFAULT_CHECKS = new Set();
   const exportList = new Set(loadList());
@@ -37,7 +51,7 @@
   fetch("data/config.json", { cache: "no-cache" }).then((r) => r.json())
     .then((cfg) => Promise.all((MODE === "ngo" ? cfg.ngo_files || [] : cfg.outlet_files || ["outlets.json"]).map((f) => fetch("data/" + f + "?v=" + encodeURIComponent(cfg.built || "")).then((r) => r.json())))
       .then((parts) => [cfg, [].concat(...parts)]))
-    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); init(); restoreHash(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
+    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); restoreHash(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
     .catch(() => {
       const msg = "The data could not be loaded. Please reload the page.";
       $("counter").textContent = msg;
@@ -665,7 +679,7 @@
   function card(o) {
     const C = CFG.categories, k = CFG.countryName[o.c] || {};
     const chans = (o.ch || []).map((c) => (C.channel.find((x) => x.id === c) || {}).label || c).join(", ");
-    const langs = (o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>";
+    const langs = ((o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>") + (o.sfr != null && o.l ? " <span class='pending'>(estimate: official language(s) of the country)</span>" : "");
     const src = o.s.map((s) => CFG.source_labels[s] || s).join(", ");
     const social = Object.entries(o.so || {}).map(([k2, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k2)}</a>`).join(" · ");
     const verified = o.s.length >= 2 ? '<span class="badge verified" title="Listed by 2 or more independent sources">verified</span>' : '<span class="badge unverified" title="Listed by one source only">1 source</span>';
@@ -878,6 +892,7 @@
     if (o.ng) {
       const N = CFG.ngo || {};
       return {
+        salesforce: sfStatus(o),
         name: o.n + (o.ok && o.ok !== "ngo" ? ` (${lab(N.org_kind || [], o.ok)})` : ""),
         type: [o.up ? (N.un_partner || {}).label || "Existing UN partner" : ""].concat((o.us || []).map((u) => lab(N.un_status || [], u) + (u === "un_global_compact" && o.gc && o.gc[0] ? " since " + o.gc[0] : ""))).filter(Boolean).join(", "),
         country: k.name || o.c,
@@ -895,7 +910,7 @@
       };
     }
     return {
-      name: o.n, type: types.join(" / "), country: k.name || o.c, reaches,
+      name: o.n, salesforce: sfStatus(o), type: types.join(" / "), country: k.name || o.c, reaches,
       scope: scopeKnown(o) ? scopeText(o) : "", size: TIER_LABEL[TIERS[o.sz]] || "",
       languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "),
       channels: (o.ch || []).map((c) => lab(C.channel, c)).join(", "),
@@ -939,12 +954,12 @@
   const NGO_LAYOUT = {
     file: "partner-finder-ngos",
     note: "Orientation only. Please confirm that an NGO is active before contacting it.",
-    cols: [["name", "Name", 24], ["type", "UN status", 18], ["country", "Based in", 14], ["reaches", "Also active in", 20],
+    cols: [["name", "Name", 24], ["salesforce", "Salesforce", 14], ["type", "UN status", 18], ["country", "Based in", 14], ["reaches", "Also active in", 20],
       ["scope", "Geographic scope", 13], ["size", "Size", 14], ["languages", "Languages", 16], ["channels", "Type of work", 16], ["ownership", "Description", 34],
       ["topic", "Topic", 16], ["audience", "Target audience", 14], ["unProfile", "UN profile pages", 16], ["website", "Website", 20],
       ["contact", "Contact", 19], ["social", "Social media", 16], ["notes", "Notes", 18]],
     groups: {
-      outlet: [["name", ""], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["size", "Size"], ["channels", "Type of work"]],
+      outlet: [["name", ""], ["salesforce", "Salesforce"], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["size", "Size"], ["channels", "Type of work"]],
       reach: [["ownership", ""], ["reaches", "Also active in"], ["languages", "Languages"], ["topic", "Topic"], ["audience", "Target audience"]],
       more: [["unProfile", "UN profile pages"], ["social", "Social media"], ["notes", "Notes"]] },
     portrait: [["outlet", "NGO", 50], ["reach", "Description & work", 66], ["website", "Website", 26], ["contact", "Contact", 26], ["more", "ECOSOC, social media & notes", 26]],
