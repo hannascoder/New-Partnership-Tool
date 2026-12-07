@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-06T19:29:57+00:00",
+ "retrieved_at": "2026-12-06T22:43:44+00:00",
  "date": "2026-12-06",
  "trends": [
   {
-   "topic": "bb38da16a219",
-   "display_name": "Rockefeller Center tree lighting",
+   "topic": "87f900e5824c",
+   "display_name": "Kevin Godley dies at 81",
    "rank": 1,
-   "post_count": 821,
+   "post_count": 250,
+   "category": "entertainment",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "ff558811a352",
+   "display_name": "Plume dating pilot for Bluesky",
+   "rank": 2,
+   "post_count": 279,
+   "category": "science-tech",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "0318a3c36a41",
+   "display_name": "F-16 crash: friendly fire suspected",
+   "rank": 3,
+   "post_count": 1241,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "e9b70ebdfda8",
+   "display_name": "Kennedy questions Lutnick on Nvidia chips",
+   "rank": 4,
+   "post_count": 1136,
+   "category": "politics",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "0e9d92cd34ca",
+   "display_name": "How bad a president you'd be",
+   "rank": 5,
+   "post_count": 208,
    "category": "culture",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "4f9ecd3d7ac5",
+   "display_name": "Bluesky Wrapped 2026",
+   "rank": 6,
+   "post_count": 10022,
+   "category": "science-tech",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 6",
+   "rank": 7,
+   "post_count": 4808,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
+  },
+  {
+   "topic": "4078de3ffafc",
+   "display_name": "Lesbian bars urge buying drinks",
+   "rank": 8,
+   "post_count": 215,
+   "category": "culture",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "6cd529504917",
+   "display_name": "Trump Media faces margin call",
+   "rank": 9,
+   "post_count": 4338,
+   "category": "business",
+   "started": "2026-11-28",
+   "new": true
+  },
+  {
+   "topic": "8f89afc48b15",
+   "display_name": "Netflix's Pride and Prejudice series",
+   "rank": 10,
+   "post_count": 838,
+   "category": "entertainment",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "43e155ffb555",
+   "display_name": "Eisenkot government confidence vote",
+   "rank": 11,
+   "post_count": 888,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": true
+  },
+  {
+   "topic": "9f149706e100",
+   "display_name": "Schumer and Jeffries leadership",
+   "rank": 12,
+   "post_count": 463,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": true
+  },
+  {
+   "topic": "e4478c87e2fc",
+   "display_name": "ICE plans social media monitoring",
+   "rank": 13,
+   "post_count": 6347,
+   "category": "politics",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "b464215f54db",
+   "display_name": "Carney says Canada will miss climate targets",
+   "rank": 14,
+   "post_count": 1303,
+   "category": "politics",
    "started": "2026-12-03",
    "new": false
   },
   {
    "topic": "0752e68b003c",
    "display_name": "Russia's record troop losses in Ukraine",
-   "rank": 2,
-   "post_count": 776,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Kennedy questions Lutnick on Nvidia chips",
-   "rank": 3,
-   "post_count": 747,
-   "category": "politics",
-   "started": "2026-12-06",
-   "new": true
-  },
-  {
-   "topic": "100e2bcf-4b4c-4726-8b69-c39c9449359d",
-   "display_name": "Michael Caine dies",
-   "rank": 4,
-   "post_count": 4916,
-   "category": "entertainment",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "c9634d91195a",
-   "display_name": "Unseasonably warm December weather",
-   "rank": 5,
-   "post_count": 587,
-   "category": "science-tech",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "ba2e428335df",
-   "display_name": "Fox News raw roadkill diet story",
-   "rank": 6,
-   "post_count": 436,
-   "category": "entertainment",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "edc38b84271c",
-   "display_name": "Harry Potter trans flag reportedly removed",
-   "rank": 7,
-   "post_count": 1043,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "6cd529504917",
-   "display_name": "Trump Media faces margin call",
-   "rank": 8,
-   "post_count": 4321,
-   "category": "business",
-   "started": "2026-11-28",
-   "new": true
-  },
-  {
-   "topic": "68a2e5ead3db",
-   "display_name": "Anthropic's Claude AI",
-   "rank": 9,
-   "post_count": 125,
-   "category": "science-tech",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "19497d257211",
-   "display_name": "College football conference title games",
-   "rank": 10,
-   "post_count": 473,
-   "category": "sports",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE plans social media monitoring",
-   "rank": 11,
-   "post_count": 6266,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "7899221d307a",
-   "display_name": "Israel's military campaign in Gaza",
-   "rank": 12,
-   "post_count": 1123,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "9f149706e100",
-   "display_name": "Schumer and Jeffries leadership",
-   "rank": 13,
-   "post_count": 341,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "3582d9d604c2",
-   "display_name": "UK plans to outsource submarine hunting",
-   "rank": 14,
-   "post_count": 111,
-   "category": "politics",
-   "started": "2026-12-06",
-   "new": true
-  },
-  {
-   "topic": "551437ad817d",
-   "display_name": "Rick Scott criticizes Canadian healthcare",
    "rank": 15,
-   "post_count": 296,
+   "post_count": 893,
    "category": "politics",
    "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "0318a3c36a41",
-   "display_name": "F-16 crash: friendly fire suspected",
-   "rank": 16,
-   "post_count": 856,
-   "category": "politics",
-   "started": "2026-12-04",
-   "new": true
-  },
-  {
-   "topic": "1bc3c5917d59",
-   "display_name": "Medicaid and safety net cuts",
-   "rank": 17,
-   "post_count": 259,
-   "category": "politics",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "62d26dc0b57e",
-   "display_name": "Zelda: Ocarina of Time remake",
-   "rank": 18,
-   "post_count": 752,
-   "category": "entertainment",
-   "started": "2026-11-28",
    "new": false
   },
   {
    "topic": "1d8e3e647589",
    "display_name": "Televised firing squad execution",
-   "rank": 19,
-   "post_count": 1120,
+   "rank": 16,
+   "post_count": 1177,
    "category": "politics",
    "started": "2026-12-05",
    "new": false
   },
   {
-   "topic": "3871dd50d7ac",
-   "display_name": "Indiana reports first measles death",
-   "rank": 20,
-   "post_count": 797,
+   "topic": "b1956d7f7359",
+   "display_name": "Robert Jenrick on Kuenssberg",
+   "rank": 17,
+   "post_count": 1368,
    "category": "politics",
    "started": "2026-12-02",
    "new": true
   },
   {
-   "topic": "a56eadca42c5",
-   "display_name": "Data center ballot measures",
-   "rank": 21,
-   "post_count": 12086,
-   "category": "politics",
-   "started": "2026-10-29",
-   "new": false
-  },
-  {
-   "topic": "4b3a86d32299",
-   "display_name": "Dune: Part Three Berlin photocall",
-   "rank": 22,
-   "post_count": 684,
-   "category": "entertainment",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "288c23f7c22b",
-   "display_name": "Zohran Mamdani's NYC administration",
-   "rank": 23,
-   "post_count": 306,
-   "category": "politics",
-   "started": "2026-12-04",
-   "new": false
-  },
-  {
    "topic": "c982cab2e879",
    "display_name": "École Polytechnique massacre anniversary",
-   "rank": 24,
-   "post_count": 153,
+   "rank": 18,
+   "post_count": 196,
    "category": "politics",
    "started": "2026-12-06",
    "new": true
   },
   {
-   "topic": "d3a6d2725e0e",
-   "display_name": "Hegseth's reaction to Hasan execution",
-   "rank": 25,
-   "post_count": 2184,
-   "category": "politics",
-   "started": "2026-12-02",
+   "topic": "bb38da16a219",
+   "display_name": "Rockefeller Center tree lighting",
+   "rank": 19,
+   "post_count": 873,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "100e2bcf-4b4c-4726-8b69-c39c9449359d",
+   "display_name": "Michael Caine dies",
+   "rank": 20,
+   "post_count": 4934,
+   "category": "entertainment",
+   "started": "2026-12-01",
+   "new": false
+  },
+  {
+   "topic": "f84384b2cd5d",
+   "display_name": "AI-generated games flood storefronts",
+   "rank": 21,
+   "post_count": 865,
+   "category": "science-tech",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "40b3fbb40d6b",
+   "display_name": "Blade Runner 2099 on Prime Video",
+   "rank": 22,
+   "post_count": 1221,
+   "category": "entertainment",
+   "started": "2026-11-25",
    "new": true
+  },
+  {
+   "topic": "fb2435ba3102",
+   "display_name": "Full Man City ruling published",
+   "rank": 23,
+   "post_count": 120,
+   "category": "sports",
+   "started": "2026-12-06",
+   "new": true
+  },
+  {
+   "topic": "c41cac00dd2e",
+   "display_name": "Toby Fox's wife and child",
+   "rank": 24,
+   "post_count": 1869,
+   "category": "entertainment",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "32fec4bbad52",
+   "display_name": "Richest 0.01% hold record wealth share",
+   "rank": 25,
+   "post_count": 937,
+   "category": "business",
+   "started": "2026-12-04",
+   "new": false
   }
  ],
  "history": {
@@ -594,10 +594,12 @@
   "2026-12-06": [
    "AI-generated games flood storefronts",
    "Advent calendar day 5",
+   "Advent calendar day 6",
    "Aircraft drop leaflets over Havana",
    "Anthropic's Claude AI",
    "Avengers: Doomsday crossover meme",
    "Bird photography",
+   "Blade Runner 2099 on Prime Video",
    "Bluesky Wrapped 2026",
    "Boreen daily trivia scores",
    "Brooke Rollins defends SNAP cuts",
@@ -607,26 +609,33 @@
    "Data center ballot measures",
    "Death of chef beaten on NYC subway",
    "Dune: Part Three Berlin photocall",
+   "Eisenkot government confidence vote",
    "Elon Musk's wealth and power",
    "F-16 crash: friendly fire suspected",
    "Fortnite event features Drake concert",
    "Fox News raw roadkill diet story",
+   "Full Man City ruling published",
    "GTA VI's Jason and Lucia",
    "Harry Potter trans flag reportedly removed",
    "Hegseth's reaction to Hasan execution",
+   "How bad a president you'd be",
    "ICE officer shoots man in San Antonio",
    "ICE plans social media monitoring",
    "Indiana reports first measles death",
    "Israel's military campaign in Gaza",
    "Jensen Huang's China Senate hearing",
    "Kennedy questions Lutnick on Nvidia chips",
+   "Kevin Godley dies at 81",
+   "Lesbian bars urge buying drinks",
    "Medicaid and safety net cuts",
    "Michael Caine dies",
    "NSA urges post-quantum encryption shift",
    "Netflix's Pride and Prejudice series",
+   "Plume dating pilot for Bluesky",
    "RFK Jr. blames Biden for measles",
    "Richest 0.01% hold record wealth share",
    "Rick Scott criticizes Canadian healthcare",
+   "Robert Jenrick on Kuenssberg",
    "Rockefeller Center tree lighting",
    "Roscoe's Chicken 'N Waffles suspends operations",
    "Russia's record troop losses in Ukraine",
