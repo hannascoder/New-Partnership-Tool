@@ -6,6 +6,10 @@ Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `
 Plan and the owner's decisions: `docs/RELEASES_PLAN.md` (steps R1-R4). **R1 built and merged 04.12.2026; R2 built 04.12.2026** (partner lists, export, side-by-side layout, yellow-pages loader); waiting for the owner's check of the lists. Done when: the 5 daily mails and the list give the
 right cards in the right frames. Next: R2 recommendations + export, R3 mails per partner (.eml), R4 forwarding + private storage.
 
+## Salesforce partners (owner 07.12.2026)
+S1 built 07.12.2026 (see CHANGELOG): encrypted match list, badge, filter, ranking. Refresh: owner uploads a new report, run `SF_PASSPHRASE=... python pipeline/salesforce/build.py <report.xlsx>` (passphrase NOT in the repo). Decisions on the 67 "check" cases go into `config/salesforce_decisions.csv` (tool_id, salesforce_row, decision; ids only).
+S2 (next): add the ~2,200 accounts not in the tool as outlets / NGOs (research website, language, topics like the others; list of those that fit no category); they also have to stay private/encrypted or come from public sources. Open: Salesforce status column in the export.
+
 ## Next feature (24.11.2026): Get feedback
 Plan and decisions: `docs/FEEDBACK_PLAN.md`. Steps F1 (page, list, mail), F1b (private Sheet + Worker), F2 (survey), F3 (evaluation). F1 built 24.11.2026 (demo data), waiting for the owner's check; then F1b.
 

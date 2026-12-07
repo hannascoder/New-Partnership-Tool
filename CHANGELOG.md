@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-07: Salesforce partners on the cards (step S1)
+- Owner's Salesforce report (2,905 accounts, status Current / Former / Pending / Potential / Lost / Duplicate) matched against the media and NGO lists by name + country
+  (`pipeline/salesforce/build.py`): 179 same name, 161 probable (flagged), 67 "check" (only in an Excel for the owner to decide), 2,498 not in the tool.
+- The report is confidential and the repository is public, so the flags are stored **encrypted** (`site/data/partners.enc.json`, AES-256-GCM, PBKDF2).
+  `site/assets/partners.js` asks for the passphrase once per browser. Without it nothing about Salesforce is visible. The passphrase and the Excel files are NOT in the repo.
+- Badge "In Salesforce · <status>" on the cards (media and NGO page), selector "Salesforce" above the results (all / only Salesforce partners / only current / not in Salesforce),
+  Salesforce partners listed first among equal matches in "Best match". Shared links keep the choice (`sf=`).
+- Next (S2): research and add the ~2,200 Salesforce accounts that are not in the tool, prepared like the other entries; list of those that fit no category.
+
 ## 2026-12-04 (evening): UN Video releases, step R2 = partner recommendations + export
 - Layout: **Released** and **Coming soon** now stand side by side (one column on small screens); cards are much slimmer
   (description 2 lines, one line of facts, three small boxes in a row: Media, NGOs, Export).
