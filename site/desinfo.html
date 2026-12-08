@@ -7,7 +7,6 @@
 <title>Disinformation monitor</title>
 <link rel="stylesheet" href="assets/atlas.css">
 <link rel="stylesheet" href="assets/finder.css">
-<link rel="stylesheet" href="assets/vendor/leaflet-1.9.4/leaflet.css">
 <link rel="stylesheet" href="assets/desinfo.css">
 </head>
 <body data-mode="desinfo">
@@ -26,6 +25,9 @@
   </nav>
   <span class="preview-badge">Preview</span>
 </header>
+<nav class="subnav" aria-label="Disinformation pages">
+  <a href="desinfo-map.html">Map</a><a href="desinfo.html" aria-current="page">Trends</a>
+</nav>
 
 <div class="layout">
   <aside class="filters" id="filters" aria-label="Filters">
@@ -78,7 +80,6 @@
 
     <div class="view-switch" role="tablist" aria-label="View">
       <button role="tab" id="tab-trends" aria-selected="true">Worldwide trends</button>
-      <button role="tab" id="tab-map" aria-selected="false">Global map</button>
       <button role="tab" id="tab-gaps" aria-selected="false">Content gaps</button>
     </div>
 
@@ -100,15 +101,6 @@
       <h2 class="sect" style="margin-top:20px">Countries with the most fact-checks in this window</h2>
       <p class="hint">Click a country to see its fact-checks and the local voices already in the Partner Finder.</p>
       <div id="countryRank" class="chips"></div>
-    </section>
-
-    <section id="view-map" hidden>
-      <h2 class="sect">Countries</h2>
-      <p class="hint">Darker = more fact-checks. Grey = <b>no data</b> (no fact-checker covered yet), not “no disinformation”. Click a country for its fact-checks.</p>
-      <div id="map" class="map" aria-label="World map of fact-checks"></div>
-      <div class="legend" id="legend"></div>
-      <div id="countryPanel" class="card" hidden></div>
-      <p class="hint">The boundaries and names shown and the designations used on the map do not imply official endorsement or acceptance by the United Nations. Boundaries: Natural Earth, generalized for display.</p>
     </section>
 
     <section id="view-gaps" hidden>
@@ -133,7 +125,6 @@
   </main>
 </div>
 
-<script src="assets/vendor/leaflet-1.9.4/leaflet.js"></script>
 <script src="assets/desinfo-export.js"></script>
 <script src="assets/desinfo.js"></script>
 </body>

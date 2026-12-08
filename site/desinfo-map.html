@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Disinformation Worldmap</title>
+<link rel="stylesheet" href="assets/atlas.css">
+<link rel="stylesheet" href="assets/vendor/leaflet-1.9.4/leaflet.css">
+<link rel="stylesheet" href="assets/dmap.css">
+</head>
+<body data-mode="desinfo-map">
+<a class="skip-link" href="#country-list">Skip to country list</a>
+<header class="site">
+  <div class="brand">
+    <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    <div>
+      <div class="subtitle" style="text-transform:uppercase; letter-spacing:0.08em; font-weight:600;">United Nations</div>
+      <h1 class="title" style="margin:0; font-size:15px;">Disinformation Worldmap</h1>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <nav class="mode-switch" aria-label="Choose a page">
+    <a href="./">Partner Finder</a><a href="desinfo.html" aria-current="page">Disinformation</a><a href="feedback.html">Get feedback</a><a href="atlas/">Audience Atlas</a>
+  </nav>
+  <span class="preview-badge">Preview</span>
+</header>
+<nav class="subnav" aria-label="Disinformation pages">
+  <a href="desinfo-map.html" aria-current="page">Map</a><a href="desinfo.html">Trends</a>
+</nav>
+
+<div class="error-banner" id="error-banner" role="alert"></div>
+<section class="stats-strip" id="stats-strip"></section>
+
+<section class="controls" aria-label="Map settings">
+  <div class="grp"><span class="lab">Period</span><span id="period"></span></div>
+  <div class="grp"><span class="lab">Show</span><span id="measure"></span></div>
+  <div class="grp"><span class="lab">Country</span>
+    <label class="check"><input type="radio" name="basis" id="basis-pub" checked> where the fact-checker works</label>
+    <label class="check"><input type="radio" name="basis" id="basis-about"> the fact-check is about</label></div>
+  <label class="check"><input type="checkbox" id="f-un"> UN-related only</label>
+</section>
+
+<main class="app">
+  <aside class="sidebar" aria-label="Countries">
+    <div class="search-box"><input type="search" id="search" placeholder="Search a country..." aria-label="Search a country"></div>
+    <div class="filter-chips" id="region-chips"></div>
+    <div class="country-list" id="country-list"></div>
+  </aside>
+  <div class="map-wrap">
+    <div id="map" aria-label="World map of fact-checks"></div>
+    <div class="map-legend" id="legend"></div>
+  </div>
+  <div class="detail-panel" id="panel" role="dialog" aria-label="Country details" aria-hidden="true">
+    <div class="detail-header">
+      <button class="close" id="panel-close" aria-label="Close">✕</button>
+      <div class="flag-big" id="d-flag"></div>
+      <h2 id="d-name"></h2>
+      <div class="subline" id="d-sub"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+        <button class="btn-sm" id="d-csv" type="button">Download data (CSV)</button>
+        <button class="btn-sm" id="d-pdf" type="button">Print / save PDF</button>
+      </div>
+    </div>
+    <div class="detail-tabs" id="d-tabs" role="tablist"></div>
+    <div class="detail-body" id="d-body"></div>
+  </div>
+</main>
+
+<script src="assets/vendor/leaflet-1.9.4/leaflet.js"></script>
+<script src="assets/dmap.js"></script>
+</body>
+</html>
