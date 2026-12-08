@@ -270,9 +270,15 @@ def topics_from_site(name, res, matcher):
     return out
 
 
+SEEDS = {}
+
+
 def enrich_one(item, lang_by_qid, matcher, iso1):
     out = {"ck": date.today().isoformat(), "v": 2}
-    site = local_lookup(item)
+    seed = SEEDS.get(item["i"]) or {}
+    if seed.get("w"):
+        out["seeded"] = 1
+    site = seed.get("w") or local_lookup(item)  # a website found by the guided web search (seeds.py) comes first
     found = {} if site else wikidata_lookup(item, lang_by_qid)
     site = site or found.get("w")
     if not site:
@@ -318,11 +324,14 @@ def main():
     except Exception:
         sys.exit("The passphrase in the secret SF_PASSPHRASE does not open the Salesforce file (typo? the passphrase must be exactly the one used on the website).")
     path = DATA / "partners-enrich.enc.json"
+    sp = DATA / "partners-seeds.enc.json"
+    SEEDS.update(decrypt(json.load(open(sp)), pw)["s"] if sp.exists() else {})
     done = decrypt(json.load(open(path)), pw)["e"] if path.exists() else {}
     cutoff = (date.today() - timedelta(days=RECHECK_DAYS)).isoformat()
     # entries done by an older version of this script without a website are tried again with the new steps
     todo = [i for i in items if i["i"] not in done or done[i["i"]].get("ck", "") < cutoff
-            or (done[i["i"]].get("v", 1) < 2 and not done[i["i"]].get("w"))]
+            or (done[i["i"]].get("v", 1) < 2 and not done[i["i"]].get("w"))
+            or (SEEDS.get(i["i"], {}).get("w") and not done[i["i"]].get("w") and not done[i["i"]].get("seeded"))]
     print(f"{len(items)} entries, {len(todo)} to do, {len(done)} already done")
     matcher = Matcher(auto_kind=None)
     iso1 = {r["iso639_1"]: r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8")) if r["iso639_1"]}
