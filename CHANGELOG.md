@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08 (f): Salesforce-only entries in the UN Video suggestions
+- `releases-match.js` also loads the Salesforce-only entries (media and NGO) so they can be suggested like all others; every Salesforce partner in a list carries the badge "In Salesforce · status". (Reminder 12 in CLAUDE.md is done.)
+
 ## 2026-12-08 (e): menu order
 - "Other partners" now comes before "New & upcoming UN Video releases" in the menu of all media pages.
 
