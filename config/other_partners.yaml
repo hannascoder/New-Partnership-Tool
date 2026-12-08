@@ -1,0 +1,56 @@
+# Potential partners for the page "Other partners" that are NOT yet in Salesforce (owner, 08.12.2026).
+# Everything here is open data or a short curated list; nothing is taken over without a working website that names the organisation.
+# Run by .github/workflows/other-partners.yml (pipeline/other/fetch.py + build.py).
+
+airlines:
+  # OpenFlights (open airline list) AND Wikidata (item with this IATA code, a website, not dissolved): two sources must agree
+  exclude_name: 'cargo|freight|helicopter|charter|aerotaxi|air taxi|flying club|flight school|military|air force|express mail|courier|logistic'
+universities:
+  # Hipo world university list AND Wikidata (student number known). Small on purpose (owner): the biggest few per country.
+  min_students: 8000
+  top_per_country: 3
+  exclude_name: 'seminary|bible|theolog|divinity|yeshiva|madrasa|conservatory|military|police|naval'
+
+# Short curated lists (written by hand from general knowledge; every entry is checked by the website check and
+# dropped when the website does not answer or does not name the organisation). a = area id of config/salesforce_areas.yaml.
+seeds:
+  # --- in-flight entertainment and connectivity suppliers
+  - {n: "Panasonic Avionics", c: USA, w: "https://www.panasonic.aero", a: inflight}
+  - {n: "Thales InFlyt Experience", c: FRA, w: "https://www.thalesgroup.com/en/markets/aerospace/inflight-entertainment-connectivity", a: inflight}
+  - {n: "Collins Aerospace", c: USA, w: "https://www.collinsaerospace.com", a: inflight}
+  - {n: "Viasat", c: USA, w: "https://www.viasat.com", a: inflight}
+  - {n: "Anuvu", c: USA, w: "https://www.anuvu.com", a: inflight}
+  - {n: "Gogo", c: USA, w: "https://www.gogoair.com", a: inflight}
+  - {n: "Lufthansa Systems", c: DEU, w: "https://www.lhsystems.com", a: inflight}
+  - {n: "Airfi", c: DNK, w: "https://www.airfi.aero", a: inflight}
+  - {n: "Intheair", c: FRA, w: "https://www.intheair.com", a: inflight}
+  # --- streaming, audio and podcast platforms
+  - {n: "Apple Podcasts", c: USA, w: "https://podcasts.apple.com", a: streaming}
+  - {n: "YouTube", c: USA, w: "https://www.youtube.com", a: streaming}
+  - {n: "Deezer", c: FRA, w: "https://www.deezer.com", a: streaming}
+  - {n: "TuneIn", c: USA, w: "https://tunein.com", a: streaming}
+  - {n: "iHeartMedia", c: USA, w: "https://www.iheart.com", a: streaming}
+  - {n: "SoundCloud", c: DEU, w: "https://soundcloud.com", a: streaming}
+  - {n: "Pocket Casts", c: USA, w: "https://pocketcasts.com", a: streaming}
+  - {n: "Podimo", c: DNK, w: "https://podimo.com", a: streaming}
+  - {n: "Acast", c: SWE, w: "https://www.acast.com", a: streaming}
+  - {n: "Pandora", c: USA, w: "https://www.pandora.com", a: streaming}
+  - {n: "TIDAL", c: NOR, w: "https://tidal.com", a: streaming}
+  - {n: "Anghami", c: ARE, w: "https://www.anghami.com", a: streaming}
+  - {n: "JioSaavn", c: IND, w: "https://www.jiosaavn.com", a: streaming}
+  - {n: "Boomplay", c: NGA, w: "https://www.boomplay.com", a: streaming}
+  - {n: "Audiomack", c: USA, w: "https://audiomack.com", a: streaming}
+  - {n: "Pluto TV", c: USA, w: "https://pluto.tv", a: streaming}
+  - {n: "Tubi", c: USA, w: "https://tubitv.com", a: streaming}
+  - {n: "Roku Channel", c: USA, w: "https://www.roku.com", a: streaming}
+  - {n: "Vimeo", c: USA, w: "https://vimeo.com", a: streaming}
+  - {n: "Dailymotion", c: FRA, w: "https://www.dailymotion.com", a: streaming}
+  - {n: "Kanopy", c: USA, w: "https://www.kanopy.com", a: streaming}
+  - {n: "CuriosityStream", c: USA, w: "https://curiositystream.com", a: streaming}
+  - {n: "Viu", c: HKG, w: "https://www.viu.com", a: streaming}
+  - {n: "Medici.tv", c: FRA, w: "https://www.medici.tv", a: streaming}
+  # --- public screens, outdoor and transport networks
+  - {n: "JCDecaux", c: FRA, w: "https://www.jcdecaux.com", a: transport}
+  - {n: "Clear Channel Outdoor", c: USA, w: "https://www.clearchanneloutdoor.com", a: transport}
+  - {n: "Ocean Outdoor", c: GBR, w: "https://www.oceanoutdoor.com", a: transport}
+  - {n: "Global Media & Entertainment", c: GBR, w: "https://global.com", a: transport}

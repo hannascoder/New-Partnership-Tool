@@ -59,3 +59,24 @@ organisation:
 # words used for {language_phrase} and when no topic is known
 language_phrase: " for your {language}-speaking audience"
 topic_fallback: "[topic]"
+
+other:
+  label: "Other partner (airline, platform, university ...)"
+  subject: "United Nations content for {name}"
+  body: |
+    Dear {name} team,
+
+    With [occasion or news moment, e.g. the International Day of …] coming up, we would like to share a curated package of United Nations content that you can use free of charge [on your platform / on board / in your programmes / with your students].
+
+    We have prepared [number] ready-to-use [videos / articles / podcast episodes / graphics] on [themes]. ([number] are ready to download today, and [number] more will follow by [date].)
+
+    I have hand-picked a few items that could be a good fit{language_phrase}:
+    • [Title] ([length]): [one-sentence description]. Preview: [link]
+    • [Title] ([length]): [one-sentence description]. Preview: [link]
+    • [Title] ([length]): [one-sentence description]. Preview: [link]
+
+    Next steps: please see the attached overview of all [number] items with preview links. Everything is available in [languages]. To request files, simply reply with the titles of the items you would like to use, and I will send the download links right away.
+
+    Thank you for considering this, and please let me know if you are looking for any specific content or format.
+
+    Best regards,
