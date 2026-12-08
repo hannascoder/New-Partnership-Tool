@@ -6,158 +6,131 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-08T00:42:53+00:00",
+ "retrieved_at": "2026-12-08T04:55:00+00:00",
  "date": "2026-12-08",
  "trends": [
   {
-   "topic": "374cf3968949",
-   "display_name": "Navy suicides during Iran war",
+   "topic": "8137c7cde4bf",
+   "display_name": "Universal's Harry Potter park ad",
    "rank": 1,
-   "post_count": 380,
-   "category": "politics",
-   "started": "2026-12-07",
+   "post_count": 700,
+   "category": "entertainment",
+   "started": "2026-12-08",
    "new": true
   },
   {
-   "topic": "c804516bb103",
-   "display_name": "Hegseth stalls military assault prevention",
+   "topic": "1c2554b11c65",
+   "display_name": "Canada holds six federal byelections",
    "rank": 2,
-   "post_count": 404,
+   "post_count": 274,
    "category": "politics",
-   "started": "2026-12-06",
-   "new": false
-  },
-  {
-   "topic": "f84384b2cd5d",
-   "display_name": "AI-generated games flood storefronts",
-   "rank": 3,
-   "post_count": 1543,
-   "category": "science-tech",
-   "started": "2026-12-04",
-   "new": false
-  },
-  {
-   "topic": "68f936bf3589",
-   "display_name": "NASA releases Roman telescope's first images",
-   "rank": 4,
-   "post_count": 724,
-   "category": "science-tech",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "8f89afc48b15",
-   "display_name": "Observer column on married Darcy",
-   "rank": 5,
-   "post_count": 1151,
-   "category": "entertainment",
-   "started": "2026-12-03",
-   "new": true
-  },
-  {
-   "topic": "b72a0a25913c",
-   "display_name": "Pearl Harbor attack 85th anniversary",
-   "rank": 6,
-   "post_count": 1350,
-   "category": "culture",
-   "started": "2026-12-07",
-   "new": false
-  },
-  {
-   "topic": "7cba3e891bcc",
-   "display_name": "Dolan gives Trump Knicks ring",
-   "rank": 7,
-   "post_count": 406,
-   "category": "sports",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "e11eeb9d9f88",
-   "display_name": "Dolly Parton Harry Potter poster",
-   "rank": 8,
-   "post_count": 587,
-   "category": "entertainment",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 9,
-   "post_count": 1367,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "35621cc2baa0",
-   "display_name": "Teen indicted in chef's death",
-   "rank": 10,
-   "post_count": 677,
-   "category": "other",
-   "started": "2026-12-04",
+   "started": "2026-12-08",
    "new": true
   },
   {
    "topic": "e1f265b818d2",
    "display_name": "Trump ties troop pullout to shutdown",
-   "rank": 11,
-   "post_count": 775,
+   "rank": 3,
+   "post_count": 1128,
    "category": "politics",
    "started": "2026-12-07",
    "new": true
   },
   {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Blanche sees no Nvidia lawbreaking",
+   "topic": "68f936bf3589",
+   "display_name": "NASA releases Roman telescope's first images",
+   "rank": 4,
+   "post_count": 1055,
+   "category": "science-tech",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "b72a0a25913c",
+   "display_name": "Pearl Harbor attack 85th anniversary",
+   "rank": 5,
+   "post_count": 1478,
+   "category": "culture",
+   "started": "2026-12-07",
+   "new": false
+  },
+  {
+   "topic": "f84384b2cd5d",
+   "display_name": "AI-generated games flood storefronts",
+   "rank": 6,
+   "post_count": 1663,
+   "category": "science-tech",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "3a7cdf226e9f",
+   "display_name": "\"Met my spouse the traditional way\" meme",
+   "rank": 7,
+   "post_count": 1975,
+   "category": "culture",
+   "started": "2026-12-07",
+   "new": false
+  },
+  {
+   "topic": "8f89afc48b15",
+   "display_name": "Observer column on married Darcy",
+   "rank": 8,
+   "post_count": 1292,
+   "category": "entertainment",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 7",
+   "rank": 9,
+   "post_count": 5147,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
+  },
+  {
+   "topic": "66903482cdfb",
+   "display_name": "Avengers: Doomsday UK fan event",
+   "rank": 10,
+   "post_count": 252,
+   "category": "entertainment",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "374cf3968949",
+   "display_name": "Navy suicides during Iran war",
+   "rank": 11,
+   "post_count": 675,
+   "category": "politics",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "57dbc5d0fff3",
+   "display_name": "Trump arch and TikTok funds",
    "rank": 12,
-   "post_count": 3062,
+   "post_count": 2465,
    "category": "politics",
    "started": "2026-12-06",
    "new": false
   },
   {
-   "topic": "db6fdba6aed2",
-   "display_name": "Trump posts Kennedy Center renderings",
+   "topic": "597c95621bf7",
+   "display_name": "US plans to oust Canada from military exercises",
    "rank": 13,
-   "post_count": 148,
+   "post_count": 467,
    "category": "politics",
-   "started": "2026-12-07",
+   "started": "2026-12-08",
    "new": true
   },
   {
-   "topic": "516b7b470af1",
-   "display_name": "Haley Stevens to meet Trump",
+   "topic": "e9b70ebdfda8",
+   "display_name": "Blanche sees no Nvidia lawbreaking",
    "rank": 14,
-   "post_count": 290,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "3697fa2be7dc",
-   "display_name": "Supreme Court hears transgender runaway case",
-   "rank": 15,
-   "post_count": 372,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE plans social media monitoring",
-   "rank": 16,
-   "post_count": 7086,
-   "category": "politics",
-   "started": "2026-12-01",
-   "new": false
-  },
-  {
-   "topic": "57dbc5d0fff3",
-   "display_name": "Trump arch and TikTok funds",
-   "rank": 17,
-   "post_count": 1858,
+   "post_count": 3349,
    "category": "politics",
    "started": "2026-12-06",
    "new": false
@@ -165,26 +138,53 @@
   {
    "topic": "551437ad817d",
    "display_name": "Rick Scott criticizes Canadian healthcare",
-   "rank": 18,
-   "post_count": 874,
+   "rank": 15,
+   "post_count": 1024,
    "category": "politics",
    "started": "2026-12-05",
    "new": false
   },
   {
-   "topic": "b464215f54db",
-   "display_name": "Carney says Canada will miss climate targets",
-   "rank": 19,
-   "post_count": 1563,
+   "topic": "6a27ce676985",
+   "display_name": "Winter storm floods Gaza tents",
+   "rank": 16,
+   "post_count": 3868,
    "category": "politics",
-   "started": "2026-12-03",
+   "started": "2026-11-17",
    "new": false
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Unseasonably warm December weather",
+   "rank": 17,
+   "post_count": 1192,
+   "category": "science-tech",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "df483bcb5f3e",
+   "display_name": "Navajo Code Talker Thomas Begay dies",
+   "rank": 18,
+   "post_count": 284,
+   "category": "culture",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "a24b83524b12",
+   "display_name": "The Simpsons vs. the Future",
+   "rank": 19,
+   "post_count": 193,
+   "category": "entertainment",
+   "started": "2026-12-07",
+   "new": true
   },
   {
    "topic": "a56eadca42c5",
    "display_name": "Data center ballot measures",
    "rank": 20,
-   "post_count": 12324,
+   "post_count": 12361,
    "category": "politics",
    "started": "2026-10-29",
    "new": false
@@ -193,45 +193,45 @@
    "topic": "518ea0c5b83d",
    "display_name": "Winter sunset photos",
    "rank": 21,
-   "post_count": 1166,
+   "post_count": 1178,
    "category": "culture",
    "started": "2026-12-02",
    "new": false
   },
   {
-   "topic": "5083ac81d845",
-   "display_name": "Bolloré slapped arriving at trial",
+   "topic": "100e2bcf-4b4c-4726-8b69-c39c9449359d",
+   "display_name": "Michael Caine dies",
    "rank": 22,
-   "post_count": 413,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": true
-  },
-  {
-   "topic": "9f149706e100",
-   "display_name": "Schumer won't seek reelection",
-   "rank": 23,
-   "post_count": 963,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "43e155ffb555",
-   "display_name": "Eisenkot government confidence vote",
-   "rank": 24,
-   "post_count": 1645,
-   "category": "politics",
-   "started": "2026-12-05",
+   "post_count": 5246,
+   "category": "culture",
+   "started": "2026-12-01",
    "new": false
   },
   {
-   "topic": "6a27ce676985",
-   "display_name": "Winter storm floods Gaza tents",
+   "topic": "5a7827b7a6b5",
+   "display_name": "Newborns die of congenital measles",
+   "rank": 23,
+   "post_count": 1079,
+   "category": "science-tech",
+   "started": "2026-12-05",
+   "new": true
+  },
+  {
+   "topic": "35621cc2baa0",
+   "display_name": "Teen indicted in chef's death",
+   "rank": 24,
+   "post_count": 733,
+   "category": "other",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "ed95853e1e42",
+   "display_name": "Schumer asks candidates' SAT scores",
    "rank": 25,
-   "post_count": 3846,
+   "post_count": 883,
    "category": "politics",
-   "started": "2026-11-17",
+   "started": "2026-12-07",
    "new": false
   }
  ],
@@ -600,9 +600,13 @@
    "White House fencing expanded"
   ],
   "2026-12-08": [
+   "\"Met my spouse the traditional way\" meme",
    "AI-generated games flood storefronts",
+   "Advent calendar day 7",
+   "Avengers: Doomsday UK fan event",
    "Blanche sees no Nvidia lawbreaking",
    "Bolloré slapped arriving at trial",
+   "Canada holds six federal byelections",
    "Carney says Canada will miss climate targets",
    "Data center ballot measures",
    "Dolan gives Trump Knicks ring",
@@ -612,17 +616,25 @@
    "Hegseth stalls military assault prevention",
    "Home Christmas tree decorating",
    "ICE plans social media monitoring",
+   "Michael Caine dies",
    "NASA releases Roman telescope's first images",
+   "Navajo Code Talker Thomas Begay dies",
    "Navy suicides during Iran war",
+   "Newborns die of congenital measles",
    "Observer column on married Darcy",
    "Pearl Harbor attack 85th anniversary",
    "Rick Scott criticizes Canadian healthcare",
+   "Schumer asks candidates' SAT scores",
    "Schumer won't seek reelection",
    "Supreme Court hears transgender runaway case",
    "Teen indicted in chef's death",
+   "The Simpsons vs. the Future",
    "Trump arch and TikTok funds",
    "Trump posts Kennedy Center renderings",
    "Trump ties troop pullout to shutdown",
+   "US plans to oust Canada from military exercises",
+   "Universal's Harry Potter park ad",
+   "Unseasonably warm December weather",
    "Winter storm floods Gaza tents",
    "Winter sunset photos"
   ]
