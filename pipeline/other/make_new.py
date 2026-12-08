@@ -124,6 +124,24 @@ def build_candidates(cn, iso2to3):
         for name, (st, w) in sorted(d.items(), key=lambda kv: -kv[1][0])[: uc["top_per_country"]]:
             out.append({"n": name, "c": iso, "w": w, "a": "university", "src": "Wikidata + Hipo university list", "strong": 1}); n += 1
     stats["universities"] = n
+    # --- hotel chains and railway companies: Wikidata only (the website check must name them), the best known few per country
+    for key, fname, area in (("hotels", "wd_hotels.json", "hotel"), ("rail", "wd_rail.json", "rail")):
+        conf, per, n = CFG[key], {}, 0
+        for r in load(fname):
+            if r.get("end") or not r.get("web") or not r.get("iso3"):
+                continue
+            try:
+                sl = int(r["sl"])
+            except (KeyError, ValueError):
+                continue
+            if sl >= conf["min_sitelinks"]:
+                per.setdefault(r["iso3"], {})[r["itemLabel"]] = (sl, r["web"])
+        for iso, d in per.items():
+            for name, (sl, w) in sorted(d.items(), key=lambda kv: -kv[1][0])[: conf["top_per_country"]]:
+                if re.fullmatch(r"Q\d+", name):
+                    continue
+                out.append({"n": name, "c": iso, "w": w, "a": area, "src": "Wikidata (website checked)", "strong": 0}); n += 1
+        stats[key] = n
     # --- curated seeds
     for s in CFG["seeds"]:
         out.append({"n": s["n"], "c": s["c"], "w": s["w"], "a": s["a"], "src": "Curated list (website checked)", "strong": 0})
