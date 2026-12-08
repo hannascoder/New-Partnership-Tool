@@ -1,16 +1,20 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-07T16:36:12Z",
-  "records": 1524,
+  "fetched_at": "2026-12-08T16:15:28Z",
+  "records": 1495,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 366,
-      "requests": 2014,
-      "errors": [],
+      "items": 334,
+      "requests": 2008,
+      "errors": [
+        "HTTP 502 for 'Sanksi internasional'",
+        "HTTP 502 for 'تنظيم الذكاء الاصطناعي'",
+        "HTTP 502 for 'توليد الكهرباء من طاقة الشمس'"
+      ],
       "max_age_days": 14
     },
     "feeds": {
@@ -46,7 +50,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 2,
+        "items": 5,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
