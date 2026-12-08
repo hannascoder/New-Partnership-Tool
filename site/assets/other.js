@@ -7,7 +7,7 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const PAGE = 60;
   let CFG = null, AREAS = [], ALL = [], shown = PAGE;
-  const S = { sf: false, area: new Set(), status: new Set(), region: "", country: "", lang: "", q: "" };
+  const S = { sf: false, newp: false, area: new Set(), status: new Set(), region: "", country: "", lang: "", q: "" };
   const areaLabel = {}, cName = {}, cReg = {}, lName = {};
 
   const regionOf = (iso) => { const c = cName[iso]; return c ? [c.region, c.intermediate_region || c.subregion].filter(Boolean).join(" · ") : ""; };
@@ -28,12 +28,16 @@
     if (S.country && o.c !== S.country) return false;
     if (S.lang && !(o.l || []).includes(S.lang)) return false;
     if (S.q && !o.n.toLowerCase().includes(S.q)) return false;
-    return true;   // every entry on this page is a Salesforce account, so the Salesforce button does not remove any
+    if (S.sf && !o.sf) return false;
+    if (S.newp && o.sf) return false;
+    return true;
   }
 
   function build() {   // buttons with numbers
     const sf = $("otSf"); sf.innerHTML = "";
-    sf.append(chip(`In Salesforce <span class="sdg">${ALL.length}</span>`, S.sf, () => { S.sf = !S.sf; }, "chip-sf"));
+    const nsf = ALL.filter((o) => o.sf).length;
+    sf.append(chip(`In Salesforce <span class="sdg">${nsf}</span>`, S.sf, () => { S.sf = !S.sf; if (S.sf) S.newp = false; }, "chip-sf"));
+    sf.append(chip(`New potential partner <span class="sdg">${ALL.length - nsf}</span>`, S.newp, () => { S.newp = !S.newp; if (S.newp) S.sf = false; }, "chip-new"));
     const ca = counts("area", (o) => o.a), a = $("otArea"); a.innerHTML = "";
     AREAS.forEach((x) => { if (ca[x.id]) a.append(chip(`${esc(x.label)} <span class="sdg">${ca[x.id]}</span>`, S.area.has(x.id), toggle(S.area, x.id))); });
     const cs = counts("status", (o) => o.st), st = $("otStatus"); st.innerHTML = "";
@@ -52,11 +56,56 @@
   function card(o) {
     const c = cName[o.c], reg = regionOf(o.c);
     const lang = (o.l || []).map((l) => lName[l] || l).join(", ");
-    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3><span class="badge sf" title="This organisation is in Salesforce">In Salesforce · ${esc(o.st)}</span></div>
+    const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`;
+    const web = o.w ? link(/^https?:/.test(o.w) ? o.w : "http://" + o.w, o.w.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) : "";
+    const contact = [o.em ? `<a href="mailto:${esc(o.em)}">${esc(o.em)}</a>` : "", o.cp ? link(o.cp, "contact page") : ""].filter(Boolean).join(" · ");
+    const badge = o.sf ? `<span class="badge sf" title="This organisation is in Salesforce">In Salesforce · ${esc(o.st)}</span>`
+      : `<span class="badge newp" title="Not in Salesforce yet. Source: ${esc(o.src || "")}">New potential partner</span>`;
+    const mail = o.em ? `<button type="button" class="btn-quiet ot-mail" data-id="${esc(o.i)}">✉ Send mail</button>` : (o.cp ? link(o.cp, "Open contact page") : "");
+    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}</div>
       <p class="ot-line"><span class="lbl">Area:</span> ${esc(areaLabel[o.a] || o.a)}${o.t && o.t !== areaLabel[o.a] ? ` <span class="ot-note">(Salesforce type: ${esc(o.t)})</span>` : ""}</p>
       <p class="ot-line"><span class="lbl">Based in:</span> ${c ? `<b>${esc(c.name)}</b>${reg ? ` <span class="ot-note">(${esc(reg)})</span>` : ""}` : `<span class="ot-note">country not known${o.sfr ? " · Salesforce region: " + esc(o.sfr) : ""}</span>`}</p>
-      ${lang ? `<p class="ot-line"><span class="lbl">Languages:</span> ${esc(lang)} <span class="ot-note">(estimate: official language(s) of the country)</span></p>` : ""}
-      ${o.note ? `<p class="ot-line ot-note">${esc(o.note)}</p>` : ""}</li>`;
+      ${lang ? `<p class="ot-line"><span class="lbl">Languages:</span> ${esc(lang)}${o.le ? ' <span class="ot-note">(estimate: official language(s) of the country)</span>' : ""}</p>` : ""}
+      ${web || contact ? `<p class="ot-line">${web ? `<span class="lbl">Website:</span> ${web}` : ""}${web && contact ? " · " : ""}${contact ? `<span class="lbl">Contact:</span> ${contact}` : ""}</p>` : ""}
+      ${o.src && !o.sf ? `<p class="ot-line ot-note">Source: ${esc(o.src)}${o.ck ? " · checked " + esc(o.ck) : ""}</p>` : ""}
+      ${o.note ? `<p class="ot-line ot-note">${esc(o.note)}</p>` : ""}
+      ${mail ? `<p class="ot-line">${mail}</p>` : ""}</li>`;
+  }
+
+  /* "Send mail": template "other" of config/email_templates.yaml; gaps in [brackets] yellow; Outlook / web / Gmail / copy (same as the other pages) */
+  const markGaps = (t) => esc(t).replace(/\[([^\]]+)\]/g, '<mark style="background:#ffff00">[$1]</mark>');
+  function mailFor(o) {
+    const T = CFG.email_templates || {}, tpl = T.other; if (!tpl) return null;
+    const lang = o.l && o.l.length && !o.le ? lName[o.l[0]] : "";
+    const fill = (t) => t.replace(/\{name\}/g, o.n).replace(/\{language_phrase\}/g, lang ? (T.language_phrase || " for your {language}-speaking audience").replace("{language}", lang) : "");
+    return { to: o.em, subject: fill(tpl.subject), body: fill(tpl.body).replace(/\s+$/, "") + "\n" };
+  }
+  function openMail(o) {
+    const m = mailFor(o); if (!m) return;
+    let d = $("otMailDlg");
+    if (!d) {
+      d = document.createElement("dialog"); d.id = "otMailDlg"; d.className = "ot-dlg";
+      d.innerHTML = `<h2 id="otMailTitle">Mail</h2><p class="hint">Draft. Yellow = please fill in or check.</p><p><b>To:</b> <span id="otMailTo"></span></p><p><b>Subject:</b> <span id="otMailSubject"></span></p>
+        <div id="otMailBody" class="ot-mailbody"></div>
+        <div class="ot-dlg-row"><button type="button" class="btn-primary" data-k="app">Open in mail app</button><button type="button" class="btn-quiet" data-k="owa">Outlook on the web</button><button type="button" class="btn-quiet" data-k="gmail">Gmail</button><button type="button" class="btn-quiet" data-k="copy">Copy text</button><button type="button" class="btn-quiet" data-k="close">Close</button><span class="hint" id="otMailMsg"></span></div>`;
+      document.body.appendChild(d);
+      d.addEventListener("click", async (e) => {
+        const b = e.target.closest("[data-k]"); if (!b) return; const mm = d._m, q = encodeURIComponent;
+        if (b.dataset.k === "close") { d.close(); return; }
+        if (b.dataset.k === "copy") {
+          const html = `<div style="font-family:Calibri,Arial,sans-serif;font-size:11pt">${markGaps(mm.body).replace(/\n/g, "<br>")}</div>`;
+          try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([mm.body], { type: "text/plain" }) })]); $("otMailMsg").textContent = "Copied."; }
+          catch (err) { $("otMailMsg").textContent = "Could not copy: select the text and copy it by hand."; }
+          return;
+        }
+        const url = { app: `mailto:${q(mm.to)}?subject=${q(mm.subject)}&body=${q(mm.body)}`, owa: `https://outlook.office.com/mail/deeplink/compose?to=${q(mm.to)}&subject=${q(mm.subject)}&body=${q(mm.body)}`,
+          gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${q(mm.to)}&su=${q(mm.subject)}&body=${q(mm.body)}` }[b.dataset.k];
+        if (b.dataset.k === "app") location.href = url; else window.open(url, "_blank", "noopener");
+      });
+    }
+    d._m = m; $("otMailTitle").textContent = "Mail to " + o.n; $("otMailTo").textContent = m.to; $("otMailSubject").textContent = m.subject;
+    $("otMailBody").innerHTML = markGaps(m.body).replace(/\n/g, "<br>"); $("otMailMsg").textContent = "";
+    d.showModal();
   }
 
   function draw() {
@@ -66,18 +115,20 @@
     $("otMore").hidden = list.length <= shown;
   }
 
+  let NEWP = [];
   function start() {
-    ALL = window.PF_SF_OTHER || [];
+    ALL = (window.PF_SF_OTHER || []).map((o) => Object.assign({ sf: 1 }, o)).concat(NEWP);
     $("otGrid").hidden = !ALL.length;
-    if (!ALL.length) { setTimeout(() => { if (!(window.PF_SF_OTHER || []).length) $("otLocked").hidden = false; }, 8000); }
+    if (!ALL.length) { setTimeout(() => { if (!ALL.length) $("otLocked").hidden = false; }, 8000); }
     else $("otLocked").hidden = true;
     if (!ALL.length) return;
     if (!CFG) return;
     selects(); build(); draw();
   }
 
-  Promise.all([fetch("data/config.json").then((r) => r.json()), fetch("data/other-areas.json").then((r) => r.json())]).then(([cfg, ar]) => {
-    CFG = cfg; AREAS = ar.areas;
+  Promise.all([fetch("data/config.json").then((r) => r.json()), fetch("data/other-areas.json").then((r) => r.json()),
+    fetch("data/partners-new.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] }))]).then(([cfg, ar, np]) => {
+    CFG = cfg; AREAS = ar.areas; NEWP = (np.items || []).map((o) => Object.assign({ sf: 0 }, o));
     AREAS.forEach((x) => { areaLabel[x.id] = x.label; });
     cfg.countries.forEach((c) => { cName[c.iso3] = c; });
     cfg.languages.concat(cfg.language_buttons).forEach((l) => { lName[l.code] = l.name; });
@@ -86,7 +137,8 @@
     $("otLang").addEventListener("change", (e) => { S.lang = e.target.value; shown = PAGE; build(); draw(); });
     $("otQ").addEventListener("input", (e) => { S.q = e.target.value.trim().toLowerCase(); shown = PAGE; draw(); });
     $("otMore").addEventListener("click", () => { shown += PAGE; draw(); });
-    $("otReset").addEventListener("click", () => { S.sf = false; S.area.clear(); S.status.clear(); S.region = S.country = S.lang = S.q = ""; ["otRegion", "otCountry", "otLang", "otQ"].forEach((i) => { $(i).value = ""; }); shown = PAGE; build(); draw(); });
+    $("otResults").addEventListener("click", (e) => { const b = e.target.closest(".ot-mail"); if (b) { const o = ALL.find((x) => x.i === b.dataset.id); if (o) openMail(o); } });
+    $("otReset").addEventListener("click", () => { S.sf = false; S.newp = false; S.area.clear(); S.status.clear(); S.region = S.country = S.lang = S.q = ""; ["otRegion", "otCountry", "otLang", "otQ"].forEach((i) => { $(i).value = ""; }); shown = PAGE; build(); draw(); });
     start();
   });
   document.addEventListener("pf-sf", start);

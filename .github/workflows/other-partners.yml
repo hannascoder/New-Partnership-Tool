@@ -1,0 +1,43 @@
+# Potential partners outside media and NGOs (airlines, universities, streaming platforms ...) for the page "Other partners".
+# Owner 08.12.2026. Open sources only (OpenFlights, Wikidata, Hipo university list + a short curated list); every entry needs a
+# working website. Result: site/data/partners-new.json. Start: Actions -> "Other partners" -> Run workflow.
+# Runs by itself every 2 months. A run that hits the time limit continues where it stopped when started again.
+name: Other partners
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 5 */2 *"
+  push:
+    branches: ["claude/serene-hawking-7w7z5u"]
+    paths: ["pipeline/other/**", "config/other_partners.yaml", ".github/workflows/other-partners.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: other-partners
+  cancel-in-progress: false
+jobs:
+  other:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml cryptography openpyxl
+      - name: Download the open sources
+        run: python pipeline/other/fetch.py
+      - name: Build the list (website checks)
+        env:
+          OTHER_MINUTES: "300"
+        run: python pipeline/other/make_new.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw/other/checks.json site/data/partners-new.json || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "chore(other-partners): potential partners outside media and NGOs"
+          for i in 1 2 3 4; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*10)); done
+          exit 1

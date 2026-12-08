@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (h): new potential partners on "Other partners" (airlines, universities, platforms)
+- New workflow `.github/workflows/other-partners.yml` (also every 2 months by itself) with `pipeline/other/fetch.py` + `make_new.py` and settings in `config/other_partners.yaml`. Sources: OpenFlights + Wikidata (airlines: both must agree on the IATA code, website, not dissolved), Wikidata + Hipo university list (universities: >= 8,000 students, the biggest 3 per country), a short curated list (in-flight entertainment, streaming / podcast platforms, outdoor networks). Every entry needs a working website; anything already in Salesforce or in the media / NGO lists is left out. Result: `site/data/partners-new.json`.
+- Page "Other partners": new cards (badge "New potential partner" with source and check date), website, e-mail, contact page, button "Send mail" (new template `other` in `config/email_templates.yaml`), filter buttons "In Salesforce" / "New potential partner". New areas: In-flight entertainment, Streaming / audio / podcast, Public screens / outdoor / transport.
+
 ## 2026-12-08 (g): Salesforce partners rank a bit higher in the UN Video suggestions
 - Only partners that already fit the video are listed; Salesforce partners get a bonus (`config/releases.yaml` `salesforce_partner: 2`) so they come earlier. The bonus never lets a poor fit in.
 

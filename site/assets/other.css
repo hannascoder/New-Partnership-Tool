@@ -18,3 +18,9 @@
 .ot-card .ot-note { color: var(--muted); }
 .chip-sf { background: #FFF4D6; border-color: #E6C96B; color: #6B4E00; }
 .chip-sf[aria-pressed="true"] { background: #6B4E00; border-color: #6B4E00; color: #fff; }
+.chip-new { background: #E8F1FB; border-color: #9CC0E8; color: #0B4A8F; }
+.chip-new[aria-pressed="true"] { background: #0B4A8F; border-color: #0B4A8F; color: #fff; }
+.badge.newp { background: #E8F1FB; color: #0B4A8F; margin-left: auto; }
+.ot-dlg { max-width: 720px; width: calc(100% - 32px); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
+.ot-mailbody { border: 1px solid var(--border); border-radius: var(--r-sm); padding: 10px; max-height: 45vh; overflow: auto; font-size: 14px; background: var(--surface); }
+.ot-dlg-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }

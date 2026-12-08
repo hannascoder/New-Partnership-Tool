@@ -14,6 +14,9 @@ areas:
   - {id: university, label: "University / education"}
   - {id: airline, label: "Airline"}
   - {id: distributor, label: "Distributor / content platform"}
+  - {id: inflight, label: "In-flight entertainment supplier"}
+  - {id: streaming, label: "Streaming / audio / podcast platform"}
+  - {id: transport, label: "Public screens / outdoor / transport"}
   - {id: private_sector, label: "Private sector / tech / PR"}
   - {id: government, label: "Government / public sector"}
   - {id: unsorted, label: "Unsorted (to be checked)"}
