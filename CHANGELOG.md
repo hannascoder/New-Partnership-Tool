@@ -1,5 +1,29 @@
 # Changelog
 
+## 2026-12-07 (night): Salesforce step S2b = all statuses + enrichment run
+- All Salesforce statuses except Duplicate / Administrative are added now: 1,844 entries in total (was 1,016 Current only). 611 accounts are listed as "not added / unsure" in the owner's Excel (not media, no country, status Duplicate / Administrative ...), to be looked at later.
+- New workflow `.github/workflows/salesforce-enrich.yml` + `pipeline/salesforce/enrich.py`: for every Salesforce-only entry it searches Wikidata (name + country must fit), then reads the website with the same
+  website check as for all outlets (e-mail, contact page, social media, page language, last article) and the same topic keywords. Result: `site/data/partners-enrich.enc.json` (encrypted, merged in the browser).
+  Needs the repository secret `SF_PASSPHRASE`. The log is public, so only counts are printed. Tested here with simulated answers only (Wikidata is blocked in the cloud session); the first real run will show the real hit rate.
+- Cards: topic reasons may be plain text (not only table codes); languages carry "(estimate ...)" until a real language is found.
+
+## 2026-12-07 (later): Salesforce step S2a = decisions, entries only in Salesforce, export column
+- The 67 "check" cases decided by the owner (`config/salesforce_decisions.csv`, ids only): 42 yes (the name as written in Salesforce replaces the public name on the card), 25 no.
+- 1,016 Salesforce accounts with status **Current** that are not in the tool now appear as entries of their own (media page), encrypted in `site/data/partners-extra.enc.json`.
+  What is known from the report only: name, country, region, type (channels guessed from type/name). Languages = official language(s) of the country, marked "(estimate)" on the card.
+  No website, no topics yet (S2b: research in a GitHub Actions run, because Wikidata and the web are not reachable from the cloud session). 72 accounts fit no category (universities, airlines, distributors,
+  organisations, no country): list given to the owner, not added. Other statuses (Former, Pending, Potential ...) follow later (`EXTRA_STATUSES` in `pipeline/salesforce/build.py`).
+- Export (PDF / Excel / Word, media and NGO): new column **Salesforce** (status) directly after the name (empty when the list is locked).
+
+## 2026-12-07: Salesforce partners on the cards (step S1)
+- Owner's Salesforce report (2,905 accounts, status Current / Former / Pending / Potential / Lost / Duplicate) matched against the media and NGO lists by name + country
+  (`pipeline/salesforce/build.py`): 179 same name, 161 probable (flagged), 67 "check" (only in an Excel for the owner to decide), 2,498 not in the tool.
+- The report is confidential and the repository is public, so the flags are stored **encrypted** (`site/data/partners.enc.json`, AES-256-GCM, PBKDF2).
+  `site/assets/partners.js` asks for the passphrase once per browser. Without it nothing about Salesforce is visible. The passphrase and the Excel files are NOT in the repo.
+- Badge "In Salesforce · <status>" on the cards (media and NGO page), selector "Salesforce" above the results (all / only Salesforce partners / only current / not in Salesforce),
+  Salesforce partners listed first among equal matches in "Best match". Shared links keep the choice (`sf=`).
+- Next (S2): research and add the ~2,200 Salesforce accounts that are not in the tool, prepared like the other entries; list of those that fit no category.
+
 ## 2026-12-04 (evening): UN Video releases, step R2 = partner recommendations + export
 - Layout: **Released** and **Coming soon** now stand side by side (one column on small screens); cards are much slimmer
   (description 2 lines, one line of facts, three small boxes in a row: Media, NGOs, Export).

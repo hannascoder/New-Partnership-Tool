@@ -258,3 +258,10 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
             color: var(--un-blue-ink); text-decoration: none; font-size: 13px; font-weight: 600; }
 .subnav a[aria-current="page"] { background: var(--un-blue-dark); border-color: var(--un-blue-dark); color: #fff; }
 .subnav a:focus-visible { outline: 2px solid var(--un-blue-ink); outline-offset: 2px; }
+
+/* Salesforce partners (owner 07.12.2026) */
+.badge.sf { background: #FFF4D6; color: #6B4E00; margin-left: auto; margin-right: 6px; }
+.badge.sf + .badge.partner { margin-left: 0; }
+.sfrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 14px; }
+.sfrow select, .sfrow input { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); color: var(--ink); }
+.sfrow .sfmsg { color: var(--muted); }

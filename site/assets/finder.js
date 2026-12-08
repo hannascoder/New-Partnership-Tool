@@ -13,8 +13,27 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "" };
   const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
+  /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
+  let SF = window.PF_SF || null;
+  const sfOf = (o) => (SF && SF[o.i]) || null;
+  const sfStatus = (o) => (sfOf(o) ? sfOf(o)[0] : "");
+  /* entries that exist only in Salesforce (window.PF_SF_EXTRA, decrypted by partners.js) join the list; for matched entries
+     the name as it is written in Salesforce replaces the public name (flag [2] in PF_SF) */
+  let extrasDone = false;
+  function mergeSf() {
+    SF = window.PF_SF || null;
+    if (!SF || !CFG) return;
+    if (!extrasDone && window.PF_SF_EXTRA) {
+      const mine = window.PF_SF_EXTRA.filter((o) => !!o.ng === (MODE === "ngo"));
+      ALL.push(...expand(mine, CFG.codes || {}));
+      extrasDone = true;
+    }
+    ALL.forEach((o) => { const v = SF[o.i]; if (v && v[2] && o.n !== v[1]) { o.n = v[1]; o._q = o._k = null; } });
+  }
+  document.addEventListener("pf-sf", () => { if (CFG) { mergeSf(); apply(); } });
+  document.addEventListener("change", (e) => { if (e.target && e.target.id === "sf-filter") { S.sf = e.target.value; if (CFG) apply(); } });
   let CFG, ALL = [], shown = 0, current = [], nMatch = 0, DEFAULT_CHECKS = new Set();
   const exportList = new Set(loadList());
   let filterSets = loadSets();  // every distinct filter combination active when items were added
@@ -32,7 +51,7 @@
   fetch("data/config.json", { cache: "no-cache" }).then((r) => r.json())
     .then((cfg) => Promise.all((MODE === "ngo" ? cfg.ngo_files || [] : cfg.outlet_files || ["outlets.json"]).map((f) => fetch("data/" + f + "?v=" + encodeURIComponent(cfg.built || "")).then((r) => r.json())))
       .then((parts) => [cfg, [].concat(...parts)]))
-    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); init(); restoreHash(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
+    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); restoreHash(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
     .catch(() => {
       const msg = "The data could not be loaded. Please reload the page.";
       $("counter").textContent = msg;
@@ -119,6 +138,7 @@
     if (S.sort !== "auto") p.set("sort", S.sort);
     if (!S.reach) p.set("rch", "0");
     if (S.q) p.set("q", S.q);
+    if (S.sf) p.set("sf", S.sf);
     // checkboxes under "More": ck = ticked ones that are off by default, cko = unticked ones that are on by default
     const on = [...S.checks].filter((c) => !DEFAULT_CHECKS.has(c)), offc = [...DEFAULT_CHECKS].filter((c) => !S.checks.has(c));
     if (on.length) p.set("ck", on.join(","));
@@ -151,6 +171,7 @@
     if (p.get("size")) { const r = document.querySelector(`input[name="size"][value="${CSS.escape(p.get("size"))}"]`); if (r) { r.checked = true; fire(r, "change"); } }
     if (p.get("sort")) { $("sort").value = p.get("sort"); fire($("sort"), "change"); }
     if (p.get("rch") === "0" && $("f-reach")) { $("f-reach").checked = false; fire($("f-reach"), "change"); }
+    if (p.get("sf")) S.sf = p.get("sf");
     if (p.get("q") && $("q")) { $("q").value = p.get("q"); S.q = p.get("q").trim(); }
     Object.entries(FLAGS).forEach(([k, id]) => { if (p.get(k) && $(id)) { $(id).checked = p.get(k) !== "0"; fire($(id), "change"); } });
     restoring = false;
@@ -523,7 +544,7 @@
       const e = tpEntry(o, id); if (!e || e[2] < 0) return "no topic in the sources: general news";
       const t = CFG.categories.topics.find((x) => x.id === id) || {};
       const subs = (e[3] || []).map((s) => ((t.subtopics || []).find((x) => x.id === s) || {}).label).filter(Boolean);
-      return (strengthOf(id, e[1]) ? strengthOf(id, e[1]) + ": " : "") + (CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
+      return (strengthOf(id, e[1]) ? strengthOf(id, e[1]) + ": " : "") + (typeof e[2] === "string" ? e[2] : CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
     }
     if (kind === "au") return CFG.why[o.aw[o.au.indexOf(id)]] || "";
     return CFG.why[o.uw[o.un.indexOf(id)]] || "";
@@ -533,7 +554,7 @@
     const e = tpEntry(o, id); if (!e || e[2] < 0) return "no topic in the sources: counted as general news";
     const t = CFG.categories.topics.find((x) => x.id === id) || {};
     const subs = (e[3] || []).map((x) => ((t.subtopics || []).find((y) => y.id === x) || {}).label).filter(Boolean);
-    return (CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
+    return (typeof e[2] === "string" ? e[2] : CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
   }
   const fold = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
@@ -547,6 +568,7 @@
       T.push(["q", (o) => { const h = o._q || (o._q = fold(o.n + " " + (o.a || []).join(" ") + " " + (o.w || ""))); return words.every((w) => h.includes(w)); }]);
       if (S.qAll) return T;  // "search all": the name alone decides
     }
+    if (S.sf && SF) T.push(["sf", (o) => { const v = sfOf(o); return S.sf === "none" ? !v : S.sf === "any" ? !!v : !!v && v[0] === S.sf; }]);
     if (S.recentOnly && RECENT.size) T.push(["recent", (o) => RECENT.has(o.i)]);
     if (MODE === "ngo") {
       // other ECOSOC types (associations, foundations ...): only with the box (owner 17.11.2026)
@@ -628,7 +650,7 @@
     current.forEach((o) => { o._s = null; });
     // equal match: outlets based in the chosen country before outlets that only reach it (owner, 09.11.2026)
     const home = (o) => (S.countries.has(o.c) ? 1 : 0);
-    if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || home(b) - home(a) || b.p - a.p || byName(a, b));
+    if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || (!!sfOf(b) - !!sfOf(a)) || home(b) - home(a) || b.p - a.p || byName(a, b));
     else if (mode === "country") current.sort((a, b) => ((CFG.countryName[a.c] || {}).name || "").localeCompare((CFG.countryName[b.c] || {}).name || "") || a.r - b.r || byName(a, b));
     else current.sort(byName);
     const countries = new Set(current.map((o) => o.c)).size;
@@ -657,7 +679,7 @@
   function card(o) {
     const C = CFG.categories, k = CFG.countryName[o.c] || {};
     const chans = (o.ch || []).map((c) => (C.channel.find((x) => x.id === c) || {}).label || c).join(", ");
-    const langs = (o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>";
+    const langs = ((o.l || []).map((l) => CFG.langName[l] || l).join(", ") || "<span class='pending'>no information</span>") + (o.le && o.l ? " <span class='pending'>(estimate: official language(s) of the country)</span>" : "");
     const src = o.s.map((s) => CFG.source_labels[s] || s).join(", ");
     const social = Object.entries(o.so || {}).map(([k2, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(k2)}</a>`).join(" · ");
     const verified = o.s.length >= 2 ? '<span class="badge verified" title="Listed by 2 or more independent sources">verified</span>' : '<span class="badge unverified" title="Listed by one source only">1 source</span>';
@@ -705,7 +727,7 @@
       ${row("Social media", social)}
       ${o.lp ? `<p class="row pending">Latest article seen on the website: ${esc(o.lp)}${o.lp < activeSince() ? " (no recent article date found on the website: this does not mean it is inactive)" : ""}</p>` : ""}
       <p class="row pending">Sources: ${esc(src)} · id ${esc(o.i)} · <a href="${esc(reportLink(o))}" target="_blank" rel="noopener">Report an error</a></p>`;
-    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
+    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfOf(o) ? `<span class="badge sf" title="This organisation is in Salesforce: ${esc(sfOf(o)[1])}">In Salesforce · ${esc(sfOf(o)[0])}</span>` : ""}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
       <p class="meta">Based in: <b>${esc(k.name || o.c)}</b> (${esc(k.subregion || "")})${o.ng ? (activeText(o) ? " · " + activeText(o) : "") : " · " + reachText(o)}${!o.ng && scopeKnown(o) ? ` · ${esc(scopeText(o))}` : ""}</p>
       ${o.ng && o.ds ? `<p class="row desc">${esc(o.ds.length > 220 ? o.ds.slice(0, 220).replace(/\s+\S*$/, "") + " …" : o.ds)}</p>` : ""}
       <p class="row"><b>${o.ng ? "UN status" : "Type"}:</b> ${typeLine} · <b>Languages:</b> ${langs}${o.ng ? "" : ` · <b>Channels:</b> ${esc(chans) || "<span class='pending'>no information</span>"}`}</p>
@@ -870,6 +892,7 @@
     if (o.ng) {
       const N = CFG.ngo || {};
       return {
+        salesforce: sfStatus(o),
         name: o.n + (o.ok && o.ok !== "ngo" ? ` (${lab(N.org_kind || [], o.ok)})` : ""),
         type: [o.up ? (N.un_partner || {}).label || "Existing UN partner" : ""].concat((o.us || []).map((u) => lab(N.un_status || [], u) + (u === "un_global_compact" && o.gc && o.gc[0] ? " since " + o.gc[0] : ""))).filter(Boolean).join(", "),
         country: k.name || o.c,
@@ -887,7 +910,7 @@
       };
     }
     return {
-      name: o.n, type: types.join(" / "), country: k.name || o.c, reaches,
+      name: o.n, salesforce: sfStatus(o), type: types.join(" / "), country: k.name || o.c, reaches,
       scope: scopeKnown(o) ? scopeText(o) : "", size: TIER_LABEL[TIERS[o.sz]] || "",
       languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "),
       channels: (o.ch || []).map((c) => lab(C.channel, c)).join(", "),
@@ -931,12 +954,12 @@
   const NGO_LAYOUT = {
     file: "partner-finder-ngos",
     note: "Orientation only. Please confirm that an NGO is active before contacting it.",
-    cols: [["name", "Name", 24], ["type", "UN status", 18], ["country", "Based in", 14], ["reaches", "Also active in", 20],
+    cols: [["name", "Name", 24], ["salesforce", "Salesforce", 14], ["type", "UN status", 18], ["country", "Based in", 14], ["reaches", "Also active in", 20],
       ["scope", "Geographic scope", 13], ["size", "Size", 14], ["languages", "Languages", 16], ["channels", "Type of work", 16], ["ownership", "Description", 34],
       ["topic", "Topic", 16], ["audience", "Target audience", 14], ["unProfile", "UN profile pages", 16], ["website", "Website", 20],
       ["contact", "Contact", 19], ["social", "Social media", 16], ["notes", "Notes", 18]],
     groups: {
-      outlet: [["name", ""], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["size", "Size"], ["channels", "Type of work"]],
+      outlet: [["name", ""], ["salesforce", "Salesforce"], ["type", "UN status"], ["country", "Based in"], ["scope", "Geographic scope"], ["size", "Size"], ["channels", "Type of work"]],
       reach: [["ownership", ""], ["reaches", "Also active in"], ["languages", "Languages"], ["topic", "Topic"], ["audience", "Target audience"]],
       more: [["unProfile", "UN profile pages"], ["social", "Social media"], ["notes", "Notes"]] },
     portrait: [["outlet", "NGO", 50], ["reach", "Description & work", 66], ["website", "Website", 26], ["contact", "Contact", 26], ["more", "ECOSOC, social media & notes", 26]],
