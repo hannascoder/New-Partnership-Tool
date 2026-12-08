@@ -62,6 +62,7 @@ recommend:
   max_per_named_country: 6    # ... and from a country the video is about (the rest: outlets that reach it, variety)
   topic_points: { 1: 4, 2: 3, 3: 1 }     # topic strength 1 main focus / 2 own section / 3 covers it
   topic_rank_weight: [1, 0.6, 0.4]       # first, second, third topic found in the video
+  salesforce_partner: 2   # bonus for organisations that are already Salesforce partners (owner 08.12.2026); only added to partners that already fit
   country_based: 5        # outlet is based in a country the video is about
   country_reach: 3        # outlet reaches it (broadcast area) / NGO is active there
   country_region: 1.5     # outlet is based in the same UN sub-region as a country of the video (e.g. Western Asia)

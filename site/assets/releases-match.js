@@ -121,7 +121,9 @@
     pool.forEach((o) => {
       if (skip && skip.has(o.i) || !eligible(o, ng)) return;
       const s = score(o, ng, rd, S);
-      if (s && s.pts >= S.min_score) cands.push({ o: o, pts: s.pts, why: s.why });
+      if (!s || s.pts < S.min_score) return;   // only partners that fit; the Salesforce bonus never lets a poor fit in
+      const sf = window.PF_SF && window.PF_SF[o.i];
+      cands.push({ o: o, pts: s.pts + (sf ? S.salesforce_partner || 0 : 0), why: s.why });
     });
     cands.sort((a, b) => b.pts - a.pts || a.o.r - b.o.r);
     const perCountry = {}, out = [], hosts = new Set();

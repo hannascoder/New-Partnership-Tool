@@ -394,7 +394,7 @@
       .then(function () { $("relLoader").remove(); $("relFrames").hidden = false; draw(); });
     window.PFR = { items: function () { return items; }, cfg: cfg, add: addParsed, draw: draw };   // for tests and the next steps
   }
-  document.addEventListener("pf-sf", function () { if (ready) draw(); });
+  document.addEventListener("pf-sf", function () { if (ready) { RES = {}; computeAll().then(draw); } });   // Salesforce list arrived: rank again
   fetch("data/releases.json").then(function (r) { return r.json(); }).then(function (c) { cfg = c; return firstVisit(); }).then(init)
     .catch(function () { say("The reading rules could not be loaded (data/releases.json). Reload the page.", true); });
 })();
