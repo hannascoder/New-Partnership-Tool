@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08 (e): menu order
+- "Other partners" now comes before "New & upcoming UN Video releases" in the menu of all media pages.
+
 ## 2026-12-08 (d): Salesforce data is public, no passphrase any more
 - Owner: Salesforce no longer needs privacy. The encrypted files are now plain JSON (`site/data/partners*.json`), the password box and the Lock button are gone, the Salesforce lists load by themselves on all pages (also "Other partners" and the UN Video releases). The button "In Salesforce" in "Member of" stays (NGO page: group "Salesforce").
 - Scripts (`build.py`, `enrich.py`, `seeds.py`) and the workflow `salesforce-enrich.yml` work without the passphrase; the secrets `SF_PASSPHRASE` / `BRAVE_API_KEY` are no longer needed (can be deleted).
