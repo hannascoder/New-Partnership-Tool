@@ -1,0 +1,20 @@
+/* Page "Other partners": tokens from atlas.css, chips/cards/badges from finder.css */
+.ot-wrap { max-width: 1500px; margin: 0 auto; padding: 12px 16px 24px; }
+.ot-h { margin: 2px 0 4px; font-size: 20px; }
+.ot-grid { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 8px; }
+.ot-grid[hidden], #otLocked[hidden], #otMore[hidden] { display: none; }
+@media (max-width: 800px) { .ot-grid { grid-template-columns: 1fr; } }
+.ot-filters { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 4px 12px 12px; }
+.ot-filters .fgroup { padding: 10px 0; }
+.ot-l { display: block; font-size: 13px; margin: 0 0 6px; }
+.ot-filters select, .ot-filters input[type=search] { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--r-sm);
+  background: var(--surface); color: var(--ink); width: 100%; box-sizing: border-box; margin-top: 2px; }
+.ot-count { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.ot-cards { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+.ot-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; }
+.ot-card h3 { margin: 0; font-size: 16px; }
+.ot-card .ot-line { margin: 6px 0 0; font-size: 14px; }
+.ot-card .ot-line .lbl { font-weight: 700; }
+.ot-card .ot-note { color: var(--muted); }
+.chip-sf { background: #FFF4D6; border-color: #E6C96B; color: #6B4E00; }
+.chip-sf[aria-pressed="true"] { background: #6B4E00; border-color: #6B4E00; color: #fff; }

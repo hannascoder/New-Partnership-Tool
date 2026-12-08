@@ -27,6 +27,7 @@ jobs:
       - name: Find websites, contacts and topics
         env:
           SF_PASSPHRASE: ${{ secrets.SF_PASSPHRASE }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           SF_MINUTES: "300"
         run: |
           if [ -z "$SF_PASSPHRASE" ]; then echo "::notice::The secret SF_PASSPHRASE is not set yet (repository Settings > Secrets and variables > Actions). Add it, then re-run this workflow."; exit 0; fi

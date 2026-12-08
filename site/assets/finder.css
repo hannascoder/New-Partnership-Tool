@@ -265,3 +265,4 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .sfrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 14px; }
 .sfrow select, .sfrow input { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); color: var(--ink); }
 .sfrow .sfmsg { color: var(--muted); }
+.fgroup[hidden] { display: none; }

@@ -209,6 +209,7 @@
       languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "), audience: (o.au || []).map((a) => lab(C.audience, a)).join(", "),
       website: o.ww ? "" : o.w || "", contact: o.ww ? "" : [o.em, o.cp].filter(Boolean).join(" · "), social: social,
       notes: [flags(o), recentNote].filter(Boolean).join("; "), topic: topics.join(", "),
+      salesforce: (window.PF_SF && window.PF_SF[o.i] ? window.PF_SF[o.i][0] : ""),
     };
     if (o.ng) {
       return Object.assign(common, {

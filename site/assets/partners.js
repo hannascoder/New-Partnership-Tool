@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   const KEY = "pf-sf-passphrase";
-  let ENC = null, ENCX = null, ENCE = null, row = null;
+  let ENC = null, ENCX = null, ENCE = null, ENCO = null, row = null;
   const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
   async function decrypt(pass, enc) {
@@ -18,7 +18,7 @@
   }
 
   function mount() {
-    const anchor = document.querySelector(".searchrow");
+    const anchor = document.querySelector("#sfMount") || document.querySelector(".searchrow") || document.querySelector(".rel-add") || document.querySelector(".rel-h");
     if (!anchor) return null;
     row = document.createElement("div");
     row.className = "sfrow";
@@ -54,9 +54,16 @@
         window.PF_SF_EXTRA = items;
       } catch (e) { /* extras optional */ }
     }
-    const n = Object.keys(data.p).length;
+    if (ENCO) { try { window.PF_SF_OTHER = (await decrypt(pass, ENCO)).items; } catch (e) { /* optional */ } }
+    const n = Object.keys(data.p).length, nOther = (window.PF_SF_OTHER || []).length;
+    if (document.body.dataset.mode === "other") {   // page "Other partners": everything on it is from Salesforce; the filters live on the page
+      row.innerHTML = `<span class="sfmsg">${nOther} Salesforce accounts on this page · </span><button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
+      row.querySelector("#sfLockBtn").addEventListener("click", () => { try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ } location.reload(); });
+      document.dispatchEvent(new Event("pf-sf"));
+      return;
+    }
     const sel = ["any:Only Salesforce partners", "Current:Only current Salesforce partners", "none:Not in Salesforce (hide partners)"];
-    row.innerHTML = `<label>Salesforce <select id="sf-filter"><option value="">Show all</option>${sel.map((x) => { const [v, l] = x.split(":"); return `<option value="${v}">${l}</option>`; }).join("")}</select></label><span class="sfmsg" title="Matched by name and country. Salesforce partners are listed first among equal matches.">${n} in Salesforce · </span><button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
+    row.innerHTML = `<label>Salesforce <select id="sf-filter"><option value="">Show all</option>${sel.map((x) => { const [v, l] = x.split(":"); return `<option value="${v}">${l}</option>`; }).join("")}</select></label><span class="sfmsg" title="Matched by name and country. Salesforce partners are listed first among equal matches.">${n} in Salesforce · </span>${nOther ? `<a class="sfmsg" href="other.html" title="Salesforce accounts that fit neither the media nor the NGO page">Other partners (${nOther})</a> · ` : ""}<button type="button" class="btn-quiet" id="sfLockBtn">Lock</button>`;
     const h = new URLSearchParams(location.hash.slice(1)).get("sf");
     if (h) row.querySelector("#sf-filter").value = h;
     row.querySelector("#sfLockBtn").addEventListener("click", () => { try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ } location.reload(); });
@@ -66,7 +73,7 @@
   async function start() {
     if (!window.crypto || !crypto.subtle) return;  // needs https; the live site has it
     let r;
-    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); const rx = await fetch("data/partners-extra.enc.json", { cache: "no-cache" }); if (rx.ok) ENCX = await rx.json(); const re = await fetch("data/partners-enrich.enc.json", { cache: "no-cache" }); if (re.ok) ENCE = await re.json(); } catch (e) { return; }
+    try { r = await fetch("data/partners.enc.json", { cache: "no-cache" }); if (!r.ok) return; ENC = await r.json(); const rx = await fetch("data/partners-extra.enc.json", { cache: "no-cache" }); if (rx.ok) ENCX = await rx.json(); const re = await fetch("data/partners-enrich.enc.json", { cache: "no-cache" }); if (re.ok) ENCE = await re.json(); const ro = await fetch("data/partners-other.enc.json", { cache: "no-cache" }); if (ro.ok) ENCO = await ro.json(); } catch (e) { return; }
     if (!mount()) return;
     let saved = null; try { saved = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
     if (saved) { try { await unlock(await decrypt(saved), saved); return; } catch (e) { /* changed passphrase: ask again */ } }

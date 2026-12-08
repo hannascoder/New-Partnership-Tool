@@ -32,8 +32,23 @@
     }
     ALL.forEach((o) => { const v = SF[o.i]; if (v && v[2] && o.n !== v[1]) { o.n = v[1]; o._q = o._k = null; } });
   }
-  document.addEventListener("pf-sf", () => { if (CFG) { mergeSf(); apply(); } });
-  document.addEventListener("change", (e) => { if (e.target && e.target.id === "sf-filter") { S.sf = e.target.value; if (CFG) apply(); } });
+  /* button "In Salesforce" in the filter "Member of" (owner 08.12.2026): shows only what is in Salesforce; same as the Salesforce select */
+  function sfChip() {
+    const box = $("f-network") || $("f-sfbox");
+    if (!box || !SF || !CFG) return;
+    let b = $("sfChip");
+    if (!b) {
+      b = document.createElement("button"); b.type = "button"; b.id = "sfChip"; b.className = "chip chip-sf";
+      b.title = "Show only organisations that are in Salesforce (matched by name and country)";
+      b.addEventListener("click", () => { S.sf = S.sf === "any" ? "" : "any"; const sel = $("sf-filter"); if (sel) sel.value = S.sf; b.setAttribute("aria-pressed", S.sf === "any"); apply(); });
+      box.prepend(b);
+      if ($("sfGroup")) $("sfGroup").hidden = false;
+    }
+    b.innerHTML = `In Salesforce <span class="sdg">${ALL.filter((o) => sfOf(o)).length}</span>`;
+    b.setAttribute("aria-pressed", S.sf === "any");
+  }
+  document.addEventListener("pf-sf", () => { if (CFG) { mergeSf(); sfChip(); apply(); } });
+  document.addEventListener("change", (e) => { if (e.target && e.target.id === "sf-filter") { S.sf = e.target.value; sfChip(); if (CFG) apply(); } });
   let CFG, ALL = [], shown = 0, current = [], nMatch = 0, DEFAULT_CHECKS = new Set();
   const exportList = new Set(loadList());
   let filterSets = loadSets();  // every distinct filter combination active when items were added

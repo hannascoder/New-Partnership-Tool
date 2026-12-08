@@ -182,7 +182,42 @@ def classify_extra(s):
     return "media" if MEDIA_WORDS.search(s["name"]) else "no media word in the name, type unknown"
 
 
-def make_extra(s, langs, lang_codes):
+AREAS = None
+
+
+def load_areas():
+    """config/salesforce_areas.yaml: which page an account belongs to (media / ngo / area on 'Other partners')."""
+    global AREAS
+    if AREAS is None:
+        import yaml
+        AREAS = yaml.safe_load(open(ROOT / "config" / "salesforce_areas.yaml", encoding="utf-8"))
+        for r in AREAS["name_rules"]:
+            r["rx"] = re.compile(r["regex"], re.I)
+    return AREAS
+
+
+def infer_country(name, cn):
+    """Country named inside the account name, e.g. 'Eswatini Mission' -> ESW. Only names of 4+ letters, longest first."""
+    n = " " + norm(name) + " "
+    for k in sorted(cn, key=len, reverse=True):
+        if len(k) >= 4 and " " + k + " " in n:
+            return cn[k]
+    return None
+
+
+def route(s):
+    """-> 'media' | 'ngo' | area id of the page 'Other partners'."""
+    A = load_areas()
+    to = A["type_map"].get(s["type"])
+    if to:
+        return to
+    for r in A["name_rules"]:
+        if r["rx"].search(s["name"]):
+            return r["to"]
+    return "unsorted"
+
+
+def make_extra(s, langs, lang_codes, kind="media"):
     iso = s["iso"]
     ch = list(CHANNEL_BY_TYPE.get(s["type"], []))
     for c, rx in CHANNEL_WORDS:
@@ -192,7 +227,10 @@ def make_extra(s, langs, lang_codes):
          "l": [l for l in langs.get(iso, []) if l in lang_codes], "le": 1, "sfr": s["region"]}
     if ch:
         e["ch"] = ch
-    e["o"] = ["news_agency" if s["type"] == "News Agency" else "news_outlet", None]
+    if kind == "ngo":
+        e.pop("ch", None); e["ng"] = 1; e["ok"] = "ngo"
+    else:
+        e["o"] = ["news_agency" if s["type"] == "News Agency" else "news_outlet", None]
     return e
 
 
@@ -202,9 +240,12 @@ def main():
     if not pw or len(pw) < 12:
         sys.exit("Set SF_PASSPHRASE (at least 12 characters).")
     cn, names = load_countries()
-    sf = read_report(report)
-    match(sf, load_tool(), cn, names)
-    apply_decisions(sf)
+    if report.suffix == ".json":   # an earlier run saved the matching (private/salesforce_match.json): no new report needed
+        sf = json.load(open(report, encoding="utf-8"))
+    else:
+        sf = read_report(report)
+        match(sf, load_tool(), cn, names)
+        apply_decisions(sf)
     flags = {}
     for s in sf:
         if s["tier"] in ("yes", "probable") and s["m"]["id"] not in flags:
@@ -214,25 +255,40 @@ def main():
     # accounts that are not in the tool
     langs = {r["iso3"]: r["official_languages"].split(";") for r in csv.DictReader(open(ROOT / "config" / "official_languages.csv", encoding="utf-8"))}
     lang_codes = {r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8"))}
-    extras, unclassified, seen = [], [], set()
+    extras, others, unclassified, seen = [], [], [], set()
+    A = load_areas()
     for s in sf:
         if s["tier"] != "no":
             continue
         if s["status"] in SKIP_STATUSES:
             unclassified.append((s, "status " + s["status"] + " (not added)"))
             continue
-        why = classify_extra(s)
-        if why != "media":
-            unclassified.append((s, why))
+        where = route(s)
+        iso = s["iso"] or infer_country(s["name"], cn)
+        s["iso"] = iso
+        if where in ("media", "ngo") and not iso:
+            others.append((s, "unsorted", "country missing (would be " + where + ")"))
+        elif where in ("media", "ngo"):
+            e = make_extra(s, langs, lang_codes, where)
+            if e["i"] in seen:
+                continue
+            seen.add(e["i"]); extras.append(e)
+            flags[e["i"]] = [s["status"], s["name"]]
+        else:
+            others.append((s, where, ""))
+    oitems, oseen = [], set()
+    for s, area, note in others:
+        i = extra_id(s["name"], s["iso"])
+        if i in oseen:
             continue
-        if not s["iso"]:
-            unclassified.append((s, "country missing or not recognised"))
-            continue
-        e = make_extra(s, langs, lang_codes)
-        if e["i"] in seen:
-            continue
-        seen.add(e["i"]); extras.append(e)
-        flags[e["i"]] = [s["status"], s["name"]]
+        oseen.add(i)
+        it = {"i": i, "n": s["name"], "st": s["status"], "a": area, "c": s["iso"] or "", "sfr": s["region"], "t": s["type"],
+              "l": [l for l in langs.get(s["iso"], []) if l in lang_codes], "le": 1}
+        if note:
+            it["note"] = note
+        oitems.append(it)
+    (ROOT / "site" / "data" / "partners-other.enc.json").write_text(json.dumps(encrypt({"items": oitems}, pw)), encoding="utf-8")
+    json.dump({"areas": A["areas"]}, open(ROOT / "site" / "data" / "other-areas.json", "w", encoding="utf-8"), ensure_ascii=False)
     (ROOT / "site" / "data" / "partners-extra.enc.json").write_text(json.dumps(encrypt({"items": extras}, pw)), encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)
     wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Passen in keine Kategorie"
@@ -240,7 +296,8 @@ def main():
     for s, why in unclassified:
         ws.append([s["status"], s["name"], s["type"], s["region"], s["country"], why])
     wb.save(out / "Passen_in_keine_Kategorie.xlsx")
-    print(len(extras), "new entries added;", len(unclassified), "fit no category")
+    print(len(extras), "new media/NGO entries;", len(oitems), "on Other partners;", len(unclassified), "skipped (status)")
+    print("by area:", collections.Counter(i["a"] for i in oitems), "| NGO entries:", sum(1 for e in extras if e.get("ng")))
     enc = encrypt({"built": "2026-12-07", "p": flags}, pw)
     (ROOT / "site" / "data" / "partners.enc.json").write_text(json.dumps(enc), encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)

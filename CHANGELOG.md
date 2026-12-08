@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-08 (c): three pages for Salesforce accounts: Media, NGOs, Other partners
+- Every Salesforce account (not Duplicate / Administrative) is sorted by `config/salesforce_areas.yaml` (Salesforce type first, then rules on the name): media -> page "Search media", NGO -> "Organisations & NGOs", the rest -> new page **Other partners** (`site/other.html`, `assets/other.js`, `other.css`) with the areas UN office, Permanent mission, UN internal, University, Airline, Distributor, Private sector, Government, Unsorted.
+- Country is also read from the name where Salesforce has none (e.g. "Eswatini Mission"). Media / NGO without any country go to Other partners / Unsorted (note on the card).
+- Other partners filters: button In Salesforce, area, Salesforce status, region, country, language (estimate = official language(s) of the country), name search. All data encrypted (`partners-other.enc.json`).
+- Link "Other partners" in the menu of all media pages; the Salesforce row on the media/NGO pages links to it.
+- `build.py` can now start from `private/salesforce_match.json` (no new report needed).
+
+## 2026-12-08 (b): button "In Salesforce" + badge on the UN Video releases page
+- Media page: button **In Salesforce** (with number) at the top of "Member of"; NGO page: new group "Salesforce" with the same button. Both only show after the Salesforce list is unlocked; same filter as the select "Salesforce" (kept in sync).
+- Page "UN Video releases": every suggested media outlet / NGO that is in Salesforce gets the badge "In Salesforce · status"; Excel / PDF / Word export of a video has the Salesforce column. (`releases.html` now loads `partners.js`; the passphrase saved on the other pages is reused.)
+- Not yet: entries that exist only in Salesforce are not part of the video suggestions (they are not in the public list the matching reads).
+
+## 2026-12-08: Salesforce entries, better website search (step S2c)
+- PR #75 merged to `main` (Salesforce partners live; first enrichment run: 150 websites, 72 topics, 40 e-mails of 1,844).
+- `pipeline/salesforce/enrich.py` has two new steps: (0) exact same name + country in Radio Browser / iptv-org (one website only), (1b) web search via the Brave Search API (free plan, repository secret `BRAVE_API_KEY`; skipped without the key).
+  A search result is accepted only when the website itself confirms the entry (all distinctive words of the name on the page + the country); directories, social networks, Wikipedia and app stores are never accepted. Offline tests: wrong sites are rejected.
+  Entries without a website from an older run are tried again (`v` < 2).
+
 ## 2026-12-07 (night): Salesforce step S2b = all statuses + enrichment run
 - All Salesforce statuses except Duplicate / Administrative are added now: 1,844 entries in total (was 1,016 Current only). 611 accounts are listed as "not added / unsure" in the owner's Excel (not media, no country, status Duplicate / Administrative ...), to be looked at later.
 - New workflow `.github/workflows/salesforce-enrich.yml` + `pipeline/salesforce/enrich.py`: for every Salesforce-only entry it searches Wikidata (name + country must fit), then reads the website with the same
