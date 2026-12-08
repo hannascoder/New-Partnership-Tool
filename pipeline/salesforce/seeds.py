@@ -2,12 +2,12 @@
 
 Why: the offline sources know ~10 % of these entries; a paid or card-based search API is not allowed (UN).
 Claude sessions search the web entry by entry, check that the site really is the entry (same name, same country)
-and write the result to site/data/partners-seeds.enc.json (encrypted). enrich.py then reads these websites with the
+and write the result to site/data/partners-seeds.json (encrypted). enrich.py then reads these websites with the
 normal website check (e-mail, contact, topics ...) and confirms them once more.
 
-  SF_PASSPHRASE=... python pipeline/salesforce/seeds.py batches <out_dir> [size]   # work lists for the search sessions
-  SF_PASSPHRASE=... python pipeline/salesforce/seeds.py merge <results_dir>         # add their answers to the encrypted file
-  SF_PASSPHRASE=... python pipeline/salesforce/seeds.py status
+  python pipeline/salesforce/seeds.py batches <out_dir> [size]   # work lists for the search sessions
+  python pipeline/salesforce/seeds.py merge <results_dir>         # add their answers to the encrypted file
+  python pipeline/salesforce/seeds.py status
 
 A result file is a JSON list of {"id", "url" (or null), "confidence": "certain" | "probable" | "none", "evidence": short text}.
 Only "certain" and "probable" are used. "none" is stored too so that nothing is searched twice.
@@ -23,7 +23,7 @@ import build as sfbuild  # noqa: E402
 import enrich  # noqa: E402
 
 DATA = Path(__file__).resolve().parents[2] / "site" / "data"
-SEEDS = DATA / "partners-seeds.enc.json"
+SEEDS = DATA / "partners-seeds.json"
 PW = (os.environ.get("SF_PASSPHRASE") or "").strip()
 
 
@@ -41,9 +41,9 @@ def status_rank(items, sf_status):
 
 def main():
     cmd = sys.argv[1]
-    items = enrich.decrypt(json.load(open(DATA / "partners-extra.enc.json")), PW)["items"]
-    flags = enrich.decrypt(json.load(open(DATA / "partners.enc.json")), PW)["p"]
-    enr = enrich.decrypt(json.load(open(DATA / "partners-enrich.enc.json")), PW)["e"] if (DATA / "partners-enrich.enc.json").exists() else {}
+    items = enrich.decrypt(json.load(open(DATA / "partners-extra.json")), PW)["items"]
+    flags = enrich.decrypt(json.load(open(DATA / "partners.json")), PW)["p"]
+    enr = enrich.decrypt(json.load(open(DATA / "partners-enrich.json")), PW)["e"] if (DATA / "partners-enrich.json").exists() else {}
     seeds = load_seeds()
     if cmd == "status":
         todo = [i for i in items if not enr.get(i["i"], {}).get("w") and i["i"] not in seeds]

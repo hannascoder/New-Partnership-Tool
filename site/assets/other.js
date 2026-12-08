@@ -68,7 +68,9 @@
 
   function start() {
     ALL = window.PF_SF_OTHER || [];
-    $("otLocked").hidden = !!ALL.length; $("otGrid").hidden = !ALL.length;
+    $("otGrid").hidden = !ALL.length;
+    if (!ALL.length) { setTimeout(() => { if (!(window.PF_SF_OTHER || []).length) $("otLocked").hidden = false; }, 8000); }
+    else $("otLocked").hidden = true;
     if (!ALL.length) return;
     if (!CFG) return;
     selects(); build(); draw();

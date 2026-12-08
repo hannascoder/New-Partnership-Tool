@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 (d): Salesforce data is public, no passphrase any more
+- Owner: Salesforce no longer needs privacy. The encrypted files are now plain JSON (`site/data/partners*.json`), the password box and the Lock button are gone, the Salesforce lists load by themselves on all pages (also "Other partners" and the UN Video releases). The button "In Salesforce" in "Member of" stays (NGO page: group "Salesforce").
+- Scripts (`build.py`, `enrich.py`, `seeds.py`) and the workflow `salesforce-enrich.yml` work without the passphrase; the secrets `SF_PASSPHRASE` / `BRAVE_API_KEY` are no longer needed (can be deleted).
+- Note: the repository is public, so the account names are now readable by anyone on GitHub.
+
 ## 2026-12-08 (c): three pages for Salesforce accounts: Media, NGOs, Other partners
 - Every Salesforce account (not Duplicate / Administrative) is sorted by `config/salesforce_areas.yaml` (Salesforce type first, then rules on the name): media -> page "Search media", NGO -> "Organisations & NGOs", the rest -> new page **Other partners** (`site/other.html`, `assets/other.js`, `other.css`) with the areas UN office, Permanent mission, UN internal, University, Airline, Distributor, Private sector, Government, Unsorted.
 - Country is also read from the name where Salesforce has none (e.g. "Eswatini Mission"). Media / NGO without any country go to Other partners / Unsorted (note on the card).

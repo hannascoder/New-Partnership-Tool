@@ -3,10 +3,10 @@
 Runs in GitHub Actions (.github/workflows/salesforce-enrich.yml): Wikidata and the open web are not
 reachable from the cloud session. The workflow log is PUBLIC, so this script prints COUNTS ONLY, never names.
 
-  SF_PASSPHRASE=... python pipeline/salesforce/enrich.py
+  python pipeline/salesforce/enrich.py
 
-Reads   site/data/partners-extra.enc.json   (the entries, encrypted; made by build.py)
-Writes  site/data/partners-enrich.enc.json  {id: {fields to add to the entry}}  (encrypted; the browser merges it)
+Reads   site/data/partners-extra.json   (the entries, encrypted; made by build.py)
+Writes  site/data/partners-enrich.json  {id: {fields to add to the entry}}  (encrypted; the browser merges it)
 Per entry (only entries not done in the last RECHECK_DAYS days; progress is saved every 50 entries,
 so a run that hits the time limit continues where it stopped):
   0. Radio Browser + iptv-org (raw/, already in the repository): exactly the same name in the same country, one website only.
@@ -58,10 +58,8 @@ DATA = ROOT / "site" / "data"
 norm = sfbuild.norm
 
 
-def decrypt(enc, pw):
-    b = base64.b64decode
-    key = PBKDF2HMAC(hashes.SHA256(), 32, b(enc["salt"]), enc["iter"]).derive(pw.encode())
-    return json.loads(AESGCM(key).decrypt(b(enc["iv"]), b(enc["ct"]), None))
+def decrypt(enc, pw=None):
+    return enc   # the Salesforce files are plain JSON since 08.12.2026 (public)
 
 
 def wd(params):
@@ -329,15 +327,10 @@ def enrich_one(item, lang_by_qid, matcher, iso1):
 
 
 def main():
-    pw = (os.environ.get("SF_PASSPHRASE") or "").strip()  # a pasted secret often has a trailing space / line break
-    if not pw:
-        sys.exit("SF_PASSPHRASE is not set")
-    try:
-        items = decrypt(json.load(open(DATA / "partners-extra.enc.json")), pw)["items"]
-    except Exception:
-        sys.exit("The passphrase in the secret SF_PASSPHRASE does not open the Salesforce file (typo? the passphrase must be exactly the one used on the website).")
-    path = DATA / "partners-enrich.enc.json"
-    sp = DATA / "partners-seeds.enc.json"
+    pw = None
+    items = json.load(open(DATA / "partners-extra.json"))["items"]
+    path = DATA / "partners-enrich.json"
+    sp = DATA / "partners-seeds.json"
     SEEDS.update(decrypt(json.load(open(sp)), pw)["s"] if sp.exists() else {})
     done = decrypt(json.load(open(path)), pw)["e"] if path.exists() else {}
     cutoff = (date.today() - timedelta(days=RECHECK_DAYS)).isoformat()
