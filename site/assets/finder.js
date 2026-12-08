@@ -66,7 +66,7 @@
   fetch("data/config.json", { cache: "no-cache" }).then((r) => r.json())
     .then((cfg) => Promise.all((MODE === "ngo" ? cfg.ngo_files || [] : cfg.outlet_files || ["outlets.json"]).map((f) => fetch("data/" + f + "?v=" + encodeURIComponent(cfg.built || "")).then((r) => r.json())))
       .then((parts) => [cfg, [].concat(...parts)]))
-    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); restoreHash(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
+    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); sfChip(); restoreHash(); sfChip(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
     .catch(() => {
       const msg = "The data could not be loaded. Please reload the page.";
       $("counter").textContent = msg;

@@ -1,11 +1,11 @@
-"""Salesforce partner list -> encrypted file for the website (owner 07.12.2026).
+"""Salesforce partner list -> data files for the website (owner 07.12.2026; PUBLIC since 08.12.2026, no encryption any more).
 
 The Salesforce report is CONFIDENTIAL and the repository is public. So the matching result
 (outlet id -> Salesforce status) is encrypted (AES-256-GCM, key from a passphrase with PBKDF2)
-and only the ciphertext is committed: site/data/partners.enc.json. The website asks for the
+and only the ciphertext is committed: site/data/partners.json. The website asks for the
 passphrase once (assets/partners.js) and decrypts in the browser.
 
-  SF_PASSPHRASE=... python pipeline/salesforce/build.py <report.xlsx> [out_dir]
+  python pipeline/salesforce/build.py <report.xlsx> [out_dir]
 
 - <report.xlsx>: Salesforce report "Accounts Report for Database" (columns Account Name, Type,
   Region, Billing Country, Last Activity; the status is the group heading above each block).
@@ -141,12 +141,10 @@ def apply_decisions(sf):
                 s["m"] = None
 
 
-def encrypt(obj, passphrase):
-    salt, iv = secrets.token_bytes(16), secrets.token_bytes(12)
-    key = PBKDF2HMAC(hashes.SHA256(), 32, salt, ITER).derive(passphrase.encode())
-    ct = AESGCM(key).encrypt(iv, json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode(), None)
-    b = lambda x: base64.b64encode(x).decode()
-    return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "salt": b(salt), "iv": b(iv), "ct": b(ct)}
+def encrypt(obj, passphrase=None):
+    """Since 08.12.2026 the Salesforce data is PUBLIC (owner: no privacy needed any more): written as plain JSON.
+    The name is kept so the other scripts keep working."""
+    return obj
 
 
 # ---- accounts that are not in the tool: added as entries of their own (owner 07.12.2026, step S2) ----
@@ -236,9 +234,7 @@ def make_extra(s, langs, lang_codes, kind="media"):
 
 def main():
     report, out = Path(sys.argv[1]), Path(sys.argv[2] if len(sys.argv) > 2 else ROOT / "private")
-    pw = (os.environ.get("SF_PASSPHRASE") or "").strip()
-    if not pw or len(pw) < 12:
-        sys.exit("Set SF_PASSPHRASE (at least 12 characters).")
+    pw = None
     cn, names = load_countries()
     if report.suffix == ".json":   # an earlier run saved the matching (private/salesforce_match.json): no new report needed
         sf = json.load(open(report, encoding="utf-8"))
@@ -287,9 +283,9 @@ def main():
         if note:
             it["note"] = note
         oitems.append(it)
-    (ROOT / "site" / "data" / "partners-other.enc.json").write_text(json.dumps(encrypt({"items": oitems}, pw)), encoding="utf-8")
+    (ROOT / "site" / "data" / "partners-other.json").write_text(json.dumps(encrypt({"items": oitems}, pw)), encoding="utf-8")
     json.dump({"areas": A["areas"]}, open(ROOT / "site" / "data" / "other-areas.json", "w", encoding="utf-8"), ensure_ascii=False)
-    (ROOT / "site" / "data" / "partners-extra.enc.json").write_text(json.dumps(encrypt({"items": extras}, pw)), encoding="utf-8")
+    (ROOT / "site" / "data" / "partners-extra.json").write_text(json.dumps(encrypt({"items": extras}, pw)), encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)
     wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Passen in keine Kategorie"
     ws.append(["SF-Status", "Account Name", "Type (Salesforce)", "Region (Salesforce)", "Land (Salesforce)", "Grund"])
@@ -299,7 +295,7 @@ def main():
     print(len(extras), "new media/NGO entries;", len(oitems), "on Other partners;", len(unclassified), "skipped (status)")
     print("by area:", collections.Counter(i["a"] for i in oitems), "| NGO entries:", sum(1 for e in extras if e.get("ng")))
     enc = encrypt({"built": "2026-12-07", "p": flags}, pw)
-    (ROOT / "site" / "data" / "partners.enc.json").write_text(json.dumps(enc), encoding="utf-8")
+    (ROOT / "site" / "data" / "partners.json").write_text(json.dumps(enc), encoding="utf-8")
     out.mkdir(parents=True, exist_ok=True)
     json.dump(sf, open(out / "salesforce_match.json", "w", encoding="utf-8"), ensure_ascii=False)
     print(len(sf), "accounts;", collections.Counter(s["tier"] for s in sf), "->", len(flags), "tool entries flagged")
