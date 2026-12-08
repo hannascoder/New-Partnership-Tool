@@ -18,12 +18,11 @@ universities:
 classes:
   - {key: hotels, area: hotel, labels: ["hotel chain", "hotel brand", "hospitality company"], min_sitelinks: 10, top_per_country: 2}
   - {key: rail, area: rail, labels: ["railway company", "railway undertaking", "train operating company", "rail transport company", "rail operator"], min_sitelinks: 8, top_per_country: 2}
-  - {key: airports, area: airport, labels: ["airport operator", "airport operating company", "airport authority"], min_sitelinks: 5, top_per_country: 2}
+  - {key: airports, area: airport, labels: ["airport operator", "airport operating company", "airport authority", "airport management company", "airport company", "airport group"], min_sitelinks: 5, top_per_country: 2}
   - {key: cruise, area: cruise, labels: ["cruise line", "cruise company"], min_sitelinks: 5, top_per_country: 3}
   - {key: bus, area: bus, labels: ["bus company", "coach company", "bus operator", "intercity bus company"], min_sitelinks: 6, top_per_country: 2}
   - {key: telecom, area: telecom, labels: ["cable television company", "mobile network operator", "telecommunications company", "internet service provider", "IPTV provider"], min_sitelinks: 8, top_per_country: 3}
   - {key: culture, area: culture, labels: ["national library", "national museum", "public library system"], min_sitelinks: 8, top_per_country: 2}
-  - {key: unic, area: un_office, labels: ["United Nations Information Centre"], min_sitelinks: 1, top_per_country: 5}
 
 # Short curated lists (written by hand from general knowledge; every entry is checked by the website check and
 # dropped when the website does not answer or does not name the organisation). a = area id of config/salesforce_areas.yaml.

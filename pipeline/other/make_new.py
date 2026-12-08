@@ -168,8 +168,9 @@ def main():
             dup += 1
             continue
         i = nid(c["n"], c["c"])
-        if i in seen:
+        if i in seen or (norm(c["n"]), c["a"]) in seen:   # same name twice (e.g. a group and its country entry)
             continue
+        seen.add((norm(c["n"]), c["a"]))
         seen.add(i); c["i"] = i; kept.append(c)
     print(f"{len(cands)} candidates, {dup} already in Salesforce / the tool, {len(kept)} to check")
     chk_path = RAW / "checks.json"

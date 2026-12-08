@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-09: first full run of all areas
+- Other partners now has 619 potential partners (225 airlines, 114 universities, 98 permanent missions, 54 rail, 51 telecom / cable TV, 19 hotels, 18 libraries / museums, 16 bus, 10 streaming, 6 in-flight entertainment, 5 cruise, 3 outdoor). Airports and UN Information Centres found nothing in Wikidata (labels did not match): airport labels widened, UNIC dropped. Same name twice in one area is now kept once.
+
 ## 2026-12-08 (j): more areas, all permanent missions, everything runs by itself
 - `config/other_partners.yaml` has a list `classes`: every area found in Wikidata by class name is one line there (hotel chains, railway, airport operators, cruise lines, bus companies, telecom / cable TV operators, national libraries / museums, UN Information Centres). A new area = one block there + one line in `config/salesforce_areas.yaml`.
 - A permanent mission is added for every UN member state that has none in Salesforce yet (no website check; source = the member-state list).
