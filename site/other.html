@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Partner Finder – Other partners</title>
+<link rel="stylesheet" href="assets/atlas.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/finder.css?v=2026-12-04b">
+<link rel="stylesheet" href="assets/other.css?v=2026-12-08">
+</head>
+<body data-mode="other">
+<a class="skip-link" href="#otResults">Skip to results</a>
+<header class="site">
+  <div class="brand">
+    <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    <div>
+      <div class="un">United Nations</div>
+      <h1 class="title">DGC Partnerships</h1>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <nav class="mode-switch" aria-label="Choose what to search">
+    <a href="./" aria-current="page">Partner Finder</a><a href="desinfo.html">Disinformation</a><a href="feedback.html">Get feedback</a><a href="atlas/">Audience Atlas</a>
+  </nav>
+  <span class="preview-badge">Preview</span>
+</header>
+<nav class="subnav" aria-label="Media pages">
+  <a href="./">Search media</a><a href="ngos.html">Organisations &amp; NGOs</a><a href="releases.html">New &amp; upcoming UN Video releases</a><a href="other.html" aria-current="page">Other partners</a>
+</nav>
+
+<main class="ot-wrap">
+  <h2 class="ot-h">Other partners</h2>
+  <p class="hint">Salesforce accounts that fit neither <a href="./">Search media</a> nor <a href="ngos.html">Organisations &amp; NGOs</a>: airlines, distributors, universities, permanent missions, UN offices and so on. The list is confidential and encrypted; it shows only after you unlock it with the passphrase (same as on the other pages).</p>
+  <div id="sfMount"></div>
+  <p class="hint" id="otLocked" hidden>The list is locked. Use the button above to unlock it.</p>
+  <div class="ot-grid" id="otGrid" hidden>
+    <aside class="ot-filters" aria-label="Filters">
+      <section class="fgroup"><h2 class="sect">Salesforce</h2><div class="chips" id="otSf"></div></section>
+      <section class="fgroup"><h2 class="sect">Area</h2><div class="chips" id="otArea"></div></section>
+      <section class="fgroup"><h2 class="sect">Salesforce status</h2><div class="chips" id="otStatus"></div></section>
+      <section class="fgroup"><h2 class="sect">Based in</h2>
+        <label class="ot-l">Region <select id="otRegion"></select></label>
+        <label class="ot-l">Country <select id="otCountry"></select></label></section>
+      <section class="fgroup"><h2 class="sect">Language</h2>
+        <label class="ot-l"><select id="otLang"></select></label>
+        <p class="hint">Language = official language(s) of the country (an estimate, not checked per account).</p></section>
+      <section class="fgroup"><h2 class="sect">Name</h2><input type="search" id="otQ" placeholder="Search names" aria-label="Search names"></section>
+      <button type="button" class="btn-quiet" id="otReset">Reset all filters</button>
+    </aside>
+    <section aria-label="Results">
+      <p class="ot-count" id="otCount" role="status" aria-live="polite"></p>
+      <ul class="ot-cards" id="otResults"></ul>
+      <button type="button" class="btn-quiet" id="otMore" hidden>Show more</button>
+    </section>
+  </div>
+</main>
+<script src="assets/other.js?v=2026-12-08"></script>
+<script src="assets/partners.js?v=2026-12-08"></script>
+</body>
+</html>

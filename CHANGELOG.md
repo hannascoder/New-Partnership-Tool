@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 (c): three pages for Salesforce accounts: Media, NGOs, Other partners
+- Every Salesforce account (not Duplicate / Administrative) is sorted by `config/salesforce_areas.yaml` (Salesforce type first, then rules on the name): media -> page "Search media", NGO -> "Organisations & NGOs", the rest -> new page **Other partners** (`site/other.html`, `assets/other.js`, `other.css`) with the areas UN office, Permanent mission, UN internal, University, Airline, Distributor, Private sector, Government, Unsorted.
+- Country is also read from the name where Salesforce has none (e.g. "Eswatini Mission"). Media / NGO without any country go to Other partners / Unsorted (note on the card).
+- Other partners filters: button In Salesforce, area, Salesforce status, region, country, language (estimate = official language(s) of the country), name search. All data encrypted (`partners-other.enc.json`).
+- Link "Other partners" in the menu of all media pages; the Salesforce row on the media/NGO pages links to it.
+- `build.py` can now start from `private/salesforce_match.json` (no new report needed).
+
 ## 2026-12-08 (b): button "In Salesforce" + badge on the UN Video releases page
 - Media page: button **In Salesforce** (with number) at the top of "Member of"; NGO page: new group "Salesforce" with the same button. Both only show after the Salesforce list is unlocked; same filter as the select "Salesforce" (kept in sync).
 - Page "UN Video releases": every suggested media outlet / NGO that is in Salesforce gets the badge "In Salesforce · status"; Excel / PDF / Word export of a video has the Salesforce column. (`releases.html` now loads `partners.js`; the passphrase saved on the other pages is reused.)

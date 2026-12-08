@@ -1,0 +1,57 @@
+# Which page a Salesforce account belongs to (owner, 08.12.2026):
+#   media = page "Search media", ngo = page "Organisations & NGOs", everything else = page "Other partners"
+#   with an AREA (filter on that page). Rules only; no account names here (the Salesforce list is confidential).
+# Order of decisions in pipeline/salesforce/build.py:
+#   1. Salesforce "Type" -> type_map. 2. If the type is empty / "Other" / not a real type: first match of name_rules.
+#   3. Nothing fits -> area "unsorted" (to be sorted later by the owner).
+# A media or NGO entry needs a country (taken from Salesforce, else read from the name, e.g. "Eswatini Mission");
+# without a country it goes to Other partners / "unsorted".
+
+areas:
+  - {id: un_office, label: "UN office"}
+  - {id: mission, label: "Permanent mission"}
+  - {id: un_internal, label: "UN internal"}
+  - {id: university, label: "University / education"}
+  - {id: airline, label: "Airline"}
+  - {id: distributor, label: "Distributor / content platform"}
+  - {id: private_sector, label: "Private sector / tech / PR"}
+  - {id: government, label: "Government / public sector"}
+  - {id: unsorted, label: "Unsorted (to be checked)"}
+
+type_map:
+  Broadcaster: media
+  Radio: media
+  Online Radio: media
+  Online News Platform: media
+  Streaming Video: media
+  Streaming Audio: media
+  News Aggregator: media
+  News Agency: media
+  Media Group: media
+  NGO: ngo
+  UN Office: un_office
+  Mission: mission
+  Internal: un_internal
+  Academia: university
+  Educational institution: university
+  Airline: airline
+  Distributor: distributor
+  IFE Content Distributor: distributor
+  Content Service Provider (CSP): distributor
+  Private sector: private_sector
+  Mobile phone service: private_sector
+  PR Agency: private_sector
+  Search Engines: private_sector
+  Ethical Influencer: private_sector
+  Public Sector: government
+
+# for accounts whose type is empty, "Other" or something that is not a type (a region, "digital", "TV" ...). First match wins.
+name_rules:
+  - {to: mission, regex: '\bmission\b|permanent representative'}
+  - {to: media, regex: 'radio|rádio|\btv\b|televis|\bfm\b|\d{2,3}[.,]\d\s*fm|news|noticias|notícias|broadcast|emisora|rundfunk|diffusion|difusao|difusión|stereo|estéreo'}
+  - {to: airline, regex: 'airlines?\b|airways|\bair\b|aviation|\bjet|flyer|aeroline|aerolínea'}
+  - {to: university, regex: 'universit|universidad|college|school|schule|academy|akademi|institute of technology|\bmit\b'}
+  - {to: ngo, regex: '(?-i:\bUNA\b)|united nations association'}
+  - {to: government, regex: 'ministry|ministerio|government|gobierno|department|commission|comisi|parliament|embassy|consulate|municipal|city of|library'}
+  - {to: ngo, regex: 'foundation|fundaci|association|asociaci|associa|organi[sz]ation|organizaci|institute|instituto|\bngo\b|\bong\b|charity|council|society|church|iglesia|network of|federation|union\b|alliance|coalition|volunteer'}
+  - {to: media, regex: 'press|prensa|diario|times|journal|daily|tribune|herald|media|canal|rtv|channel|magazin|revista|gazette|cadena|voz\b|voice|agency|agencia|agence|express|observer|podcast|stream|film|video|vision|visión|production|studio|(?-i:\b[KWXY][A-Z]{2,3}\b)'}
