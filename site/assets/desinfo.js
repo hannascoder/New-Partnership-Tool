@@ -228,60 +228,6 @@
     });
   }
 
-  // ---------- map ----------
-  var COLORS = ["#E6F4FB", "#B3DDF2", "#66BDE6", "#2E9CD4", "#0072BC", "#003D6B"];
-  function color(n, cov) {
-    if (!cov) return "#C9CED3";                         // no data (grey)
-    if (!n) return COLORS[0];
-    return COLORS[Math.min(5, 1 + Math.floor(Math.log2(n)))];
-  }
-  function renderLegend() {
-    var l = $("legend"); l.textContent = "";
-    l.appendChild(el("span", {}, [el("i", { style: "background:#C9CED3" }), document.createTextNode("No data")]));
-    [["0", 0], ["1", 1], ["2–3", 2], ["4–7", 4], ["8–15", 8], ["16+", 16]].forEach(function (b, i) {
-      l.appendChild(el("span", {}, [el("i", { style: "background:" + COLORS[i] }), document.createTextNode(b[0])]));
-    });
-  }
-  function ensureMap() {
-    if (map || !window.L) return Promise.resolve();
-    map = L.map("map", { center: [20, 10], zoom: 2, minZoom: 1, maxZoom: 6, attributionControl: true });
-    map.attributionControl.addAttribution("Boundaries: Natural Earth, generalized; not an official endorsement by the United Nations");
-    return fetch("data/boundaries/countries.geojson").then(function (r) { return r.json(); }).then(function (g) {
-      layer = L.geoJSON(g, { style: function () { return { weight: .6, color: "#fff", fillOpacity: 1, fillColor: "#C9CED3" }; },
-        onEachFeature: function (f, l) {
-          var c = f.properties["ISO3166-1-Alpha-2"]; l.__iso = c;
-          l.on("click", function () { if (DATA.countries[c]) { S.country = c; S.region = ""; S.shown = 50; render(); } });
-        } }).addTo(map);
-    });
-  }
-  function trendText(c) {
-    var t = DATA.trends && DATA.trends[c];
-    return t ? t.queries.slice(0, 3).map(function (x) { return x.q; }).join(", ") : "";
-  }
-  function renderMap(A) {
-    var cov = covered();
-    ensureMap().then(function () {
-      if (!layer) return;
-      layer.eachLayer(function (l) {
-        var c = l.__iso, n = A.countries[c] || 0, has = !!cov[c];
-        l.setStyle({ fillColor: color(n, has) });
-        var name = (DATA.countries[c] && DATA.countries[c].name) || (l.feature.properties.name || c);
-        l.unbindTooltip().bindTooltip(name + ": " + (has ? n + " fact-check" + (n === 1 ? "" : "s") : "no data"), { sticky: true });
-      });
-    });
-    // panel for the chosen country: search trends are a substitute signal, clearly marked
-    var p = $("countryPanel"); p.textContent = "";
-    if (!S.country) { p.hidden = true; return; }
-    p.hidden = false;
-    var nm = DATA.countries[S.country].name, n = A.countries[S.country] || 0, tt = DATA.trends && DATA.trends[S.country];
-    p.appendChild(el("b", { text: nm + ": " + (cov[S.country] ? n + " fact-check" + (n === 1 ? "" : "s") + " in this window" : "no fact-checks in the data yet") }));
-    if (!cov[S.country]) p.appendChild(el("p", { class: "hint", text: "No fact-checker of this country is covered yet. The list in reports/desinfo_coverage.md shows which countries are next." }));
-    if (tt) p.appendChild(el("p", { text: "Searched for in " + nm + " right now (Google Trends, not a fact-check): " + tt.queries.map(function (x) { return x.q + " (" + x.t + ")"; }).join(", ") + ". Data source: Google Trends." }));
-    var clear = el("button", { class: "btn-quiet", type: "button", text: "Show all countries" });
-    clear.onclick = function () { S.country = ""; render(); };
-    p.appendChild(clear);
-  }
-
   // ---------- local voices already in the Partner Finder ----------
   var GROUPS = [
     { k: "fc", title: "Fact-checkers", link: "./#c={iso3}&ot=fact_checker" },
@@ -487,13 +433,12 @@
     [[A.total, "fact-checks in this window"], [A.unTotal, "UN-related"], [Object.keys(A.countries).length, "countries with fact-checks"]].forEach(function (s) {
       $("stats").appendChild(el("div", { class: "stat" }, [el("b", { text: String(s[0]) }), el("span", { text: s[1] })]));
     });
-    ["trends", "map", "gaps"].forEach(function (v) {
+    ["trends", "gaps"].forEach(function (v) {
       $("view-" + v).hidden = S.view !== v;
       $("tab-" + v).setAttribute("aria-selected", String(S.view === v));
     });
     if (S.view === "trends") { renderTrends(A); renderCountryRank(A); }
-    else if (S.view === "gaps") renderGaps(A);
-    else { renderLegend(); renderMap(A); if (map) setTimeout(function () { map.invalidateSize(); }, 50); }
+    else renderGaps(A);
     renderUnBox(A);
     renderPartners();
     renderItems();
@@ -535,7 +480,6 @@
       if (a && b && a <= b) { S.from = a; S.to = b; S.span = 0; S.shown = 50; render(); }
     };
     $("tab-trends").onclick = function () { S.view = "trends"; render(); };
-    $("tab-map").onclick = function () { S.view = "map"; render(); };
     $("tab-gaps").onclick = function () { S.view = "gaps"; render(); };
     $("moreBtn").onclick = function () { S.shown += 50; renderItems(); };
     setupExport();

@@ -2,6 +2,9 @@
 
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
+## Disinformation Worldmap (owner 08.12.2026, step M1 built)
+New page `site/desinfo-map.html` ("Disinformation Worldmap"), switch **Map | Trends** under the header (same on `site/desinfo.html`). Trends = the old page unchanged (Worldwide trends + Content gaps); its simple "Global map" tab was removed. Map = Atlas layout copied (`assets/dmap.css`, `assets/dmap.js`, nothing in `site/atlas/` changed): 3 top figures, period (7 days / 30 days / 12 months, default 12 months, owner's "weekly" answer read as: not tied to the day timeline), Absolute | Per million people (population from the public Atlas data), country list with search and regions, side panel with tabs Overview / Fact-checks / UN content / Local voices / Sources, CSV + print. Data = existing `site/data/desinfo/*.json` (daily); no new pipeline. Colour = quantile classes; grey = no data. Deep link `#c=NG`. Later (owner): more country information is added step by step as new tabs. Open: owner's check.
+
 ## UN Video releases page (04.12.2026)
 Plan and the owner's decisions: `docs/RELEASES_PLAN.md` (steps R1-R4). **R1 built and merged 04.12.2026; R2 built 04.12.2026** (partner lists, export, side-by-side layout, yellow-pages loader); waiting for the owner's check of the lists. Done when: the 5 daily mails and the list give the
 right cards in the right frames. Next: R2 recommendations + export, R3 mails per partner (.eml), R4 forwarding + private storage.
