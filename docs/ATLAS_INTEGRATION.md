@@ -17,7 +17,7 @@ keine Kollision mit unseren `site/index.html`, `site/assets/`, `site/data/`. Clo
 20.000 Dateien) sind mit +20 MB / +113 Dateien kein Problem. Der Zugang bleibt über Cloudflare Access geschützt
 (Atlas-Daten sind öffentlich, das schadet nicht).
 
-## Stand 01.12.2026: A1-A5 erledigt (A3 mit Cloud-Test), A6 offen
+## Stand 08.12.2026: A1-A6 erledigt (alte Repos: Actions aus, alte Seite bleibt online, Archivieren später)
 
 ## Schritte (eine pro Sitzung, weiter erst nach "Done when" des Owners)
 
