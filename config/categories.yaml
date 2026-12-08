@@ -353,6 +353,11 @@ checkboxes:
     label: Hide state-controlled media
     description: "Hides media controlled by a government (e.g. RT, CCTV), as listed by the State Media Monitor or Wikidata. In some countries almost all media are state-controlled: untick to see them."
     default: true   # owner, 13.11.2026 (was off)
+  # owner, 08.12.2026: tiny, advertising-like or undocumented outlets are hidden (rules.yaml `established`)
+  - id: only_established
+    label: Only established outlets (hide tiny, undocumented and spam-like ones)
+    description: "Hides outlets with only one source and no sign of life (no recent article, no public contact, no network membership), advertising-like names and dead websites. Well-known and mid-size outlets always stay. Untick to see everything."
+    default: true
   # "Has social media" removed 14.11.2026: the same as Channel "Social media".
   - id: has_public_contact
     label: Has public contact
@@ -429,6 +434,11 @@ sort:
     description: >-
       Number and strength of the chosen topics, audiences and UN profiles that match;
       ties by prominence (best known first), then A-Z. The default.
+  - id: discover
+    label: Established mid-size & small first
+    description: >-
+      Established mid-size outlets first, then small ones, then the best-known; tiny undocumented outlets last
+      (owner, 08.12.2026). Useful for lists that go into the export. Topic matches still come first.
   - id: az
     label: A-Z
   - id: country

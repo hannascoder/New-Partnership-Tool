@@ -371,12 +371,12 @@
       $("f-allMatches").addEventListener("change", (e) => { S.allMatches = e.target.checked; apply(); });
     }
     const checkAvail = { only_verified: true, has_social_media: true, has_public_contact: true, hide_state_controlled: true,
-                         hide_website_down: true, only_new: true, only_active: true, only_news: true, hide_taken_over: true };
+                         hide_website_down: true, only_new: true, only_active: true, only_news: true, hide_taken_over: true, only_established: true };
     // "Only new" is of no use while everything was found in the same weeks (before the first automatic update)
     const since = newSince(); if (!ALL.some((o) => o.f < since)) checkAvail.only_new = "hide";
     // NGO page: no state-controlled media, no "news media" box; "verified" = more than one NGO list
     C.checkboxes.filter((c) => !["include_reach", "include_no_language", "only_topic_matches", "all_topic_matches", "weak_topic_matches"].includes(c.id) && checkAvail[c.id] !== "hide"
-      && !(MODE === "ngo" && ["hide_state_controlled", "only_news", "hide_taken_over"].includes(c.id))).forEach((c) => {
+      && !(MODE === "ngo" && ["hide_state_controlled", "only_news", "hide_taken_over", "only_established"].includes(c.id))).forEach((c) => {
       const l = document.createElement("label");
       l.className = "check" + (checkAvail[c.id] ? "" : " pending");
       // the explanation is shown under the box (owner, 14.11.2026), not only as a tooltip
@@ -611,7 +611,7 @@
     if (S.nets.size) T.push(["nets", (o) => (o.nw || []).some((n) => S.nets.has(n))]);
     if (S.checks.size) {
       const k = S.checks, act = activeSince(), nw = newSince();
-      T.push(["checks", (o) => !(k.has("only_news") && o.nn) && !(k.has("hide_taken_over") && o.ww) && !(k.has("hide_state_controlled") && o.ow && o.ow[0] === "state_controlled")
+      T.push(["checks", (o) => !(k.has("only_news") && o.nn) && !(k.has("only_established") && o.ne) && !(k.has("hide_taken_over") && o.ww) && !(k.has("hide_state_controlled") && o.ow && o.ow[0] === "state_controlled")
         && !(k.has("only_verified") && o.s.length < 2) && !(k.has("has_social_media") && !o.so) && !(k.has("has_public_contact") && !o.em && !o.cp)
         && !(k.has("only_active") && !(o.lp && o.lp >= act)) && !(k.has("hide_website_down") && (o.wd || o.ww)) && !(k.has("only_new") && o.f < nw)]);
     }
@@ -665,7 +665,10 @@
     current.forEach((o) => { o._s = null; });
     // equal match: outlets based in the chosen country before outlets that only reach it (owner, 09.11.2026)
     const home = (o) => (S.countries.has(o.c) ? 1 : 0);
-    if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || (!!sfOf(b) - !!sfOf(a)) || home(b) - home(a) || b.p - a.p || byName(a, b));
+    // "discover": established mid-size, then small, then well-known, then the tiny ones (field sz 2,3,1,4,5; ne = not established)
+    const DISC = [9, 2, 0, 1, 3, 4];
+    if (mode === "discover") current.sort((a, b) => score(b) - score(a) || (a.ne ? 1 : 0) - (b.ne ? 1 : 0) || DISC[a.sz] - DISC[b.sz] || b.p - a.p || byName(a, b));
+    else if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || (!!sfOf(b) - !!sfOf(a)) || home(b) - home(a) || b.p - a.p || byName(a, b));
     else if (mode === "country") current.sort((a, b) => ((CFG.countryName[a.c] || {}).name || "").localeCompare((CFG.countryName[b.c] || {}).name || "") || a.r - b.r || byName(a, b));
     else current.sort(byName);
     const countries = new Set(current.map((o) => o.c)).size;
@@ -947,8 +950,10 @@
     const all = [...new Set(ids)].map((id) => byId[id]).filter(Boolean);
     const items = all.filter((o) => !o.ng), ngoItems = all.filter((o) => o.ng);  // owner: NGOs separate in the export
     const K = CFG.countryName;
-    const fit = items.filter((o) => (o.un || []).length).sort((a, b) => b.un.length - a.un.length || b.p - a.p || a.n.localeCompare(b.n));
-    const rest = items.filter((o) => !(o.un || []).length).sort((a, b) => ((K[a.c] || {}).name || "").localeCompare((K[b.c] || {}).name || "") || a.r - b.r);
+    // owner 08.12.2026: established mid-size / small outlets before the biggest ones and before tiny undocumented ones
+    const DISC = [9, 2, 0, 1, 3, 4], disc = (a, b) => (a.ne ? 1 : 0) - (b.ne ? 1 : 0) || DISC[a.sz] - DISC[b.sz];
+    const fit = items.filter((o) => (o.un || []).length).sort((a, b) => b.un.length - a.un.length || disc(a, b) || b.p - a.p || a.n.localeCompare(b.n));
+    const rest = items.filter((o) => !(o.un || []).length).sort((a, b) => ((K[a.c] || {}).name || "").localeCompare((K[b.c] || {}).name || "") || disc(a, b) || a.r - b.r);
     const row = (o) => exportRow(o, countryFilter, topicFilter);
     if (MODE === "ngo") {  // NGO page: own columns (owner 12.11.2026: UN status, type of work, countries of activity)
       return {

@@ -489,6 +489,27 @@ def main():
             + [f"| {e['i']} | {e['n'][:70]} | {e['c']} | removed |" for e in removed]
             + [f"| {e['i']} | {e['n'][:70]} | {e['c']} | same outlet still listed |" for e in merged_away]) + "\n", encoding="utf-8")
         out.sort(key=lambda e: (e["n"] or "").lower())
+    # "established" check (config/rules.yaml `established`): ne = 1 marks tiny, undocumented or spam-like outlets
+    est = rules.get("established") or {}
+    spam_rx = re.compile("|".join(re.escape(w) for w in (est.get("spam_words") or [])), re.I) if est.get("spam_words") else None
+    recent = est.get("recent_months", 12)
+    m_ = date.today().year * 12 + date.today().month - 1 - recent
+    cutoff = f"{m_ // 12}-{m_ % 12 + 1:02d}"
+    def not_established(e):
+        if spam_rx and spam_rx.search(e["n"] or ""):
+            return True
+        if e.get("wd") or e.get("ww") or e.get("ms"):
+            return True
+        if e["sz"] <= est.get("always_up_to_tier", 2):
+            return False
+        if e["sz"] >= 4:
+            return True
+        return not (len(e.get("s") or []) >= est.get("min_sources", 2) or e.get("nw") or (e.get("lp") or "") >= cutoff
+                    or (e.get("w") and (e.get("em") or e.get("cp"))))
+    if est.get("enabled", True):
+        for e in out:
+            if not_established(e):
+                e["ne"] = 1
     from collections import Counter as _Counter
     stats = {"outlets": len(out), "ngos": len(ngo_out), "sources": dict(sorted(_Counter(s_ for e in out for s_ in e["s"]).items()))}
     codes = compact(out)  # repeated values -> short codes; the page expands them (finder.js expand())
