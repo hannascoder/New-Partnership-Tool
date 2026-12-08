@@ -44,6 +44,13 @@
       fetch("data/" + f + "?v=" + ver).then((r) => r.json()).then((l) => { done++; progress("Loading partner lists (" + done + " of " + files.length + ") …"); return [kind, l]; })));
     MEDIA = []; NGOS = [];
     parts.forEach(([kind, l]) => { (kind === "media" ? MEDIA : NGOS).push(...expand(l, CFG.codes || {})); });
+    // accounts that exist only in Salesforce (owner 08.12.2026): they are suggested like the others and flagged "In Salesforce"
+    try {
+      const [ex, en] = await Promise.all([get("data/partners-extra.json"), get("data/partners-enrich.json").catch(() => ({ e: {} }))]);
+      (ex.items || []).forEach((it) => { const x = (en.e || {})[it.i]; if (x) Object.keys(x).forEach((k) => { if (x[k] === null) delete it[k]; else it[k] = x[k]; }); });
+      const mine = expand(ex.items || [], CFG.codes || {});
+      mine.forEach((o) => (o.ng ? NGOS : MEDIA).push(o));
+    } catch (e) { /* Salesforce extras are optional */ }
     return { media: MEDIA.length, ngos: NGOS.length, built: CFG.data_date };
   }
 
