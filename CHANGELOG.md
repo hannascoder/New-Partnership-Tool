@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 (b): button "In Salesforce" + badge on the UN Video releases page
+- Media page: button **In Salesforce** (with number) at the top of "Member of"; NGO page: new group "Salesforce" with the same button. Both only show after the Salesforce list is unlocked; same filter as the select "Salesforce" (kept in sync).
+- Page "UN Video releases": every suggested media outlet / NGO that is in Salesforce gets the badge "In Salesforce · status"; Excel / PDF / Word export of a video has the Salesforce column. (`releases.html` now loads `partners.js`; the passphrase saved on the other pages is reused.)
+- Not yet: entries that exist only in Salesforce are not part of the video suggestions (they are not in the public list the matching reads).
+
 ## 2026-12-08: Salesforce entries, better website search (step S2c)
 - PR #75 merged to `main` (Salesforce partners live; first enrichment run: 150 websites, 72 topics, 40 e-mails of 1,844).
 - `pipeline/salesforce/enrich.py` has two new steps: (0) exact same name + country in Radio Browser / iptv-org (one website only), (1b) web search via the Brave Search API (free plan, repository secret `BRAVE_API_KEY`; skipped without the key).

@@ -18,7 +18,7 @@
   }
 
   function mount() {
-    const anchor = document.querySelector(".searchrow");
+    const anchor = document.querySelector(".searchrow") || document.querySelector(".rel-add") || document.querySelector(".rel-h");
     if (!anchor) return null;
     row = document.createElement("div");
     row.className = "sfrow";
