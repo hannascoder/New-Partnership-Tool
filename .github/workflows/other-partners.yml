@@ -1,14 +1,14 @@
 # Potential partners outside media and NGOs (airlines, universities, streaming platforms ...) for the page "Other partners".
 # Owner 08.12.2026. Open sources only (OpenFlights, Wikidata, Hipo university list + a short curated list); every entry needs a
 # working website. Result: site/data/partners-new.json. Start: Actions -> "Other partners" -> Run workflow.
-# Runs by itself every 2 months. A run that hits the time limit continues where it stopped when started again.
+# Runs by itself every 2 months (on main: the result is committed to main and goes live without anyone). A run that hits the time limit continues where it stopped when started again.
 name: Other partners
 on:
   workflow_dispatch:
   schedule:
     - cron: "17 3 5 */2 *"
   push:
-    branches: ["claude/serene-hawking-7w7z5u"]
+    branches: ["main", "claude/serene-hawking-7w7z5u"]
     paths: ["pipeline/other/**", "config/other_partners.yaml", ".github/workflows/other-partners.yml"]
 permissions:
   contents: write

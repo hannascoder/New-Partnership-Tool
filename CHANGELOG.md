@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 (j): more areas, all permanent missions, everything runs by itself
+- `config/other_partners.yaml` has a list `classes`: every area found in Wikidata by class name is one line there (hotel chains, railway, airport operators, cruise lines, bus companies, telecom / cable TV operators, national libraries / museums, UN Information Centres). A new area = one block there + one line in `config/salesforce_areas.yaml`.
+- A permanent mission is added for every UN member state that has none in Salesforce yet (no website check; source = the member-state list).
+- `other-partners.yml` and `salesforce-enrich.yml` now also run on `main` and every 2 months by themselves: the result is committed to `main` and goes live without anyone.
+
 ## 2026-12-08 (i): hotel chains and railway companies on "Other partners"
 - New areas **Hotel chain** and **Railway company**. Sources: Wikidata (hotel chains / railway companies with website, not dissolved, at least 10 / 8 language editions; the 2 best known per country; `config/other_partners.yaml`) plus 16 hotel and 22 rail names in the curated list. Because there is only one source, the website must also name the organisation.
 

@@ -19,6 +19,11 @@ areas:
   - {id: transport, label: "Public screens / outdoor / transport"}
   - {id: hotel, label: "Hotel chain"}
   - {id: rail, label: "Railway company"}
+  - {id: airport, label: "Airport operator"}
+  - {id: cruise, label: "Cruise line"}
+  - {id: bus, label: "Bus & coach company"}
+  - {id: telecom, label: "Telecom / cable TV operator"}
+  - {id: culture, label: "Library / museum"}
   - {id: private_sector, label: "Private sector / tech / PR"}
   - {id: government, label: "Government / public sector"}
   - {id: unsorted, label: "Unsorted (to be checked)"}

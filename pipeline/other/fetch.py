@@ -56,10 +56,6 @@ SELECT ?item ?itemLabel ?web ?iso3 ?end ?sl WHERE {
 }""" % vals
 
 
-Q_HOTELS = q_class(["hotel chain", "hotel brand", "hospitality company"])
-Q_RAIL = q_class(["railway company", "railway undertaking", "train operating company", "rail transport company", "rail operator"])
-
-
 def sparql(q):
     rows = json.loads(get(SPARQL, {"query": q, "format": "json"}, accept="application/sparql-results+json", timeout=300, tries=3))["results"]["bindings"]
     return [{k: v["value"] for k, v in r.items()} for r in rows]
@@ -76,8 +72,14 @@ def main():
     hipo = json.loads(get(HIPO))
     (OUT / "hipo.json").write_text(json.dumps([{"name": u["name"], "cc": u.get("alpha_two_code"), "domains": u.get("domains", []), "pages": u.get("web_pages", [])} for u in hipo], ensure_ascii=False), encoding="utf-8")
     print("hipo", len(hipo))
-    for name, q in (("wd_airlines", Q_AIRLINES), ("wd_universities", Q_UNIVERSITIES), ("wd_hotels", Q_HOTELS), ("wd_rail", Q_RAIL)):
-        res = sparql(q)
+    import yaml
+    classes = yaml.safe_load(open(ROOT / "config" / "other_partners.yaml", encoding="utf-8"))["classes"]
+    jobs = [("wd_airlines", Q_AIRLINES), ("wd_universities", Q_UNIVERSITIES)] + [("wd_" + c["key"], q_class(c["labels"])) for c in classes]
+    for name, q in jobs:
+        try:
+            res = sparql(q)
+        except Exception as e:   # one failing class must not stop the others
+            print(name, "FAILED:", type(e).__name__); continue
         (OUT / (name + ".json")).write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
         print(name, len(res))
 

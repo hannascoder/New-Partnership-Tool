@@ -11,14 +11,19 @@ universities:
   top_per_country: 3
   exclude_name: 'seminary|bible|theolog|divinity|yeshiva|madrasa|conservatory|military|police|naval'
 
-hotels:
-  # Wikidata (hotel chains) with a website, not dissolved, many language editions = well known; the biggest few per country.
-  # One source only, so the website must also name the organisation (website check).
-  min_sitelinks: 10
-  top_per_country: 2
-rail:
-  min_sitelinks: 8
-  top_per_country: 2
+# Areas found in Wikidata by CLASS NAME (searched by English label, so no Q-numbers can be wrong): items that are an instance of a class
+# with one of the labels, with a website, not dissolved, at least min_sitelinks language editions (= well known); the top_per_country best
+# known per country. One source only, so the website must also name the organisation (website check). Add an area = add a block here
+# + an area in config/salesforce_areas.yaml.
+classes:
+  - {key: hotels, area: hotel, labels: ["hotel chain", "hotel brand", "hospitality company"], min_sitelinks: 10, top_per_country: 2}
+  - {key: rail, area: rail, labels: ["railway company", "railway undertaking", "train operating company", "rail transport company", "rail operator"], min_sitelinks: 8, top_per_country: 2}
+  - {key: airports, area: airport, labels: ["airport operator", "airport operating company", "airport authority"], min_sitelinks: 5, top_per_country: 2}
+  - {key: cruise, area: cruise, labels: ["cruise line", "cruise company"], min_sitelinks: 5, top_per_country: 3}
+  - {key: bus, area: bus, labels: ["bus company", "coach company", "bus operator", "intercity bus company"], min_sitelinks: 6, top_per_country: 2}
+  - {key: telecom, area: telecom, labels: ["cable television company", "mobile network operator", "telecommunications company", "internet service provider", "IPTV provider"], min_sitelinks: 8, top_per_country: 3}
+  - {key: culture, area: culture, labels: ["national library", "national museum", "public library system"], min_sitelinks: 8, top_per_country: 2}
+  - {key: unic, area: un_office, labels: ["United Nations Information Centre"], min_sitelinks: 1, top_per_country: 5}
 
 # Short curated lists (written by hand from general knowledge; every entry is checked by the website check and
 # dropped when the website does not answer or does not name the organisation). a = area id of config/salesforce_areas.yaml.
