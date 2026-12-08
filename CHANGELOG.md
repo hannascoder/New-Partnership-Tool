@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08 (g): Salesforce partners rank a bit higher in the UN Video suggestions
+- Only partners that already fit the video are listed; Salesforce partners get a bonus (`config/releases.yaml` `salesforce_partner: 2`) so they come earlier. The bonus never lets a poor fit in.
+
 ## 2026-12-08 (f): Salesforce-only entries in the UN Video suggestions
 - `releases-match.js` also loads the Salesforce-only entries (media and NGO) so they can be suggested like all others; every Salesforce partner in a list carries the badge "In Salesforce · status". (Reminder 12 in CLAUDE.md is done.)
 
