@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08: Salesforce entries, better website search (step S2c)
+- PR #75 merged to `main` (Salesforce partners live; first enrichment run: 150 websites, 72 topics, 40 e-mails of 1,844).
+- `pipeline/salesforce/enrich.py` has two new steps: (0) exact same name + country in Radio Browser / iptv-org (one website only), (1b) web search via the Brave Search API (free plan, repository secret `BRAVE_API_KEY`; skipped without the key).
+  A search result is accepted only when the website itself confirms the entry (all distinctive words of the name on the page + the country); directories, social networks, Wikipedia and app stores are never accepted. Offline tests: wrong sites are rejected.
+  Entries without a website from an older run are tried again (`v` < 2).
+
 ## 2026-12-07 (night): Salesforce step S2b = all statuses + enrichment run
 - All Salesforce statuses except Duplicate / Administrative are added now: 1,844 entries in total (was 1,016 Current only). 611 accounts are listed as "not added / unsure" in the owner's Excel (not media, no country, status Duplicate / Administrative ...), to be looked at later.
 - New workflow `.github/workflows/salesforce-enrich.yml` + `pipeline/salesforce/enrich.py`: for every Salesforce-only entry it searches Wikidata (name + country must fit), then reads the website with the same

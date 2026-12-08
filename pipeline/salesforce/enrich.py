@@ -9,18 +9,26 @@ Reads   site/data/partners-extra.enc.json   (the entries, encrypted; made by bui
 Writes  site/data/partners-enrich.enc.json  {id: {fields to add to the entry}}  (encrypted; the browser merges it)
 Per entry (only entries not done in the last RECHECK_DAYS days; progress is saved every 50 entries,
 so a run that hits the time limit continues where it stopped):
+  0. Radio Browser + iptv-org (raw/, already in the repository): exactly the same name in the same country, one website only.
   1. Wikidata search by name; accepted only when the name is (nearly) the same and the country fits.
      -> website (P856), language(s) (P407 -> ISO 639-3)
+  1b. Web search (Brave Search API, free plan, secret BRAVE_API_KEY; skipped without the key) for the rest: the result is
+     accepted only when the website itself confirms the entry: every distinctive word of the name appears in the page
+     title / description / address AND the country fits (domain ending or the country named on the page). Directories,
+     social networks, Wikipedia and app stores are never accepted as "the website".
   2. If a website is known: the same website check as for all outlets (home page + About + contact page,
      robots.txt respected) -> e-mail, contact page, social media, page language, last article date
   3. Topics: the same keyword lists as for all outlets (config/topic_keywords.yaml, pipeline/classify/topic_text.py)
 Fields are in the compact format of site/data/outlets-N.json (w, em, cp, so, l, ch, tp, lp, wd) and null removes a field.
 """
 import difflib
+import gzip
 import json
 import os
 import sys
+import threading
 import time
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -138,6 +146,113 @@ def wikidata_lookup(item, lang_by_qid):
     return {}
 
 
+# ---------------------------------------------------------------- 0. local open data (Radio Browser, iptv-org)
+ART = set("the a an of de la le el los las do da du das dos and y e et".split())
+LOCAL = None
+
+
+def strict_key(n):
+    t = [w for w in norm(n).split() if w not in ART and not re.fullmatch(r"[\d.]+", w) and w not in ("fm", "am", "hd")]
+    return " ".join(t)
+
+
+def local_index():
+    global LOCAL
+    if LOCAL is None:
+        LOCAL = {}
+        iso2 = {r["iso2"]: r["iso3"] for r in csv.DictReader(open(ROOT / "config" / "countries.csv", encoding="utf-8"))}
+        add = lambda c, n, w: LOCAL.setdefault((iso2[c], strict_key(n)), set()).add(w)
+        for f, load in (("radio_browser", lambda r: [(r.get("countrycode"), r.get("name") or "", r.get("homepage"))]),
+                        ("iptv_org", lambda r: [(r.get("country"), n, r.get("website")) for n in [r.get("name") or ""] + (r.get("alt_names") or [])])):
+            p = ROOT / "raw" / f / "data.json.gz"
+            if p.exists():
+                for r in json.load(gzip.open(p, "rt", encoding="utf-8")):
+                    for c, n, w in load(r):
+                        if w and c in iso2 and strict_key(n):
+                            add(c, n, w)
+    return LOCAL
+
+
+def local_lookup(item):
+    w = local_index().get((item["c"], strict_key(item["n"])))
+    return sorted(w)[0] if w and len(w) == 1 else None  # more than one different website: not exact, skip
+
+
+# ---------------------------------------------------------------- 1b. web search with confirmation
+BRAVE = os.environ.get("BRAVE_API_KEY", "").strip()
+SEARCH_MAX = int(os.environ.get("SF_SEARCH_MAX", "1500"))
+_search = {"n": 0, "last": 0.0, "lock": threading.Lock()}
+NOT_SITE = ("wikipedia.", "wikiwand.", "wikidata.", "facebook.", "instagram.", "twitter.", "x.com", "linkedin.", "youtube.", "youtu.be", "tiktok.",
+            "apps.apple.", "play.google.", "tuningaradio.", "radio-browser.", "radio.garden", "onlineradiobox.", "zeno.fm", "tunein.", "mytuner",
+            "radio.net", "radios.com", "streamitter.", "live-radio", "fmradiofree.", "radiosaovivo", "radiolocale", "osiris.sn", "tripadvisor.", "yelp.",
+            "bloomberg.com/profile", "crunchbase.", "zoominfo.", "dnb.com", "opencorporates.", "pinterest.", "reddit.", "amazon.", "ebay.", "imdb.", "mapcarta.",
+            "yellowpages", "paginasamarillas", "google.com", "bing.com", "archive.org", "scribd.", "issuu.")
+CCTLD = {}
+
+
+def brave(query):
+    with _search["lock"]:
+        if _search["n"] >= SEARCH_MAX:
+            return []
+        wait = 1.1 - (time.time() - _search["last"])
+        if wait > 0:
+            time.sleep(wait)
+        _search["n"] += 1
+        _search["last"] = time.time()
+    try:
+        body = common.get("https://api.search.brave.com/res/v1/web/search", {"q": query, "count": 8, "safesearch": "off"}, timeout=30, tries=2)
+    except Exception:
+        return []
+    return [(r.get("url") or "", (r.get("title") or "") + " " + (r.get("description") or "")) for r in json.loads(body).get("web", {}).get("results", [])]
+
+
+def country_names(iso):
+    if not CCTLD:
+        for r in csv.DictReader(open(ROOT / "config" / "countries.csv", encoding="utf-8")):
+            CCTLD[r["iso3"]] = (r["iso2"].lower(), [norm(r["name"])] + [norm(a) for a in r["aliases"].split(";") if a])
+    return CCTLD.get(iso, ("", []))
+
+
+def confirms(item, url, text, res):
+    """The website itself must confirm the entry: all distinctive words of the name + the country."""
+    words = [w for w in sfbuild.core_t(item["n"]) if len(w) >= 3]
+    if not words:
+        return False
+    hay = norm(" ".join([text or "", res.get("title") or "", res.get("desc") or "", urllib.parse.urlsplit(url).netloc.replace(".", " ").replace("-", " ")]))
+    # a call sign / short name may be glued into the domain (wusb -> wusb.fm): compare without spaces too
+    flat = hay.replace(" ", "")
+    if not all(w in hay or w in flat for w in words):
+        return False
+    iso2, names = country_names(item["c"])
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    if iso2 and (host.endswith("." + iso2) or ("." + iso2 + ".") in host):
+        return True
+    page = norm((res.get("title") or "") + " " + (res.get("desc") or "") + " " + (res.get("about") or "") + " " + (res.get("home_text") or "") + " " + (text or ""))
+    return any(n and n in page for n in names)
+
+
+def search_lookup(item):
+    """-> confirmed website or None"""
+    if not BRAVE:
+        return None
+    _, names = country_names(item["c"])
+    q = f'{item["n"][:80]} {names[0] if names else ""}'.strip()
+    seen = set()
+    for url, text in brave(q)[:6]:
+        u = url.lower()
+        if not url.startswith("http") or any(b in u for b in NOT_SITE):
+            continue
+        site = urllib.parse.urlsplit(url)
+        origin = f"{site.scheme}://{site.netloc}/"
+        if origin in seen:
+            continue
+        seen.add(origin)
+        _, res = wc.check({"i": item["i"], "w": origin})
+        if res.get("status") == "ok" and confirms(item, origin, text, res):
+            return origin
+    return None
+
+
 def topics_from_site(name, res, matcher):
     texts = {"descriptions": [x for x in (res.get("desc"), res.get("title")) if x],
              "abouts": [("website About page", res["about"])] if res.get("about") else [],
@@ -156,9 +271,12 @@ def topics_from_site(name, res, matcher):
 
 
 def enrich_one(item, lang_by_qid, matcher, iso1):
-    out = {"ck": date.today().isoformat()}
-    found = wikidata_lookup(item, lang_by_qid)
-    site = found.get("w")
+    out = {"ck": date.today().isoformat(), "v": 2}
+    site = local_lookup(item)
+    found = {} if site else wikidata_lookup(item, lang_by_qid)
+    site = site or found.get("w")
+    if not site:
+        site = search_lookup(item)
     if found.get("l"):
         out["l"], out["le"] = found["l"], None
     if site:
@@ -202,7 +320,9 @@ def main():
     path = DATA / "partners-enrich.enc.json"
     done = decrypt(json.load(open(path)), pw)["e"] if path.exists() else {}
     cutoff = (date.today() - timedelta(days=RECHECK_DAYS)).isoformat()
-    todo = [i for i in items if i["i"] not in done or done[i["i"]].get("ck", "") < cutoff]
+    # entries done by an older version of this script without a website are tried again with the new steps
+    todo = [i for i in items if i["i"] not in done or done[i["i"]].get("ck", "") < cutoff
+            or (done[i["i"]].get("v", 1) < 2 and not done[i["i"]].get("w"))]
     print(f"{len(items)} entries, {len(todo)} to do, {len(done)} already done")
     matcher = Matcher(auto_kind=None)
     iso1 = {r["iso639_1"]: r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8")) if r["iso639_1"]}
