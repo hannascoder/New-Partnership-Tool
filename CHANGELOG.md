@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-08 (j): more areas, all permanent missions, everything runs by itself
+- `config/other_partners.yaml` has a list `classes`: every area found in Wikidata by class name is one line there (hotel chains, railway, airport operators, cruise lines, bus companies, telecom / cable TV operators, national libraries / museums, UN Information Centres). A new area = one block there + one line in `config/salesforce_areas.yaml`.
+- A permanent mission is added for every UN member state that has none in Salesforce yet (no website check; source = the member-state list).
+- `other-partners.yml` and `salesforce-enrich.yml` now also run on `main` and every 2 months by themselves: the result is committed to `main` and goes live without anyone.
+
+## 2026-12-08 (i): hotel chains and railway companies on "Other partners"
+- New areas **Hotel chain** and **Railway company**. Sources: Wikidata (hotel chains / railway companies with website, not dissolved, at least 10 / 8 language editions; the 2 best known per country; `config/other_partners.yaml`) plus 16 hotel and 22 rail names in the curated list. Because there is only one source, the website must also name the organisation.
+
 ## 2026-12-08 (h): new potential partners on "Other partners" (airlines, universities, platforms)
 - New workflow `.github/workflows/other-partners.yml` (also every 2 months by itself) with `pipeline/other/fetch.py` + `make_new.py` and settings in `config/other_partners.yaml`. Sources: OpenFlights + Wikidata (airlines: both must agree on the IATA code, website, not dissolved), Wikidata + Hipo university list (universities: >= 8,000 students, the biggest 3 per country), a short curated list (in-flight entertainment, streaming / podcast platforms, outdoor networks). Every entry needs a working website; anything already in Salesforce or in the media / NGO lists is left out. Result: `site/data/partners-new.json`.
 - Page "Other partners": new cards (badge "New potential partner" with source and check date), website, e-mail, contact page, button "Send mail" (new template `other` in `config/email_templates.yaml`), filter buttons "In Salesforce" / "New potential partner". New areas: In-flight entertainment, Streaming / audio / podcast, Public screens / outdoor / transport.

@@ -5,8 +5,10 @@
 name: Salesforce enrich
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "43 3 8 */2 *"   # every 2 months by itself (entries are re-checked after 90 days); runs on main, result goes live without anyone
   push:
-    branches: ["claude/serene-hawking-7w7z5u"]
+    branches: ["main", "claude/serene-hawking-7w7z5u"]
     paths: ["pipeline/salesforce/enrich.py", ".github/workflows/salesforce-enrich.yml", "site/data/partners-extra.json"]
 permissions:
   contents: write

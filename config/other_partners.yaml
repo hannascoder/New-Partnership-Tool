@@ -11,6 +11,20 @@ universities:
   top_per_country: 3
   exclude_name: 'seminary|bible|theolog|divinity|yeshiva|madrasa|conservatory|military|police|naval'
 
+# Areas found in Wikidata by CLASS NAME (searched by English label, so no Q-numbers can be wrong): items that are an instance of a class
+# with one of the labels, with a website, not dissolved, at least min_sitelinks language editions (= well known); the top_per_country best
+# known per country. One source only, so the website must also name the organisation (website check). Add an area = add a block here
+# + an area in config/salesforce_areas.yaml.
+classes:
+  - {key: hotels, area: hotel, labels: ["hotel chain", "hotel brand", "hospitality company"], min_sitelinks: 10, top_per_country: 2}
+  - {key: rail, area: rail, labels: ["railway company", "railway undertaking", "train operating company", "rail transport company", "rail operator"], min_sitelinks: 8, top_per_country: 2}
+  - {key: airports, area: airport, labels: ["airport operator", "airport operating company", "airport authority"], min_sitelinks: 5, top_per_country: 2}
+  - {key: cruise, area: cruise, labels: ["cruise line", "cruise company"], min_sitelinks: 5, top_per_country: 3}
+  - {key: bus, area: bus, labels: ["bus company", "coach company", "bus operator", "intercity bus company"], min_sitelinks: 6, top_per_country: 2}
+  - {key: telecom, area: telecom, labels: ["cable television company", "mobile network operator", "telecommunications company", "internet service provider", "IPTV provider"], min_sitelinks: 8, top_per_country: 3}
+  - {key: culture, area: culture, labels: ["national library", "national museum", "public library system"], min_sitelinks: 8, top_per_country: 2}
+  - {key: unic, area: un_office, labels: ["United Nations Information Centre"], min_sitelinks: 1, top_per_country: 5}
+
 # Short curated lists (written by hand from general knowledge; every entry is checked by the website check and
 # dropped when the website does not answer or does not name the organisation). a = area id of config/salesforce_areas.yaml.
 seeds:
@@ -54,3 +68,43 @@ seeds:
   - {n: "Clear Channel Outdoor", c: USA, w: "https://www.clearchanneloutdoor.com", a: transport}
   - {n: "Ocean Outdoor", c: GBR, w: "https://www.oceanoutdoor.com", a: transport}
   - {n: "Global Media & Entertainment", c: GBR, w: "https://global.com", a: transport}
+  # --- hotel chains (added 08.12.2026)
+  - {n: "Marriott International", c: USA, w: "https://www.marriott.com", a: hotel}
+  - {n: "Hilton", c: USA, w: "https://www.hilton.com", a: hotel}
+  - {n: "Accor", c: FRA, w: "https://group.accor.com", a: hotel}
+  - {n: "IHG Hotels & Resorts", c: GBR, w: "https://www.ihg.com", a: hotel}
+  - {n: "Hyatt", c: USA, w: "https://www.hyatt.com", a: hotel}
+  - {n: "Radisson Hotel Group", c: BEL, w: "https://www.radissonhotels.com", a: hotel}
+  - {n: "Wyndham Hotels & Resorts", c: USA, w: "https://www.wyndhamhotels.com", a: hotel}
+  - {n: "Four Seasons", c: CAN, w: "https://www.fourseasons.com", a: hotel}
+  - {n: "Shangri-La Group", c: HKG, w: "https://www.shangri-la.com", a: hotel}
+  - {n: "Meliá Hotels International", c: ESP, w: "https://www.melia.com", a: hotel}
+  - {n: "Kempinski", c: CHE, w: "https://www.kempinski.com", a: hotel}
+  - {n: "Jumeirah", c: ARE, w: "https://www.jumeirah.com", a: hotel}
+  - {n: "Taj Hotels", c: IND, w: "https://www.tajhotels.com", a: hotel}
+  - {n: "Minor Hotels", c: THA, w: "https://www.minorhotels.com", a: hotel}
+  - {n: "Banyan Tree", c: SGP, w: "https://www.banyantree.com", a: hotel}
+  - {n: "Louvre Hotels Group", c: FRA, w: "https://www.louvrehotels.com", a: hotel}
+  # --- railway companies
+  - {n: "Deutsche Bahn", c: DEU, w: "https://www.deutschebahn.com", a: rail}
+  - {n: "SNCF", c: FRA, w: "https://www.sncf.com", a: rail}
+  - {n: "Trenitalia", c: ITA, w: "https://www.trenitalia.com", a: rail}
+  - {n: "Renfe", c: ESP, w: "https://www.renfe.com", a: rail}
+  - {n: "SBB CFF FFS", c: CHE, w: "https://www.sbb.ch", a: rail}
+  - {n: "ÖBB", c: AUT, w: "https://www.oebb.at", a: rail}
+  - {n: "NS Dutch Railways", c: NLD, w: "https://www.ns.nl", a: rail}
+  - {n: "Eurostar", c: GBR, w: "https://www.eurostar.com", a: rail}
+  - {n: "Amtrak", c: USA, w: "https://www.amtrak.com", a: rail}
+  - {n: "VIA Rail Canada", c: CAN, w: "https://www.viarail.ca", a: rail}
+  - {n: "Indian Railways", c: IND, w: "https://indianrailways.gov.in", a: rail}
+  - {n: "JR East", c: JPN, w: "https://www.jreast.co.jp", a: rail}
+  - {n: "Korail", c: KOR, w: "https://www.korail.com", a: rail}
+  - {n: "China Railway", c: CHN, w: "https://www.12306.cn", a: rail}
+  - {n: "SJ", c: SWE, w: "https://www.sj.se", a: rail}
+  - {n: "VR Group", c: FIN, w: "https://www.vr.fi", a: rail}
+  - {n: "PKP Intercity", c: POL, w: "https://www.intercity.pl", a: rail}
+  - {n: "PRASA", c: ZAF, w: "https://www.prasa.com", a: rail}
+  - {n: "Egyptian National Railways", c: EGY, w: "https://www.enr.gov.eg", a: rail}
+  - {n: "TCDD Taşımacılık", c: TUR, w: "https://www.tcddtasimacilik.gov.tr", a: rail}
+  - {n: "Russian Railways", c: RUS, w: "https://www.rzd.ru", a: rail}
+  - {n: "MTR Corporation", c: HKG, w: "https://www.mtr.com.hk", a: rail}

@@ -124,6 +124,24 @@ def build_candidates(cn, iso2to3):
         for name, (st, w) in sorted(d.items(), key=lambda kv: -kv[1][0])[: uc["top_per_country"]]:
             out.append({"n": name, "c": iso, "w": w, "a": "university", "src": "Wikidata + Hipo university list", "strong": 1}); n += 1
     stats["universities"] = n
+    # --- hotel chains and railway companies: Wikidata only (the website check must name them), the best known few per country
+    for cl in CFG["classes"]:
+        per, n = {}, 0
+        for r in load("wd_" + cl["key"] + ".json"):
+            if r.get("end") or not r.get("web") or not r.get("iso3"):
+                continue
+            try:
+                sl = int(r["sl"])
+            except (KeyError, ValueError):
+                continue
+            if sl >= cl["min_sitelinks"]:
+                per.setdefault(r["iso3"], {})[r["itemLabel"]] = (sl, r["web"])
+        for iso, d in per.items():
+            for name, (sl, w) in sorted(d.items(), key=lambda kv: -kv[1][0])[: cl["top_per_country"]]:
+                if re.fullmatch(r"Q\d+", name):
+                    continue
+                out.append({"n": name, "c": iso, "w": w, "a": cl["area"], "src": "Wikidata (website checked)", "strong": 0}); n += 1
+        stats[cl["key"]] = n
     # --- curated seeds
     for s in CFG["seeds"]:
         out.append({"n": s["n"], "c": s["c"], "w": s["w"], "a": s["a"], "src": "Curated list (website checked)", "strong": 0})
@@ -212,6 +230,16 @@ def main():
         else:
             it["l"] = [l for l in langs.get(c["c"], []) if l in lang_codes]; it["le"] = 1
         items.append(it)
+    # permanent missions: one for every UN member state that has none in Salesforce yet (no website check: the list of member states is the source)
+    have = {x["c"] for x in json.load(open(DATA / "partners-other.json"))["items"] if x["a"] == "mission"}
+    nm = 0
+    for r in csv.DictReader(open(ROOT / "config" / "countries.csv", encoding="utf-8")):
+        if r["status"] == "member" and r["iso3"] not in have:
+            name = f"Permanent Mission of {r['name']} to the United Nations"
+            items.append({"i": nid(name, r["iso3"]), "n": name, "a": "mission", "c": r["iso3"], "src": "UN member states (config/countries.csv)",
+                          "l": [l for l in langs.get(r["iso3"], []) if l in lang_codes], "le": 1})
+            nm += 1
+    print(nm, "permanent missions added for member states without one in Salesforce")
     items.sort(key=lambda x: (x["a"], x["n"].lower()))
     DATA.joinpath("partners-new.json").write_text(json.dumps({"built": date.today().isoformat(), "items": items}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import collections
