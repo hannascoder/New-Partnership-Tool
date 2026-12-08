@@ -231,6 +231,14 @@ def confirms(item, url, text, res):
     return any(n and n in page for n in names)
 
 
+def soft_confirms(item, res):
+    """Safety net for websites found by hand: at least one distinctive word of the name must appear on the site."""
+    words = [w for w in sfbuild.core_t(item["n"]) if len(w) >= 4] or [w for w in sfbuild.core_t(item["n"]) if len(w) >= 2]
+    hay = norm(" ".join([res.get("title") or "", res.get("desc") or "", res.get("home_text") or "", res.get("about") or "", res.get("final_url") or ""]))
+    flat = hay.replace(" ", "")
+    return not words or any(w in hay or w in flat for w in words)
+
+
 def search_lookup(item):
     """-> confirmed website or None"""
     if not BRAVE:
@@ -289,6 +297,9 @@ def enrich_one(item, lang_by_qid, matcher, iso1):
         out["l"], out["le"] = found["l"], None
     if site:
         _, res = wc.check({"i": item["i"], "w": site})
+        if res.get("status") == "ok" and seed.get("w") and not soft_confirms(item, res):
+            out["seed_rejected"] = 1  # the website found by hand does not mention the name at all: not attached (checked again in 90 days)
+            return out
         if res.get("status") == "ok":
             out["w"] = res.get("final_url") or site
             out["sz"] = 4  # a website is known: "Mini" instead of "Micro (name only)"

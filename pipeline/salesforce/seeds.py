@@ -74,6 +74,9 @@ def main():
                 if r.get("id") not in valid:
                     skipped += 1
                     continue
+                if any(x in (r.get("evidence") or "").lower() for x in ("search failed", "not searched", "budget")):
+                    skipped += 1  # not searched (tool failed / budget used up): must be searched again, so it is not stored
+                    continue
                 url = (r.get("url") or "").strip()
                 if r.get("confidence") in ("certain", "probable") and url.startswith("http"):
                     seeds[r["id"]] = {"w": url, "q": r["confidence"], "d": date.today().isoformat(), "e": (r.get("evidence") or "")[:200]}
