@@ -276,6 +276,8 @@ SEEDS = {}
 def enrich_one(item, lang_by_qid, matcher, iso1):
     out = {"ck": date.today().isoformat(), "v": 2}
     seed = SEEDS.get(item["i"]) or {}
+    if seed.get("q") != "certain":
+        seed = {}  # "probable" sites wait for the owner's check (Excel), only "certain" ones are used
     if seed.get("w"):
         out["seeded"] = 1
     site = seed.get("w") or local_lookup(item)  # a website found by the guided web search (seeds.py) comes first
@@ -331,7 +333,7 @@ def main():
     # entries done by an older version of this script without a website are tried again with the new steps
     todo = [i for i in items if i["i"] not in done or done[i["i"]].get("ck", "") < cutoff
             or (done[i["i"]].get("v", 1) < 2 and not done[i["i"]].get("w"))
-            or (SEEDS.get(i["i"], {}).get("w") and not done[i["i"]].get("w") and not done[i["i"]].get("seeded"))]
+            or (SEEDS.get(i["i"], {}).get("q") == "certain" and not done[i["i"]].get("w") and not done[i["i"]].get("seeded"))]
     print(f"{len(items)} entries, {len(todo)} to do, {len(done)} already done")
     matcher = Matcher(auto_kind=None)
     iso1 = {r["iso639_1"]: r["code"] for r in csv.DictReader(open(ROOT / "config" / "languages.csv", encoding="utf-8")) if r["iso639_1"]}
