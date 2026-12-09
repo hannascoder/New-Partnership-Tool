@@ -356,7 +356,8 @@ size_tier:
 
 # Established outlets (owner, 08.12.2026): many tiny outlets are random, advertising-like or undocumented.
 # An outlet is NOT established (flag `ne`, hidden by the box "Only established outlets") when its name has a
-# spam word, its website is gone or taken over, it is "Mini"/"Micro" (one source, nothing verified), or it is
+# spam word, its website is gone or taken over, it is "Micro" (only a name) or "Mini" without an own website
+# (a platform page such as Google Play does not count), or it is
 # "Small" without ANY sign of life: 2+ sources, a network membership, an article in the last `recent_months`,
 # or an own website (not a platform page; NOT social media: owner 09.12.2026). Well-known and Mid-size outlets always count (unless spam / dead website).
 established:

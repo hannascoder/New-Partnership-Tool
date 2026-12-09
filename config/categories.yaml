@@ -356,7 +356,7 @@ checkboxes:
   # owner, 08.12.2026: tiny, advertising-like or undocumented outlets are hidden (rules.yaml `established`)
   - id: only_established
     label: Only established outlets (hide tiny, undocumented and spam-like ones)
-    description: "Hides outlets with only one source and no sign of life (no recent article, no own website, no network membership), advertising-like names and dead websites. Well-known and mid-size outlets always stay. Untick to see everything."
+    description: "Hides outlets that are only a name (no website) and small outlets with one source and no sign of life (no recent article, no own website, no network membership), advertising-like names and dead websites. Well-known and mid-size outlets always stay. Untick to see everything."
     default: true
   # "Has social media" removed 14.11.2026: the same as Channel "Social media".
   - id: has_public_contact

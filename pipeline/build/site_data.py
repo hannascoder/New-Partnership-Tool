@@ -507,8 +507,10 @@ def main():
             return True
         if e["sz"] <= est.get("always_up_to_tier", 2):
             return False
-        if e["sz"] >= 4:
-            return True
+        if e["sz"] >= 5:
+            return True          # Micro: only a name, no website
+        if e["sz"] == 4:
+            return not own_site(e)   # Mini: counts when it has an own website (owner 09.12.2026)
         return not (len(e.get("s") or []) >= est.get("min_sources", 2) or e.get("nw") or (e.get("lp") or "") >= cutoff
                     or own_site(e))
     if est.get("enabled", True):
