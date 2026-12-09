@@ -1,5 +1,5 @@
 /* Page "Other partners" (owner 08.12.2026): Salesforce accounts that fit neither the media page nor the NGO page.
-   Data: data/partners-other.enc.json, ENCRYPTED; assets/partners.js decrypts it in the browser (window.PF_SF_OTHER).
+   Data: data/partners-other.json (public); assets/partners.js loads it (window.PF_SF_OTHER) together with sf-details.json.
    Area names: data/other-areas.json (from config/salesforce_areas.yaml). Country, region, language: data/config.json. */
 (function () {
   "use strict";
@@ -53,6 +53,18 @@
     $("otLang").innerHTML = `<option value="">All languages</option>` + langs.map((l) => `<option value="${l}">${esc(lName[l] || l)}</option>`).join("");
   }
 
+  function sfBlock(o) {
+    const x = o.x; if (!x || !o.sf) return "";
+    const bits = [];
+    if (x.sv && x.sv.length) bits.push(`<b>Uses:</b> ${esc(x.sv.join(", "))}${x.dm && x.dm.length ? ` (via ${esc(x.dm.join(", "))})` : ""}`);
+    if (x.loa || x.sg || x.ex) bits.push(`<b>Agreement:</b> ${x.loa ? "letter signed" : "no letter"}${x.sg ? ", signed " + esc(x.sg) : ""}${x.ex ? ", expires " + esc(x.ex) : ""}`);
+    if (x.act) bits.push(`<b>Last contact:</b> ${esc(x.act.last)} (${x.act.n} entries, last: ${esc(x.act.subj)})`);
+    if (x.opp) bits.push(`<b>Deal:</b> ${esc(x.opp[0])} (${esc(x.opp[1])})`);
+    if (x.ci || x.ph) bits.push([x.ci ? "<b>City:</b> " + esc(x.ci) : "", x.ph ? "<b>Phone:</b> " + esc(x.ph) : ""].filter(Boolean).join(" · "));
+    const ct = (x.ct || []).filter((p) => p.n !== "placeholder").map((p) => `<li>${esc(p.n || "(no name)")}${p.t ? ", " + esc(p.t) : ""}${p.s ? ` <span class="pending">(${esc(p.s)})</span>` : ""}${p.e ? ` · <a href="mailto:${esc(p.e)}">${esc(p.e)}</a>` : p.oo ? " · opted out of e-mail" : ""}${p.p ? " · " + esc(p.p) : ""}</li>`).join("");
+    if (!bits.length && !ct) return "";
+    return `<div class="sfblock"><b>From Salesforce</b>${bits.map((b) => `<div>${b}</div>`).join("")}${ct ? `<details class="sfct"><summary>Contact persons</summary><ul>${ct}</ul></details>` : ""}</div>`;
+  }
   function card(o) {
     const c = cName[o.c], reg = regionOf(o.c);
     const lang = (o.l || []).map((l) => lName[l] || l).join(", ");
@@ -69,6 +81,7 @@
       ${web || contact ? `<p class="ot-line">${web ? `<span class="lbl">Website:</span> ${web}` : ""}${web && contact ? " · " : ""}${contact ? `<span class="lbl">Contact:</span> ${contact}` : ""}</p>` : ""}
       ${o.src && !o.sf ? `<p class="ot-line ot-note">Source: ${esc(o.src)}${o.ck ? " · checked " + esc(o.ck) : ""}</p>` : ""}
       ${o.note ? `<p class="ot-line ot-note">${esc(o.note)}</p>` : ""}
+      ${sfBlock(o)}
       ${mail ? `<p class="ot-line">${mail}</p>` : ""}</li>`;
   }
 

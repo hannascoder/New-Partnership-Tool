@@ -55,13 +55,34 @@ type_map:
   Ethical Influencer: private_sector
   Public Sector: government
 
+# Salesforce data export (09.12.2026): field Account_Type__c (several values possible, first one that is listed here wins) and Industry (leads, accounts)
+account_type_map:
+  Radio: media
+  TV: media
+  Digital News: media
+  Academia: university
+  Airline: airline
+  VOD: streaming
+  CSP: distributor
+industry_map:
+  Media: media
+  Radio: media
+  TV: media
+  Entertainment: media
+  Digital Platform: streaming
+  "Streaming (VOD, SVOD etc.)": streaming
+  Education: university
+  Transportation: transport
+  Government: government
+
 # for accounts whose type is empty, "Other" or something that is not a type (a region, "digital", "TV" ...). First match wins.
 name_rules:
   - {to: mission, regex: '\bmission\b|permanent representative'}
   - {to: media, regex: 'radio|rádio|\btv\b|televis|\bfm\b|\d{2,3}[.,]\d\s*fm|news|noticias|notícias|broadcast|emisora|rundfunk|diffusion|difusao|difusión|stereo|estéreo'}
   - {to: airline, regex: 'airlines?\b|airways|\bair\b|aviation|\bjet|flyer|aeroline|aerolínea'}
   - {to: university, regex: 'universit|universidad|college|school|schule|academy|akademi|institute of technology|\bmit\b'}
-  - {to: ngo, regex: '(?-i:\bUNA\b)|united nations association'}
   - {to: government, regex: 'ministry|ministerio|government|gobierno|department|commission|comisi|parliament|embassy|consulate|municipal|city of|library'}
+  - {to: ngo, regex: '(?-i:\bUNA\b)|united nations association'}
+  - {to: "@maps"}   # here the export's account type / industry decide (see account_type_map, industry_map), then the rules below
   - {to: ngo, regex: 'foundation|fundaci|association|asociaci|associa|organi[sz]ation|organizaci|institute|instituto|\bngo\b|\bong\b|charity|council|society|church|iglesia|network of|federation|union\b|alliance|coalition|volunteer'}
   - {to: media, regex: 'press|prensa|diario|times|journal|daily|tribune|herald|media|canal|rtv|channel|magazin|revista|gazette|cadena|voz\b|voice|agency|agencia|agence|express|observer|podcast|stream|film|video|vision|visión|production|studio|(?-i:\b[KWXY][A-Z]{2,3}\b)'}

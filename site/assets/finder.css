@@ -266,3 +266,7 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .sfrow select, .sfrow input { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--r-sm); background: var(--surface); color: var(--ink); }
 .sfrow .sfmsg { color: var(--muted); }
 .fgroup[hidden] { display: none; }
+.sfblock { background: #FFF9E6; border: 1px solid #F0DFA0; border-radius: var(--r-sm); padding: 6px 10px; margin: 6px 0; font-size: 13px; }
+.sfblock > b { display: block; color: #6B4E00; margin-bottom: 2px; }
+.sfct ul { margin: 4px 0 0; padding-left: 18px; }
+.sf-prod { font: inherit; font-size: 13px; padding: 4px 8px; border: 1px solid var(--border); border-radius: var(--r-pill); background: var(--surface); color: var(--ink); max-width: 100%; }

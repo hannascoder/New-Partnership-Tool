@@ -295,7 +295,7 @@ def enrich_one(item, lang_by_qid, matcher, iso1):
         out["l"], out["le"] = found["l"], None
     if site:
         _, res = wc.check({"i": item["i"], "w": site})
-        if res.get("status") == "ok" and seed.get("w") and not soft_confirms(item, res):
+        if res.get("status") == "ok" and seed.get("w") and seed.get("src") != "sf" and not soft_confirms(item, res):   # a website from Salesforce itself is trusted
             out["seed_rejected"] = 1  # the website found by hand does not mention the name at all: not attached (checked again in 90 days)
             return out
         if res.get("status") == "ok":

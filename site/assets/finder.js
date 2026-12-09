@@ -13,7 +13,7 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "" };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "" };
   const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
   /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
   let SF = window.PF_SF || null;
@@ -30,7 +30,20 @@
       ALL.push(...expand(mine, CFG.codes || {}));
       extrasDone = true;
     }
-    ALL.forEach((o) => { const v = SF[o.i]; if (v && v[2] && o.n !== v[1]) { o.n = v[1]; o._q = o._k = null; } });
+    ALL.forEach((o) => { const v = SF[o.i]; if (v && v[2] && o.n !== v[1]) { o.n = v[1]; o._q = o._k = null; } if (v && window.PF_SF_APPLY) window.PF_SF_APPLY(o, false); });
+  }
+  /* "Salesforce" part of a card: products they use, agreement, last contact, contact persons (owner 09.12.2026, public) */
+  const sfProducts = () => [...new Set(ALL.flatMap((o) => (o.x && o.x.sv) || []))].sort();
+  function sfBlock(o) {
+    const x = o.x; if (!x || !sfOf(o)) return "";
+    const bits = [];
+    if (x.sv && x.sv.length) bits.push(`<b>Uses:</b> ${esc(x.sv.join(", "))}${x.dm && x.dm.length ? ` (via ${esc(x.dm.join(", "))})` : ""}`);
+    if (x.loa || x.sg || x.ex) bits.push(`<b>Agreement:</b> ${x.loa ? "letter signed" : "no letter"}${x.sg ? ", signed " + esc(x.sg) : ""}${x.ex ? ", expires " + esc(x.ex) : ""}`);
+    if (x.act) bits.push(`<b>Last contact:</b> ${esc(x.act.last)} (${x.act.n} entries, last: ${esc(x.act.subj)})`);
+    if (x.opp) bits.push(`<b>Deal:</b> ${esc(x.opp[0])} (${esc(x.opp[1])})`);
+    if (x.ci || x.ph) bits.push([x.ci ? "<b>City:</b> " + esc(x.ci) : "", x.ph ? "<b>Phone:</b> " + esc(x.ph) : ""].filter(Boolean).join(" · "));
+    const ct = (x.ct || []).filter((p) => p.n !== "placeholder").map((p) => `<li>${esc(p.n || "(no name)")}${p.t ? ", " + esc(p.t) : ""}${p.s ? ` <span class="pending">(${esc(p.s)})</span>` : ""}${p.e ? ` · <a href="mailto:${esc(p.e)}">${esc(p.e)}</a>` : p.oo ? " · opted out of e-mail" : ""}${p.p ? " · " + esc(p.p) : ""}</li>`).join("");
+    return `<div class="row sfblock"><b>From Salesforce</b>${bits.map((b) => `<div>${b}</div>`).join("")}${ct ? `<details class="sfct"><summary>Contact persons (${x.ct.length})</summary><ul>${ct}</ul></details>` : ""}</div>`;
   }
   /* button "In Salesforce" in the filter "Member of" (owner 08.12.2026): shows only what is in Salesforce; same as the Salesforce select */
   function sfChip() {
@@ -42,6 +55,14 @@
       b.title = "Show only organisations that are in Salesforce (matched by name and country)";
       b.addEventListener("click", () => { S.sf = S.sf === "any" ? "" : "any"; const sel = $("sf-filter"); if (sel) sel.value = S.sf; b.setAttribute("aria-pressed", S.sf === "any"); apply(); });
       box.prepend(b);
+      const a = document.createElement("button"); a.type = "button"; a.id = "sfLoa"; a.className = "chip chip-sf"; a.title = "Only organisations with a signed letter of agreement (Salesforce)";
+      a.innerHTML = `Agreement signed <span class="sdg">${ALL.filter((o) => o.x && o.x.loa).length}</span>`; a.setAttribute("aria-pressed", !!S.loa);
+      a.addEventListener("click", () => { S.loa = !S.loa; a.setAttribute("aria-pressed", S.loa); apply(); });
+      b.after(a);
+      const sel = document.createElement("select"); sel.id = "sfProd"; sel.className = "sf-prod"; sel.title = "Only organisations that already use this UN product (Salesforce)";
+      sel.innerHTML = `<option value="">UN product used: any</option>` + sfProducts().map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
+      sel.addEventListener("change", () => { S.prod = sel.value; apply(); });
+      a.after(sel);
       if ($("sfGroup")) $("sfGroup").hidden = false;
     }
     b.innerHTML = `In Salesforce <span class="sdg">${ALL.filter((o) => sfOf(o)).length}</span>`;
@@ -583,6 +604,8 @@
       T.push(["q", (o) => { const h = o._q || (o._q = fold(o.n + " " + (o.a || []).join(" ") + " " + (o.w || ""))); return words.every((w) => h.includes(w)); }]);
       if (S.qAll) return T;  // "search all": the name alone decides
     }
+    if (S.loa) T.push(["loa", (o) => !!(o.x && o.x.loa)]);
+    if (S.prod) T.push(["prod", (o) => !!(o.x && (o.x.sv || []).includes(S.prod))]);
     if (S.sf && SF) T.push(["sf", (o) => { const v = sfOf(o); return S.sf === "none" ? !v : S.sf === "any" ? !!v : !!v && v[0] === S.sf; }]);
     if (S.recentOnly && RECENT.size) T.push(["recent", (o) => RECENT.has(o.i)]);
     if (MODE === "ngo") {
@@ -758,6 +781,7 @@
       ${o.ww ? `<p class="row warn">⚠ Website may no longer belong to this outlet: ${esc(o.ww)}</p>` : ""}
       ${site || contact ? `<p class="row">${site ? `<b>Website:</b> ${site}${o.wd ? ' <span class="warn">(the web address no longer answers: the website may be closed)</span>' : o.wb ? ' <span class="pending">(the website blocks our automatic check: it exists, but we could not read it)</span>' : o.wu ? ' <span class="pending">(our last automatic check could not read the website)</span>' : ""}` : ""}${site && contact ? " · " : ""}${contact ? `<b>Contact:</b> ${contact}` : ""}</p>` : ""}
       ${recentRow}
+      ${sfBlock(o)}
       ${o._m && o._m.length ? `<span class="matches">Matches: ${esc(o._m.map(([k2, id, s]) => lab(k2 === "tp" ? C.topics : k2 === "au" ? C.audience : C.un_profile, id) + (k2 === "tp" && strengthOf(id, s) ? ` (${strengthOf(id, s)})` : "")).join(", "))}</span>` : ""}
       <div class="card-foot">${o.em && !o.ww ? `<button type="button" class="btn-quiet mail-btn" data-mail="${esc(o.i)}">✉ Send mail</button>` : o.cp && !o.ww ? `<a class="btn-quiet mail-btn" href="${esc(o.cp)}" target="_blank" rel="noopener">Open contact page ↗</a>` : ""}<label class="export-check"><input type="checkbox" class="export-box" data-id="${esc(o.i)}" ${inList ? "checked" : ""}> Export</label>
       <details class="more-info"><summary>Details and reasons</summary>${details}</details></div></li>`;
