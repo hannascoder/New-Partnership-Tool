@@ -1,6 +1,6 @@
 # Coverage: how complete is the information? (step 5)
 
-69,541 outlets shown on the website, 195 countries. Data date: 2026-12-08.
+69,541 outlets shown on the website, 195 countries. Data date: 2026-12-09.
 
 Share of outlets that have this information. A filter only finds outlets with a value
 (soft filters like topics never hide anyone; "Also show outlets without this information" helps for the others).
@@ -22,7 +22,7 @@ Share of outlets that have this information. A filter only finds outlets with a 
 | Social media | **51 %** (35,792) | 40 % | 57 % | 40 % | 52 % | 46 % |
 | Website | **83 %** (58,022) | 81 % | 85 % | 82 % | 83 % | 76 % |
 | Website checked and answered | **63 %** (43,800) | 57 % | 64 % | 57 % | 67 % | 59 % |
-| Active (article in the last 3 months) | **24 %** (16,794) | 23 % | 27 % | 14 % | 27 % | 17 % |
+| Active (article in the last 3 months) | **24 %** (16,775) | 23 % | 27 % | 14 % | 27 % | 17 % |
 | Verified (2+ sources) | **20 %** (13,806) | 14 % | 21 % | 19 % | 20 % | 17 % |
 
 Outlets per region: Africa 5,476 · Americas 32,654 · Asia 11,339 · Europe 18,351 · Oceania 1,721

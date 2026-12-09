@@ -1,6 +1,6 @@
 # NGOs (phase 2)
 
-Built 2026-12-08. Sources: ecosoc 14565, global_compact 2331, wikidata_ngo 58214, un_geneva 1473, iati 1344
+Built 2026-12-09. Sources: ecosoc 14565, global_compact 2331, wikidata_ngo 58214, un_geneva 1473, iati 1344
 
 **18,597 NGOs** shown on the NGO page, 3,372 not shown (reports/ngos_excluded.md).
 
