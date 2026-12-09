@@ -270,3 +270,10 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .sfblock > b { display: block; color: #6B4E00; margin-bottom: 2px; }
 .sfct ul { margin: 4px 0 0; padding-left: 18px; }
 .sf-prod { font: inherit; font-size: 13px; padding: 4px 8px; border: 1px solid var(--border); border-radius: var(--r-pill); background: var(--surface); color: var(--ink); max-width: 100%; }
+
+/* Salesforce category (owner 09.12.2026): colour comes from config/salesforce_categories.yaml via --sfc */
+.badge.sf[class*="sf-"] { border-color: var(--sfc, currentColor); color: var(--sfc, inherit); }
+.chip-sfcat { border-left: 5px solid var(--sfc, #999); }
+#sfGroup .sublabel { margin: 8px 0 4px; }
+#sfGroup .sf-prod { margin-top: 6px; max-width: 100%; }
+.chips > .sublabel { flex-basis: 100%; width: 100%; }

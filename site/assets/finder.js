@@ -13,12 +13,18 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "" };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "", sfcat: new Set() };
   const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
   /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
   let SF = window.PF_SF || null;
   const sfOf = (o) => (SF && SF[o.i]) || null;
+  const sfExport = (o) => (sfOf(o) ? sfCatLabel(sfCat(o)) + " (" + sfStatus(o) + ")" : "");
   const sfStatus = (o) => (sfOf(o) ? sfOf(o)[0] : "");
+  /* Salesforce category (owner 09.12.2026; rules in config/salesforce_categories.yaml, calculated in assets/partners.js) */
+  const sfCat = (o) => (window.PF_SFCAT ? window.PF_SFCAT.of(o) : sfOf(o) ? "current" : "none");
+  const sfCatLabel = (id) => (window.PF_SFCAT ? window.PF_SFCAT.label(id) : id);
+  const sfBadge = (o) => { const v = sfOf(o); if (!v) return ""; const c = sfCat(o), P = window.PF_SFCAT, x = o.x || {};
+    return `<span class="badge sf sf-${esc(c)}"${P ? ` style="--sfc:${esc(P.color(c))}"` : ""} title="${esc("In Salesforce: " + v[1] + " · Status: " + v[0] + (x.act ? " · last contact " + x.act.last : "") + (x.ex ? " · agreement expires " + x.ex : "") + (P ? " · " + P.help(c) : ""))}">In Salesforce · ${esc(P ? P.label(c) : v[0])}</span>`; };
   /* entries that exist only in Salesforce (window.PF_SF_EXTRA, decrypted by partners.js) join the list; for matched entries
      the name as it is written in Salesforce replaces the public name (flag [2] in PF_SF) */
   let extrasDone = false;
@@ -45,31 +51,34 @@
     const ct = (x.ct || []).filter((p) => p.n !== "placeholder").map((p) => `<li>${esc(p.n || "(no name)")}${p.t ? ", " + esc(p.t) : ""}${p.s ? ` <span class="pending">(${esc(p.s)})</span>` : ""}${p.e ? ` · <a href="mailto:${esc(p.e)}">${esc(p.e)}</a>` : p.oo ? " · opted out of e-mail" : ""}${p.p ? " · " + esc(p.p) : ""}</li>`).join("");
     return `<div class="row sfblock"><b>From Salesforce</b>${bits.map((b) => `<div>${b}</div>`).join("")}${ct ? `<details class="sfct"><summary>Contact persons (${x.ct.length})</summary><ul>${ct}</ul></details>` : ""}</div>`;
   }
-  /* button "In Salesforce" in the filter "Member of" (owner 08.12.2026): shows only what is in Salesforce; same as the Salesforce select */
+  /* filter group "Salesforce" at the very top (owner 09.12.2026): "In Salesforce" = everyone in Salesforce; the categories narrow it down
+     (several = any of them); "Not in Salesforce" is one of them. Agreement signed and UN product used belong here too. */
   function sfChip() {
-    const box = $("f-network") || $("f-sfbox");
-    if (!box || !SF || !CFG) return;
-    let b = $("sfChip");
-    if (!b) {
-      b = document.createElement("button"); b.type = "button"; b.id = "sfChip"; b.className = "chip chip-sf";
-      b.title = "Show only organisations that are in Salesforce (matched by name and country)";
-      b.addEventListener("click", () => { S.sf = S.sf === "any" ? "" : "any"; const sel = $("sf-filter"); if (sel) sel.value = S.sf; b.setAttribute("aria-pressed", S.sf === "any"); apply(); });
-      box.prepend(b);
-      const a = document.createElement("button"); a.type = "button"; a.id = "sfLoa"; a.className = "chip chip-sf"; a.title = "Only organisations with a signed letter of agreement (Salesforce)";
-      a.innerHTML = `Agreement signed <span class="sdg">${ALL.filter((o) => o.x && o.x.loa).length}</span>`; a.setAttribute("aria-pressed", !!S.loa);
-      a.addEventListener("click", () => { S.loa = !S.loa; a.setAttribute("aria-pressed", S.loa); apply(); });
-      b.after(a);
+    const box = $("f-sfbox");
+    if (!box || !SF || !CFG || !window.PF_SFCAT) return;
+    if (!$("sfChip")) {
+      const mk = (label, pressed, on, o) => chip(label, pressed, on, o);
+      const all = mk(counted("sf", "any", "In Salesforce"), S.sf === "any", (b) => { S.sf = S.sf === "any" ? "" : "any"; b.setAttribute("aria-pressed", S.sf === "any"); apply(); }, { title: "Everything that is in Salesforce (matched by name and country)" });
+      all.id = "sfChip"; all.classList.add("chip-sf"); box.append(all);
+      const sub = document.createElement("p"); sub.className = "sublabel"; sub.textContent = "Category"; box.append(sub);
+      window.PF_SFCAT.cats.forEach((c) => {
+        const b = mk(counted("sfcat", c.id, esc(c.label)), S.sfcat.has(c.id), toggle(S.sfcat, c.id), { title: c.help });
+        b.dataset.sfcat = c.id; b.style.setProperty("--sfc", c.color); b.classList.add("chip-sfcat"); box.append(b);
+      });
+      const a = mk(counted("loa", "1", "Agreement signed"), S.loa, (b) => { S.loa = !S.loa; b.setAttribute("aria-pressed", S.loa); apply(); }, { title: "Only organisations with a signed letter of agreement (Salesforce)" });
+      a.id = "sfLoa"; a.classList.add("chip-sf"); box.append(a);
       const sel = document.createElement("select"); sel.id = "sfProd"; sel.className = "sf-prod"; sel.title = "Only organisations that already use this UN product (Salesforce)";
       sel.innerHTML = `<option value="">UN product used: any</option>` + sfProducts().map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
-      sel.addEventListener("change", () => { S.prod = sel.value; apply(); });
-      a.after(sel);
-      if ($("sfGroup")) $("sfGroup").hidden = false;
+      sel.value = S.prod; sel.addEventListener("change", () => { S.prod = sel.value; apply(); });
+      box.append(sel);
+      registerCounts();
     }
-    b.innerHTML = `In Salesforce <span class="sdg">${ALL.filter((o) => sfOf(o)).length}</span>`;
-    b.setAttribute("aria-pressed", S.sf === "any");
+    $("sfGroup").hidden = false;
+    // keep the buttons in step with the state (a shared link may have set it after the buttons were drawn)
+    $("sfChip").setAttribute("aria-pressed", S.sf === "any"); $("sfLoa").setAttribute("aria-pressed", !!S.loa); $("sfProd").value = S.prod;
+    $("sfGroup").querySelectorAll(".chip-sfcat").forEach((b) => b.setAttribute("aria-pressed", S.sfcat.has(b.dataset.sfcat)));
   }
   document.addEventListener("pf-sf", () => { if (CFG) { mergeSf(); sfChip(); apply(); } });
-  document.addEventListener("change", (e) => { if (e.target && e.target.id === "sf-filter") { S.sf = e.target.value; sfChip(); if (CFG) apply(); } });
   let CFG, ALL = [], shown = 0, current = [], nMatch = 0, DEFAULT_CHECKS = new Set();
   const exportList = new Set(loadList());
   let filterSets = loadSets();  // every distinct filter combination active when items were added
@@ -119,6 +128,7 @@
      CNT[group][value] = the <span> on the button; FACET[group](o) = the values an outlet has. */
   const CNT = {};
   const FACET = {
+    sf: (o) => (sfOf(o) ? ["any"] : []), sfcat: (o) => (SF ? [sfCat(o)] : []), loa: (o) => (o.x && o.x.loa ? ["1"] : []),
     scope: (o) => [o.sc ? o.sc[0] : "unknown"], orgType: (o) => (o.o ? [o.o[0]].concat(o.oa || []) : []), channel: (o) => o.ch || [],
     platform: (o) => Object.keys(o.so || {}), nets: (o) => o.nw || [], langs: (o) => o.l || [],
     ngoStatus: (o) => o.us || [], ngoType: (o) => (o.nt || []).map((t) => t[0]), tier: (o) => [TIERS[o.sz] || "small"],
@@ -175,6 +185,7 @@
     if (!S.reach) p.set("rch", "0");
     if (S.q) p.set("q", S.q);
     if (S.sf) p.set("sf", S.sf);
+    if (S.sfcat.size) p.set("sfc", [...S.sfcat].join(","));
     // checkboxes under "More": ck = ticked ones that are off by default, cko = unticked ones that are on by default
     const on = [...S.checks].filter((c) => !DEFAULT_CHECKS.has(c)), offc = [...DEFAULT_CHECKS].filter((c) => !S.checks.has(c));
     if (on.length) p.set("ck", on.join(","));
@@ -208,6 +219,7 @@
     if (p.get("sort")) { $("sort").value = p.get("sort"); fire($("sort"), "change"); }
     if (p.get("rch") === "0" && $("f-reach")) { $("f-reach").checked = false; fire($("f-reach"), "change"); }
     if (p.get("sf")) S.sf = p.get("sf");
+    (p.get("sfc") || "").split(",").filter(Boolean).forEach((v) => S.sfcat.add(v));
     if (p.get("q") && $("q")) { $("q").value = p.get("q"); S.q = p.get("q").trim(); }
     Object.entries(FLAGS).forEach(([k, id]) => { if (p.get(k) && $(id)) { $(id).checked = p.get(k) !== "0"; fire($(id), "change"); } });
     restoring = false;
@@ -607,6 +619,7 @@
     if (S.loa) T.push(["loa", (o) => !!(o.x && o.x.loa)]);
     if (S.prod) T.push(["prod", (o) => !!(o.x && (o.x.sv || []).includes(S.prod))]);
     if (S.sf && SF) T.push(["sf", (o) => { const v = sfOf(o); return S.sf === "none" ? !v : S.sf === "any" ? !!v : !!v && v[0] === S.sf; }]);
+    if (S.sfcat.size && SF && window.PF_SFCAT) T.push(["sfcat", (o) => S.sfcat.has(sfCat(o))]);
     if (S.recentOnly && RECENT.size) T.push(["recent", (o) => RECENT.has(o.i)]);
     if (MODE === "ngo") {
       // other ECOSOC types (associations, foundations ...): only with the box (owner 17.11.2026)
@@ -768,7 +781,7 @@
       ${row("Social media", social)}
       ${o.lp ? `<p class="row pending">Latest article seen on the website: ${esc(o.lp)}${o.lp < activeSince() ? " (no recent article date found on the website: this does not mean it is inactive)" : ""}</p>` : ""}
       <p class="row pending">Sources: ${esc(src)} · id ${esc(o.i)} · <a href="${esc(reportLink(o))}" target="_blank" rel="noopener">Report an error</a></p>`;
-    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfOf(o) ? `<span class="badge sf" title="This organisation is in Salesforce: ${esc(sfOf(o)[1])}">In Salesforce · ${esc(sfOf(o)[0])}</span>` : ""}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
+    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfBadge(o)}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
       <p class="meta">Based in: <b>${esc(k.name || o.c)}</b> (${esc(k.subregion || "")})${o.ng ? (activeText(o) ? " · " + activeText(o) : "") : " · " + reachText(o)}${!o.ng && scopeKnown(o) ? ` · ${esc(scopeText(o))}` : ""}</p>
       ${o.ng && o.ds ? `<p class="row desc">${esc(o.ds.length > 220 ? o.ds.slice(0, 220).replace(/\s+\S*$/, "") + " …" : o.ds)}</p>` : ""}
       <p class="row"><b>${o.ng ? "UN status" : "Type"}:</b> ${typeLine} · <b>Languages:</b> ${langs}${o.ng ? "" : ` · <b>Channels:</b> ${esc(chans) || "<span class='pending'>no information</span>"}`}</p>
@@ -934,7 +947,7 @@
     if (o.ng) {
       const N = CFG.ngo || {};
       return {
-        salesforce: sfStatus(o),
+        salesforce: sfExport(o),
         name: o.n + (o.ok && o.ok !== "ngo" ? ` (${lab(N.org_kind || [], o.ok)})` : ""),
         type: [o.up ? (N.un_partner || {}).label || "Existing UN partner" : ""].concat((o.us || []).map((u) => lab(N.un_status || [], u) + (u === "un_global_compact" && o.gc && o.gc[0] ? " since " + o.gc[0] : ""))).filter(Boolean).join(", "),
         country: k.name || o.c,
@@ -952,7 +965,7 @@
       };
     }
     return {
-      name: o.n, salesforce: sfStatus(o), type: types.join(" / "), country: k.name || o.c, reaches,
+      name: o.n, salesforce: sfExport(o), type: types.join(" / "), country: k.name || o.c, reaches,
       scope: scopeKnown(o) ? scopeText(o) : "", size: TIER_LABEL[TIERS[o.sz]] || "",
       languages: (o.l || []).map((l) => CFG.langName[l] || l).join(", "),
       channels: (o.ch || []).map((c) => lab(C.channel, c)).join(", "),

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 (c): Salesforce categories + filter group "Salesforce" at the top
+- One category per Salesforce partner, calculated in the browser with today's date: Active partner, Current (not verified), Agreement expired, Contacted in the last 5 years, Contacted earlier, Former partner, Lead, Potential / never contacted, Not in Salesforce. Rules and thresholds (2 / 5 years) in `config/salesforce_categories.yaml` (copied to `site/data/sf-categories.json` by `build.py`; logic in `site/assets/partners.js`).
+- New filter group "Salesforce" at the very top of Search media, Organisations & NGOs and Other partners: "In Salesforce" (all), the categories (several = any of them), Agreement signed, UN product used (media / NGO). Shareable link keeps the choice (`#sfc=`). The old group "Salesforce status" on Other partners is replaced by the categories.
+- The badge on every card (also on UN Video releases) now shows the category, colour from the config; tooltip shows status, last contact, agreement. Export column "Salesforce" = category + original status.
+
 ## 2026-12-09 (b): full Salesforce data export taken over
 - Source: the complete Salesforce export (owner's ZIP). `pipeline/salesforce/export.py` reads accounts, contacts, tasks, opportunities and open leads; `build.py --export=<folder>` writes `site/data/sf-details.json` (public, owner's decision 09.12.2026: contact persons and history are public in the repository).
 - Per entry: website, phone, city, generic e-mail, account types, UN products used + delivery, languages, social links, audience, agreement letter (signed / expires), last contact, latest deal, contact persons (name, title, e-mail, phone; opt-outs get no e-mail, Do-Not-Call gets no phone, former / inactive marked). Free-text notes are NOT taken over.

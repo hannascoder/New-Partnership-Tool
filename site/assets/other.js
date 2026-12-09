@@ -7,9 +7,10 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const PAGE = 60;
   let CFG = null, AREAS = [], ALL = [], shown = PAGE;
-  const S = { sf: false, newp: false, area: new Set(), status: new Set(), region: "", country: "", lang: "", q: "" };
+  const S = { sf: false, loa: false, cat: new Set(), area: new Set(), region: "", country: "", lang: "", q: "" };
   const areaLabel = {}, cName = {}, cReg = {}, lName = {};
 
+  const catOf = (o) => (window.PF_SFCAT ? window.PF_SFCAT.of(o) : o.sf ? "current" : "none");
   const regionOf = (iso) => { const c = cName[iso]; return c ? [c.region, c.intermediate_region || c.subregion].filter(Boolean).join(" · ") : ""; };
 
   function chip(label, pressed, on, cls) {
@@ -23,25 +24,28 @@
   function counts(key, fn) { const c = {}; ALL.forEach((o) => { if (match(o, key)) { const v = fn(o); if (v) c[v] = (c[v] || 0) + 1; } }); return c; }
   function match(o, skip) {   // all filters except `skip` (so the numbers on a button follow the other filters)
     if (skip !== "area" && S.area.size && !S.area.has(o.a)) return false;
-    if (skip !== "status" && S.status.size && !S.status.has(o.st)) return false;
+    if (skip !== "cat" && S.cat.size && !S.cat.has(catOf(o))) return false;
     if (S.region && !(cName[o.c] && cName[o.c].region === S.region)) return false;
     if (S.country && o.c !== S.country) return false;
     if (S.lang && !(o.l || []).includes(S.lang)) return false;
     if (S.q && !o.n.toLowerCase().includes(S.q)) return false;
     if (S.sf && !o.sf) return false;
-    if (S.newp && o.sf) return false;
+    if (S.loa && !(o.x && o.x.loa)) return false;
     return true;
   }
 
   function build() {   // buttons with numbers
     const sf = $("otSf"); sf.innerHTML = "";
-    const nsf = ALL.filter((o) => o.sf).length;
-    sf.append(chip(`In Salesforce <span class="sdg">${nsf}</span>`, S.sf, () => { S.sf = !S.sf; if (S.sf) S.newp = false; }, "chip-sf"));
-    sf.append(chip(`New potential partner <span class="sdg">${ALL.length - nsf}</span>`, S.newp, () => { S.newp = !S.newp; if (S.newp) S.sf = false; }, "chip-new"));
+    const nsf = ALL.filter((o) => o.sf && match(o, "sf")).length;
+    sf.append(chip(`In Salesforce <span class="sdg">${nsf}</span>`, S.sf, () => { S.sf = !S.sf; }, "chip-sf"));
+    const cc = counts("cat", catOf), lab = document.createElement("p"); lab.className = "sublabel"; lab.textContent = "Category (several = any of them)"; sf.append(lab);
+    if (window.PF_SFCAT) window.PF_SFCAT.cats.forEach((c) => {
+      if (!cc[c.id] && !S.cat.has(c.id)) return;
+      const b = chip(`${esc(c.label)} <span class="sdg">${cc[c.id] || 0}</span>`, S.cat.has(c.id), toggle(S.cat, c.id), "chip-sfcat"); b.style.setProperty("--sfc", c.color); b.title = c.help; sf.append(b);
+    });
+    sf.append(chip(`Agreement signed <span class="sdg">${ALL.filter((o) => o.x && o.x.loa && match(o, "loa")).length}</span>`, S.loa, () => { S.loa = !S.loa; }, "chip-sf"));
     const ca = counts("area", (o) => o.a), a = $("otArea"); a.innerHTML = "";
     AREAS.forEach((x) => { if (ca[x.id]) a.append(chip(`${esc(x.label)} <span class="sdg">${ca[x.id]}</span>`, S.area.has(x.id), toggle(S.area, x.id))); });
-    const cs = counts("status", (o) => o.st), st = $("otStatus"); st.innerHTML = "";
-    Object.keys(cs).sort((x, y) => cs[y] - cs[x]).forEach((k) => st.append(chip(`${esc(k)} <span class="sdg">${cs[k]}</span>`, S.status.has(k), toggle(S.status, k))));
   }
 
   function selects() {
@@ -71,7 +75,7 @@
     const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`;
     const web = o.w ? link(/^https?:/.test(o.w) ? o.w : "http://" + o.w, o.w.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) : "";
     const contact = [o.em ? `<a href="mailto:${esc(o.em)}">${esc(o.em)}</a>` : "", o.cp ? link(o.cp, "contact page") : ""].filter(Boolean).join(" · ");
-    const badge = o.sf ? `<span class="badge sf" title="This organisation is in Salesforce">In Salesforce · ${esc(o.st)}</span>`
+    const badge = o.sf ? `<span class="badge sf sf-${esc(catOf(o))}" style="--sfc:${esc(window.PF_SFCAT ? window.PF_SFCAT.color(catOf(o)) : "#666")}" title="${esc("In Salesforce · Status: " + o.st + (o.x && o.x.act ? " · last contact " + o.x.act.last : "") + (o.x && o.x.ex ? " · agreement expires " + o.x.ex : "") + (window.PF_SFCAT ? " · " + window.PF_SFCAT.help(catOf(o)) : ""))}">In Salesforce · ${esc(window.PF_SFCAT ? window.PF_SFCAT.label(catOf(o)) : o.st)}</span>`
       : `<span class="badge newp" title="Not in Salesforce yet. Source: ${esc(o.src || "")}">New potential partner</span>`;
     const mail = o.em ? `<button type="button" class="btn-quiet ot-mail" data-id="${esc(o.i)}">✉ Send mail</button>` : (o.cp ? link(o.cp, "Open contact page") : "");
     return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}</div>
@@ -121,8 +125,9 @@
     d.showModal();
   }
 
+  const ord = (o) => { const ids = window.PF_SFCAT ? window.PF_SFCAT.cats.map((c) => c.id) : []; const k = ids.indexOf(catOf(o)); return k < 0 ? 99 : k; };
   function draw() {
-    const list = ALL.filter((o) => match(o, "")).sort((a, b) => (b.st === "Current") - (a.st === "Current") || a.n.localeCompare(b.n));
+    const list = ALL.filter((o) => match(o, "")).sort((a, b) => ord(a) - ord(b) || a.n.localeCompare(b.n));
     $("otCount").textContent = `${list.length} of ${ALL.length} accounts`;
     $("otResults").innerHTML = list.slice(0, shown).map(card).join("") || `<li class="hint">Nothing matches these filters.</li>`;
     $("otMore").hidden = list.length <= shown;
@@ -151,7 +156,7 @@
     $("otQ").addEventListener("input", (e) => { S.q = e.target.value.trim().toLowerCase(); shown = PAGE; draw(); });
     $("otMore").addEventListener("click", () => { shown += PAGE; draw(); });
     $("otResults").addEventListener("click", (e) => { const b = e.target.closest(".ot-mail"); if (b) { const o = ALL.find((x) => x.i === b.dataset.id); if (o) openMail(o); } });
-    $("otReset").addEventListener("click", () => { S.sf = false; S.newp = false; S.area.clear(); S.status.clear(); S.region = S.country = S.lang = S.q = ""; ["otRegion", "otCountry", "otLang", "otQ"].forEach((i) => { $(i).value = ""; }); shown = PAGE; build(); draw(); });
+    $("otReset").addEventListener("click", () => { S.sf = false; S.loa = false; S.cat.clear(); S.area.clear(); S.region = S.country = S.lang = S.q = ""; ["otRegion", "otCountry", "otLang", "otQ"].forEach((i) => { $(i).value = ""; }); shown = PAGE; build(); draw(); });
     start();
   });
   document.addEventListener("pf-sf", start);
