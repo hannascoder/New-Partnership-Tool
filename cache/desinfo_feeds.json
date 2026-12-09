@@ -206,7 +206,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -1732,7 +1732,7 @@
 "feed": "https://www.stopfake.org/ru/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 1
+"fails": 2
 },
 "stopfals.md": {
 "name": "Stopfals.md",
