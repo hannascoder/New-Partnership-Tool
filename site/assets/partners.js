@@ -21,8 +21,32 @@
     if (isExtra && !o.so && x.so) { o.so = {}; if (x.so.fb) o.so.facebook = x.so.fb; if (x.so.tw) o.so.x = x.so.tw; if (x.so.ig) o.so.instagram = x.so.ig; }
   };
 
+  /* Salesforce category of an entry (owner 09.12.2026; rules + thresholds in config/salesforce_categories.yaml, calculated with today's date).
+     window.PF_SFCAT = {cats: [{id, label, color, help}], of(o) -> id}. o.sf (Other partners page) or window.PF_SF[o.i] says "in Salesforce". */
+  function makeCat(cfg) {
+    const ymd = (d) => d.toISOString().slice(0, 10), today = new Date(), back = (y) => { const d = new Date(today); d.setFullYear(d.getFullYear() - y); return ymd(d); };
+    const T = ymd(today), act = back(cfg.active_contact_years), rec = back(cfg.recent_contact_years);
+    const lab = {}; cfg.categories.forEach((c) => { lab[c.id] = c; });
+    function of(o) {
+      const v = o.sf ? [o.st] : (window.PF_SF || {})[o.i];
+      if (!v) return "none";
+      const st = v[0] || "", x = o.x || {}, last = (x.act && x.act.last) || "";
+      if (st.indexOf(cfg.lead_prefix) === 0) return "lead";
+      const cur = cfg.current_status.includes(st), form = cfg.former_status.includes(st);
+      const expired = !!(x.ex && x.ex < T), valid = !!x.loa && !expired;
+      if (cur && (valid || (last && last >= act))) return "active";
+      if ((cur || form) && expired) return "expired";
+      if (form) return "former";
+      if (cur) return "current";
+      if (last) return last >= rec ? "recent" : "earlier";
+      return "potential";
+    }
+    return { cats: cfg.categories, label: (id) => (lab[id] || {}).label || id, color: (id) => (lab[id] || {}).color || "#666", help: (id) => (lab[id] || {}).help || "", of };
+  }
+
   async function start() {
-    const [flags, extra, enr, other, det] = await Promise.all([get("partners.json"), get("partners-extra.json"), get("partners-enrich.json"), get("partners-other.json"), get("sf-details.json")]);
+    const [flags, extra, enr, other, det, cat] = await Promise.all([get("partners.json"), get("partners-extra.json"), get("partners-enrich.json"), get("partners-other.json"), get("sf-details.json"), get("sf-categories.json")]);
+    if (cat) window.PF_SFCAT = makeCat(cat);
     if (!flags) return;
     window.PF_SF = flags.p;
     window.PF_SF_DETAIL = (det && det.d) || {};

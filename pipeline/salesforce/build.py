@@ -371,6 +371,8 @@ def main():
         w = (s.get("x") or {}).get("w")
         if w and not w.lower().startswith(("mailto:",)):
             seeds_new[i] = {"w": w if re.match(r"https?://", w, re.I) else "http://" + w, "q": "certain", "src": "sf"}
+    import yaml as _y
+    (ROOT / "site" / "data" / "sf-categories.json").write_text(json.dumps(_y.safe_load(open(ROOT / "config" / "salesforce_categories.yaml", encoding="utf-8")), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (ROOT / "site" / "data" / "sf-details.json").write_text(json.dumps({"built": "2026-12-09", "d": details}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     sp = ROOT / "site" / "data" / "partners-seeds.json"
     cur = json.load(open(sp, encoding="utf-8")) if sp.exists() else {"s": {}}

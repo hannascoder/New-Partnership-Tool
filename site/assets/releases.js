@@ -197,7 +197,7 @@
     var i = M.info(o), li = el("li", "rel-p");
     var l1 = el("div", "rel-p1"); l1.appendChild(el("b", "", i.name)); l1.appendChild(el("span", "rel-p-c", i.country));
     var sf = window.PF_SF && window.PF_SF[o.i];   // Salesforce badge (partners.js decrypts the list; same badge as on the finder pages)
-    if (sf) { var sb = el("span", "badge sf", "In Salesforce · " + sf[0]); sb.title = "This organisation is in Salesforce: " + sf[1]; l1.appendChild(sb); } var mb = el("button", "btn-quiet rel-mailbtn", "Mail"); mb.type = "button"; mb.title = "Mail draft for this video and partner";
+    if (sf) { var P = window.PF_SFCAT, c = P ? P.of(o) : "", sb = el("span", "badge sf" + (c ? " sf-" + c : ""), "In Salesforce · " + (P ? P.label(c) : sf[0])); if (P) sb.style.setProperty("--sfc", P.color(c)); sb.title = "This organisation is in Salesforce: " + sf[1] + " · Status: " + sf[0] + (P ? " · " + P.help(c) : ""); l1.appendChild(sb); } var mb = el("button", "btn-quiet rel-mailbtn", "Mail"); mb.type = "button"; mb.title = "Mail draft for this video and partner";
     mb.addEventListener("click", function () { openMail(it, o); }); l1.appendChild(mb); li.appendChild(l1);
     var texts = (why || []).map(M.whyText).filter(Boolean);
     if (note) texts.push(note);
