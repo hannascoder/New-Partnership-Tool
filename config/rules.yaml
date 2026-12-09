@@ -358,12 +358,13 @@ size_tier:
 # An outlet is NOT established (flag `ne`, hidden by the box "Only established outlets") when its name has a
 # spam word, its website is gone or taken over, it is "Mini"/"Micro" (one source, nothing verified), or it is
 # "Small" without ANY sign of life: 2+ sources, a network membership, an article in the last `recent_months`,
-# or a website with a public contact. Well-known and Mid-size outlets always count (unless spam / dead website).
+# or an own website (not a platform page; NOT social media: owner 09.12.2026). Well-known and Mid-size outlets always count (unless spam / dead website).
 established:
   enabled: true
   always_up_to_tier: 2         # 1 well-known, 2 mid-size
   min_sources: 2
   recent_months: 12
+  platform_hosts: [play.google.com, apps.apple.com, issuu.com, linktr.ee, medium.com, t.me]   # plus website_texts.ignore_hosts
   spam_words: [slot gacor, situs slot, judi online, togel, sbobet, casino online, online casino, bandar, pragmatic play,
                betting tips, apuestas deportivas, casas de apuestas, free movies, watch online free, buy followers,
                seo services, backlinks, guest post, escort, cbd, crypto signals, forex signals]

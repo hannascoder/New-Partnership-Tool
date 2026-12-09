@@ -495,6 +495,11 @@ def main():
     recent = est.get("recent_months", 12)
     m_ = date.today().year * 12 + date.today().month - 1 - recent
     cutoff = f"{m_ // 12}-{m_ % 12 + 1:02d}"
+    from urllib.parse import urlparse
+    plat = tuple((rules.get("website_texts") or {}).get("ignore_hosts") or []) + tuple(est.get("platform_hosts") or [])
+    def own_site(e):  # an own website (not a page on a platform such as Google Play, Issuu or Facebook)
+        host = (urlparse(e.get("w") or "").hostname or "").lower()
+        return bool(host) and not any(host == h or host.endswith("." + h) for h in plat)
     def not_established(e):
         if spam_rx and spam_rx.search(e["n"] or ""):
             return True
@@ -505,7 +510,7 @@ def main():
         if e["sz"] >= 4:
             return True
         return not (len(e.get("s") or []) >= est.get("min_sources", 2) or e.get("nw") or (e.get("lp") or "") >= cutoff
-                    or (e.get("w") and (e.get("em") or e.get("cp"))))
+                    or own_site(e))
     if est.get("enabled", True):
         for e in out:
             if not_established(e):
