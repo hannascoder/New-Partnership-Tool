@@ -6,212 +6,140 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-09T01:46:41+00:00",
+ "retrieved_at": "2026-12-09T07:04:46+00:00",
  "date": "2026-12-09",
  "trends": [
   {
-   "topic": "00ae197bfdbd",
-   "display_name": "NYPD adds 100 subway officers",
-   "rank": 1,
-   "post_count": 189,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "fa9ae102286e",
-   "display_name": "Frank Miller reportedly dies",
-   "rank": 2,
-   "post_count": 4175,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
    "topic": "aa0f446b913b",
    "display_name": "Twitch 2026 recap",
-   "rank": 3,
-   "post_count": 1304,
+   "rank": 1,
+   "post_count": 1417,
    "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "ca6c5e009d3d",
-   "display_name": "White House ballroom lacks bathrooms",
-   "rank": 4,
-   "post_count": 634,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "e7ca8c43bc79",
-   "display_name": "Shows to watch instead of HBO's Harry Potter",
-   "rank": 5,
-   "post_count": 993,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 6,
-   "post_count": 1926,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "f1978217023c",
-   "display_name": "Obama's favorite books of 2026",
-   "rank": 7,
-   "post_count": 121,
-   "category": "culture",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "0353b5c4a13f",
-   "display_name": "Jim Cramer's on-air meltdown over Nvidia",
-   "rank": 8,
-   "post_count": 593,
-   "category": "business",
    "started": "2026-12-08",
    "new": false
   },
   {
    "topic": "68a2e5ead3db",
    "display_name": "Anthropic's Claude AI",
-   "rank": 9,
-   "post_count": 646,
+   "rank": 2,
+   "post_count": 732,
    "category": "science-tech",
    "started": "2026-12-05",
    "new": false
   },
   {
-   "topic": "c9634d91195a",
-   "display_name": "Unseasonably warm December weather",
-   "rank": 10,
-   "post_count": 1422,
-   "category": "science-tech",
-   "started": "2026-12-05",
+   "topic": "e7ca8c43bc79",
+   "display_name": "Shows to watch instead of HBO's Harry Potter",
+   "rank": 3,
+   "post_count": 1282,
+   "category": "entertainment",
+   "started": "2026-12-08",
    "new": false
+  },
+  {
+   "topic": "fa9ae102286e",
+   "display_name": "Frank Miller reportedly dies",
+   "rank": 4,
+   "post_count": 4522,
+   "category": "entertainment",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "aa375c872517",
+   "display_name": "Kodak resurrects microfilm",
+   "rank": 5,
+   "post_count": 236,
+   "category": "science-tech",
+   "started": "2026-12-09",
+   "new": true
   },
   {
    "topic": "c804516bb103",
    "display_name": "Trump ties troop pullout to shutdown",
-   "rank": 11,
-   "post_count": 4075,
+   "rank": 6,
+   "post_count": 4221,
    "category": "politics",
    "started": "2026-12-06",
    "new": false
   },
   {
-   "topic": "6f729332437a",
-   "display_name": "Unhinged job advice prompt",
-   "rank": 12,
-   "post_count": 667,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "0ef4c2005528",
-   "display_name": "Fetterman on AOC Senate run",
-   "rank": 13,
-   "post_count": 1203,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "7253504ce61d",
-   "display_name": "Nicky Hilton's nanny lobster salad story",
-   "rank": 14,
-   "post_count": 368,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "16855cf62142",
-   "display_name": "Steven Cheung leaves White House",
-   "rank": 15,
-   "post_count": 1089,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "aebee113bf32",
-   "display_name": "Hochul proposes taxing rich for child care",
-   "rank": 16,
-   "post_count": 326,
-   "category": "politics",
-   "started": "2026-12-07",
-   "new": false
-  },
-  {
-   "topic": "84b4d457cb1f",
-   "display_name": "Sonic 4 trailer arrives tomorrow",
-   "rank": 17,
-   "post_count": 530,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "e4478c87e2fc",
-   "display_name": "ICE raids Colorado activists' home",
-   "rank": 18,
-   "post_count": 7781,
-   "category": "politics",
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 8",
+   "rank": 7,
+   "post_count": 5442,
+   "category": "culture",
    "started": "2026-12-01",
    "new": true
   },
   {
-   "topic": "57dbc5d0fff3",
-   "display_name": "Trump arch and TikTok funds",
-   "rank": 19,
-   "post_count": 3172,
+   "topic": "eca7d05c247b",
+   "display_name": "Trump aide emails Fed on rate cuts",
+   "rank": 8,
+   "post_count": 532,
    "category": "politics",
-   "started": "2026-12-06",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "8f89afc48b15",
+   "display_name": "Pride and Prejudice gets new ending",
+   "rank": 9,
+   "post_count": 1632,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 10,
+   "post_count": 1999,
+   "category": "culture",
+   "started": "2026-12-03",
    "new": false
   },
   {
-   "topic": "123dafc86399",
-   "display_name": "Godzilla x Kong: Supernova teaser trailer",
-   "rank": 20,
-   "post_count": 539,
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday X-Men clip",
+   "rank": 11,
+   "post_count": 1065,
    "category": "entertainment",
    "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 12,
+   "post_count": 2758,
+   "category": "entertainment",
+   "started": "2026-11-24",
    "new": false
   },
   {
-   "topic": "a56eadca42c5",
-   "display_name": "Data center ballot measures",
-   "rank": 21,
-   "post_count": 12612,
-   "category": "politics",
-   "started": "2026-10-29",
-   "new": false
-  },
-  {
-   "topic": "519029d3a447",
-   "display_name": "Saxony-Anhalt premier vote",
-   "rank": 22,
-   "post_count": 1523,
+   "topic": "1b7c7ca5cc49",
+   "display_name": "Missile strike reported in Riyadh",
+   "rank": 13,
+   "post_count": 184,
    "category": "politics",
    "started": "2026-12-08",
-   "new": false
+   "new": true
   },
   {
-   "topic": "551437ad817d",
-   "display_name": "Rick Scott criticizes Canadian healthcare",
-   "rank": 23,
-   "post_count": 1413,
+   "topic": "5bff5d95c4f7",
+   "display_name": "Elon Musk questions US hunger",
+   "rank": 14,
+   "post_count": 193,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "0752e68b003c",
+   "display_name": "Russia's record troop losses in Ukraine",
+   "rank": 15,
+   "post_count": 1844,
    "category": "politics",
    "started": "2026-12-05",
    "new": false
@@ -219,20 +147,92 @@
   {
    "topic": "e9b70ebdfda8",
    "display_name": "Nvidia lawyer questions Huang's judgment",
-   "rank": 24,
-   "post_count": 4498,
+   "rank": 16,
+   "post_count": 4633,
    "category": "politics",
    "started": "2026-12-06",
    "new": false
   },
   {
-   "topic": "aceddd9c87db",
-   "display_name": "Anniversary of John Lennon's death",
-   "rank": 25,
-   "post_count": 383,
+   "topic": "00ae197bfdbd",
+   "display_name": "NYPD adds 100 subway officers",
+   "rank": 17,
+   "post_count": 249,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "2c8b3d7c0cc9",
+   "display_name": "Google launches Nano Banana 3",
+   "rank": 18,
+   "post_count": 103,
+   "category": "science-tech",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Unseasonably warm December weather",
+   "rank": 19,
+   "post_count": 1458,
+   "category": "science-tech",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "723bf2f6d054",
+   "display_name": "US-Israel security plan, defense bill",
+   "rank": 20,
+   "post_count": 143,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "66f747242275",
+   "display_name": "Scott Colom on Gaza genocide",
+   "rank": 21,
+   "post_count": 125,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "93f81489dc1d",
+   "display_name": "Magic: The Gathering announces Star Wars set",
+   "rank": 22,
+   "post_count": 356,
    "category": "entertainment",
    "started": "2026-12-08",
    "new": false
+  },
+  {
+   "topic": "5f6bdc8f3296",
+   "display_name": "Official Lord of the Rings smart ring",
+   "rank": 23,
+   "post_count": 1185,
+   "category": "science-tech",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "0353b5c4a13f",
+   "display_name": "Jim Cramer's on-air meltdown over Nvidia",
+   "rank": 24,
+   "post_count": 664,
+   "category": "business",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "fa0e87639bc1",
+   "display_name": "US-Israel war with Iran",
+   "rank": 25,
+   "post_count": 289,
+   "category": "politics",
+   "started": "2026-12-07",
+   "new": true
   }
  ],
  "history": {
@@ -615,28 +615,43 @@
    "Zelensky visits London"
   ],
   "2026-12-09": [
+   "Advent calendar day 8",
    "Anniversary of John Lennon's death",
    "Anthropic's Claude AI",
+   "Avengers: Doomsday X-Men clip",
+   "Boreen daily trivia scores",
    "Data center ballot measures",
+   "Elon Musk questions US hunger",
    "Fetterman on AOC Senate run",
    "Frank Miller reportedly dies",
    "Godzilla x Kong: Supernova teaser trailer",
+   "Google launches Nano Banana 3",
    "Hochul proposes taxing rich for child care",
    "Home Christmas tree decorating",
    "ICE raids Colorado activists' home",
    "Jim Cramer's on-air meltdown over Nvidia",
+   "Kodak resurrects microfilm",
+   "Magic: The Gathering announces Star Wars set",
+   "Missile strike reported in Riyadh",
    "NYPD adds 100 subway officers",
    "Nicky Hilton's nanny lobster salad story",
    "Nvidia lawyer questions Huang's judgment",
    "Obama's favorite books of 2026",
+   "Official Lord of the Rings smart ring",
+   "Pride and Prejudice gets new ending",
    "Rick Scott criticizes Canadian healthcare",
+   "Russia's record troop losses in Ukraine",
    "Saxony-Anhalt premier vote",
+   "Scott Colom on Gaza genocide",
    "Shows to watch instead of HBO's Harry Potter",
    "Sonic 4 trailer arrives tomorrow",
    "Steven Cheung leaves White House",
+   "Trump aide emails Fed on rate cuts",
    "Trump arch and TikTok funds",
    "Trump ties troop pullout to shutdown",
    "Twitch 2026 recap",
+   "US-Israel security plan, defense bill",
+   "US-Israel war with Iran",
    "Unhinged job advice prompt",
    "Unseasonably warm December weather",
    "White House ballroom lacks bathrooms"
