@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (b): full Salesforce data export taken over
+- Source: the complete Salesforce export (owner's ZIP). `pipeline/salesforce/export.py` reads accounts, contacts, tasks, opportunities and open leads; `build.py --export=<folder>` writes `site/data/sf-details.json` (public, owner's decision 09.12.2026: contact persons and history are public in the repository).
+- Per entry: website, phone, city, generic e-mail, account types, UN products used + delivery, languages, social links, audience, agreement letter (signed / expires), last contact, latest deal, contact persons (name, title, e-mail, phone; opt-outs get no e-mail, Do-Not-Call gets no phone, former / inactive marked). Free-text notes are NOT taken over.
+- 506 open leads that are not an account yet are new entries with status "Lead: <status>". Salesforce `Status__c` of the export replaces the old status. 848 websites from Salesforce are trusted seeds for enrichment (`src: "sf"`).
+- Pages: card block "From Salesforce" (media, NGOs, Other partners), chip "Agreement signed", select "UN product used" (media + NGO pages).
+
 ## 2026-12-09: first full run of all areas
 - Other partners now has 619 potential partners (225 airlines, 114 universities, 98 permanent missions, 54 rail, 51 telecom / cable TV, 19 hotels, 18 libraries / museums, 16 bus, 10 streaming, 6 in-flight entertainment, 5 cruise, 3 outdoor). Airports and UN Information Centres found nothing in Wikidata (labels did not match): airport labels widened, UNIC dropped. Same name twice in one area is now kept once.
 

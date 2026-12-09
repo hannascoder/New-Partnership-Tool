@@ -8,17 +8,32 @@
   "use strict";
   const get = (f) => fetch("data/" + f, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
+  /* details from the Salesforce data export (data/sf-details.json, pipeline/salesforce/export.py): website, e-mail, phone, city, languages,
+     products they use, agreement, last contact, contact persons. Fills only what is missing; languages from Salesforce replace the estimate
+     (entries that exist only in Salesforce, i.e. isExtra). */
+  window.PF_SF_APPLY = function (o, isExtra) {
+    const x = (window.PF_SF_DETAIL || {})[o.i];
+    if (!x || o.x) return;
+    o.x = x;
+    if (!o.w && x.w) o.w = x.w;
+    if (!o.em) { const c = (x.ct || []).find((p) => p.e && !p.s); o.em = x.ge || (c && c.e) || ((x.ct || []).find((p) => p.e) || {}).e || o.em; if (!o.em) delete o.em; }
+    if (isExtra && x.lg && x.lg.length) { o.l = x.lg.slice(); delete o.le; }
+    if (isExtra && !o.so && x.so) { o.so = {}; if (x.so.fb) o.so.facebook = x.so.fb; if (x.so.tw) o.so.x = x.so.tw; if (x.so.ig) o.so.instagram = x.so.ig; }
+  };
+
   async function start() {
-    const [flags, extra, enr, other] = await Promise.all([get("partners.json"), get("partners-extra.json"), get("partners-enrich.json"), get("partners-other.json")]);
+    const [flags, extra, enr, other, det] = await Promise.all([get("partners.json"), get("partners-extra.json"), get("partners-enrich.json"), get("partners-other.json"), get("sf-details.json")]);
     if (!flags) return;
     window.PF_SF = flags.p;
+    window.PF_SF_DETAIL = (det && det.d) || {};
     if (extra) {
       const items = extra.items, e = (enr && enr.e) || {};
       // pipeline/salesforce/enrich.py found website, contact, topics ...: null removes a field
       items.forEach((it) => { const x = e[it.i]; if (x) Object.keys(x).forEach((k) => { if (x[k] === null) delete it[k]; else it[k] = x[k]; }); });
+      items.forEach((it) => window.PF_SF_APPLY(it, true));
       window.PF_SF_EXTRA = items;
     }
-    if (other) window.PF_SF_OTHER = other.items;
+    if (other) { other.items.forEach((it) => window.PF_SF_APPLY(it, true)); window.PF_SF_OTHER = other.items; }
     document.dispatchEvent(new Event("pf-sf"));
   }
   start();
