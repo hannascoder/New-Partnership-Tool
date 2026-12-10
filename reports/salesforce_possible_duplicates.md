@@ -1,7 +1,7 @@
 # Salesforce-only entries that may be the same organisation as a public entry
 
 Same website domain, but the names or the number of candidates were not clear enough to merge automatically (pipeline/salesforce/dedupe.py).
-Merged automatically this time: 11. To merge one by hand, tell the Claude session the pair.
+Merged automatically this time: 0. To merge one by hand, tell the Claude session the pair.
 
 | Salesforce-only entry | Public entry (same website) | Website |
 |---|---|---|
