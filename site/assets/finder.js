@@ -708,7 +708,7 @@
     else if (mode === "best_match") current.sort((a, b) => (RECENT.has(b.i) - RECENT.has(a.i)) || score(b) - score(a) || (!!sfOf(b) - !!sfOf(a)) || home(b) - home(a) || b.p - a.p || byName(a, b));
     else if (mode === "country") current.sort((a, b) => ((CFG.countryName[a.c] || {}).name || "").localeCompare((CFG.countryName[b.c] || {}).name || "") || a.r - b.r || byName(a, b));
     else current.sort(byName);
-    const countries = new Set(current.map((o) => o.c)).size;
+    const countries = new Set(current.map((o) => o.c).filter((c) => CFG.countryName[c])).size;  // only the 195 UN members + observers (config/countries.csv); territories like Aruba, Hong Kong, Kosovo stay in the list but are not counted (owner, 10.12.2026)
     const verified = current.filter((o) => o.s.length >= 2).length;
     nMatch = nSoft ? current.filter((o) => o._m.length).length : 0;
     const what = current.length === 1 ? WORD[0] : WORD[1];
