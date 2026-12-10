@@ -1,16 +1,18 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-09T18:44:45Z",
-  "records": 1464,
+  "fetched_at": "2026-12-10T20:33:32Z",
+  "records": 1488,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 333,
-      "requests": 1742,
-      "errors": [],
+      "items": 330,
+      "requests": 1995,
+      "errors": [
+        "HTTP 503 for '社群媒體'"
+      ],
       "max_age_days": 14
     },
     "feeds": {
@@ -40,13 +42,13 @@
         "url": "https://www.newtral.es/feed/"
       },
       "Aos Fatos": {
-        "ok": false,
-        "error": "failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found)",
+        "ok": true,
+        "items": 20,
         "url": "https://www.aosfatos.org/noticias/feed/"
       },
       "BOOM": {
         "ok": true,
-        "items": 5,
+        "items": 4,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
