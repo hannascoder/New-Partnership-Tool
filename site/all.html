@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Partner Finder – Search all pages</title>
+<link rel="stylesheet" href="assets/atlas.css?v=2026-12-09a">
+<link rel="stylesheet" href="assets/finder.css?v=2026-12-10a">
+<link rel="stylesheet" href="assets/other.css?v=2026-12-10a">
+</head>
+<body data-mode="all">
+<a class="skip-link" href="#allResults">Skip to results</a>
+<header class="site">
+  <div class="brand">
+    <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    <div>
+      <div class="un">United Nations</div>
+      <h1 class="title">DGC Partnerships</h1>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <nav class="mode-switch" aria-label="Choose what to search">
+    <a href="./" aria-current="page">Partner Finder</a><a href="desinfo.html">Disinformation</a><a href="feedback.html">Get feedback</a><a href="atlas/">Audience Atlas</a>
+  </nav>
+  <span class="preview-badge">Preview</span>
+</header>
+<nav class="subnav" aria-label="Media pages">
+  <a href="./">Search media</a><a href="ngos.html">Organisations &amp; NGOs</a><a href="other.html">Other partners</a><a href="releases.html">New &amp; upcoming UN Video releases</a><a href="all.html" aria-current="page">Search all pages</a>
+</nav>
+
+<main class="ot-wrap">
+  <h2 class="ot-h">Search all pages</h2>
+  <p class="hint">One search over media, organisations &amp; NGOs and other partners. Only the filters that exist on all three pages are here: Salesforce, country, language and the name. For all other filters open the page of the result.</p>
+  <p class="hint" id="allLoading">Loading all partners …</p>
+  <div class="ot-grid" id="allGrid" hidden>
+    <aside class="ot-filters" aria-label="Filters">
+      <section class="fgroup"><h2 class="sect">Name</h2><input type="search" id="allQ" placeholder="Search names (2 letters or more)" aria-label="Search names" autocomplete="off"></section>
+      <section class="fgroup"><h2 class="sect">Salesforce</h2><div class="chips" id="allSf"></div></section>
+      <section class="fgroup"><h2 class="sect">Based in</h2>
+        <label class="ot-l">Region <select id="allRegion"></select></label>
+        <label class="ot-l">Country <select id="allCountry"></select></label></section>
+      <section class="fgroup"><h2 class="sect">Language</h2>
+        <label class="ot-l"><select id="allLang"></select></label></section>
+      <button type="button" class="btn-quiet" id="allReset">Reset all filters</button>
+    </aside>
+    <div>
+      <p class="ot-count" id="allCount" role="status" aria-live="polite"></p>
+      <div id="allResults"></div>
+    </div>
+  </div>
+</main>
+<script src="assets/all.js?v=2026-12-10a"></script>
+<script src="assets/partners.js?v=2026-12-10a"></script>
+</body>
+</html>

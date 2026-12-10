@@ -2,6 +2,19 @@
 
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
+## Specific filters (owner 10.12.2026, built, NOT yet in main)
+Everything below is built on branch `claude/serene-hawking-7w7z5u`; the owner still has to check it and say "lege es in main".
+- **Defaults:** inside a filter group "ALL chosen" is the default (languages, channels, formats, platforms, networks, NGO type of work, topics/audience/UN profile), a switch "Must have ALL chosen ..." appears when 2+ are chosen. Groups always combine with AND. Hash keys `any=...` / `qa=...`.
+- **Scope:** estimates only when marked "Estimate" (`config/rules.yaml` `scope.estimate`; new rule: radio station without TV/print = local). Scope unknown for public media 30 % -> 21 %. Boundaries ("From: ... To: ...") in `config/filter_help.yaml` (`scope_boundaries`), shown in fold-out "What counts here?" (`notes`). Numbers (not text) only possible for "countries reached"; local/province has no data.
+- **Audience and UN profile stay strict** (evidence only). Salesforce facts add UN-profile values (`un_relationship`, `open_to_partner_content`, see `config/salesforce_categories.yaml` `un_profile`).
+- **Other partners:** no new filters (owner), only Salesforce category groups + country/language/name.
+- **Cards:** "Fits your search" chips (`matchLine`), line with website "last checked" (`wc`/`ck`), Salesforce export date, last search the partner appeared in, exported / mail draft opened (`site/assets/history.js`, localStorage `pf-history-v1`, only in the browser).
+- **"Last searches" bar** under "Start from a UN mail or text" on all three pages (last 10, pin, rename, remove).
+- **Search all pages** (`site/all.html`, `assets/all.js`): name + Salesforce category + region/country/language across media, NGOs, other partners; links back to the single pages.
+- **Duplicates:** `pipeline/salesforce/dedupe.py` (runs at the end of `build.py` and in `salesforce-enrich.yml`) merges only sure ones (same registered domain, one same-country candidate, alike names): 11 merged; 164 possible ones listed in `reports/salesforce_possible_duplicates.md` for the owner's review.
+- **Coverage report:** `pipeline/validate/filter_coverage.py` -> `reports/filter_coverage.md` (per filter group: how many partners have a value). Public media: reach 79 %, ownership 11 %, topics 87 %, audience 19 %, UN profile 9 %; Salesforce-only media: topics 15 %, website 49 %; NGOs: reach 55 %, topics 72 %; Other partners have no channel/reach/topic data (by design).
+- **Open gaps:** ownership of 88 % of media unknown; size tier of Salesforce-only entries is "Micro" until a website is found; NGO scope for ~8,350 NGOs; Salesforce export is a one-off (data ages until the owner uploads a new one). The full download + website check runs in the scheduled update (3 January 2027).
+
 ## Disinformation Worldmap (owner 08.12.2026, step M1 built)
 New page `site/desinfo-map.html` ("Disinformation Worldmap"), switch **Map | Trends** under the header (same on `site/desinfo.html`). Trends = the old page unchanged (Worldwide trends + Content gaps); its simple "Global map" tab was removed. Map = Atlas layout copied (`assets/dmap.css`, `assets/dmap.js`, nothing in `site/atlas/` changed): 3 top figures, period (7 days / 30 days / 12 months, default 12 months, owner's "weekly" answer read as: not tied to the day timeline), Absolute | Per million people (population from the public Atlas data), country list with search and regions, side panel with tabs Overview / Fact-checks / UN content / Local voices / Sources, CSV + print. Data = existing `site/data/desinfo/*.json` (daily); no new pipeline. Colour = quantile classes; grey = no data. Deep link `#c=NG`. Later (owner): more country information is added step by step as new tabs. Open: owner's check.
 

@@ -1,0 +1,64 @@
+# Explanations of what counts for each filter (owner, 10.12.2026: "prüfe ob die Begrenzungen klar sind").
+# 1) "descriptions": fill in a description where config/categories.yaml has none (a description there wins).
+# 2) "notes": the short text above the list "What counts here?" under a filter group.
+# The website shows them as a fold-out "What counts here?" under the filter (assets/finder.js, explainBox).
+descriptions:
+  material:
+    video: "TV channels, and outlets with a YouTube, TikTok, Instagram or Facebook account."
+    audio: "Radio stations and podcasts."
+    photo: "Newspapers, magazines and websites, plus outlets with an Instagram, Facebook or X account."
+    graphic: "Newspapers, magazines and websites, plus outlets with an Instagram, Facebook or X account."
+    text: "Newspapers, magazines, websites, newsletters and news agencies."
+  channel:
+    tv: "Has a TV channel (broadcast or online)."
+    radio: "Has a radio station (broadcast or online)."
+    print: "Publishes a printed newspaper or magazine."
+    website: "Has its own news website."
+    podcast: "Publishes a podcast."
+    social_media: "Has an account on at least one social network (choose the network below)."
+    newsletter: "Sends a newsletter."
+  ownership:
+    public_service: "Publicly funded with an independent public-service mission (e.g. BBC, Deutsche Welle)."
+    private: "Owned by a company or a private person."
+    state_controlled: "Owned or directly controlled by a government. The source is named on the card."
+    community_nonprofit: "Run by a community group or a non-profit organisation."
+  audience:
+    women: "The name, description or website sections say it is made for or about women."
+    youth_students: "The name or description says it is made for young people, students or campuses."
+    children: "The name or description says it is made for children."
+    older_persons: "The name or description says it is made for older people."
+    rural_farmers: "The name or description points to farmers or rural communities."
+    persons_with_disabilities: "The name or description points to deaf, blind or disabled audiences (e.g. sign language)."
+    indigenous: "The outlet is tagged as indigenous media or reports mainly on indigenous peoples."
+    ethnic_minorities: "A source tags it as made for an ethnic or minority community."
+    diaspora_migrants: "The name or description points to diaspora, expats or migrants."
+    lgbtq: "The name or description points to LGBTQ+ communities."
+    religious: "A source or the description says it is made for a religious community."
+    business_professionals: "The name or description points to business, finance or professionals."
+    policy_makers: "A source or the description says it is made for decision makers."
+  un_profile:
+    educational: "Explains issues for learners; the description or website sections say so."
+    solutions: "Practises solutions / constructive journalism (named method in its texts or menu)."
+    development: "Practises development journalism (named in its texts or menu)."
+    open_to_partner_content: "Says it takes content from partners, or already uses UN products (Salesforce)."
+    un_relationship: "Already works with the UN: member of the SDG Media Compact, or Salesforce shows a current partner, a valid agreement letter or UN products in use."
+    public_service_mandate: "A public broadcaster with a public-service mission."
+    storytelling: "Documentary or storytelling format named in its texts."
+    fact_checking_ifcn: "Signatory of the International Fact-Checking Network (IFCN)."
+    multilingual: "Publishes in 2 or more languages (own languages and language services)."
+# Scope boundaries "from - to" (replace the short descriptions in categories.yaml on the website)
+scope_boundaries:
+  local: "From: one village or town. To: one city or district (smaller than a province)."
+  subnational: "One province, state or county inside a single country."
+  national: "The whole of one country (a neighbour country may also be reached)."
+  regional: "From: 2 countries besides its home country, or one whole world region. To: several countries in one region (e.g. East Africa, the Arab world)."
+  international: "From: worldwide, or reaching 2 or more world regions. Includes language services of international broadcasters."
+notes:
+  scope: "Exactly one value per partner: the widest scope with evidence wins. A card marked \"Estimate\" is a guess (name, Wikipedia languages, or a radio station with nothing else known). Partners with no evidence stay \"unknown\"."
+  tier: "An estimate from public signals (Wikipedia versions, number of sources, working website), not a measured audience."
+  channel: "A partner can have several channels. The number on a button counts the partners that fit your other filters."
+  audience: "Strict: only partners with evidence are listed here. Missing here means \"no evidence\", not \"does not fit\"."
+  un_profile: "Strict: only partners with evidence are listed here. Missing here means \"no evidence\", not \"does not fit\"."
+  ownership: "Most outlets have no open source for their owner and stay \"unknown\". Unknown does not mean independent."
+  topics: "A topic counts when there is evidence: Focus = the outlet is about it (name, description, source), Desk = it has a section on it, Covers = it reports on it now and then."
+  language: "A partner can have several languages. \"All chosen\" shows only partners that have every chosen language."

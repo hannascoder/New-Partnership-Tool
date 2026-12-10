@@ -2,7 +2,20 @@
 
 - New outlets: 239
 - No longer shown: 635 (merged into another entry, excluded, or gone from all sources)
-- Changed values: none
+- Changed values: scope 6,689
+
+### Examples: scope
+
+- UnserDing (pf-000125): unknown → local
+- Radio Essen (pf-000160): unknown → local
+- 106.4 Top FM (pf-000164): unknown → local
+- Radio Herne (pf-000274): unknown → local
+- Radio Mülheim (pf-000275): unknown → local
+- Metro FM (pf-000413): unknown → local
+- RDP Madeira - Antena 1 (pf-000586): unknown → local
+- Antenne Bad Kreuznach (pf-000588): unknown → local
+- Antenne Bethel (pf-000590): unknown → local
+- Antenne Düsseldorf (pf-000592): unknown → local
 
 ### Examples: new
 

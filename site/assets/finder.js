@@ -13,12 +13,13 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "", sfcat: new Set() };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "", sfcat: new Set(), all: { langs: true, channel: true, platforms: true, nets: true, ngoType: true, material: true } };
   const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
   /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
   let SF = window.PF_SF || null;
   const sfOf = (o) => (SF && SF[o.i]) || null;
   const sfExport = (o) => (sfOf(o) ? sfCatLabel(sfCat(o)) + " (" + sfStatus(o) + ")" : "");
+  const W = (k) => (typeof k === "string" ? k : (window.PF_CFG_WHY || [])[k]);  // reason: text (Salesforce-only entries) or index into config why
   const sfStatus = (o) => (sfOf(o) ? sfOf(o)[0] : "");
   /* Salesforce category (owner 09.12.2026; rules in config/salesforce_categories.yaml, calculated in assets/partners.js) */
   const sfCat = (o) => (window.PF_SFCAT ? window.PF_SFCAT.of(o) : sfOf(o) ? "current" : "none");
@@ -97,7 +98,7 @@
   fetch("data/config.json", { cache: "no-cache" }).then((r) => r.json())
     .then((cfg) => Promise.all((MODE === "ngo" ? cfg.ngo_files || [] : cfg.outlet_files || ["outlets.json"]).map((f) => fetch("data/" + f + "?v=" + encodeURIComponent(cfg.built || "")).then((r) => r.json())))
       .then((parts) => [cfg, [].concat(...parts)]))
-    .then(([cfg, outlets]) => { CFG = cfg; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); sfChip(); restoreHash(); sfChip(); apply(); openActiveGroups(); hideLoader(); document.dispatchEvent(new Event("pf-ready")); })
+    .then(([cfg, outlets]) => { CFG = cfg; window.PF_CFG_WHY = cfg.why; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); sfChip(); restoreHash(); sfChip(); apply(); openActiveGroups(); hideLoader(); if (window.PF_HIST) window.PF_HIST.renderBar($("lastBar")); document.dispatchEvent(new Event("pf-ready")); })
     .catch(() => {
       const msg = "The data could not be loaded. Please reload the page.";
       $("counter").textContent = msg;
@@ -144,7 +145,7 @@
   const TIERS = [null, "well_known", "mid", "small", "mini", "micro"];  // outlet field sz (pipeline/build/site_data.py)
   const TIER_LABEL = {}; // filled from config in init
   const scopeKnown = (o) => !!(o.sc && o.sc[0] !== "unknown");
-  const scopeEstimated = (o) => scopeKnown(o) && /^Estimate/.test(CFG.why[o.sc[1]] || "");
+  const scopeEstimated = (o) => scopeKnown(o) && /^Estimate/.test(W(o.sc[1]) || "");
   const scopeText = (o) => lab(CFG.categories.scope, o.sc[0]) + (scopeEstimated(o) ? " (estimate)" : "");
   const offered = (x) => !(x.hide_on || []).includes(MODE);
   function totals(group) { const c = {}; ALL.forEach((o) => FACET[group](o).forEach((v) => { c[v] = (c[v] || 0) + 1; })); return c; }
@@ -185,8 +186,10 @@
     if (S.sort !== "auto") p.set("sort", S.sort);
     if (!S.reach) p.set("rch", "0");
     if (S.q) p.set("q", S.q);
+    if (S.q && S.qAll) p.set("qa", "1");
     if (S.sf) p.set("sf", S.sf);
     if (S.sfcat.size) p.set("sfc", [...S.sfcat].join(","));
+    const anyOff = Object.keys(S.all).filter((k) => !S.all[k]); if (anyOff.length) p.set("any", anyOff.join(","));
     // checkboxes under "More": ck = ticked ones that are off by default, cko = unticked ones that are on by default
     const on = [...S.checks].filter((c) => !DEFAULT_CHECKS.has(c)), offc = [...DEFAULT_CHECKS].filter((c) => !S.checks.has(c));
     if (on.length) p.set("ck", on.join(","));
@@ -220,11 +223,36 @@
     if (p.get("sort")) { $("sort").value = p.get("sort"); fire($("sort"), "change"); }
     if (p.get("rch") === "0" && $("f-reach")) { $("f-reach").checked = false; fire($("f-reach"), "change"); }
     if (p.get("sf")) S.sf = p.get("sf");
+    (p.get("any") || "").split(",").forEach((k) => { if (k in S.all) S.all[k] = false; });
     (p.get("sfc") || "").split(",").filter(Boolean).forEach((v) => S.sfcat.add(v));
     if (p.get("q") && $("q")) { $("q").value = p.get("q"); S.q = p.get("q").trim(); }
+    if (p.get("qa") === "1") S.qAll = true;
     Object.entries(FLAGS).forEach(([k, id]) => { if (p.get(k) && $(id)) { $(id).checked = p.get(k) !== "0"; fire($(id), "change"); } });
     restoring = false;
   }
+  /* fold-out "What counts here?" under a filter group (text from config/filter_help.yaml via config.json) */
+  function explainBox(afterId, items, note) {
+    const el = $(afterId); if (!el || el.dataset.ex) return; el.dataset.ex = "1";
+    const rows = (items || []).filter((i) => i.description && !i.later && !i.hidden).map((i) => `<li><b>${esc(i.label)}</b>: ${esc(i.description)}</li>`).join("");
+    if (!rows && !note) return;
+    const d = document.createElement("details"); d.className = "sfexplain";
+    d.innerHTML = `<summary>What counts here?</summary>${note ? `<p>${esc(note)}</p>` : ""}${rows ? `<ul>${rows}</ul>` : ""}`;
+    el.after(d);
+  }
+  /* switch "Must have ALL chosen" under every group where a partner can have several values (owner 10.12.2026: default = all chosen) */
+  const ALLSW = [["langs", () => S.langs, "f-noLang", "Must have ALL chosen languages (not just one)", true], ["channel", () => S.channel, "f-channel", "Must publish on ALL chosen channels (not just one)"],
+    ["material", () => S.material, "materialHint", "Must be able to use ALL chosen formats (not just one)"], ["platforms", () => S.platforms, "f-platform", "Must have an account on ALL chosen platforms"],
+    ["nets", () => S.nets, "f-network", "Must be a member of ALL chosen networks"], ["ngoType", () => S.ngoType, "f-ngoType", "Must do ALL chosen types of work"]];
+  function mountSwitches() {
+    ALLSW.forEach(([k, , id, label, before]) => {
+      const el = $(id); if (!el || $("sw-" + k)) return;
+      const l = document.createElement("label"); l.className = "check allsw"; l.id = "sw-" + k; l.hidden = true;
+      l.innerHTML = `<input type="checkbox" checked> ${esc(label)}`;
+      l.querySelector("input").addEventListener("change", (e) => { S.all[k] = e.target.checked; apply(); });
+      if (before) el.parentElement.before(l); else el.after(l);
+    });
+  }
+  function syncSwitches() { ALLSW.forEach(([k, set]) => { const l = $("sw-" + k); if (l) { l.hidden = set().size < 2; l.querySelector("input").checked = S.all[k]; } }); }
   const visible = (list) => list.filter((x) => !x.later && !x.hidden);
 
   /* -------- filter groups fold in and out; the heading shows how many choices are active -------- */
@@ -389,6 +417,14 @@
       $("f-unProfile").append(chip(counted("un", u.id, esc(u.label)), false, toggle(S.un, u.id),
         T.un[u.id] ? { title: u.description || "" } : { disabled: true, title: "No open source for this yet (hand corrections or the website check may add it later)" }));
     });
+    mountSwitches();
+    const FN = CFG.filter_notes || {};
+    explainBox("f-audience", C.audience.filter(offered), FN.audience);
+    explainBox("f-unProfile", C.un_profile.filter((u) => !u.shown_in && offered(u)), FN.un_profile);
+    explainBox("f-channel", C.channel, FN.channel);
+    explainBox("f-tier", C.size_tier, FN.tier);
+    explainBox("f-scope", C.scope, FN.scope);
+    explainBox("f-langButtons", [], FN.language);
     const om = C.checkboxes.find((c) => c.id === "only_topic_matches") || { label: "Only show topic matches" };
     $("onlyMatchesLabel").textContent = om.label;
     S.onlyMatches = !!om.default; $("f-onlyMatches").checked = S.onlyMatches; $("f-onlyMatches").defaultChecked = S.onlyMatches;
@@ -402,6 +438,7 @@
     const am = C.checkboxes.find((c) => c.id === "all_topic_matches");
     if ($("f-allMatches")) {
       if (am) { $("allMatchesLabel").textContent = am.label; $("f-allMatches").parentElement.title = am.description || ""; }
+      S.allMatches = !!(am && am.default); $("f-allMatches").checked = S.allMatches; $("f-allMatches").defaultChecked = S.allMatches;
       $("f-allMatches").addEventListener("change", (e) => { S.allMatches = e.target.checked; apply(); });
     }
     const checkAvail = { only_verified: true, has_social_media: true, has_public_contact: true, hide_state_controlled: true,
@@ -523,6 +560,7 @@
     const UP = N.un_partner || {};
     $("unPartnerLabel").textContent = UP.filter_label || "Only existing UN partners";
     $("unPartnerHint").textContent = UP.explanation || "";
+    S.ngoAll = true; $("f-ngoAll").checked = true; $("f-ngoAll").defaultChecked = true;   // owner 10.12.2026: all chosen
     $("f-ngoAll").addEventListener("change", (e) => { S.ngoAll = e.target.checked; apply(); });
     $("f-unPartner").addEventListener("change", (e) => { S.unPartner = e.target.checked; apply(); });
     if ($("f-inclExtra")) {
@@ -595,8 +633,8 @@
       const subs = (e[3] || []).map((s) => ((t.subtopics || []).find((x) => x.id === s) || {}).label).filter(Boolean);
       return (strengthOf(id, e[1]) ? strengthOf(id, e[1]) + ": " : "") + (typeof e[2] === "string" ? e[2] : CFG.why[e[2]] || "") + (subs.length ? " · " + subs.join("; ") : "");
     }
-    if (kind === "au") return CFG.why[o.aw[o.au.indexOf(id)]] || "";
-    return CFG.why[o.uw[o.un.indexOf(id)]] || "";
+    if (kind === "au") return W(o.aw[o.au.indexOf(id)]) || "";
+    return W(o.uw[o.un.indexOf(id)]) || "";
   }
   /* the reason of a topic without its strength (the details list shows the strength next to the name) */
   function whyTopic(o, id) {
@@ -629,7 +667,7 @@
       if (S.orgKind.size) T.push(["orgKind", (o) => S.orgKind.has(o.ok || "ngo")]);
       if (S.sector.size) T.push(["sector", (o) => !!(o.gc && S.sector.has(o.gc[2]))]);
       if (S.unPartner || S.ngoEcosoc || S.ngoHideReg) T.push(["ngoChecks", (o) => !(S.unPartner && !o.up) && !(S.ngoEcosoc && !(o.us || []).some((u) => ECOSOC_STATUS.includes(u))) && !(S.ngoHideReg && o.ro)]);
-      if (S.ngoType.size) T.push(["ngoType", (o) => (o.nt || []).some((t) => S.ngoType.has(t[0]))]);
+      if (S.ngoType.size) T.push(["ngoType", (o) => (S.all.ngoType ? [...S.ngoType].every((v) => (o.nt || []).some((t) => t[0] === v)) : (o.nt || []).some((t) => S.ngoType.has(t[0])))]);
     }
     const activeIn = (o) => !S.hqOnly && o.ca;  // NGO page: countries of activity count unless "only based in"
     if (S.countries.size) T.push(["geo", (o) => S.countries.has(o.c) || (S.reach && [...S.countries].some((c) => reachesTarget(o, c))) || !!(activeIn(o) && o.ca.some((c) => S.countries.has(c)))]);
@@ -637,15 +675,15 @@
     if (S.scope.size) T.push(["scope", (o) => S.scope.has(o.sc ? o.sc[0] : "unknown")]);
     if (S.tier.size) T.push(["tier", (o) => S.tier.has(TIERS[o.sz] || "small")]);
     if (S.material.size) {
-      const mc = new Set(), mt = new Set(), mp = new Set();
-      C.material.filter((m) => S.material.has(m.id)).forEach((m) => { m.channels.forEach((c) => mc.add(c)); (m.also_org_types || []).forEach((t) => mt.add(t)); (m.platforms || []).forEach((t) => mp.add(t)); });
-      T.push(["material", (o) => o.ng || (!(o.ch || []).length && S.chUnknown) || (o.ch || []).some((c) => mc.has(c)) || Object.keys(o.so || {}).some((k) => mp.has(k)) || !!(o.o && mt.has(o.o[0]))]);
+      const mats = C.material.filter((m) => S.material.has(m.id));
+      const fits = (o, m) => !!o.ng || (!(o.ch || []).length && S.chUnknown) || (o.ch || []).some((c) => m.channels.includes(c)) || Object.keys(o.so || {}).some((k) => (m.platforms || []).includes(k)) || !!(o.o && (m.also_org_types || []).includes(o.o[0]));
+      T.push(["material", (o) => (S.all.material ? mats.every((m) => fits(o, m)) : mats.some((m) => fits(o, m)))]);
     }
-    if (S.channel.size) T.push(["channel", (o) => (!(o.ch || []).length && S.chUnknown) || (o.ch || []).some((c) => S.channel.has(c))]);
-    if (S.platforms.size) T.push(["platform", (o) => Object.keys(o.so || {}).some((k) => S.platforms.has(k))]);
-    if (S.langs.size) T.push(["langs", (o) => (o.l ? o.l.some((l) => S.langs.has(l)) : S.noLang)]);
+    if (S.channel.size) T.push(["channel", (o) => (!(o.ch || []).length && S.chUnknown) || (S.all.channel ? [...S.channel].every((c) => (o.ch || []).includes(c)) : (o.ch || []).some((c) => S.channel.has(c)))]);
+    if (S.platforms.size) T.push(["platform", (o) => (S.all.platforms ? [...S.platforms].every((k) => (o.so || {})[k]) : Object.keys(o.so || {}).some((k) => S.platforms.has(k)))]);
+    if (S.langs.size) T.push(["langs", (o) => (o.l ? (S.all.langs ? [...S.langs].every((l) => o.l.includes(l)) : o.l.some((l) => S.langs.has(l))) : S.noLang)]);
     if (S.orgType.size) T.push(["orgType", (o) => o.ng || !!(o.o && (S.orgType.has(o.o[0]) || (o.oa || []).some((t) => S.orgType.has(t))))]);
-    if (S.nets.size) T.push(["nets", (o) => (o.nw || []).some((n) => S.nets.has(n))]);
+    if (S.nets.size) T.push(["nets", (o) => (S.all.nets ? [...S.nets].every((n) => (o.nw || []).includes(n)) : (o.nw || []).some((n) => S.nets.has(n)))]);
     if (S.checks.size) {
       const k = S.checks, act = activeSince(), nw = newSince();
       T.push(["checks", (o) => !(k.has("only_news") && o.nn) && !(k.has("only_established") && o.ne) && !(k.has("hide_taken_over") && o.ww) && !(k.has("hide_state_controlled") && o.ow && o.ow[0] === "state_controlled")
@@ -657,7 +695,7 @@
 
   function apply() {
     if (restoring) return;
-    saveHash();
+    saveHash(); syncSwitches();
     const C = CFG.categories;
     if ($("materialHint")) {
       const names = new Set();
@@ -725,11 +763,54 @@
     } else if (S.q && S.qAll) note = `<li class="divider note">Showing every ${WORD[0]} with this name; the other filters are ignored while you search.</li>`;
     if (!current.length && !note) note = `<li class="divider note">No ${WORD[0]} fits all your filters. Remove one of the active filters above, or <button type="button" class="btn-quiet" id="resetInline">reset all filters</button></li>`;
     draw(true, note);
+    curLabel = activeLabel();
     drawActive();
-    updateAddAll();
+    updateAddAll(); recordLater();
     document.dispatchEvent(new Event("pf-applied"));  // finder-dropin.js keeps its summary in step
   }
 
+  /* "Passes your search": one mark per chosen filter this partner fits (owner 10.12.2026) */
+  function matchLine(o) {
+    const C = CFG.categories, lab = (list, id) => ((list || []).find((x) => x.id === id) || {}).label || id, N = CFG.ngo || {}, bits = [];
+    const add = (g, t) => bits.push(`<span class="mchip" title="${esc(g)}">${esc(t)}</span>`);
+    S.material.forEach((m) => add("Format", "Format: " + lab(C.material, m)));
+    S.langs.forEach((l) => { if ((o.l || []).includes(l)) add("Language", CFG.langName[l] || l); });
+    S.channel.forEach((c) => { if ((o.ch || []).includes(c)) add("Channel", lab(C.channel, c)); });
+    S.platforms.forEach((k) => { if ((o.so || {})[k]) add("Platform", lab(C.social_platform, k)); });
+    const sc = o.sc ? o.sc[0] : "unknown"; if (S.scope.has(sc)) add("Reach", "Reach: " + lab(C.scope, sc) + (scopeEstimated(o) ? " (estimate)" : ""));
+    const tr = TIERS[o.sz] || "small"; if (S.tier.has(tr)) add("Size", lab(C.size_tier, tr));
+    if (S.countries.has(o.c)) add("Country", (CFG.countryName[o.c] || {}).name || o.c); else if (S.region && o.c) add("Region", S.region);
+    if (o.o && S.orgType.has(o.o[0])) add("Type", lab(C.org_type, o.o[0]));
+    (o.nw || []).forEach((n) => { if (S.nets.has(n)) add("Member of", ((CFG.networks || []).find((x) => x.id === n) || {}).label || n); });
+    (o.us || []).forEach((u) => { if (S.ngoStatus.has(u)) add("UN status", lab(N.un_status, u)); });
+    (o.nt || []).forEach((t) => { if (S.ngoType.has(t[0])) add("Type of work", lab(N.type_of_work, t[0])); });
+    (o._m || []).forEach(([k2, id, st]) => add(k2 === "tp" ? "Topic" : k2 === "au" ? "Audience" : "UN profile", lab(k2 === "tp" ? C.topics : k2 === "au" ? C.audience : C.un_profile, id) + (k2 === "tp" && strengthOf(id, st) ? ` (${strengthOf(id, st)})` : "")));
+    if (S.sfcat.size && sfOf(o)) add("Salesforce", sfCatLabel(sfCat(o))); else if (S.sfcat.has("none") && !sfOf(o)) add("Salesforce", "Not in Salesforce");
+    if (S.sf === "any" && sfOf(o)) add("Salesforce", "In Salesforce");
+    if (S.loa && o.x && o.x.loa) add("Salesforce", "Agreement signed");
+    if (S.prod && o.x && (o.x.sv || []).includes(S.prod)) add("Salesforce", "Uses " + S.prod);
+    return bits.length ? `<div class="row matchline"><b>Fits your search:</b> ${bits.join(" ")}</div>` : "";
+  }
+  /* small grey line: how fresh the data is, and what happened to this partner in this browser (history.js) */
+  function metaLine(o) {
+    const fresh = [];
+    if (o.wc) fresh.push("Website last checked: " + esc(o.wc)); else if (o.ck) fresh.push("Website last checked: " + esc(o.ck)); else if (!sfOf(o) || !o.x) fresh.push("Data from the update of " + esc((CFG.data_date || "").slice(0, 10)));
+    if (sfOf(o) && window.PF_SF_BUILT) fresh.push("Salesforce export: " + esc(window.PF_SF_BUILT));
+    const h = window.PF_HIST ? window.PF_HIST.line(o.i, curLabel) : "";
+    return `<p class="row pending metaline">${fresh.join(" · ")}${h ? " · " + h : ""}</p>`;
+  }
+  let curLabel = "";
+  const activeLabel = () => activeFilters().map(([l, v]) => (v ? (l ? l + ": " : "") + v : l)).join(" · ");
+  let recT = 0;
+  function recordLater() {   // after 2.5 s without a change: remember this search (history.js)
+    clearTimeout(recT);
+    recT = setTimeout(() => {
+      if (!window.PF_HIST || restoring) return;
+      curLabel = activeLabel(); if (!curLabel) return;
+      window.PF_HIST.recordSearch(curLabel, location.hash || "", current.slice(0, Math.max(shown, 50)).map((o) => o.i));
+      window.PF_HIST.renderBar($("lastBar"));
+    }, 2500);
+  }
   const row = (label, html) => (html ? `<p class="row"><b>${label}:</b> ${html}</p>` : "");
   function card(o) {
     const C = CFG.categories, k = CFG.countryName[o.c] || {};
@@ -762,15 +843,15 @@
     // a website that seems to belong to someone else now (betting, adult content) is named but not linked
     const site = !o.w ? "" : o.ww ? `<span class="pending">${esc(o.w.replace(/^https?:\/\//, "").replace(/\/$/, ""))} (not linked)</span>`
       : `<a href="${esc(o.w)}" target="_blank" rel="noopener">${esc(o.w.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`;
-    const ownRow = o.ng ? "" : o.ow && o.ow[0] !== "unknown" ? `<p class="row"><b>Ownership:</b> ${esc((C.ownership.find((x) => x.id === o.ow[0]) || {}).label || o.ow[0])}${o.on ? ` · <b>Owner:</b> ${esc(o.on.join(", "))}` : ""} ${reason(CFG.why[o.ow[1]])}</p>`
+    const ownRow = o.ng ? "" : o.ow && o.ow[0] !== "unknown" ? `<p class="row"><b>Ownership:</b> ${esc((C.ownership.find((x) => x.id === o.ow[0]) || {}).label || o.ow[0])}${o.on ? ` · <b>Owner:</b> ${esc(o.on.join(", "))}` : ""} ${reason(W(o.ow[1]))}</p>`
       : `<p class="row"><b>Ownership:</b> Unknown${o.on ? ` · <b>Owner:</b> ${esc(o.on.join(", "))}` : ""} <span class="why">No open source says what kind of owner this is. This does not mean it is independent or state-run.</span></p>`;
     const details = `
       ${o.ng ? "" : freedomText(k)}
       ${o.a ? `<p class="row"><b>Also known as:</b> ${esc(o.a.join(", "))}</p>` : ""}
-      ${o.o && !o.ng ? `<p class="row"><b>Type:</b> ${esc((C.org_type.find((x) => x.id === o.o[0]) || {}).label || o.o[0])} ${reason(CFG.why[o.o[1]])}</p>` : ""}
+      ${o.o && !o.ng ? `<p class="row"><b>Type:</b> ${esc((C.org_type.find((x) => x.id === o.o[0]) || {}).label || o.o[0])} ${reason(W(o.o[1]))}</p>` : ""}
       ${o.oa ? row("Also listed as", esc(o.oa.map((t) => (C.org_type.find((x) => x.id === t) || {}).label || t).join(", "))) : ""}
       ${ownRow}
-      ${o.sc && o.sc[0] !== "unknown" ? `<p class="row"><b>Scope:</b> ${esc(scopeText(o))} ${reason(CFG.why[o.sc[1]])}</p>` : ""}${o.sz ? `<p class="row"><b>Size:</b> ${esc(TIER_LABEL[TIERS[o.sz]] || "")} <span class="why">(estimate from public signals)</span></p>` : ""}
+      ${o.sc && o.sc[0] !== "unknown" ? `<p class="row"><b>Scope:</b> ${esc(scopeText(o))} ${reason(W(o.sc[1]))}</p>` : ""}${o.sz ? `<p class="row"><b>Size:</b> ${esc(TIER_LABEL[TIERS[o.sz]] || "")} <span class="why">(estimate from public signals)</span></p>` : ""}
       ${o.ng && o.pu ? `<p class="row"><b>ECOSOC:</b> <a href="${esc(o.pu)}" target="_blank" rel="noopener">ECOSOC profile ↗</a></p>` : ""}
       ${gcRow}
       ${o.ng && o.nt ? `<p class="row"><b>Type of work:</b></p><ul class="reasons">${o.nt.map((t) => `<li><b>${esc(lab(N.type_of_work || [], t[0]))}</b> ${reason(CFG.why[t[1]] || "")}</li>`).join("")}</ul>` : ""}
@@ -796,7 +877,8 @@
       ${site || contact ? `<p class="row">${site ? `<b>Website:</b> ${site}${o.wd ? ' <span class="warn">(the web address no longer answers: the website may be closed)</span>' : o.wb ? ' <span class="pending">(the website blocks our automatic check: it exists, but we could not read it)</span>' : o.wu ? ' <span class="pending">(our last automatic check could not read the website)</span>' : ""}` : ""}${site && contact ? " · " : ""}${contact ? `<b>Contact:</b> ${contact}` : ""}</p>` : ""}
       ${recentRow}
       ${sfBlock(o)}
-      ${o._m && o._m.length ? `<span class="matches">Matches: ${esc(o._m.map(([k2, id, s]) => lab(k2 === "tp" ? C.topics : k2 === "au" ? C.audience : C.un_profile, id) + (k2 === "tp" && strengthOf(id, s) ? ` (${strengthOf(id, s)})` : "")).join(", "))}</span>` : ""}
+      ${matchLine(o)}
+      ${metaLine(o)}
       <div class="card-foot">${o.em && !o.ww ? `<button type="button" class="btn-quiet mail-btn" data-mail="${esc(o.i)}">✉ Send mail</button>` : o.cp && !o.ww ? `<a class="btn-quiet mail-btn" href="${esc(o.cp)}" target="_blank" rel="noopener">Open contact page ↗</a>` : ""}<label class="export-check"><input type="checkbox" class="export-box" data-id="${esc(o.i)}" ${inList ? "checked" : ""}> Export</label>
       <details class="more-info"><summary>Details and reasons</summary>${details}</details></div></li>`;
   }
@@ -917,6 +999,7 @@
       const topics = new Set(S.tp);  // only the chosen topics are listed in the file (EXPORT_SPEC)
       const list = buildExportList([...exportList], headerFilters(), S.countries.size === 1 ? [...S.countries][0] : null, topics);
       await window.PartnerExport.download(fmt, list, { orientation });
+      if (window.PF_HIST) window.PF_HIST.noteExport([...exportList]);
     } catch (err) {
       $("exportError").textContent = "The file could not be made (" + (err && err.message ? err.message : "unknown error") + "). Please try again.";
     } finally { btn.textContent = old; btn.disabled = false; }
@@ -1084,7 +1167,7 @@
   $("cards").addEventListener("click", (e) => {
     const b = e.target.closest("button.mail-btn[data-mail], a.mail-link[data-mail]"); if (!b) return;
     e.preventDefault();
-    const o = ALL.find((x) => x.i === b.dataset.mail); if (o) openMail(o);
+    const o = ALL.find((x) => x.i === b.dataset.mail); if (o) { openMail(o); if (window.PF_HIST) window.PF_HIST.noteMail(o.i); }
   });
 
   window.PF = { exportList: buildExportList, all: () => ALL, cfg: () => CFG,

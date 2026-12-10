@@ -284,6 +284,10 @@ def scope_and_reach(o, rules, reach, intl, org):
             return val("international", "estimate", f"Estimate: Wikipedia articles in {len(wikis)} world languages ({names})"), audience
         if (o.get("wikipedia_languages") or 0) >= est.get("national_min_wikipedia_languages", 99):
             return val("national", "estimate", f"Estimate: Wikipedia article in {o['wikipedia_languages']} languages (not a local outlet)"), audience
+        chs = set(o.get("channels") or [])
+        for r in est.get("channel_scope") or []:
+            if chs & set(r["any"]) and not chs & set(r.get("none", [])):
+                return val(r["scope"], "estimate", "Estimate: a radio station (no TV or print) with nothing that points further (most such stations serve one place)"), audience
         return val("unknown", "default", "no scope information in the sources"), audience
     methods = ["override", "source_field", "membership", "rule"]
     evidence.sort(key=lambda e: (SCOPE_ORDER.index(e[0]), methods.index(e[1])))
@@ -863,6 +867,8 @@ def main():
             o["contact_page"] = w["contact_url"]
         if w.get("last_post"):
             o["last_post"] = w["last_post"]
+        if w.get("checked"):
+            o["checked"] = w["checked"]   # date of the last website check, shown on the card ("last checked")
         if w.get("status") == "ok":
             add_website_channels_language(o, w, rules, iso1)
         cat["un_profile"] = un_profile(o, cat, rules["un_profile"], maps, un_order, ov, official, buttons, lang_names,

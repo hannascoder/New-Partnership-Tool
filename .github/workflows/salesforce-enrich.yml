@@ -30,12 +30,14 @@ jobs:
           SF_MINUTES: "300"
         run: |
           python pipeline/salesforce/enrich.py
+      - name: Merge sure duplicates with the public lists
+        run: python pipeline/salesforce/dedupe.py
       - name: Save
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/partners-enrich.json || true
+          git add site/data/partners-enrich.json site/data/partners.json site/data/partners-extra.json site/data/sf-details.json site/data/partners-seeds.json reports/salesforce_possible_duplicates.md || true
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "chore(salesforce): enrichment of the Salesforce-only entries "
           for i in 1 2 3 4; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*10)); done

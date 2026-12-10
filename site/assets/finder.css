@@ -283,3 +283,14 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .sfexplain ol { margin: 6px 0; padding-left: 0; list-style: none; }
 .sfexplain li { margin: 4px 0; }
 .sfexplain .sfdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+
+/* history + "Fits your search" (owner 10.12.2026) */
+.matchline { font-size: 12.5px; }
+.mchip { display: inline-block; background: var(--accent-soft, #E6F0FA); color: var(--un-blue-ink, #0A4A7A); border-radius: 10px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 12px; }
+.metaline { font-size: 12px; margin-top: 6px; }
+.lastbar { margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.lsitem { display: inline-flex; align-items: center; gap: 2px; }
+.lsitem .achip i { font-style: normal; opacity: .7; margin-right: 2px; }
+.lsitem .lsb { background: none; border: 0; color: var(--un-blue-ink, #0A4A7A); font-size: 11px; cursor: pointer; padding: 0 3px; text-decoration: underline; }
+.lsitem .achip.pinned { border-color: #B8860B; }
+.allsw { font-size: 12.5px; margin: 4px 0 8px; }

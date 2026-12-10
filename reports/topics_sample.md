@@ -240,47 +240,47 @@ or add a line to overrides.csv: `<id>,topics_remove,<topic id>,<why>`.
 | pf-059357 | TriCounty News | USA | covers it | website headlines: "catholic", "faith" |
 | pf-004251 | VisionTV | CAN | covers it | Wikipedia: "faith" |
 
-## Community & local — 21,516 outlets
+## Community & local — 27,602 outlets
 
 | Id | Name | Country | Strength | Reason |
 |---|---|---|---|---|
-| pf-057236 | dhytecno.ar | ARG | main focus | scope local |
-| pf-057069 | Cada Minuto: O portal de notícias de Alagoas e Maceió | Jorn | BRA | main focus | scope local |
-| pf-070589 | Politika | SRB | own section | website section "Регион" |
-| pf-057595 | Vorarlberg | AUT | own section | website section "Community" |
-| pf-068458 | radio12345.com | ZAF | covers it | description mentions "community radio" |
-| pf-017041 | Local Now | USA | covers it | description mentions "local news" |
+| pf-034774 | Transilvania -statia Luduș 100.4 FM | ROU | main focus | Radio Browser tag "local news" |
+| pf-034631 | Talk Radio Europe | ESP | main focus | scope local |
+| pf-066040 | otecfmghana.com | GHA | own section | website section "Local News" |
+| pf-041172 | First Alert Weather Now | USA | own section | website section /community/surprise-squad/ |
+| pf-064969 | Zoom FM | ARG | covers it | description mentions "noticias locales" |
+| pf-000639 | The Philadelphia Inquirer | USA | covers it | description mentions "local news" |
 
 ## Humanitarian aid — 277 outlets
 
 | Id | Name | Country | Strength | Reason |
 |---|---|---|---|---|
-| pf-044494 | Nabaa TV | LBN | main focus | website About page: "النازحين", "النزوح" |
-| pf-065459 | Canal 14 | CRI | main focus | website About page: "ayuda humanitaria", "humanitaria" |
-| pf-000581 | إذاعة سويسرا العالمية | CHE | own section | website section "Humanitarian aid" |
+| pf-049144 | TV Imaan | TZA | main focus | website About page: "humanitarian", "relief" |
+| pf-054943 | semanariovoz.com | COL | main focus | website About page: "crisis humanitaria", "humanitaria", "personas desplazadas" |
+| pf-008492 | Mississippi Public Broadcasting | USA | own section | website section "Disaster Relief" |
 | pf-058386 | catholicnewsherald.com | USA | own section | website section "Helene relief" |
-| pf-011394 | XHRLK-FM | MEX | covers it | website headlines: "crisis humanitaria", "humanitaria" |
 | pf-069324 | kractivist.org | IND | covers it | website headlines: "humanitarian", "humanitarian assistance" |
+| pf-037338 | Alkofiya TV | EGY | covers it | website headlines: "الصليب الأحمر", "النازحين", "النزوح" |
 
 ## Human rights — 707 outlets
 
 | Id | Name | Country | Strength | Reason |
 |---|---|---|---|---|
-| pf-064613 | debteraw.com | ETH | main focus | website About page: "human rights", "human rights defenders" |
-| pf-023050 | Mad in America | USA | main focus | description mentions "social justice" |
-| pf-066907 | web.ellibertador.hn | HND | own section | website section "Derechos Humanos" |
+| pf-067028 | actsa.org | AGO | main focus | description mentions "civil society", "human rights" |
+| pf-057564 | Truthout | USA | main focus | description mentions "social justice" |
 | pf-041730 | Gubernia Samara | RUS | own section | website section /about/rights/ |
-| pf-009586 | The California Courier | USA | covers it | website About page: "human rights" |
+| pf-008584 | Kurdpa | IRN | own section | website section /human-rights/ |
 | pf-044858 | News 21 Bangla TV | BGD | covers it | words in another language (via Wikidata): "মর্যাদা", "মৃত্যুদণ্ড" |
+| pf-060285 | ÚÏæáíÓ | ÇáãÑßÒ ÇáÅÑíÊÑí ááÎÏãÇÊ ÇáÅÚáÇãíÉ | ERI | covers it | website headlines: "الناشطين", "حقوق الإنسان" |
 
 ## Migration & refugees — 815 outlets
 
 | Id | Name | Country | Strength | Reason |
 |---|---|---|---|---|
-| pf-060489 | La Tarde - Noticias en Linea | MEX | main focus | website About page: "deportaciones", "inmigracion" |
 | pf-026870 | La Voz de Lanzarote | ESP | main focus | website About page: "inmigracion", "inmigrantes", "migrantes" |
-| pf-031735 | manxradio.com | GBR | own section | website section "IOM Features & Analysis" |
+| pf-066064 | lahoravozdelmigrante.com | GTM | main focus | description mentions "migrantes" |
 | pf-000015 | The Guardian | GBR | own section | website section "US immigration" |
+| pf-063492 | sduptownnews.com | USA | own section | website section "Immigration" |
 | pf-029757 | Cadena Ser + Toledo | ESP | covers it | website headlines: "inmigracion", "migrantes" |
 | pf-063259 | Local Breaking News Today | Newcastle Advertiser | ZAF | covers it | website headlines: "refugee", "resettlement" |
 

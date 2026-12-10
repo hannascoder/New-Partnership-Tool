@@ -117,6 +117,15 @@ def main():
     countries = list(csv.DictReader(open(CFG / "countries.csv", encoding="utf-8")))
     langs_all = {r["code"]: r for r in csv.DictReader(open(CFG / "languages.csv", encoding="utf-8"))}
     cats = yaml.safe_load(open(CFG / "categories.yaml", encoding="utf-8"))
+    # config/filter_help.yaml: fill in missing descriptions (a description in categories.yaml wins)
+    _help = yaml.safe_load(open(CFG / "filter_help.yaml", encoding="utf-8"))
+    for _g, _d in (_help.get("descriptions") or {}).items():
+        for _item in cats.get(_g, []):
+            if not _item.get("description") and _item["id"] in _d:
+                _item["description"] = _d[_item["id"]]
+    for _item in cats.get("scope", []):  # boundaries "from - to" (owner 10.12.2026)
+        _item["description"] = (_help.get("scope_boundaries") or {}).get(_item["id"], _item.get("description", ""))
+    filter_notes = _help.get("notes") or {}
     # sub-topics (config/topic_keywords.yaml) shown under a chosen topic; the words stay hidden
     kw = yaml.safe_load(open(CFG / "topic_keywords.yaml", encoding="utf-8"))["topics"]
     general = {k: v["general_subtopic"] for k, v in kw.items() if v.get("subtopics")}
@@ -294,6 +303,8 @@ def main():
             e["cp"] = o["contact_page"]
         if o.get("last_post"):
             e["lp"] = o["last_post"]
+        if o.get("checked"):
+            e["wc"] = o["checked"]
         if org_email(o.get("email")):  # only organisation addresses (config/rules.yaml org_email)
             e["em"] = org_email(o["email"])
         e["s"] = o["sources"]
@@ -542,6 +553,7 @@ def main():
         "categories": {k: cats[k] for k in ("material", "org_type", "channel", "ownership", "scope",
                                              "topic_groups", "topics", "audience", "un_profile", "social_platform", "size", "checkboxes", "sort",
                                              "scope_groups", "size_tier")},
+        "filter_notes": filter_notes,
         "size_tier_note": cats.get("size_tier_note"),
         "size_note": cats.get("size_note"),
         "new_months": cats.get("new_months", 4),
