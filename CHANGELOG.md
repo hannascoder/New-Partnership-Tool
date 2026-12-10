@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10: category explanation + finer contact bands
+- Under the Salesforce filter (all three pages) there is a collapsible "What do the categories mean?" (text from `config/salesforce_categories.yaml`).
+- "Contacted earlier" is split into "Contacted 5-10 years ago" and "Contacted over 10 years ago" (bands with `contact_within_years` in the config).
+
 ## 2026-12-09 (c): Salesforce categories + filter group "Salesforce" at the top
 - One category per Salesforce partner, calculated in the browser with today's date: Active partner, Current (not verified), Agreement expired, Contacted in the last 5 years, Contacted earlier, Former partner, Lead, Potential / never contacted, Not in Salesforce. Rules and thresholds (2 / 5 years) in `config/salesforce_categories.yaml` (copied to `site/data/sf-categories.json` by `build.py`; logic in `site/assets/partners.js`).
 - New filter group "Salesforce" at the very top of Search media, Organisations & NGOs and Other partners: "In Salesforce" (all), the categories (several = any of them), Agreement signed, UN product used (media / NGO). Shareable link keeps the choice (`#sfc=`). The old group "Salesforce status" on Other partners is replaced by the categories.

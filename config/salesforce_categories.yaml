@@ -2,7 +2,6 @@
 # (status, agreement letter, last contact) with TODAY'S date, so "last 5 years" never gets stale.
 # First rule that fits wins. build.py copies this file to site/data/sf-categories.json.
 active_contact_years: 2   # "Active partner": status Current and (valid agreement letter OR contact in the last N years)
-recent_contact_years: 5   # "Contacted in the last N years"
 lead_prefix: "Lead"       # status starts with this = Lead
 former_status: [Former, Lost]
 current_status: [Current]
@@ -11,8 +10,10 @@ categories:
   - {id: active,    label: "Active partner",               color: "#1F7A3D", help: "Status Current and a valid agreement letter, or contact in the last 2 years"}
   - {id: current,   label: "Current (not verified)",       color: "#6B7A1F", help: "Status Current, but no valid agreement letter and no known contact in the last 2 years"}
   - {id: expired,   label: "Agreement expired",            color: "#B45309", help: "Status Current or Former, but the agreement letter has expired"}
-  - {id: recent,    label: "Contacted in the last 5 years", color: "#0A72B8", help: "Not a current or former partner; last contact in the last 5 years"}
-  - {id: earlier,   label: "Contacted earlier",            color: "#6B5B95", help: "Not a current or former partner; last contact more than 5 years ago"}
+  # contact bands: for partners that are not current / former / lead; the first band whose limit fits wins (null = everything older)
+  - {id: recent,    label: "Contacted in the last 5 years", contact_within_years: 5,    color: "#0A72B8", help: "Not a current or former partner; last contact in the last 5 years"}
+  - {id: mid,       label: "Contacted 5-10 years ago",      contact_within_years: 10,   color: "#6B5B95", help: "Not a current or former partner; last contact 5 to 10 years ago"}
+  - {id: old,       label: "Contacted over 10 years ago",   contact_within_years: null, color: "#8B6F8F", help: "Not a current or former partner; last contact more than 10 years ago"}
   - {id: former,    label: "Former partner",               color: "#6B7280", help: "Status Former or Lost"}
   - {id: lead,      label: "Lead",                         color: "#A21CAF", help: "Open lead in Salesforce (not an account yet); the lead status is shown on the card"}
   - {id: potential, label: "Potential / never contacted",  color: "#4B5563", help: "Status Potential, Pending, none: no known contact"}

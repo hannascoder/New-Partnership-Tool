@@ -25,7 +25,7 @@
      window.PF_SFCAT = {cats: [{id, label, color, help}], of(o) -> id}. o.sf (Other partners page) or window.PF_SF[o.i] says "in Salesforce". */
   function makeCat(cfg) {
     const ymd = (d) => d.toISOString().slice(0, 10), today = new Date(), back = (y) => { const d = new Date(today); d.setFullYear(d.getFullYear() - y); return ymd(d); };
-    const T = ymd(today), act = back(cfg.active_contact_years), rec = back(cfg.recent_contact_years);
+    const T = ymd(today), act = back(cfg.active_contact_years), bands = cfg.categories.filter((c) => "contact_within_years" in c);
     const lab = {}; cfg.categories.forEach((c) => { lab[c.id] = c; });
     function of(o) {
       const v = o.sf ? [o.st] : (window.PF_SF || {})[o.i];
@@ -38,10 +38,14 @@
       if ((cur || form) && expired) return "expired";
       if (form) return "former";
       if (cur) return "current";
-      if (last) return last >= rec ? "recent" : "earlier";
+      if (last) { const band = bands.find((c) => c.contact_within_years == null || last >= back(c.contact_within_years)); return band ? band.id : "potential"; }
       return "potential";
     }
-    return { cats: cfg.categories, label: (id) => (lab[id] || {}).label || id, color: (id) => (lab[id] || {}).color || "#666", help: (id) => (lab[id] || {}).help || "", of };
+    const e = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    /* collapsible explanation under the filter: every partner gets exactly one category, the first rule from the top that fits */
+    const explain = () => `<details class="sfexplain"><summary>What do the categories mean?</summary><p>Every partner has exactly one category (calculated from Salesforce with today's date). The first line that fits counts.</p><ol>${
+      ["none", "lead", "active", "expired", "former", "current", "recent", "mid", "old", "potential"].filter((id) => lab[id]).map((id) => `<li><span class="sfdot" style="background:${e(lab[id].color)}"></span><b>${e(lab[id].label)}</b>: ${e(lab[id].help)}</li>`).join("")}</ol><p class="hint">Last contact comes from the tasks in Salesforce and is known for only about 1 in 7 partners. Rules and time limits: config/salesforce_categories.yaml.</p></details>`;
+    return { explain, cats: cfg.categories, label: (id) => (lab[id] || {}).label || id, color: (id) => (lab[id] || {}).color || "#666", help: (id) => (lab[id] || {}).help || "", of };
   }
 
   async function start() {

@@ -277,3 +277,9 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 #sfGroup .sublabel { margin: 8px 0 4px; }
 #sfGroup .sf-prod { margin-top: 6px; max-width: 100%; }
 .chips > .sublabel { flex-basis: 100%; width: 100%; }
+.sfexplain-box { flex-basis: 100%; width: 100%; margin-top: 8px; }
+.sfexplain { font-size: 13px; }
+.sfexplain summary { cursor: pointer; color: var(--blue, #0A72B8); font-weight: 600; }
+.sfexplain ol { margin: 6px 0; padding-left: 0; list-style: none; }
+.sfexplain li { margin: 4px 0; }
+.sfexplain .sfdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
