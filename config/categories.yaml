@@ -399,9 +399,9 @@ checkboxes:
     description: Adds outlets where the topic only appears in single words in headlines or texts. More results, but about one in three is wrong.
     default: false
   - id: all_topic_matches
-    label: Must match ALL chosen topics (not just one of them)
-    description: With two or more chosen topics, audiences or UN profiles, only outlets that match every one of them are shown.
-    default: false
+    label: Must match ALL chosen topics, audiences and UN profiles (not just one)
+    description: With two or more chosen topics, audiences or UN profiles, only outlets that match every one of them are shown. Untick to see outlets that match any one.
+    default: true   # owner, 10.12.2026: "alle gewählten", as specific as possible
 
 # Outlets count as "new" for this many months after they were first found.
 new_months: 4

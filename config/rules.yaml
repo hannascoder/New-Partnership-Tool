@@ -154,6 +154,10 @@ scope:
     international_min_world_wikipedias: 3
     # an outlet with this many Wikipedia language versions (any language) and no other evidence is at least national
     national_min_wikipedia_languages: 3
+    # last estimate (owner, 10.12.2026: "so wenige unknown wie möglich, wenn nicht anders möglich"): an outlet that
+    # has a radio channel (and no TV or print) and that has no other evidence is most likely a single station for one place. Marked as an estimate.
+    channel_scope:
+      - {scope: local, any: [radio], none: [tv, print]}
 
 # ---------------------------------------------------------------- 4d
 # Topics: SEVERAL per outlet. Topics never hide an outlet, they only change

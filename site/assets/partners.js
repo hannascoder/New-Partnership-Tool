@@ -15,6 +15,8 @@
     const x = (window.PF_SF_DETAIL || {})[o.i];
     if (!x || o.x) return;
     o.x = x;
+    const P = window.PF_SFCAT, st = o.sf ? o.st : ((window.PF_SF || {})[o.i] || [])[0];
+    if (P && !o.ng) P.unFacts(o, st).forEach(([id, why]) => { o.un = o.un || []; o.uw = o.uw || []; if (!o.un.includes(id)) { o.un.push(id); o.uw.push(why); } });
     if (!o.w && x.w) o.w = x.w;
     if (!o.em) { const c = (x.ct || []).find((p) => p.e && !p.s); o.em = x.ge || (c && c.e) || ((x.ct || []).find((p) => p.e) || {}).e || o.em; if (!o.em) delete o.em; }
     if (isExtra && x.lg && x.lg.length) { o.l = x.lg.slice(); delete o.le; }
@@ -45,7 +47,16 @@
     /* collapsible explanation under the filter: every partner gets exactly one category, the first rule from the top that fits */
     const explain = () => `<details class="sfexplain"><summary>What do the categories mean?</summary><p>Every partner has exactly one category (calculated from Salesforce with today's date). The first line that fits counts.</p><ol>${
       ["none", "lead", "active", "expired", "former", "current", "recent", "mid", "old", "potential"].filter((id) => lab[id]).map((id) => `<li><span class="sfdot" style="background:${e(lab[id].color)}"></span><b>${e(lab[id].label)}</b>: ${e(lab[id].help)}</li>`).join("")}</ol><p class="hint">Last contact comes from the tasks in Salesforce and is known for only about 1 in 7 partners. Rules and time limits: config/salesforce_categories.yaml.</p></details>`;
-    return { explain, cats: cfg.categories, label: (id) => (lab[id] || {}).label || id, color: (id) => (lab[id] || {}).color || "#666", help: (id) => (lab[id] || {}).help || "", of };
+    /* UN profile facts from Salesforce (config un_profile): [[id, reason], ...] */
+    function unFacts(o, st) {
+      const x = o.x || {}, sv = x.sv || [], out = [], valid = !!x.loa && !(x.ex && x.ex < T);
+      Object.keys(cfg.un_profile || {}).forEach((id) => {
+        const r = cfg.un_profile[id];
+        if ((r.status || []).includes(st) || (r.agreement_valid && valid) || (r.products && sv.length)) out.push([id, String(r.why).replace("{products}", sv.slice(0, 4).join(", ") + (sv.length > 4 ? " …" : ""))]);
+      });
+      return out;
+    }
+    return { unFacts, explain, cats: cfg.categories, label: (id) => (lab[id] || {}).label || id, color: (id) => (lab[id] || {}).color || "#666", help: (id) => (lab[id] || {}).help || "", of };
   }
 
   async function start() {
@@ -53,7 +64,7 @@
     if (cat) window.PF_SFCAT = makeCat(cat);
     if (!flags) return;
     window.PF_SF = flags.p;
-    window.PF_SF_DETAIL = (det && det.d) || {};
+    window.PF_SF_DETAIL = (det && det.d) || {}; window.PF_SF_BUILT = (det && det.built) || "";
     if (extra) {
       const items = extra.items, e = (enr && enr.e) || {};
       // pipeline/salesforce/enrich.py found website, contact, topics ...: null removes a field

@@ -30,8 +30,8 @@ Listed as public service broadcaster AND news outlet (private owner): 2
 | regional | 467 | iptv-org 467 |
 | national | 29350 | iptv-org broadcast area: whole country 14557; Media Cloud collection 13232; Estimate: Wikipedia article in 3 languages 709; Estimate: Wikipedia article in 4 languages 356 |
 | subnational | 496 | iptv-org broadcast area: province / state 496 |
-| local | 17852 | Media Cloud collection 13649; Radio Browser tag 1993; iptv-org broadcast area: city 1577; Wikidata: student newspaper 250 |
-| unknown | 20651 | no scope information in the sources 20651 |
+| local | 24551 | Media Cloud collection 13649; Estimate: a radio station 6699; Radio Browser tag 1993; iptv-org broadcast area: city 1577 |
+| unknown | 13952 | no scope information in the sources 13952 |
 
 Outlets that reach more than their home country: 1120
 International broadcasters not found in the data: Radio Martí

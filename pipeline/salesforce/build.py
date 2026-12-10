@@ -230,6 +230,17 @@ def route(s):
     return "unsorted"
 
 
+_RULES = None
+
+
+def scope_estimate():
+    global _RULES
+    if _RULES is None:
+        import yaml
+        _RULES = (yaml.safe_load(open(ROOT / "config" / "rules.yaml", encoding="utf-8")).get("scope") or {}).get("estimate") or {}
+    return _RULES
+
+
 def make_extra(s, langs, lang_codes, kind="media"):
     iso = s["iso"]
     ch = list(CHANNEL_BY_TYPE.get(s["type"], []))
@@ -251,6 +262,11 @@ def make_extra(s, langs, lang_codes, kind="media"):
         e.pop("ch", None); e["ng"] = 1; e["ok"] = "ngo"
     else:
         e["o"] = ["news_agency" if s["type"] == "News Agency" else "news_outlet", None]
+        # scope estimate with the same rule as for all other media (config/rules.yaml scope.estimate.channel_scope)
+        chs = set(e.get("ch") or [])
+        for r in scope_estimate().get("channel_scope") or []:
+            if chs & set(r["any"]) and not chs & set(r.get("none", [])):
+                e["sc"] = [r["scope"], "Estimate: a radio station (no TV or print) with nothing that points further (most such stations serve one place)"]
     return e
 
 
@@ -398,6 +414,9 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     json.dump(sf, open(out / "salesforce_match.json", "w", encoding="utf-8"), ensure_ascii=False)
     print(len(sf), "accounts;", collections.Counter(s["tier"] for s in sf), "->", len(flags), "tool entries flagged")
+    import dedupe   # sure duplicates between Salesforce-only entries and public entries (same website + like names) are merged
+    m, l = dedupe.run()
+    print("duplicates: merged automatically", m, "| listed in reports/salesforce_possible_duplicates.md:", l)
 
 
 if __name__ == "__main__":

@@ -87,6 +87,8 @@
       ${o.src && !o.sf ? `<p class="ot-line ot-note">Source: ${esc(o.src)}${o.ck ? " · checked " + esc(o.ck) : ""}</p>` : ""}
       ${o.note ? `<p class="ot-line ot-note">${esc(o.note)}</p>` : ""}
       ${sfBlock(o)}
+      ${matchLine(o)}
+      ${metaLine(o)}
       ${mail ? `<p class="ot-line">${mail}</p>` : ""}</li>`;
   }
 
@@ -127,11 +129,52 @@
   }
 
   const ord = (o) => { const ids = window.PF_SFCAT ? window.PF_SFCAT.cats.map((c) => c.id) : []; const k = ids.indexOf(catOf(o)); return k < 0 ? 99 : k; };
+  /* address (#...) keeps the filters; label for the history bar (history.js) */
+  let restored = false, recT = 0, curLabel = "";
+  function labelOf() {
+    const parts = [], P = window.PF_SFCAT;
+    if (S.sf) parts.push("In Salesforce"); if (S.loa) parts.push("Agreement signed");
+    if (S.cat.size) parts.push("Salesforce: " + [...S.cat].map((c) => (P ? P.label(c) : c)).join(", "));
+    if (S.area.size) parts.push("Area: " + [...S.area].map((a) => areaLabel[a] || a).join(", "));
+    if (S.region) parts.push("Region: " + S.region); if (S.country) parts.push("Country: " + ((cName[S.country] || {}).name || S.country));
+    if (S.lang) parts.push("Language: " + (lName[S.lang] || S.lang)); if (S.q) parts.push("Name: " + S.q);
+    return parts.join(" · ");
+  }
+  function saveHash() {
+    const p = new URLSearchParams();
+    if (S.sf) p.set("sf", "1"); if (S.loa) p.set("loa", "1"); if (S.cat.size) p.set("sfc", [...S.cat].join(",")); if (S.area.size) p.set("ar", [...S.area].join(","));
+    if (S.region) p.set("rg", S.region); if (S.country) p.set("c", S.country); if (S.lang) p.set("l", S.lang); if (S.q) p.set("q", S.q);
+    const h = p.toString(); history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+  function restoreHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    S.sf = p.get("sf") === "1"; S.loa = p.get("loa") === "1";
+    (p.get("sfc") || "").split(",").filter(Boolean).forEach((v) => S.cat.add(v)); (p.get("ar") || "").split(",").filter(Boolean).forEach((v) => S.area.add(v));
+    S.region = p.get("rg") || ""; S.country = p.get("c") || ""; S.lang = p.get("l") || ""; S.q = (p.get("q") || "").toLowerCase();
+    $("otRegion").value = S.region; $("otCountry").value = S.country; $("otLang").value = S.lang; $("otQ").value = S.q;
+  }
+  function matchLine(o) {
+    const bits = [], add = (g, t) => bits.push(`<span class="mchip" title="${esc(g)}">${esc(t)}</span>`);
+    if (S.cat.size) add("Salesforce", window.PF_SFCAT ? window.PF_SFCAT.label(catOf(o)) : catOf(o));
+    if (S.sf && o.sf) add("Salesforce", "In Salesforce"); if (S.loa && o.x && o.x.loa) add("Salesforce", "Agreement signed");
+    if (S.area.size) add("Area", areaLabel[o.a] || o.a);
+    if (S.country && o.c === S.country) add("Country", (cName[o.c] || {}).name || o.c); else if (S.region && o.c) add("Region", S.region);
+    if (S.lang && (o.l || []).includes(S.lang)) add("Language", lName[S.lang] || S.lang);
+    return bits.length ? `<p class="ot-line matchline"><b>Fits your search:</b> ${bits.join(" ")}</p>` : "";
+  }
+  function metaLine(o) {
+    const f = [];
+    if (o.ck) f.push("Website last checked: " + esc(o.ck)); if (o.sf && window.PF_SF_BUILT) f.push("Salesforce export: " + esc(window.PF_SF_BUILT));
+    const h = window.PF_HIST ? window.PF_HIST.line(o.i, curLabel) : "";
+    return `<p class="ot-line ot-note metaline">${f.join(" · ")}${h ? (f.length ? " · " : "") + h : ""}</p>`;
+  }
   function draw() {
     const list = ALL.filter((o) => match(o, "")).sort((a, b) => ord(a) - ord(b) || a.n.localeCompare(b.n));
     $("otCount").textContent = `${list.length} of ${ALL.length} accounts`;
     $("otResults").innerHTML = list.slice(0, shown).map(card).join("") || `<li class="hint">Nothing matches these filters.</li>`;
     $("otMore").hidden = list.length <= shown;
+    curLabel = labelOf(); saveHash(); clearTimeout(recT);
+    recT = setTimeout(() => { if (window.PF_HIST && curLabel) { window.PF_HIST.recordSearch(curLabel, location.hash || "", list.slice(0, shown).map((o) => o.i)); window.PF_HIST.renderBar($("lastBar")); } }, 2500);
   }
 
   let NEWP = [];
@@ -142,7 +185,7 @@
     else $("otLocked").hidden = true;
     if (!ALL.length) return;
     if (!CFG) return;
-    selects(); build(); draw();
+    selects(); if (!restored) { restored = true; restoreHash(); } build(); draw(); if (window.PF_HIST) window.PF_HIST.renderBar($("lastBar"));
   }
 
   Promise.all([fetch("data/config.json").then((r) => r.json()), fetch("data/other-areas.json").then((r) => r.json()),
@@ -156,7 +199,7 @@
     $("otLang").addEventListener("change", (e) => { S.lang = e.target.value; shown = PAGE; build(); draw(); });
     $("otQ").addEventListener("input", (e) => { S.q = e.target.value.trim().toLowerCase(); shown = PAGE; draw(); });
     $("otMore").addEventListener("click", () => { shown += PAGE; draw(); });
-    $("otResults").addEventListener("click", (e) => { const b = e.target.closest(".ot-mail"); if (b) { const o = ALL.find((x) => x.i === b.dataset.id); if (o) openMail(o); } });
+    $("otResults").addEventListener("click", (e) => { const b = e.target.closest(".ot-mail"); if (b) { const o = ALL.find((x) => x.i === b.dataset.id); if (o) { openMail(o); if (window.PF_HIST) window.PF_HIST.noteMail(o.i); } } });
     $("otReset").addEventListener("click", () => { S.sf = false; S.loa = false; S.cat.clear(); S.area.clear(); S.region = S.country = S.lang = S.q = ""; ["otRegion", "otCountry", "otLang", "otQ"].forEach((i) => { $(i).value = ""; }); shown = PAGE; build(); draw(); });
     start();
   });

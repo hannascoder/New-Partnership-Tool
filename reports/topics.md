@@ -1,6 +1,6 @@
 # Step 4d: topics, target audience and UN profile
 
-Topic matches by strength: main focus 66,850 · own section 83,952 · covers it 23,788
+Topic matches by strength: main focus 73,426 · own section 83,579 · covers it 23,671
 
 69,541 outlets shown on the website. An outlet can have several topics and profiles.
 Topics and UN profiles never hide an outlet; they only change the order (unless the user
@@ -29,13 +29,13 @@ Methods: **source** = the source's own category/tag/subject (config/sources/*.ya
 | Sustainable cities & communities (SDG 11) | 1,424 | 0 | 0 | 0 | 32 | 0 | website section "Housing" (238); website section "Cidades" (186); website section "Transport" (99) |
 | Peace, justice & strong institutions (SDG 16) | 2,234 | 22 | 60 | 0 | 147 | 0 | website section "Courts" (160); website section "Investigations" (158); website section "Justice" (141) |
 | Partnerships for the goals (SDG 17) | 519 | 0 | 0 | 0 | 24 | 0 | website section "Development" (60); website About page: "imf", "international monetary fund" (32); website section "SDGs" (16) |
-| General news | 36,529 | 26,266 | 0 | 0 | 0 | 0 | no topic in the sources: general news (9,868); Wikidata: newspaper (9,740); iptv-org category "general" (6,942) |
+| General news | 35,590 | 26,266 | 0 | 0 | 0 | 0 | Wikidata: newspaper (9,740); no topic in the sources: general news (8,929); iptv-org category "general" (6,942) |
 | Fact-checking & misinformation | 762 | 38 | 267 | 0 | 81 | 0 | IFCN (150); Wikipedia list of fact-checking websites (96); description mentions "verification" (57) |
 | Science | 3,808 | 148 | 0 | 0 | 500 | 0 | website section "Science" (296); website section "Ciencia" (148); website section "Ciencia y Tecnología" (136) |
 | Business & economy | 0 | 0 | 0 | 0 | 0 | 0 |  |
 | Culture | 18,655 | 1,255 | 0 | 0 | 3,036 | 0 | website section "Entertainment" (1,853); website section "Cultura" (1,267); website section "Culture" (796) |
 | Religion | 6,635 | 3,514 | 0 | 0 | 599 | 0 | iptv-org category "religious" (1,906); Radio Browser tag "christian" (754); website section "Religion" (302) |
-| Community & local | 21,516 | 2,116 | 0 | 15,979 | 515 | 0 | scope local (15,358); Radio Browser tag "community radio" (665); organisation type community media (621) |
+| Community & local | 27,602 | 2,116 | 0 | 22,642 | 344 | 0 | scope local (22,021); Radio Browser tag "community radio" (665); organisation type community media (621) |
 | Humanitarian aid | 277 | 0 | 0 | 0 | 15 | 0 | website section "Relaxation & Stress Relief" (17); website headlines: "relief", "shelter" (13); website headlines: "humanitarian", "humanitarian aid" (8) |
 | Human rights | 707 | 7 | 0 | 0 | 109 | 0 | website section "Human Rights" (42); website section "Derechos Humanos" (34); website section "Direitos Humanos" (22) |
 | Migration & refugees | 815 | 0 | 0 | 0 | 41 | 0 | website section "Immigration" (148); website section "Inmigración" (42); website headlines: "inmigracion", "migrantes" (30) |
@@ -52,7 +52,7 @@ Methods: **source** = the source's own category/tag/subject (config/sources/*.ya
 | Diaspora | 361 | 15 | 0 | 0 | 73 | 0 | website section "Diaspora" (70); description mentions "diaspora" (38); website About page: "diaspora" (16) |
 | Older persons & ageing | 683 | 0 | 0 | 0 | 43 | 0 | website section "Seniors" (111); website section "Aging Untold" (68); website headlines: "alzheimer", "alzheimer s" (38) |
 
-Outlets with no topic in any source (shown as "General news" by default): 9,758 (14 %)
+Outlets with no topic in any source (shown as "General news" by default): 8,836 (13 %)
 
 ## UN profile
 

@@ -573,7 +573,7 @@ def main():
             "languages": sorted({l for m in ms for l in m.get("languages") or []})
             or ([iso1[wsite["lang"].split("-")[0].split("_")[0].lower()]] if wsite.get("lang") and wsite["lang"].split("-")[0].split("_")[0].lower() in iso1 else []),
             "contact_page": wsite.get("contact_url") if wsite.get("status") == "ok" else None,
-            "last_post": wsite.get("last_post"),
+            "last_post": wsite.get("last_post"), "checked": wsite.get("checked"),
             "channels": (["website"] if first(ms, "website") else []) + (["social_media"] if social else []),
             "social": social, "email": next((x for x in [org_email(m.get("email")) for m in ms] + [org_email(e) for e in wsite.get("emails") or []] if x), None), "sources": sorted({m["source"] for m in ms}),
             "members": keys, "first_seen": first_seen[nid], "wikipedia_languages": wl,

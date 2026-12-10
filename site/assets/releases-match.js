@@ -194,7 +194,7 @@
   /* ---------------------------------------------------------------- export (same columns as the media / NGO pages) */
   function scopeKnown(o) { return !!(o.sc && o.sc[0] !== "unknown"); }
   function scopeText(o) {
-    const est = scopeKnown(o) && /^Estimate/.test(CFG.why[o.sc[1]] || "");
+    const est = scopeKnown(o) && /^Estimate/.test((typeof o.sc[1] === "string" ? o.sc[1] : CFG.why[o.sc[1]]) || "");
     return lab(CFG.categories.scope, o.sc[0]) + (est ? " (estimate)" : "");
   }
   function flags(o) {

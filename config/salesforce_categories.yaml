@@ -5,6 +5,10 @@ active_contact_years: 2   # "Active partner": status Current and (valid agreemen
 lead_prefix: "Lead"       # status starts with this = Lead
 former_status: [Former, Lost]
 current_status: [Current]
+# UN profile from Salesforce facts (owner 10.12.2026: strict, evidence only). A partner gets the value when ANY listed fact is true.
+un_profile:
+  un_relationship:         {status: [Current], agreement_valid: true, products: true, why: "Salesforce: existing partner (status Current, a valid agreement letter, or it already uses UN products)"}
+  open_to_partner_content: {products: true, why: "Salesforce: already uses UN content ({products})"}
 # order = order of the buttons; "none" = not in Salesforce
 categories:
   - {id: active,    label: "Active partner",               color: "#1F7A3D", help: "Status Current and a valid agreement letter, or contact in the last 2 years"}

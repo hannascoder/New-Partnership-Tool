@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-10 (b): filters as specific as possible (owner's request after the filter audit)
+- **"All chosen" is the default** for every group where a partner can have several values: languages, channels, formats ("I have ..."), social platforms, networks, NGO type of work, NGO UN status, and topics / audiences / UN profiles (box "Must match ALL ..." ticked by default). A switch under each group (shown when 2+ are chosen) changes it back to "any of them"; the link keeps the choice (`any=`).
+- **Scope**: media with no evidence and only a radio channel are now an estimate "local" (`config/rules.yaml` `scope.estimate.channel_scope`; also for Salesforce-only media). The scope filter and others have a fold-out "What counts here?" with from-to boundaries (`config/filter_help.yaml`, `scope_boundaries`); descriptions for channel, format, ownership, audience and UN profile were added there too.
+- **UN profile from Salesforce facts** (strict, evidence only; `config/salesforce_categories.yaml` `un_profile`): "Existing UN relationship" = status Current, valid agreement letter or UN products in use; "Open to partner content" = uses UN products.
+- **Cards**: line "Fits your search" with one mark per chosen filter (topics with strength); small grey line with "Website last checked" (new field `wc`), the Salesforce export date, and the history of this browser.
+- **Last searches** bar under "Start from a UN mail or text" on all three pages (10 recent + pinned, rename, remove; stored in this browser only, `assets/history.js`). Per partner: "Shown before in ...", "Exported on ...", "Mail draft opened on ...". The Other partners page now keeps its filters in the address.
+- **New page "Search all pages"** (`all.html`): one name search over media, NGOs and other partners with the filters all three share (Salesforce category, agreement, region / country, language).
+- **Duplicates**: `pipeline/salesforce/dedupe.py` merges Salesforce-only entries into a public entry only when website domain, country and name all agree; the rest is listed in `reports/salesforce_possible_duplicates.md`. Runs at the end of `build.py` and in the enrich workflow.
+
 ## 2026-12-10: category explanation + finer contact bands
 - Under the Salesforce filter (all three pages) there is a collapsible "What do the categories mean?" (text from `config/salesforce_categories.yaml`).
 - "Contacted earlier" is split into "Contacted 5-10 years ago" and "Contacted over 10 years ago" (bands with `contact_within_years` in the config).
