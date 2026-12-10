@@ -44,6 +44,7 @@
       const b = chip(`${esc(c.label)} <span class="sdg">${cc[c.id] || 0}</span>`, S.cat.has(c.id), toggle(S.cat, c.id), "chip-sfcat"); b.style.setProperty("--sfc", c.color); b.title = c.help; sf.append(b);
     });
     sf.append(chip(`Agreement signed <span class="sdg">${ALL.filter((o) => o.x && o.x.loa && match(o, "loa")).length}</span>`, S.loa, () => { S.loa = !S.loa; }, "chip-sf"));
+    if (window.PF_SFCAT) { const ex = document.createElement("div"); ex.className = "sfexplain-box"; ex.innerHTML = window.PF_SFCAT.explain(); sf.append(ex); }
     const ca = counts("area", (o) => o.a), a = $("otArea"); a.innerHTML = "";
     AREAS.forEach((x) => { if (ca[x.id]) a.append(chip(`${esc(x.label)} <span class="sdg">${ca[x.id]}</span>`, S.area.has(x.id), toggle(S.area, x.id))); });
   }

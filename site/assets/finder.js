@@ -71,6 +71,7 @@
       sel.innerHTML = `<option value="">UN product used: any</option>` + sfProducts().map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join("");
       sel.value = S.prod; sel.addEventListener("change", () => { S.prod = sel.value; apply(); });
       box.append(sel);
+      const ex = document.createElement("div"); ex.className = "sfexplain-box"; ex.innerHTML = window.PF_SFCAT.explain(); box.append(ex);
       registerCounts();
     }
     $("sfGroup").hidden = false;
