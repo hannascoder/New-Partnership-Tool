@@ -6,113 +6,158 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-10T01:41:35+00:00",
+ "retrieved_at": "2026-12-10T06:11:53+00:00",
  "date": "2026-12-10",
  "trends": [
   {
-   "topic": "218c172a06c4",
-   "display_name": "Education Department strips ABA accreditation",
+   "topic": "65b1719a17b0",
+   "display_name": "Kash Patel's visit to Russia",
    "rank": 1,
-   "post_count": 771,
+   "post_count": 1373,
    "category": "politics",
    "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "fa0e87639bc1",
-   "display_name": "US-Israel war with Iran",
+   "topic": "218c172a06c4",
+   "display_name": "Education Department strips ABA accreditation",
    "rank": 2,
-   "post_count": 602,
+   "post_count": 1292,
    "category": "politics",
-   "started": "2026-12-07",
-   "new": false
+   "started": "2026-12-09",
+   "new": true
   },
   {
-   "topic": "e9b70ebdfda8",
-   "display_name": "DOJ charges three in Megaspeed case",
+   "topic": "c9634d91195a",
+   "display_name": "Unseasonably warm December weather",
    "rank": 3,
-   "post_count": 5380,
-   "category": "business",
-   "started": "2026-12-06",
-   "new": false
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 4,
-   "post_count": 2403,
-   "category": "culture",
-   "started": "2026-12-03",
+   "post_count": 1669,
+   "category": "science-tech",
+   "started": "2026-12-05",
    "new": false
   },
   {
    "topic": "7de5ded4166f",
    "display_name": "Central banks raise interest rates",
-   "rank": 5,
-   "post_count": 1330,
+   "rank": 4,
+   "post_count": 1466,
    "category": "business",
    "started": "2026-12-09",
    "new": false
   },
   {
-   "topic": "058875b4e1db",
-   "display_name": "Spaceballs: The New One trailer",
-   "rank": 6,
-   "post_count": 1231,
+   "topic": "fa9ae102286e",
+   "display_name": "Frank Miller reportedly dies",
+   "rank": 5,
+   "post_count": 5085,
    "category": "entertainment",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 6,
+   "post_count": 2498,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "e9b70ebdfda8",
+   "display_name": "DOJ charges three in Megaspeed case",
+   "rank": 7,
+   "post_count": 5538,
+   "category": "business",
+   "started": "2026-12-06",
+   "new": false
+  },
+  {
+   "topic": "573c711f71e6",
+   "display_name": "Andrew Tate charged in UK",
+   "rank": 8,
+   "post_count": 871,
+   "category": "other",
    "started": "2026-12-09",
    "new": false
   },
   {
-   "topic": "df082f165253",
-   "display_name": "NSA weighs limits on AI cryptography",
-   "rank": 7,
-   "post_count": 457,
-   "category": "science-tech",
-   "started": "2026-12-06",
-   "new": true
-  },
-  {
    "topic": "7c175ca88686",
    "display_name": "Mbappé in Arsenal vs. Real Madrid",
-   "rank": 8,
-   "post_count": 193,
+   "rank": 9,
+   "post_count": 219,
    "category": "sports",
    "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "7707f6e335ab",
-   "display_name": "Avengers: Doomsday X-Men clip",
-   "rank": 9,
-   "post_count": 1363,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "eca674f33bb3",
-   "display_name": "Sports betting legalization chart",
+   "topic": "0a2815b000d0",
+   "display_name": "National Film Registry adds 25 films",
    "rank": 10,
-   "post_count": 161,
-   "category": "business",
+   "post_count": 144,
+   "category": "entertainment",
    "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "8aa60a4dba38",
-   "display_name": "Trump's third-country deportations",
+   "topic": "88143b379c53",
+   "display_name": "Documents missing from Epstein files",
    "rank": 11,
-   "post_count": 912,
+   "post_count": 1146,
    "category": "politics",
-   "started": "2026-12-08",
+   "started": "2026-12-09",
    "new": false
   },
   {
-   "topic": "65b1719a17b0",
-   "display_name": "Kash Patel's visit to Russia",
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
    "rank": 12,
-   "post_count": 1019,
+   "post_count": 1870,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "0752e68b003c",
+   "display_name": "Russia's record troop losses in Ukraine",
+   "rank": 13,
+   "post_count": 2341,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "288c23f7c22b",
+   "display_name": "Mamdani holds \"Tax the Rich\" rally",
+   "rank": 14,
+   "post_count": 764,
+   "category": "politics",
+   "started": "2026-12-04",
+   "new": true
+  },
+  {
+   "topic": "e91b9e15d194",
+   "display_name": "Bird photography",
+   "rank": 15,
+   "post_count": 8258,
+   "category": "culture",
+   "started": "2026-11-11",
+   "new": false
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 9",
+   "rank": 16,
+   "post_count": 5769,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
+  },
+  {
+   "topic": "66e0ebffeb3f",
+   "display_name": "House stock trading ban vote",
+   "rank": 17,
+   "post_count": 230,
    "category": "politics",
    "started": "2026-12-09",
    "new": true
@@ -120,17 +165,35 @@
   {
    "topic": "f6ec2313d56c",
    "display_name": "Rubio's Venezuelan oil \"piggybank\" remark",
-   "rank": 13,
-   "post_count": 603,
+   "rank": 18,
+   "post_count": 861,
    "category": "politics",
    "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "e741dc84c457",
-   "display_name": "Ocasio-Cortez announces Senate run",
-   "rank": 14,
-   "post_count": 609,
+   "topic": "00ae197bfdbd",
+   "display_name": "NYPD adds 100 subway officers",
+   "rank": 19,
+   "post_count": 359,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday spoiler plea",
+   "rank": 20,
+   "post_count": 1410,
+   "category": "entertainment",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "519029d3a447",
+   "display_name": "Saxony-Anhalt premier vote",
+   "rank": 21,
+   "post_count": 2021,
    "category": "politics",
    "started": "2026-12-08",
    "new": false
@@ -138,99 +201,36 @@
   {
    "topic": "a6f0779ac439",
    "display_name": "Rubio's chemotherapy ride remark",
-   "rank": 15,
-   "post_count": 1016,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": true
-  },
-  {
-   "topic": "aa4f6dc8e333",
-   "display_name": "ICE detention and enforcement",
-   "rank": 16,
-   "post_count": 130,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": true
-  },
-  {
-   "topic": "c41d5ae8d7ec",
-   "display_name": "Attacks on Asian New Yorkers",
-   "rank": 17,
-   "post_count": 286,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "43e155ffb555",
-   "display_name": "Netanyahu urges Knesset rally",
-   "rank": 18,
-   "post_count": 2168,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "88143b379c53",
-   "display_name": "Documents missing from Epstein files",
-   "rank": 19,
-   "post_count": 991,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": false
-  },
-  {
-   "topic": "9f6ba3e6b525",
-   "display_name": "McConnell gives Senate farewell speech",
-   "rank": 20,
-   "post_count": 913,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": false
-  },
-  {
-   "topic": "0752e68b003c",
-   "display_name": "Russia's record troop losses in Ukraine",
-   "rank": 21,
-   "post_count": 2272,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "68a2e5ead3db",
-   "display_name": "Anthropic bans Claude encryption cracking",
    "rank": 22,
-   "post_count": 1156,
-   "category": "science-tech",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "288c23f7c22b",
-   "display_name": "Mamdani holds \"Tax the Rich\" rally",
-   "rank": 23,
-   "post_count": 745,
+   "post_count": 1127,
    "category": "politics",
-   "started": "2026-12-04",
+   "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "f0a8f7eb8ad9",
-   "display_name": "Reddit rolls out age verification",
-   "rank": 24,
-   "post_count": 197,
-   "category": "science-tech",
+   "topic": "7253504ce61d",
+   "display_name": "Nicky Hilton's nanny lobster salad story",
+   "rank": 23,
+   "post_count": 693,
+   "category": "entertainment",
    "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "5b5dc7b0d667",
+   "display_name": "Dune: Part Three London premiere fashion",
+   "rank": 24,
+   "post_count": 199,
+   "category": "entertainment",
+   "started": "2026-12-09",
    "new": true
   },
   {
-   "topic": "12646082004c",
-   "display_name": "Apple services hit by outage",
+   "topic": "6ec30648aaf8",
+   "display_name": "Dune: Part Three reviews",
    "rank": 25,
-   "post_count": 138,
-   "category": "science-tech",
+   "post_count": 287,
+   "category": "entertainment",
    "started": "2026-12-09",
    "new": true
   }
@@ -615,31 +615,45 @@
    "Zelensky criticizes Trump's G20 snub"
   ],
   "2026-12-10": [
+   "Advent calendar day 9",
+   "Andrew Tate charged in UK",
    "Anthropic bans Claude encryption cracking",
    "Apple services hit by outage",
    "Attacks on Asian New Yorkers",
    "Avengers: Doomsday X-Men clip",
+   "Avengers: Doomsday spoiler plea",
+   "Bird photography",
    "Central banks raise interest rates",
    "DOJ charges three in Megaspeed case",
    "Documents missing from Epstein files",
+   "Dune: Part Three London premiere fashion",
+   "Dune: Part Three reviews",
    "Education Department strips ABA accreditation",
+   "Frank Miller reportedly dies",
    "Home Christmas tree decorating",
+   "House stock trading ban vote",
    "ICE detention and enforcement",
    "Kash Patel's visit to Russia",
    "Mamdani holds \"Tax the Rich\" rally",
    "Mbappé in Arsenal vs. Real Madrid",
    "McConnell gives Senate farewell speech",
    "NSA weighs limits on AI cryptography",
+   "NYPD adds 100 subway officers",
+   "National Film Registry adds 25 films",
    "Netanyahu urges Knesset rally",
+   "Nicky Hilton's nanny lobster salad story",
    "Ocasio-Cortez announces Senate run",
    "Reddit rolls out age verification",
+   "Rick Scott criticizes Canadian healthcare",
    "Rubio's Venezuelan oil \"piggybank\" remark",
    "Rubio's chemotherapy ride remark",
    "Russia's record troop losses in Ukraine",
+   "Saxony-Anhalt premier vote",
    "Spaceballs: The New One trailer",
    "Sports betting legalization chart",
    "Trump's third-country deportations",
-   "US-Israel war with Iran"
+   "US-Israel war with Iran",
+   "Unseasonably warm December weather"
   ]
  }
 }
