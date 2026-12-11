@@ -6,158 +6,149 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-11T04:39:11+00:00",
+ "retrieved_at": "2026-12-11T08:00:21+00:00",
  "date": "2026-12-11",
  "trends": [
   {
-   "topic": "0c99e9484408",
-   "display_name": "Rubio may leave Trump administration",
+   "topic": "0752e68b003c",
+   "display_name": "Russia's record troop losses in Ukraine",
    "rank": 1,
-   "post_count": 130,
+   "post_count": 3053,
    "category": "politics",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "a4e6826dee86",
-   "display_name": "RAM in your first computer",
-   "rank": 2,
-   "post_count": 229,
-   "category": "science-tech",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "c46de4f429b2",
-   "display_name": "GTA 6 Game Awards results",
-   "rank": 3,
-   "post_count": 108,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "f876ada96e66",
-   "display_name": "Albums heard on cassette tape",
-   "rank": 4,
-   "post_count": 269,
-   "category": "culture",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "4889f8ac71d5",
-   "display_name": "New Armored Core game announced",
-   "rank": 5,
-   "post_count": 981,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "e814fc71ab56",
-   "display_name": "Star Wars KOTOR remake reveal",
-   "rank": 6,
-   "post_count": 318,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "ff788a9ed02c",
-   "display_name": "Kash Patel names Trump FBI agent",
-   "rank": 7,
-   "post_count": 3235,
-   "category": "politics",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Nvidia cuts Jensen Huang's pay to $1",
-   "rank": 8,
-   "post_count": 7103,
-   "category": "business",
-   "started": "2026-12-06",
-   "new": false
-  },
-  {
-   "topic": "1a14f3400967",
-   "display_name": "US measles cases surge",
-   "rank": 9,
-   "post_count": 271,
-   "category": "science-tech",
-   "started": "2026-12-09",
-   "new": true
-  },
-  {
-   "topic": "dbb7c0a7ce79",
-   "display_name": "Dow falls below 50,000",
-   "rank": 10,
-   "post_count": 561,
-   "category": "business",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "dbc8ab66ac9d",
-   "display_name": "Injustice 3 revealed at Game Awards",
-   "rank": 11,
-   "post_count": 211,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "74c0fe0d952a",
-   "display_name": "Ragna joins Guilty Gear Strive",
-   "rank": 12,
-   "post_count": 209,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "f861cd2457da",
-   "display_name": "Kelsey Grammer's second job advice",
-   "rank": 13,
-   "post_count": 1368,
-   "category": "entertainment",
-   "started": "2026-12-10",
+   "started": "2026-12-05",
    "new": false
   },
   {
    "topic": "b1a7d46a7792",
    "display_name": "Don McLean dies",
-   "rank": 14,
-   "post_count": 2457,
+   "rank": 2,
+   "post_count": 2659,
    "category": "entertainment",
    "started": "2026-12-10",
    "new": true
   },
   {
+   "topic": "a4e6826dee86",
+   "display_name": "RAM in your first computer",
+   "rank": 3,
+   "post_count": 606,
+   "category": "science-tech",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 4,
+   "post_count": 3224,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
    "topic": "43e155ffb555",
    "display_name": "Israeli government formation",
-   "rank": 15,
-   "post_count": 4648,
+   "rank": 5,
+   "post_count": 4858,
    "category": "politics",
    "started": "2026-12-05",
    "new": true
   },
   {
-   "topic": "551437ad817d",
-   "display_name": "Rick Scott criticizes Canadian healthcare",
-   "rank": 16,
-   "post_count": 2371,
+   "topic": "cea18f73e719",
+   "display_name": "Cyberattacks hit Australia",
+   "rank": 6,
+   "post_count": 234,
+   "category": "science-tech",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "2435a17706bc",
+   "display_name": "Ace Attorney 7 announced",
+   "rank": 7,
+   "post_count": 1479,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 8,
+   "post_count": 2995,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "c8323602e39c",
+   "display_name": "Steven Pinker's university syllabus post",
+   "rank": 9,
+   "post_count": 306,
+   "category": "culture",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "be9db9b3a5ad",
+   "display_name": "Embarrassing work holiday party stories",
+   "rank": 10,
+   "post_count": 814,
+   "category": "culture",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "4889f8ac71d5",
+   "display_name": "New Armored Core game announced",
+   "rank": 11,
+   "post_count": 1297,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "88143b379c53",
+   "display_name": "Documents missing from Epstein files",
+   "rank": 12,
+   "post_count": 2070,
    "category": "politics",
-   "started": "2026-12-05",
+   "started": "2026-12-09",
+   "new": false
+  },
+  {
+   "topic": "0b0872131c6f",
+   "display_name": "Burnham's EU reset bill vote",
+   "rank": 13,
+   "post_count": 421,
+   "category": "politics",
+   "started": "2026-12-07",
+   "new": true
+  },
+  {
+   "topic": "e814fc71ab56",
+   "display_name": "Star Wars KOTOR remake reveal",
+   "rank": 14,
+   "post_count": 472,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "dc0e0924740b",
+   "display_name": "Human Rights Day",
+   "rank": 15,
+   "post_count": 1159,
+   "category": "politics",
+   "started": "2026-12-10",
    "new": false
   },
   {
    "topic": "7a213dcf6007",
    "display_name": "Simpsons Hit and Run remake",
-   "rank": 17,
-   "post_count": 808,
+   "rank": 16,
+   "post_count": 895,
    "category": "entertainment",
    "started": "2026-12-11",
    "new": true
@@ -165,73 +156,82 @@
   {
    "topic": "604cdda49d6e",
    "display_name": "ICE detention and family deportations",
-   "rank": 18,
-   "post_count": 315,
+   "rank": 17,
+   "post_count": 386,
    "category": "politics",
    "started": "2026-12-10",
    "new": true
   },
   {
-   "topic": "84b4d457cb1f",
-   "display_name": "Sonic the Hedgehog 4 trailer",
-   "rank": 19,
-   "post_count": 1866,
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday nears release",
+   "rank": 18,
+   "post_count": 1907,
    "category": "entertainment",
    "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "2a148724eef2",
-   "display_name": "Tifa joins Street Fighter 6",
-   "rank": 20,
-   "post_count": 250,
-   "category": "entertainment",
-   "started": "2026-12-11",
    "new": true
   },
   {
    "topic": "7253504ce61d",
    "display_name": "Nicky Hilton's nanny lobster salad story",
-   "rank": 21,
-   "post_count": 1043,
+   "rank": 19,
+   "post_count": 1077,
    "category": "entertainment",
    "started": "2026-12-08",
    "new": false
   },
   {
-   "topic": "0752e68b003c",
-   "display_name": "Russia's record troop losses in Ukraine",
+   "topic": "0f8cef26677b",
+   "display_name": "Haley Stevens to meet Trump",
+   "rank": 20,
+   "post_count": 138,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": false
+  },
+  {
+   "topic": "73f2c2be4d3e",
+   "display_name": "US Cyber Command networks reportedly hacked",
+   "rank": 21,
+   "post_count": 235,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": true
+  },
+  {
+   "topic": "dbb7c0a7ce79",
+   "display_name": "Dow falls below 50,000",
    "rank": 22,
-   "post_count": 2971,
-   "category": "politics",
-   "started": "2026-12-05",
+   "post_count": 600,
+   "category": "business",
+   "started": "2026-12-10",
    "new": false
   },
   {
-   "topic": "5be02bdad3f4",
-   "display_name": "Israel's treatment of Palestinians",
+   "topic": "66e0ebffeb3f",
+   "display_name": "House stock trading ban vote",
    "rank": 23,
-   "post_count": 1174,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "218c172a06c4",
-   "display_name": "Education Department strips ABA accreditation",
-   "rank": 24,
-   "post_count": 1898,
+   "post_count": 627,
    "category": "politics",
    "started": "2026-12-09",
    "new": false
   },
   {
-   "topic": "0a125a2b6603",
-   "display_name": "Tales of the Abyss remake limits play to Luke",
+   "topic": "df082f165253",
+   "display_name": "NSA weighs limits on AI cryptography",
+   "rank": 24,
+   "post_count": 646,
+   "category": "science-tech",
+   "started": "2026-12-06",
+   "new": false
+  },
+  {
+   "topic": "6d3fdb038cb2",
+   "display_name": "Mike Johnson's phone number heard on hot mic",
    "rank": 25,
-   "post_count": 1000,
-   "category": "entertainment",
-   "started": "2026-12-11",
+   "post_count": 323,
+   "category": "politics",
+   "started": "2026-12-09",
    "new": true
   }
  ],
@@ -609,17 +609,30 @@
    "Unseasonably warm December weather"
   ],
   "2026-12-11": [
+   "Ace Attorney 7 announced",
    "Albums heard on cassette tape",
+   "Avengers: Doomsday nears release",
+   "Boreen daily trivia scores",
+   "Burnham's EU reset bill vote",
+   "Cyberattacks hit Australia",
+   "Documents missing from Epstein files",
    "Don McLean dies",
    "Dow falls below 50,000",
    "Education Department strips ABA accreditation",
+   "Embarrassing work holiday party stories",
    "GTA 6 Game Awards results",
+   "Haley Stevens to meet Trump",
+   "Home Christmas tree decorating",
+   "House stock trading ban vote",
+   "Human Rights Day",
    "ICE detention and family deportations",
    "Injustice 3 revealed at Game Awards",
    "Israel's treatment of Palestinians",
    "Israeli government formation",
    "Kash Patel names Trump FBI agent",
    "Kelsey Grammer's second job advice",
+   "Mike Johnson's phone number heard on hot mic",
+   "NSA weighs limits on AI cryptography",
    "New Armored Core game announced",
    "Nicky Hilton's nanny lobster salad story",
    "Nvidia cuts Jensen Huang's pay to $1",
@@ -631,8 +644,10 @@
    "Simpsons Hit and Run remake",
    "Sonic the Hedgehog 4 trailer",
    "Star Wars KOTOR remake reveal",
+   "Steven Pinker's university syllabus post",
    "Tales of the Abyss remake limits play to Luke",
    "Tifa joins Street Fighter 6",
+   "US Cyber Command networks reportedly hacked",
    "US measles cases surge"
   ]
  }
