@@ -900,7 +900,7 @@
       ${row("Social media", social)}
       ${o.lp ? `<p class="row pending">Latest article seen on the website: ${esc(o.lp)}${o.lp < activeSince() ? " (no recent article date found on the website: this does not mean it is inactive)" : ""}</p>` : ""}
       <p class="row pending">Sources: ${esc(src)} · id ${esc(o.i)} · <a href="${esc(reportLink(o))}" target="_blank" rel="noopener">Report an error</a></p>`;
-    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfBadge(o)}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
+    return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfBadge(o)}${window.PF_OUTREACH ? window.PF_OUTREACH.chip(o.i) : ""}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
       <p class="meta">Based in: <b>${esc(k.name || o.c)}</b> (${esc(k.subregion || "")})${o.ng ? (activeText(o) ? " · " + activeText(o) : "") : " · " + reachText(o)}${!o.ng && scopeKnown(o) ? ` · ${esc(scopeText(o))}` : ""}</p>
       ${famLine(o)}
       ${o.ng && o.ds ? `<p class="row desc">${esc(o.ds.length > 220 ? o.ds.slice(0, 220).replace(/\s+\S*$/, "") + " …" : o.ds)}</p>` : ""}

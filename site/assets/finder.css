@@ -302,3 +302,7 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .lsitem .lsb { background: none; border: 0; color: var(--un-blue-ink, #0A4A7A); font-size: 11px; cursor: pointer; padding: 0 3px; text-decoration: underline; }
 .lsitem .achip.pinned { border-color: #B8860B; }
 .allsw { font-size: 12.5px; margin: 4px 0 8px; }
+/* marks of the monthly outreach list on the cards (owner, 11.12.2026; assets/outreach-marks.js) */
+.badge.outreach { background: #E6F4FB; color: #0A4A7A; margin-left: 6px; }
+.badge.outreach-no { background: #FDECEA; color: #B42318; }
+.badge.outreach-done { background: #E8F7EE; color: #1F7A3D; }

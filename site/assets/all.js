@@ -87,7 +87,7 @@
     const link = o.g === "other" ? `other.html#q=${encodeURIComponent(o.n)}` : `${g[2]}#q=${encodeURIComponent(o.n)}&qa=1`;
     const web = o.w ? `<a href="${esc(/^https?:/.test(o.w) ? o.w : "http://" + o.w)}" target="_blank" rel="noopener">${esc(o.w.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))} ↗</a>` : "";
     const mail = o.em ? `<a href="mailto:${esc(o.em)}">${esc(o.em)}</a>` : "";
-    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}</div>
+    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}${window.PF_OUTREACH ? window.PF_OUTREACH.chip(o.i) : ""}</div>
       <p class="ot-line"><span class="lbl">Based in:</span> ${c ? `<b>${esc(c.name)}</b> <span class="ot-note">(${esc(c.region)})</span>` : "<span class='ot-note'>country not known</span>"}${o.l.length ? ` · <span class="lbl">Languages:</span> ${esc(o.l.map((l) => lName[l] || l).join(", "))}` : ""}</p>
       ${web || mail ? `<p class="ot-line">${[web, mail].filter(Boolean).join(" · ")}</p>` : ""}
       <p class="ot-line"><a href="${esc(link)}">Open on “${esc(g[1])}” with all its filters →</a></p></li>`;

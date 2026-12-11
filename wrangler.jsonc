@@ -3,6 +3,10 @@
 // so configuration, raw data and pipeline code are never online.
 // Exception (24.11.2026): the small Worker in worker/index.js answers /api/* (the private contact list of the
 // "Get feedback" page). Its secrets are stored in Cloudflare, never in this repository.
+// Shared private store (KV) for the "Monthly outreach list" (/api/outreach, binding OUTREACH) and the "UN Video releases" list (/api/releases,
+// binding RELEASES): switched on by adding after "compatibility_date" a line like
+//   "kv_namespaces": [{ "binding": "OUTREACH", "id": "<namespace id>" }, { "binding": "RELEASES", "id": "<same id>" }],
+// The id comes from the Cloudflare dashboard (Storage & databases > KV). It is NOT added before it exists: a wrong id would stop the publishing.
 {
   "name": "new-partnership-tool",
   "main": "worker/index.js",

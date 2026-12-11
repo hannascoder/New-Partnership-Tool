@@ -79,7 +79,7 @@
     const badge = o.sf ? `<span class="badge sf sf-${esc(catOf(o))}" style="--sfc:${esc(window.PF_SFCAT ? window.PF_SFCAT.color(catOf(o)) : "#666")}" title="${esc("In Salesforce · Status: " + o.st + (o.x && o.x.act ? " · last contact " + o.x.act.last : "") + (o.x && o.x.ex ? " · agreement expires " + o.x.ex : "") + (window.PF_SFCAT ? " · " + window.PF_SFCAT.help(catOf(o)) : ""))}">In Salesforce · ${esc(window.PF_SFCAT ? window.PF_SFCAT.label(catOf(o)) : o.st)}</span>`
       : `<span class="badge newp" title="Not in Salesforce yet. Source: ${esc(o.src || "")}">New potential partner</span>`;
     const mail = o.em ? `<button type="button" class="btn-quiet ot-mail" data-id="${esc(o.i)}">✉ Send mail</button>` : (o.cp ? link(o.cp, "Open contact page") : "");
-    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}</div>
+    return `<li class="ot-card"><div class="card-top"><h3>${esc(o.n)}</h3>${badge}${window.PF_OUTREACH ? window.PF_OUTREACH.chip(o.i) : ""}</div>
       <p class="ot-line"><span class="lbl">Area:</span> ${esc(areaLabel[o.a] || o.a)}${o.t && o.t !== areaLabel[o.a] ? ` <span class="ot-note">(Salesforce type: ${esc(o.t)})</span>` : ""}</p>
       <p class="ot-line"><span class="lbl">Based in:</span> ${c ? `<b>${esc(c.name)}</b>${reg ? ` <span class="ot-note">(${esc(reg)})</span>` : ""}` : `<span class="ot-note">country not known${o.sfr ? " · Salesforce region: " + esc(o.sfr) : ""}</span>`}</p>
       ${lang ? `<p class="ot-line"><span class="lbl">Languages:</span> ${esc(lang)}${o.le ? ' <span class="ot-note">(estimate: official language(s) of the country)</span>' : ""}</p>` : ""}
