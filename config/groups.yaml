@@ -1,0 +1,42 @@
+# Families of outlets (owner 11.12.2026): stations that belong together, e.g. PBS and PBS Kids Pacific / Mountain / Eastern,
+# BBC and its local radio, Sky News and Sky News Extra 1-3. Every station keeps its own card, region and filters;
+# the card only says "Part of the PBS family", a name search for the family name finds all of them, and a partner
+# status in Salesforce of one member is shown on the others. Media only (NGOs: later).
+# Built by pipeline/build/groups.py inside site_data.py, so it runs in every automatic update. Report: reports/groups.md
+enabled: true
+max_family: 400            # a bigger set is not a family (probably a platform)
+
+# Rule 1: same website (registered domain) AND same country. The name must carry the brand of the web address
+# (pbs.org -> "pbs") for at least this share of the stations, otherwise only those that carry it count.
+brand_share: 0.4
+min_brand_length: 3
+# Rule 2: the first two meaningful words of the name are the same (PBS Kids ..., Sky News ..., Al Jazeera ...), same country.
+# A single-word station with exactly the first word (PBS) joins them.
+max_first_word_frequency: 150   # a first word that starts more than this many names in all lists is not a brand ("Star", "Super")
+max_name_family: 60
+
+# web addresses that only host many unrelated stations or channels (never a family)
+platform_domains: [pluto.tv, zeno.fm, tunein.com, streema.com, radiojar.com, mytuner-radio.com, onlineradiobox.com, live365.com,
+                   radio.co, radio.net, shoutcast.com, caster.fm, radiopublic.com, radios.com.br, radioking.com, radiosolutions.com,
+                   rcast.net, streamtheworld.com, ustream.tv, twitch.tv, dailymotion.com, vimeo.com, soundcloud.com, mixcloud.com,
+                   spreaker.com, anchor.fm, podbean.com, buzzsprout.com, libsyn.com, apple.com, spotify.com, amazon.com, google.com,
+                   youtube.com, facebook.com, instagram.com, twitter.com, x.com, tiktok.com, linkedin.com, blogspot.com, wordpress.com,
+                   wixsite.com, weebly.com, tumblr.com, medium.com, linktr.ee, sites.google.com, github.io, netlify.app, myradio.click,
+                   radioairplay.fm, listen2myradio.com, tunein.com, iptv-org.github.io, ok.ru, vk.com, t.me, telegram.org]
+# web addresses (registered domain) that must never create a family
+never_group_domains: []
+
+# words that do not count as the first meaningful words of a name
+generic_words: [radio, radios, rádio, radyo, radiodifusora, tv, tele, television, televisión, televisao, telé, fm, am, hd, sd, hq,
+                online, live, en, vivo, directo, the, of, de, del, la, las, el, los, le, les, da, do, das, dos, di, du, des, und, and, y, e, et,
+                a, an, for, from, in, on, by, ch, channel, canal, kanal, station, stations, network, networks, stereo, digital, 24, 7, www, com, net, org]
+
+# families that cannot be found by rule 1 or 2 (member stations with their own names and web addresses). Match = same country AND
+# (the registered domain contains the text `domain_contains`, OR is exactly `domain_is`, OR - without domain_is - the name starts with the word).
+# Add more here; one line per family.
+manual:
+  - {name: PBS, country: USA, domain_contains: pbs}
+  - {name: RTVE, country: ESP, domain_is: rtve.es}
+  - {name: Radio Algérie, country: DZA, domain_is: radioalgerie.dz}
+  - {name: RTVS, country: SVK, domain_is: rtvs.sk}
+  - {name: Prasar Bharati, country: IND, domain_is: prasarbharati.gov.in}
