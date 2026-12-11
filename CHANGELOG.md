@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11: duplicate review by the owner (yes / no page) applied
+- The owner answered 76 of the 164 possible duplicates on a private yes / no page (an artifact, not part of the site): 37 "yes" (same organisation as one chosen public entry), 37 "no" (none of them), 2 "unsure".
+- New `config/salesforce_duplicate_decisions.csv` (sf_id, public_id, decision, names). `pipeline/salesforce/dedupe.py` applies it on every run: "yes" = merge into that public entry (names need not look alike), "no" = never listed again, unsure / unanswered = stay in `reports/salesforce_possible_duplicates.md` (now 90 left).
+- Several Salesforce accounts on ONE public entry (e.g. Joy News + My Joy Online + Joy FM): the better status wins (Current > Lead > Pending > Former > Lost > Potential > Never), names joined with " / ", contact persons / activities / services / languages combined (`combine_status`, `combine_details`).
+- Idea raised by the owner (not built yet): station families with regional feeds (PBS Kids Pacific / Mountain / Eastern) should stay findable under one name; see docs/STATUS.md "Groups".
+
 ## 2026-12-10 (b): filters as specific as possible (owner's request after the filter audit)
 - **"All chosen" is the default** for every group where a partner can have several values: languages, channels, formats ("I have ..."), social platforms, networks, NGO type of work, NGO UN status, and topics / audiences / UN profiles (box "Must match ALL ..." ticked by default). A switch under each group (shown when 2+ are chosen) changes it back to "any of them"; the link keeps the choice (`any=`).
 - **Scope**: media with no evidence and only a radio channel are now an estimate "local" (`config/rules.yaml` `scope.estimate.channel_scope`; also for Salesforce-only media). The scope filter and others have a fold-out "What counts here?" with from-to boundaries (`config/filter_help.yaml`, `scope_boundaries`); descriptions for channel, format, ownership, audience and UN profile were added there too.

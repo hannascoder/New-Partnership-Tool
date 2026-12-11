@@ -2,6 +2,10 @@
 
 Read this together with `CLAUDE.md`, `docs/BRIEFING.md`, `docs/KATEGORIEN.md`, `docs/BACKLOG.md`.
 
+## Duplicate review + idea "Groups" (owner 11.12.2026)
+- 37 duplicates merged on the owner's "yes", 37 "no", 2 unsure, 88 not yet answered (private review page = artifact; answers are read with ArtifactData and written to `config/salesforce_duplicate_decisions.csv`). Dev branch only until the owner says "lege es in main".
+- **Idea (open, owner's question):** stations with regional versions (PBS, PBS Kids Eastern/Central/Pacific/Mountain; BBC local radio; ABC Australia) should be found under one name in every filter and still show their region. Probe 11.12.2026: 3,042 website groups (12,680 of 69,937 media), but platforms (pluto.tv, zeno.fm, iheart.com) must be excluded. Proposal: field `group` (parent) + keep one card per feed, add "Part of PBS (N more)" with a button to show the whole family, optional switch "one card per organisation"; Salesforce status of the parent shown on all members. Needs the owner's decision first.
+
 ## Specific filters (owner 10.12.2026, built, NOT yet in main)
 Everything below is built on branch `claude/serene-hawking-7w7z5u`; the owner still has to check it and say "lege es in main".
 - **Defaults:** inside a filter group "ALL chosen" is the default (languages, channels, formats, platforms, networks, NGO type of work, topics/audience/UN profile), a switch "Must have ALL chosen ..." appears when 2+ are chosen. Groups always combine with AND. Hash keys `any=...` / `qa=...`.

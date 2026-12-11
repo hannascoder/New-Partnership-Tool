@@ -1,87 +1,14 @@
 # Salesforce-only entries that may be the same organisation as a public entry
 
 Same website domain, but the names or the number of candidates were not clear enough to merge automatically (pipeline/salesforce/dedupe.py).
-Merged automatically this time: 0. To merge one by hand, tell the Claude session the pair.
+Merged this time: 0 (of them 0 by the owner's "yes", config/salesforce_duplicate_decisions.csv). Owner's "no" (never listed again): 37.
+To decide more pairs, use the review page (yes / no) and tell the Claude session.
 
 | Salesforce-only entry | Public entry (same website) | Website |
 |---|---|---|
-| 4EB FM 1053 AM Multi-Lingual Radio | 4EB; 4EB - Brisbane - 98.1 FM (AAC+) |  |
-| ABS-CBN News Channel | ABS-CBN Fact Check; ABS-CBN News; ANC; ANC Global … |  |
-| Agencia de Información Nacional (Cuba) | Cuban News Agency; Senal ACN |  |
-| Al Jazeera Satellite Channel | Al Jazeera; Al Jazeera Video |  |
-| Algeria Radio | Alger Chaîne 1; Alger Chaîne 2; Alger Chaîne 3; Algérie Internationale الجزائر الدولية … |  |
 | Alhurra TV (MBN) (U.S. Agency for Global Media) | Alhurra; Alhurra Iraq |  |
-| Asahi Satellite Broadcasting Limited (BS Asahi) | JapaNews24; TV Asahi |  |
-| Australian News Channel (Sky News) | Sky News Extra 1; Sky News Extra 2; Sky News Extra 3; Sky News Regional |  |
-| Azerbaijan Television and Radio Broadasting CJSC | AzTV |  |
-| Belarus National Radio 1 | ATN: Novosti; Belarus 1; Belarus 5; Belarus-4 … |  |
-| Bhutan Broadcasting Service | BBS 2; BBS TV |  |
-| Botswana TV | Botswana Television; BTV 1; BTV News |  |
-| Broadcasting Corporation of the Bahamas (ZNS) | ZNS-1 |  |
-| Business FM | BFM.ru; Бизнес FM —  Business Fm (Moscow) |  |
-| Canal 44 - UdeG TV | 105.5 Radio Universidad de Guadalajara (Ameca) - 105.5 FM - XHUGA-FM - Universidad de Guadalajara - Ameca, Jalisco; RADIO UNIVERSIDAD DE GDL 102.3 (Autlán) - 102.3 FM - XHANU-FM - Universidad de Guadalajara - Autlán, Jalisco; Radio Universidad de Guadalajara (Puerto Vallarta) - 104.3 FM - XHUGPV-FM - Universidad de Guadalajara - Puerto Vallarta, Jalisco; UDG TV … |  |
-| Canal K (formerly TV Climatempo) | Alpha Channel; Box Kids TV; Curta!; ITV Brasil … |  |
-| Canal Once | Canal Once Punta del Este; Canal Once Punta del Este |  |
-| Canal Once | canalonce.mx; Once Internacional; XEIPN-TDT |  |
 | Canal Savoir | CFTU-DT |  |
-| Canarias Radio - Radio Pública de Canarias, S.A. | Radio Televisión Canaria; Televisión Canaria |  |
-| Chicago Access Network Television | CAN TV19; CAN TV21; CAN TV27; CAN TV36 |  |
-| Chicago Public Radio | 91.5 WBEZ-FM; WBEZ |  |
-| China Daily | chinadaily; usa.chinadaily.com.cn |  |
-| City Eden (City Эдем) | ART City Radio; City Eden AutoGid; City Eden KinoDok; City Eden TV |  |
-| City Park Radio (103.7FM) Launceston Tasmania Australia | City Park Radio; City Park Radio - Launceston - 103.7 FM / 96.5 FM (AAC) |  |
-| Dalian Radio | Dalian Business Channel; Dalian Children's Channel; Dalian Comprehensive News Channel; Dalian Culture and Sports Channel … |  |
-| Dubai 93.9 Arabic FM | Dubai TV; Dubai TV International |  |
-| Dubai AM Radio (Sawt al Asalah) | Dubai TV; Dubai TV International |  |
-| DZFE 98.7 FM | 702 Dzas; DYFE-FM; Dzas 702 |  |
-| E.TV | e.tv Africa; EToonz |  |
 | Eesti Raadio Channel 4 | Eesti Kanal; Eesti Televisioon; Estonian Public Broadcasting; ETV 2 … |  |
-| Egyptian National Media Authority | Al Masriyah; ERTU 1; ERTU 3 Al Kahera; ERTU 4 Al Kanal … |  |
-| El-Bernameg Al-Aam Syria | Syria Radio TV; Syrian News Channel |  |
-| Empresas Brasil de Comunicação (EBC) (TV Brasil) | Canal Gov; Empresa Brasil de Comunicação; MEC FM; Rádio MEC … |  |
-| Espana FM, Durango | XHUNES-FM; XHUNES-TDT |  |
-| Euro News | Euronews French; Euronews German; Euronews Greek; Euronews Hungarian … |  |
-| Finnish Broadcasting Company | Yle; Yle Joensuu; Yle Jyväskylä; Yle Radio Suomi … |  |
-| FM Cadena 3 San Juan | Cadena 3; Radio Cadena 3 |  |
-| Frecuencia Zero | Canal 3 de Santa Rosa; FM Santa Rosa; Radio de la Ciudad; Radio Mitre Córdoba |  |
-| FUNTEC - Fundacao Televisao e Radio Cultura do Amazonas | TV Encontro das Águas |  |
-| G1 - Globo | Autoesporte; Canal OFF; Casa & Jardim; CBN … |  |
-| Gazeta de Alagoas | Autoesporte; Canal OFF; Casa & Jardim; CBN … |  |
-| Globonews TV - Brasil | Autoesporte; Canal OFF; Casa & Jardim; CBN … |  |
-| Graphic Online | Daily Graphic; graphic.com.gh |  |
-| Hubei Media Group | Hubei Television; 湖北之声中波; 湖北之声（调频版）（2） |  |
-| Huffington Post | HuffPost |  |
-| Ibero 90.9 | IBERO.2 90.9 (CDMX) - 90.9 HD2 - XHUIA-FM - Universidad Iberoamericana - Ciudad de México; XHUIA-FM; XHUIA-FM Ibero 90.9.1 (90.9 MHz FM, Ciudad de México) Universidad Iberoamericana |  |
-| Ibero 90.9 XHUIA-FM - Universidad Iberoamericana | IBERO.2 90.9 (CDMX) - 90.9 HD2 - XHUIA-FM - Universidad Iberoamericana - Ciudad de México; XHUIA-FM; XHUIA-FM Ibero 90.9.1 (90.9 MHz FM, Ciudad de México) Universidad Iberoamericana |  |
-| Integración Tecnológica-Radio Universidad FM91.1 LHR307 | Radio UTN Bahia Blanca - FM 93.5; Radio UTN FRC FM 94.3; Universidad Tecnologica Nacional - Facultad Regional La Rioja |  |
-| Internews Media Support | Media Initiatives Center |  |
-| Iowa Public Radio | iowapublicradio.org; IPR News Stream; IPR Studio One |  |
-| Joy News | Asempa Fm; Joy FM; Luv Fm; myjoyonline.com … |  |
-| JRTV | Jordan Radio and Television Corporation |  |
-| Kenya Broadcasting Corporation (KBC) | Kenya Broadcasting Corporation; radiotaifa.kbc.co.ke |  |
-| Kenya Broadcasting Corporation (KBC) / Voice of Kenya | Kenya Broadcasting Corporation; radiotaifa.kbc.co.ke |  |
-| KTN | Kenya Television Network; KTN News; The Standard |  |
-| Lebanon Broadcasting Corporation International, SAL (Lebanon Radio & TV)Radio Beirut | LBC International; Lebanese Broadcasting Corporation International |  |
-| Luv 99.5 FM | Asempa Fm; Joy FM; Luv Fm; myjoyonline.com … |  |
-| Malawi Broadcasting Corporation | MBC TV 1 |  |
-| Marie Claire Brasil | Autoesporte; Canal OFF; Casa & Jardim; CBN … |  |
-| Media Council of Kenya | COVAW; Marie Stopes Kenya; mtaaniradio.or.ke; Christian Partners Development Agency … |  |
-| Montsame (Mongolian news Agency) | Khumuun Bichig; Montsame |  |
-| Morning Star FM | Christ Mandate TV; Habari Maalum TV; Hope Channel Tanzania; WRM TV … |  |
-| Mtaani Radio | COVAW; Marie Stopes Kenya; mtaaniradio.or.ke; Christian Partners Development Agency … |  |
-| MTV Hungary | Bartók Rádió; Csukás Meserádió; Dankó Rádió; Duna … |  |
-| MultiTV | Joy Prime; multitvworld.com |  |
-| My Joy Online | Asempa Fm; Joy FM; Luv Fm; myjoyonline.com … |  |
-| Nation Media Group (Taifa Leo) | Nation Media Group PLC; nationmedia.com |  |
-| National Public Radio NPR | NPR; NPR Program Stream (HLS) |  |
-| National Television of Cambodia | TVK; TVK 2 |  |
-| NIVH Hello Doon / NIEPVD Dehradun | Rajya Sabha TV; Sansad TV; Sansad TV 2; Vyas Channel … |  |
-| Norwegian Broadcasting Corporation | NRK Folkemusikk; NRK P1; NRK P1 Nordland; NRK P1 Vestfold … |  |
-| NTV International Television Channel Ltd. (Bangladesh) | NTV; NTV Europe |  |
-| ORF  Austria | FM4; FM4 / ORF / HQ; ORF 1; ORF 2 … |  |
-| Papua New Guinea National Broadcasting Corporation | National Broadcasting Corporation of Papua New Guinea; NBC Xtra |  |
-| Polish Radio | Informacyjna Agencja Radiowa; Polish Radio channel 3; Polskie Radio; Polskie Radio 24 … |  |
-| Public Broadcasting Service (PBS) USA | PBS; PBS Kids Eastern/Central; PBS Kids Mountain; PBS Kids Pacific |  |
 | Radio 2BBB Bellinger Community Communications Co-op | 2 Triple B - Bellingen - 107.3 FM (AAC+) |  |
 | Radio 2SER Sydney Educational Broadcasting | 2SER; 2SER 107.3 FM |  |
 | Radio 3CR Community Radio Federation | 3CR - Melbourne - 855 AM (AAC+); 3CR Melbourne; C3R Community Radio |  |

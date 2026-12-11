@@ -6,10 +6,11 @@ An entry that exists only in Salesforce (partners-extra.json) is merged into a p
   - the public entry has no Salesforce account yet.
 Merged = the Salesforce status and details hang on the public entry; the Salesforce-only entry disappears.
 Everything else with the same domain is NOT merged but listed in reports/salesforce_possible_duplicates.md for the owner to check.
+The owner decides pairs on a yes / no page: config/salesforce_duplicate_decisions.csv ("yes" = merge into that public entry, "no" = never list again).
 
 Run:  python pipeline/salesforce/dedupe.py        (also called at the end of build.py and by .github/workflows/salesforce-enrich.yml)
 """
-import collections, difflib, json, re, sys, unicodedata
+import collections, csv, difflib, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -46,6 +47,62 @@ def load(name, default=None):
     return json.load(open(f, encoding="utf-8")) if f.exists() else default
 
 
+DECISIONS = ROOT / "config" / "salesforce_duplicate_decisions.csv"
+# When two Salesforce accounts end up on one public entry, the better status wins.
+STATUS_ORDER = ["Current", "Lead", "Pending", "Former", "Lost", "Potential", "Never", "(no status)"]
+
+
+def load_decisions():
+    """{salesforce-only id: (yes|no, public id)} from config/salesforce_duplicate_decisions.csv (owner 11.12.2026)."""
+    out = {}
+    if DECISIONS.exists():
+        for row in csv.DictReader(open(DECISIONS, encoding="utf-8")):
+            if row.get("decision") in ("yes", "no"):
+                out[row["sf_id"]] = (row["decision"], row.get("public_id", ""))
+    return out
+
+
+def status_rank(s):
+    s = s or ""
+    for i, k in enumerate(STATUS_ORDER):
+        if s == k or s.startswith(k):
+            return i
+    return len(STATUS_ORDER)
+
+
+def combine_status(a, b):
+    """a, b = [status, Salesforce name, ...]. Returns (combined, swapped): the better status wins, both names are kept."""
+    swap = status_rank(b[0]) < status_rank(a[0])
+    best, other = (b, a) if swap else (a, b)
+    names = [p for n in (best[1], other[1]) if n for p in n.split(" / ")]
+    return [best[0], " / ".join(dict.fromkeys(names))], swap
+
+
+def combine_details(a, b):
+    """Details of two Salesforce accounts of the same organisation: a (better status) wins on single values, lists are joined."""
+    r = dict(a)
+    for k, v in b.items():
+        if k not in r or r[k] in (None, "", [], {}):
+            r[k] = v
+        elif k in ("ty", "sv", "dm", "lg"):
+            r[k] = list(dict.fromkeys(list(r[k]) + list(v)))
+        elif k == "ct":
+            seen = {(c.get("n"), c.get("e")) for c in r[k]}
+            r[k] = list(r[k]) + [c for c in v if (c.get("n"), c.get("e")) not in seen]
+        elif k == "act":
+            x, y = r[k], v
+            r[k] = {"n": x.get("n", 0) + y.get("n", 0), "first": min(x.get("first") or "9", y.get("first") or "9"),
+                    "last": max(x.get("last") or "", y.get("last") or ""),
+                    "subj": x.get("subj") if (x.get("last") or "") >= (y.get("last") or "") else y.get("subj")}
+        elif k == "so":
+            r[k] = {**v, **r[k]}
+        elif k == "loa":
+            r[k] = max(r[k], v)
+        elif k == "ex":
+            r[k] = max(r[k], v)
+    return r
+
+
 def run(write=True):
     flags = load("partners.json")
     extra = load("partners-extra.json")
@@ -57,10 +114,23 @@ def run(write=True):
         for o in json.load(open(f, encoding="utf-8")):
             if o.get("w"):
                 pub[dom(o["w"])].append(o)
+    by_id = {}
+    for f in sorted(D.glob("outlets-*.json")) + sorted(D.glob("ngos-*.json")):
+        for o in json.load(open(f, encoding="utf-8")):
+            by_id[o["i"]] = o
     P = flags["p"]
+    decisions = load_decisions()
     merged, listed = [], []
+    n_yes = n_no = 0
     keep = []
     for it in extra["items"]:
+        dec = decisions.get(it["i"])
+        if dec and dec[0] == "yes" and dec[1] in by_id:
+            merged.append((it, by_id[dec[1]])); n_yes += 1
+            continue
+        if dec and dec[0] == "no":
+            n_no += 1
+            keep.append(it); continue   # the owner said: not the same as any public entry -> never list it again
         w = (enr.get(it["i"]) or {}).get("w") or it.get("w") or ((det or {}).get("d", {}).get(it["i"]) or {}).get("w")
         d = dom(w) if w else ""
         if not d or "." not in d or d in SHARED:
@@ -74,10 +144,22 @@ def run(write=True):
                 listed.append((it, cands))
             keep.append(it)
     for it, o in merged:
-        P[o["i"]] = P.pop(it["i"])
-        P[o["i"]][2:] = []   # keep the public name
-        if det and it["i"] in det["d"]:
-            det["d"][o["i"]] = det["d"].pop(it["i"])
+        src = P.pop(it["i"], None)
+        if src is None:
+            continue
+        if o["i"] in P:   # several Salesforce accounts belong to ONE public entry: combine them
+            P[o["i"]], swap = combine_status(P[o["i"]], src)
+            if det:
+                a, b = det["d"].get(o["i"]), det["d"].pop(it["i"], None)
+                if a and b:
+                    det["d"][o["i"]] = combine_details(b, a) if swap else combine_details(a, b)
+                elif b:
+                    det["d"][o["i"]] = b
+        else:
+            P[o["i"]] = src
+            P[o["i"]][2:] = []   # keep the public name
+            if det and it["i"] in det["d"]:
+                det["d"][o["i"]] = det["d"].pop(it["i"])
         if seeds:
             seeds["s"].pop(it["i"], None)
     extra["items"] = keep
@@ -90,7 +172,8 @@ def run(write=True):
             json.dump(seeds, open(D / "partners-seeds.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         lines = ["# Salesforce-only entries that may be the same organisation as a public entry", "",
                  "Same website domain, but the names or the number of candidates were not clear enough to merge automatically (pipeline/salesforce/dedupe.py).",
-                 "Merged automatically this time: %d. To merge one by hand, tell the Claude session the pair." % len(merged), "",
+                 "Merged this time: %d (of them %d by the owner's \"yes\", config/salesforce_duplicate_decisions.csv). Owner's \"no\" (never listed again): %d." % (len(merged), n_yes, n_no),
+                 "To decide more pairs, use the review page (yes / no) and tell the Claude session.", "",
                  "| Salesforce-only entry | Public entry (same website) | Website |", "|---|---|---|"]
         for it, cands in sorted(listed, key=lambda x: x[0]["n"].lower()):
             lines.append("| %s | %s | %s |" % (it["n"].replace("|", "/"), "; ".join(c["n"].replace("|", "/") for c in cands[:4]) + (" …" if len(cands) > 4 else ""), dom(it.get("w") or "")))
