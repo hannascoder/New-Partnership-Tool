@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Partner Finder – Monthly outreach list</title>
+<link rel="stylesheet" href="assets/atlas.css?v=2026-12-09a">
+<link rel="stylesheet" href="assets/finder.css?v=2026-12-11a">
+<link rel="stylesheet" href="assets/other.css?v=2026-12-11a">
+<link rel="stylesheet" href="assets/outreach.css?v=2026-12-11a">
+</head>
+<body data-mode="outreach">
+<a class="skip-link" href="#omLists">Skip to the list</a>
+<header class="site">
+  <div class="brand">
+    <img class="logo" src="assets/un_emblem.png" alt="United Nations emblem" width="40" height="33">
+    <div>
+      <div class="un">United Nations</div>
+      <h1 class="title">DGC Partnerships</h1>
+    </div>
+  </div>
+  <div class="spacer"></div>
+  <nav class="mode-switch" aria-label="Choose what to search">
+    <a href="./" aria-current="page">Partner Finder</a><a href="desinfo.html">Disinformation</a><a href="feedback.html">Get feedback</a><a href="atlas/">Audience Atlas</a>
+  </nav>
+  <span class="preview-badge">Preview</span>
+</header>
+<nav class="subnav" aria-label="Media pages">
+  <a href="./">Search media</a><a href="ngos.html">Organisations &amp; NGOs</a><a href="other.html">Other partners</a><a href="releases.html">New &amp; upcoming UN Video releases</a><a href="all.html">Search all pages</a><a href="outreach.html" aria-current="page">Monthly outreach list</a>
+</nav>
+
+<main class="ot-wrap">
+  <h2 class="ot-h">Monthly outreach list</h2>
+  <p class="hint">Every month 60 partners that are not partners yet: drawn at random, but only from the best fits (size, UN fit, Salesforce stage, a way to contact them). Leads come first, then former partners to reactivate, then partners without contact; new ones fill the rest. Remove who does not fit with <b>No</b> (never proposed again, a replacement moves up from the reserve), then download the file for Salesforce.</p>
+  <p class="hint" id="omLoading">Loading the list …</p>
+  <div id="omMain" hidden>
+    <div class="om-bar">
+      <label class="om-month">Month <select id="omMonth"></select></label>
+      <p class="om-sum" id="omSum" role="status" aria-live="polite"></p>
+    </div>
+    <p class="om-sample" id="omSample" hidden><b>Sample list.</b> This list is only for testing. On the 1st of the month the real list is made automatically and replaces it; the Yes / No / Contacted marks you set here stay in this browser.</p>
+    <div class="om-tools">
+      <div class="chips" id="omFilter" aria-label="Show"></div>
+      <span class="om-spacer"></span>
+      <label class="om-only"><input type="checkbox" id="omOnlyYes"> only “Yes” in the file</label>
+      <button type="button" class="btn-primary" id="omCsv">Download for Salesforce (CSV)</button>
+      <button type="button" class="btn-quiet" id="omXlsx">Excel</button>
+      <span class="hint" id="omMsg" role="status"></span>
+    </div>
+    <details class="om-how"><summary>How is the list made?</summary>
+      <ul>
+        <li><b>Who can be on it:</b> not a partner yet. Salesforce status “Current” never; “Pending”, “Never”, “Unqualified” and “Converted” never; lead statuses and “Former” / “Lost” (to reactivate) yes; “Potential” or no status (never really contacted) yes; partners that are not in Salesforce at all only fill what the others cannot.</li>
+        <li><b>Mix:</b> 30 media, 20 organisations &amp; NGOs, 10 other partners. In every part half leads, a quarter former partners, a quarter potential partners; when a group is short, the next one fills up.</li>
+        <li><b>Fit</b> = size + UN fit (SDG topics, UN profile, ECOSOC status, SDG Media Compact) + Salesforce stage (Confirmed interest counts most) + contact way. The higher the fit, the higher the chance in the draw. The draw is random but the same month always gives the same list.</li>
+        <li><b>Diversity:</b> at most 4 per country, at most 40 % from one region, one per family of outlets (PBS &amp; co.).</li>
+        <li><b>Not shown:</b> state-controlled media, pure sports / music / children's / religious channels, dead websites, tiny undocumented outlets, no way to contact them, e-mail opt-outs. Someone contacted in the last 3 to 12 months is left out, too. A partner proposed before may come back after 12 months.</li>
+        <li><b>All settings:</b> config/outreach.yaml. <b>Who gets which 20:</b> done in Salesforce.</li>
+      </ul>
+      <p class="hint" id="omPool"></p>
+    </details>
+    <div id="omLists"></div>
+  </div>
+</main>
+<script src="assets/outreach-marks.js?v=2026-12-11a"></script>
+<script src="assets/outreach.js?v=2026-12-11a"></script>
+</body>
+</html>
