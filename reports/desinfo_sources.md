@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-10T20:33:32Z  |  items in the site data: 10920
+Fetched: 2026-12-11T21:41:44Z  |  items in the site data: 11120
 
 ## Google Fact Check Tools API
-- {'items': 330, 'requests': 1995, 'errors': ["HTTP 503 for '社群媒體'"], 'max_age_days': 14}
+- {'items': 323, 'requests': 1980, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -14,7 +14,7 @@ Fetched: 2026-12-10T20:33:32Z  |  items in the site data: 10920
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
 | Aos Fatos | yes | 20 |  |
-| BOOM | yes | 4 |  |
+| BOOM | yes | 3 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
@@ -33,7 +33,7 @@ Fetched: 2026-12-10T20:33:32Z  |  items in the site data: 10920
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-10T20:39:28Z | UN articles in the last 12 months: 2837
+Fetched: 2026-12-11T21:47:25Z | UN articles in the last 12 months: 2897
 
 | Source | Works | Items | Note |
 |---|---|---|---|

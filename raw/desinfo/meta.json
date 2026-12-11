@@ -1,18 +1,16 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-10T20:33:32Z",
-  "records": 1488,
+  "fetched_at": "2026-12-11T21:41:44Z",
+  "records": 1498,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 330,
-      "requests": 1995,
-      "errors": [
-        "HTTP 503 for '社群媒體'"
-      ],
+      "items": 323,
+      "requests": 1980,
+      "errors": [],
       "max_age_days": 14
     },
     "feeds": {
@@ -48,7 +46,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 4,
+        "items": 3,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -123,8 +121,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 60,
-      "failed": 2,
+      "ok": 61,
+      "failed": 1,
       "known": 177
     }
   }
