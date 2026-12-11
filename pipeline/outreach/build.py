@@ -236,7 +236,10 @@ def candidates(cfg, A, month):
                 why.append("Had an agreement letter")
             why.insert(0, f"{status} partner in Salesforce")
         elif bucket == "dormant":
-            why.insert(0, "In Salesforce as " + status + (" (no contact known)" if not last else ""))
+            if status in B["dormant"].get("unclear", []):
+                why.insert(0, f"Salesforce status “{status}” is unclear: check it first")
+            else:
+                why.insert(0, "In Salesforce as " + status + (" (no contact known)" if not last else ""))
         # contact
         if em:
             fit += F["contact"]["email"]
@@ -250,7 +253,8 @@ def candidates(cfg, A, month):
         why.append("Contact: " + how)
         item = {"i": i, "n": name, "k": kind, "b": bucket, "st": status or "", "c": iso, "cn": (countries.get(iso) or {}).get("name", ""),
                 "rg": reg_label, "_reg": reg, "l": e.get("l") or [], "w": e.get("w") or d.get("w") or "", "em": em or sfm, "cp": cp,
-                "lc": last, "fit": round(fit, 2), "why": why, "a": B[bucket]["action"], "fam": e.get("gp") or ""}
+                "lc": last, "fit": round(fit, 2), "why": why,
+                "a": B["dormant"]["unclear_action"] if status in B["dormant"].get("unclear", []) else B[bucket]["action"], "fam": e.get("gp") or ""}
         ct = [{"n": c.get("n") or "", "t": c.get("t") or "", "e": c["e"]} for c in (d.get("ct") or []) if c.get("e") and not c.get("s")][:3]
         if ct:
             item["ct"] = ct
@@ -286,11 +290,19 @@ def previous_lists(month, test):
 
 
 def decisions_no():
+    """partners the colleagues removed with "No": for good. Two places: config/outreach_decisions.csv (by hand, public ids only) and
+    work/outreach_state.json (the private shared state, read from Cloudflare by pull_decisions.py; never committed). A "No" given on a
+    SAMPLE list (list month ends with "s") was only a trial and does not count."""
     out = set()
     if DECISIONS.exists():
         for r in csv.DictReader(open(DECISIONS, encoding="utf-8")):
             if (r.get("decision") or "").strip().lower() == "no":
                 out.add(r["id"].strip())
+    state = ROOT / "work" / "outreach_state.json"
+    if state.exists():
+        for pid, v in (json.load(open(state, encoding="utf-8")).get("dec") or {}).items():
+            if v and v[0] == "no" and not str(v[1]).endswith("s"):
+                out.add(pid)
     return out
 
 

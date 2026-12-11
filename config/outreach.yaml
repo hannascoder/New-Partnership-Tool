@@ -25,11 +25,13 @@ buckets:
     skip_if_contacted_within_months: 12
   dormant:
     action: "Check and contact for the first time"
-    status: ["Potential", "(no status)"]
+    status: ["Potential", "(no status)", "Pending", "Never"]
+    unclear: ["Pending", "Never"]        # owner 11.12.2026: the unclear ones are exactly those to check, so they are in (not left out)
+    unclear_action: "Status unclear: check it first, then contact"
     skip_if_contacted_within_months: 12
   new:
     action: "New lead: check and contact"
-exclude_status: ["Current", "Pending", "Never", "Duplicate", "Lead: Unqualified (if no interest)", "Lead: Converted"]   # never proposed
+exclude_status: ["Current", "Duplicate", "Lead: Unqualified (if no interest)", "Lead: Converted"]   # never proposed
 
 # Not shown, same rules as the default boxes on the Media and NGO pages
 hide:

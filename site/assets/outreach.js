@@ -1,7 +1,7 @@
 /* Page "Monthly outreach list" (owner, 11.12.2026). The list itself is a frozen snapshot made by pipeline/outreach/build.py
    (data/outreach/<YYYY-MM>.json: 60 partners + 20 reserve). This page only shows it, lets the colleague say Yes / No / Contacted and exports the file for Salesforce.
    - "No" = never proposed again: the partner moves to "Removed" and the next reserve of the same kind moves up (calculated, nothing else is stored).
-   - Yes / No / Contacted are kept in this browser for now (assets/outreach-marks.js); sharing between colleagues comes with the private storage.
+   - Yes / No / Contacted are shared through the Worker (/api/outreach, assets/outreach-marks.js) when the private store is switched on; until then they are kept in this browser.
    - The assignment to colleagues is done in Salesforce (owner, 11.12.2026): no names here. */
 (function () {
   "use strict";
@@ -18,6 +18,7 @@
   const lName = {};
   let CFG = null, IDX = null, L = null, FILTER = "all", ONLY_YES = false;
   const today = () => new Date().toISOString().slice(0, 10);
+  const lm = () => L.month + (L.test ? "s" : "");   // decisions on a sample list are marked with "s": they do not count (the generator ignores them)
 
   function dec(id) { return O().state(id).dec; }
   /* what is shown: per kind the list without the "No" ones, plus replacements from the reserve; removed; reserve that is left */
@@ -57,8 +58,8 @@
       ${persons ? `<details class="sfct"><summary>Contact persons in Salesforce</summary><ul>${persons}</ul></details>` : ""}
       <p class="ot-line om-actions">
         <button type="button" class="btn-quiet om-btn om-yes-btn" data-act="yes" aria-pressed="${s.dec === "yes"}">✓ Yes</button>
-        <button type="button" class="btn-quiet om-btn om-no-btn" data-act="no" title="Never proposed again">✕ No</button>
-        <button type="button" class="btn-quiet om-btn" data-act="con" aria-pressed="${!!s.contacted}">${s.contacted ? "Contacted " + esc(O().dayLabel(s.contacted)) + " (undo)" : "Mark as contacted"}</button>
+        <button type="button" class="btn-quiet om-btn om-no-btn" data-act="no" title="${L.test ? "Sample list: only a trial" : "Never proposed again"}">✕ No</button>
+        <button type="button" class="btn-quiet om-btn" data-act="con" aria-pressed="${!!s.contacted}"${L.test ? ' disabled title="Only on the real list"' : ""}>${s.contacted ? "Contacted " + esc(O().dayLabel(s.contacted)) + " (undo)" : "Mark as contacted"}</button>
         <a href="${esc(q)}">Open with all its details →</a></p></li>`;
   }
   function small(i, act) {
@@ -76,6 +77,7 @@
     const yes = n((i) => decided(i).dec === "yes"), done = n((i) => decided(i).contacted), no = KINDS.reduce((a, [k]) => a + V[k].removed.length, 0);
     $("omSum").textContent = `${all.length} partners · ${yes} confirmed (Yes) · ${done} contacted · ${no} removed (No)`;
     $("omSample").hidden = !L.test;
+    $("omMode").textContent = O().mode() === "shared" ? "Yes / No / Contacted are saved for everyone who uses this page. A “No” is never proposed again." : "Yes / No / Contacted are kept only in this browser for now (the shared store is not switched on yet).";
     const f = $("omFilter"); f.innerHTML = "";
     [["all", "All", all.length], ["todo", "Still to decide", n((i) => !decided(i).dec && !decided(i).contacted)], ["yes", "Yes", yes], ["done", "Contacted", done]].forEach(([id, label, c]) => {
       const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", FILTER === id); b.innerHTML = `${esc(label)} <span class="sdg">${c}</span>`;
@@ -136,10 +138,10 @@
   function onClick(e) {
     const b = e.target.closest("[data-act]"); if (!b) return;
     const li = b.closest("[data-id]"), id = li.dataset.id, a = b.dataset.act, s = O().state(id);
-    if (a === "yes") O().decide(id, s.dec === "yes" ? "" : "yes", L.month);
-    else if (a === "no") O().decide(id, "no", L.month);
+    if (a === "yes") O().decide(id, s.dec === "yes" ? "" : "yes", lm());
+    else if (a === "no") O().decide(id, "no", lm());
     else if (a === "undo") O().decide(id, "", "");
-    else if (a === "con") O().contacted(id, s.contacted ? "" : today());
+    else if (a === "con" && !L.test) O().contacted(id, s.contacted ? "" : today());
   }
   async function loadMonth(m) {
     const r = await fetch(`data/outreach/${m}.json`, { cache: "no-cache" });
@@ -162,6 +164,7 @@
     $("omCsv").addEventListener("click", csv); $("omXlsx").addEventListener("click", xlsx);
     $("omOnlyYes").addEventListener("change", (e) => { ONLY_YES = e.target.checked; });
     document.addEventListener("pf-outreach", render);
+    document.addEventListener("pf-outreach-error", () => { $("omMsg").textContent = O().error(); });
     await loadMonth(pick);
     $("omLoading").hidden = true; $("omMain").hidden = false;
   }

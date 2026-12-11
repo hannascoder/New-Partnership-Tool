@@ -78,6 +78,43 @@ export async function releases(request, env) {
   return json(next);
 }
 
+// ---- Monthly outreach list (owner, 11.12.2026): Yes / No / Contacted are shared by all colleagues. They are PRIVATE (the repository is
+// public): kept in the Cloudflare KV store (binding OUTREACH, else RELEASES: one namespace is enough), key "outreach:state":
+// { v, dec: { <partner id>: [ "yes" | "no", "<list month>" (+ "s" on a sample list), "<day>" ] }, con: { <partner id>: "<day contacted>" } }.
+// GET = the whole state. POST { ops: [ { id, dec: "yes"|"no"|"", m: "2027-01" } | { id, con: "2026-12-11"|"" } ] } changes single entries
+// (so two colleagues do not overwrite each other). The monthly GitHub workflow reads "outreach:state" with a Cloudflare API token
+// (pipeline/outreach/pull_decisions.py) so that a "No" is never proposed again. No names, no e-mail addresses are stored.
+const OUT_KEY = "outreach:state";
+export async function outreach(request, env) {
+  const kv = env.OUTREACH || env.RELEASES;
+  if (!kv) return json({ error: "not_configured" }, 503);
+  const cur = (await kv.get(OUT_KEY, "json")) || { v: 0, dec: {}, con: {} };
+  cur.dec = cur.dec || {}; cur.con = cur.con || {};
+  if (request.method === "GET") return json(cur);
+  if (request.method !== "POST") return json({ error: "method" }, 405);
+  const text = await request.text();
+  if (text.length > 200 * 1024) return json({ error: "too_big" }, 413);
+  let body;
+  try { body = JSON.parse(text); } catch (e) { return json({ error: "bad_json" }, 400); }
+  if (!body || !Array.isArray(body.ops) || body.ops.length > 500) return json({ error: "bad_body" }, 400);
+  const today = new Date().toISOString().slice(0, 10);
+  for (const op of body.ops) {
+    if (!op || typeof op.id !== "string" || !/^[A-Za-z0-9_.-]{1,64}$/.test(op.id)) return json({ error: "bad_id" }, 400);
+    if ("dec" in op) {
+      if (!["yes", "no", ""].includes(op.dec)) return json({ error: "bad_decision" }, 400);
+      if (op.dec === "") delete cur.dec[op.id];
+      else cur.dec[op.id] = [op.dec, /^\d{4}-\d{2}s?$/.test(op.m || "") ? op.m : "", today];
+    }
+    if ("con" in op) {
+      if (op.con !== "" && !/^\d{4}-\d{2}-\d{2}$/.test(String(op.con))) return json({ error: "bad_day" }, 400);
+      if (op.con === "") delete cur.con[op.id]; else cur.con[op.id] = op.con;
+    }
+  }
+  cur.v = (cur.v || 0) + 1;
+  await kv.put(OUT_KEY, JSON.stringify(cur));
+  return json(cur);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -85,6 +122,11 @@ export default {
       const local = ["localhost", "127.0.0.1"].includes(url.hostname);
       if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);
       try { return await releases(request, env); } catch (e) { return json({ error: "failed", detail: String(e.message || e) }, 500); }
+    }
+    if (url.pathname === "/api/outreach") {
+      const local = ["localhost", "127.0.0.1"].includes(url.hostname);
+      if (!local && !request.headers.get("Cf-Access-Jwt-Assertion")) return json({ error: "login_required" }, 401);
+      try { return await outreach(request, env); } catch (e) { return json({ error: "failed", detail: String(e.message || e) }, 500); }
     }
     if (url.pathname === "/api/contacts") {
       const local = ["localhost", "127.0.0.1"].includes(url.hostname);

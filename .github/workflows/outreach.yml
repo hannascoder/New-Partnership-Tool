@@ -1,6 +1,7 @@
 # Monthly outreach list (owner, 11.12.2026): on the 1st of every month 60 partners that are not partners yet (+ 20 reserve) are drawn
 # from the public data and committed as site/data/outreach/<YYYY-MM>.json. A real list is never changed afterwards; a sample list of the
-# same month is replaced. Plan: docs/OUTREACH_PLAN.md. Settings: config/outreach.yaml. Only public data is read, no secret is needed.
+# same month is replaced. Plan: docs/OUTREACH_PLAN.md. Settings: config/outreach.yaml. The list itself uses public data only; the three
+# Cloudflare secrets are used only to read which partners the colleagues removed with "No" (without them the list is still made).
 # By hand: Actions -> "Monthly outreach list" -> Run workflow (month empty = this month; "sample" = a test list).
 name: Monthly outreach list
 on:
@@ -31,6 +32,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - name: Read the colleagues' "No" decisions (private, from Cloudflare)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_KV_NAMESPACE_ID: ${{ secrets.CLOUDFLARE_KV_NAMESPACE_ID }}
+        run: python pipeline/outreach/pull_decisions.py
       - name: Make the list
         env:
           IN_MONTH: ${{ inputs.month }}
