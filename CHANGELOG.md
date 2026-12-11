@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 (b): families of outlets (PBS + PBS Kids Pacific / Mountain / Eastern ...), owner's request
+- **New `pipeline/build/groups.py`** (called by `site_data.py`, so it runs in every automatic update; settings `config/groups.yaml`, report `reports/groups.md`): finds outlets that belong together, always inside ONE country: (1) same website whose address brand the names carry (pbs.org -> "pbs"; platforms such as pluto.tv, zeno.fm are excluded), (2) same first two meaningful words (PBS Kids ..., Sky News ..., Al Jazeera ...), a single-word outlet (PBS) joins when it is the only one, (3) hand-made lines (`manual`: PBS member stations KCET/KPBS/KAET ..., RTVE, Radio Algérie, RTVS, Prasar Bharati). Two web-address families with different brands are never joined by a shared name, identical names ("The Times" x10) are no family, two names alone are too thin unless they share a website. Result: 2,033 families with 8,180 of 69,937 media (media only; NGOs later).
+- Data: outlet field `gp` (family key, e.g. `pbs-usa`), `config.json` `groups` (key -> name).
+- Page (media): every outlet keeps its own card, region and filters. New line "Part of the PBS family · N more" (fold-out list with "in your results / not in your results"), button "Show the whole family" (link `#grp=pbs-usa`, shows all members, the boxes ticked by default do not hide them, chip "Family: PBS"), and "In Salesforce via the family: PBS – Former partner" on members that are not in Salesforce themselves. The name search also finds an outlet by its family name (search "PBS" finds KCET, KAET ...).
+- Not built (offered): switch "One card per organisation".
+
 ## 2026-12-11: duplicate review by the owner (yes / no page) applied
 - The owner answered 76 of the 164 possible duplicates on a private yes / no page (an artifact, not part of the site): 37 "yes" (same organisation as one chosen public entry), 37 "no" (none of them), 2 "unsure".
 - New `config/salesforce_duplicate_decisions.csv` (sf_id, public_id, decision, names). `pipeline/salesforce/dedupe.py` applies it on every run: "yes" = merge into that public entry (names need not look alike), "no" = never listed again, unsure / unanswered = stay in `reports/salesforce_possible_duplicates.md` (now 90 left).

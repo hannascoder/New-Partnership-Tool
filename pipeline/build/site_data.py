@@ -530,6 +530,9 @@ def main():
                 e["ne"] = 1
     from collections import Counter as _Counter
     stats = {"outlets": len(out), "ngos": len(ngo_out), "sources": dict(sorted(_Counter(s_ for e in out for s_ in e["s"]).items()))}
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import groups as _groups  # families of outlets (PBS, PBS Kids Pacific ...): config/groups.yaml, reports/groups.md
+    group_map = _groups.assign(out)
     codes = compact(out)  # repeated values -> short codes; the page expands them (finder.js expand())
 
     atlas_file = ROOT / "raw" / "atlas" / "data.json.gz"
@@ -566,6 +569,7 @@ def main():
         "source_labels": SOURCE_LABEL,
         # filters that get values in step 4 (classification)
         "networks": [{"id": k, "label": v} for k, v in NETWORK_FILTER.items()],
+        "groups": {k: v["n"] for k, v in group_map.items()},   # family key (outlet field gp) -> family name
         "why": [t for t, _ in sorted(why.items(), key=lambda x: x[1])],
         "codes": codes,
         "email_templates": yaml.safe_load(open(CFG / "email_templates.yaml", encoding="utf-8")),  # "Send mail"

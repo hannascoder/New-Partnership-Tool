@@ -288,6 +288,14 @@ dialog { border: 1px solid var(--border); border-radius: var(--radius); box-shad
 .matchline { font-size: 12.5px; }
 .mchip { display: inline-block; background: var(--accent-soft, #E6F0FA); color: var(--un-blue-ink, #0A4A7A); border-radius: 10px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 12px; }
 .metaline { font-size: 12px; margin-top: 6px; }
+/* families of outlets (PBS + PBS Kids Pacific ...), owner 11.12.2026 */
+.famline { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 13px; }
+.famline .famdetails { flex: 1 1 260px; min-width: 0; }
+.famline .famdetails summary { cursor: pointer; }
+.famline .famdetails ul { margin: 6px 0 4px; padding-left: 18px; }
+.famline .famdetails li.inres { font-weight: 600; }
+.famline .famdetails li .pending { font-weight: 400; }
+.famline .fam-show { white-space: nowrap; }
 .lastbar { margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
 .lsitem { display: inline-flex; align-items: center; gap: 2px; }
 .lsitem .achip i { font-style: normal; opacity: .7; margin-right: 2px; }

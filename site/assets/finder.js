@@ -13,11 +13,16 @@
   const S = { scope: new Set(), tier: new Set(), reach: true, worldwide: false, own: new Set(), ownUnknown: false, nets: new Set(), orgType: new Set(), material: new Set(), langs: new Set(), noLang: false, region: "", countries: new Set(),
               channel: new Set(), size: "all", tp: new Set(), subOff: {}, platforms: new Set(), chUnknown: false, au: new Set(), un: new Set(), onlyMatches: false, allMatches: false, weak: false, checks: new Set(), sort: "auto",
               ngoStatus: new Set(), ngoType: new Set(), ngoEcosoc: false, ngoHideReg: false, hqOnly: false, 
-              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, recentOnly: false, sf: "", loa: false, prod: "", sfcat: new Set(), all: { langs: true, channel: true, platforms: true, nets: true, ngoType: true, material: true } };
+              orgKind: new Set(), sector: new Set(), ngoAll: false, unPartner: false, inclExtra: false, q: "", qAll: false, group: "", recentOnly: false, sf: "", loa: false, prod: "", sfcat: new Set(), all: { langs: true, channel: true, platforms: true, nets: true, ngoType: true, material: true } };
   const RECENT = new Map();  // outlet id -> {n, title, url, date}: reported on the pasted subject in the last days (finder-dropin.js asks GDELT)
   /* Salesforce partners (owner 07.12.2026): window.PF_SF = {id: [status, name in Salesforce]} appears when assets/partners.js has decrypted data/partners.enc.json */
   let SF = window.PF_SF || null;
   const sfOf = (o) => (SF && SF[o.i]) || null;
+  /* families of outlets (owner 11.12.2026; pipeline/build/groups.py): PBS and PBS Kids Pacific / Mountain / Eastern belong together.
+     Every outlet keeps its own card and filters; o.gp is the family key, CFG.groups[key] the family name. */
+  let FAM = {}, curSet = new Set();
+  const famName = (k) => ((typeof CFG === "object" && CFG && CFG.groups) || {})[k] || k;
+  function buildFamilies() { FAM = {}; ALL.forEach((o) => { if (o.gp) (FAM[o.gp] || (FAM[o.gp] = [])).push(o); }); }
   const sfExport = (o) => (sfOf(o) ? sfCatLabel(sfCat(o)) + " (" + sfStatus(o) + ")" : "");
   const W = (k) => (typeof k === "string" ? k : (window.PF_CFG_WHY || [])[k]);  // reason: text (Salesforce-only entries) or index into config why
   const sfStatus = (o) => (sfOf(o) ? sfOf(o)[0] : "");
@@ -98,7 +103,7 @@
   fetch("data/config.json", { cache: "no-cache" }).then((r) => r.json())
     .then((cfg) => Promise.all((MODE === "ngo" ? cfg.ngo_files || [] : cfg.outlet_files || ["outlets.json"]).map((f) => fetch("data/" + f + "?v=" + encodeURIComponent(cfg.built || "")).then((r) => r.json())))
       .then((parts) => [cfg, [].concat(...parts)]))
-    .then(([cfg, outlets]) => { CFG = cfg; window.PF_CFG_WHY = cfg.why; ALL = expand(outlets, cfg.codes || {}); mergeSf(); init(); sfChip(); restoreHash(); sfChip(); apply(); openActiveGroups(); hideLoader(); if (window.PF_HIST) window.PF_HIST.renderBar($("lastBar")); document.dispatchEvent(new Event("pf-ready")); })
+    .then(([cfg, outlets]) => { CFG = cfg; window.PF_CFG_WHY = cfg.why; ALL = expand(outlets, cfg.codes || {}); buildFamilies(); mergeSf(); init(); sfChip(); restoreHash(); sfChip(); apply(); openActiveGroups(); hideLoader(); if (window.PF_HIST) window.PF_HIST.renderBar($("lastBar")); document.dispatchEvent(new Event("pf-ready")); })
     .catch(() => {
       const msg = "The data could not be loaded. Please reload the page.";
       $("counter").textContent = msg;
@@ -187,6 +192,7 @@
     if (!S.reach) p.set("rch", "0");
     if (S.q) p.set("q", S.q);
     if (S.q && S.qAll) p.set("qa", "1");
+    if (S.group) p.set("grp", S.group);
     if (S.sf) p.set("sf", S.sf);
     if (S.sfcat.size) p.set("sfc", [...S.sfcat].join(","));
     const anyOff = Object.keys(S.all).filter((k) => !S.all[k]); if (anyOff.length) p.set("any", anyOff.join(","));
@@ -227,6 +233,7 @@
     (p.get("sfc") || "").split(",").filter(Boolean).forEach((v) => S.sfcat.add(v));
     if (p.get("q") && $("q")) { $("q").value = p.get("q"); S.q = p.get("q").trim(); }
     if (p.get("qa") === "1") S.qAll = true;
+    if (p.get("grp")) S.group = p.get("grp");
     Object.entries(FLAGS).forEach(([k, id]) => { if (p.get(k) && $(id)) { $(id).checked = p.get(k) !== "0"; fire($(id), "change"); } });
     restoring = false;
   }
@@ -298,6 +305,7 @@
     bar.innerHTML = "";
     const add = (text, undo) => { const b = document.createElement("button"); b.type = "button"; b.className = "achip"; b.innerHTML = esc(text) + ' <span aria-hidden="true">✕</span>'; b.setAttribute("aria-label", "Remove filter: " + text); b.addEventListener("click", undo); bar.append(b); };
     if (S.q) add("Name: " + S.q, () => { $("q").value = ""; S.q = ""; S.qAll = false; apply(); });
+    if (S.group) add("Family: " + famName(S.group), () => { S.group = ""; apply(); });
     document.querySelectorAll("#filterBody .fgroup").forEach((g) => {
       const list = controlsOf(g), fc = g.querySelector(".fcount");
       if (fc) { fc.hidden = !list.length; fc.textContent = list.length || ""; }
@@ -476,6 +484,8 @@
     $("cards").addEventListener("click", (e) => {
       if (e.target.id === "searchAll") { S.qAll = true; apply(); }
       if (e.target.id === "resetInline") $("reset").click();
+      const fb = e.target.closest && e.target.closest(".fam-show");
+      if (fb) { history.replaceState(null, "", location.pathname + location.search + "#grp=" + encodeURIComponent(fb.dataset.fam)); location.reload(); }   // the whole family, no other filter
     });
     $("counter").addEventListener("click", (e) => {
       if (e.target.id !== "showMore") return;
@@ -652,9 +662,10 @@
     const C = CFG.categories, T = [];
     if (S.q) {
       const words = fold(S.q).split(/\s+/).filter(Boolean);
-      T.push(["q", (o) => { const h = o._q || (o._q = fold(o.n + " " + (o.a || []).join(" ") + " " + (o.w || ""))); return words.every((w) => h.includes(w)); }]);
+      T.push(["q", (o) => { const h = o._q || (o._q = fold(o.n + " " + (o.a || []).join(" ") + " " + (o.w || "") + (o.gp ? " " + famName(o.gp) : ""))); return words.every((w) => h.includes(w)); }]);
       if (S.qAll) return T;  // "search all": the name alone decides
     }
+    if (S.group) T.push(["group", (o) => o.gp === S.group]);   // "Show the whole family"
     if (S.loa) T.push(["loa", (o) => !!(o.x && o.x.loa)]);
     if (S.prod) T.push(["prod", (o) => !!(o.x && (o.x.sv || []).includes(S.prod))]);
     if (S.sf && SF) T.push(["sf", (o) => { const v = sfOf(o); return S.sf === "none" ? !v : S.sf === "any" ? !!v : !!v && v[0] === S.sf; }]);
@@ -685,7 +696,8 @@
     if (S.orgType.size) T.push(["orgType", (o) => o.ng || !!(o.o && (S.orgType.has(o.o[0]) || (o.oa || []).some((t) => S.orgType.has(t))))]);
     if (S.nets.size) T.push(["nets", (o) => (S.all.nets ? [...S.nets].every((n) => (o.nw || []).includes(n)) : (o.nw || []).some((n) => S.nets.has(n)))]);
     if (S.checks.size) {
-      const k = S.checks, act = activeSince(), nw = newSince();
+      // "Show the whole family": the boxes that are ticked by default (only news media, hide state-controlled ...) do not hide family members
+      const k = S.group ? new Set([...S.checks].filter((c) => !DEFAULT_CHECKS.has(c))) : S.checks, act = activeSince(), nw = newSince();
       T.push(["checks", (o) => !(k.has("only_news") && o.nn) && !(k.has("only_established") && o.ne) && !(k.has("hide_taken_over") && o.ww) && !(k.has("hide_state_controlled") && o.ow && o.ow[0] === "state_controlled")
         && !(k.has("only_verified") && o.s.length < 2) && !(k.has("has_social_media") && !o.so) && !(k.has("has_public_contact") && !o.em && !o.cp)
         && !(k.has("only_active") && !(o.lp && o.lp >= act)) && !(k.has("hide_website_down") && (o.wd || o.ww)) && !(k.has("only_new") && o.f < nw)]);
@@ -732,6 +744,7 @@
     current = hard;
     if (nSoft && S.allMatches) current = current.filter((o) => o._m.length === nSoft);       // must match every chosen topic / audience / profile
     else if (nSoft && S.onlyMatches) current = current.filter((o) => o._m.length);          // must match at least one
+    curSet = new Set(current);
     const mode = S.sort === "auto" ? "best_match" : S.sort;
     const key = (o) => o._k || (o._k = (o.n || "").replace(/^[^\p{L}\p{N}]+/u, ""));  // "__STUDY__" sorts under S
     const byName = (a, b) => key(a).localeCompare(key(b), "en", { sensitivity: "base" });
@@ -767,6 +780,30 @@
     drawActive();
     updateAddAll(); recordLater();
     document.dispatchEvent(new Event("pf-applied"));  // finder-dropin.js keeps its summary in step
+  }
+
+  /* "Part of the PBS family" (owner 11.12.2026): the other outlets of the same family (they keep their own cards and filters),
+     a button to show the whole family, and the Salesforce status of the best family member when this outlet itself is not in Salesforce */
+  const famRank = (id) => { const i = ((window.PF_SFCAT || {}).cats || []).findIndex((x) => x.id === id); return i < 0 ? 99 : i; };
+  const famSf = {};
+  function famBest(key) {
+    if (key in famSf) return famSf[key];
+    let best = null;
+    (FAM[key] || []).forEach((m) => { if (!sfOf(m)) return; const c = sfCat(m); if (c !== "none" && (!best || famRank(c) < famRank(best[1]))) best = [m, c]; });
+    return (famSf[key] = best);
+  }
+  function famLine(o) {
+    const list = o.gp ? FAM[o.gp] : null; if (!list || list.length < 2) return "";
+    const name = famName(o.gp), others = list.filter((m) => m !== o);
+    const best = !sfOf(o) ? famBest(o.gp) : null;
+    const sfNote = best ? ` · <span class="mchip" title="This outlet is not in Salesforce itself, but another outlet of its family is">In Salesforce via the family: <b>${esc(best[0].n)}</b> – ${esc(sfCatLabel(best[1]))}</span>` : "";
+    const where = (m) => (m.c && m.c !== o.c ? " (" + esc((CFG.countryName[m.c] || {}).name || m.c) + ")" : "");
+    const rows = others.slice().sort((a, b) => (curSet.has(b) - curSet.has(a)) || (a.r - b.r) || (a.n || "").localeCompare(b.n || "")).slice(0, 25)
+      .map((m) => `<li${curSet.has(m) ? ' class="inres"' : ""}>${esc(m.n)}${where(m)} <span class="pending">${curSet.has(m) ? "· in your results" : "· not in your results"}</span></li>`).join("");
+    return `<div class="row famline"><details class="famdetails"><summary><b>Part of the ${esc(name)} family</b> · ${others.length} more</summary>
+      <ul>${rows}${others.length > 25 ? `<li class="pending">… and ${others.length - 25} more</li>` : ""}</ul>
+      <p class="pending">Every outlet of a family keeps its own card, region and filters. A search for “${esc(name)}” finds all of them.</p></details>
+      <button type="button" class="btn-quiet fam-show" data-fam="${esc(o.gp)}">Show the whole family</button>${sfNote}</div>`;
   }
 
   /* "Passes your search": one mark per chosen filter this partner fits (owner 10.12.2026) */
@@ -865,6 +902,7 @@
       <p class="row pending">Sources: ${esc(src)} · id ${esc(o.i)} · <a href="${esc(reportLink(o))}" target="_blank" rel="noopener">Report an error</a></p>`;
     return `<li class="card${inList ? " selected" : ""}${o.ng ? " is-ngo" : ""}" data-id="${esc(o.i)}"><div class="card-top"><h3>${esc(o.n)}</h3>${sfBadge(o)}${o.up ? `<span class="badge partner" title="${esc(((N.un_partner || {}).explanation) || "")}">${esc((N.un_partner || {}).label || "Existing UN partner")}</span>` : ""}${verified}</div>
       <p class="meta">Based in: <b>${esc(k.name || o.c)}</b> (${esc(k.subregion || "")})${o.ng ? (activeText(o) ? " · " + activeText(o) : "") : " · " + reachText(o)}${!o.ng && scopeKnown(o) ? ` · ${esc(scopeText(o))}` : ""}</p>
+      ${famLine(o)}
       ${o.ng && o.ds ? `<p class="row desc">${esc(o.ds.length > 220 ? o.ds.slice(0, 220).replace(/\s+\S*$/, "") + " …" : o.ds)}</p>` : ""}
       <p class="row"><b>${o.ng ? "UN status" : "Type"}:</b> ${typeLine} · <b>Languages:</b> ${langs}${o.ng ? "" : ` · <b>Channels:</b> ${esc(chans) || "<span class='pending'>no information</span>"}`}</p>
       ${o.ro ? `<p class="row warn">ⓘ ${esc(((N.un_status || []).find((u) => u.id === "ecosoc_registered") || {}).note || "Only registered in the ECOSOC database.")}</p>` : ""}
@@ -979,6 +1017,7 @@
     });
     const search = $("q");
     if (search && search.value.trim()) out.unshift(["Search", search.value.trim()]);
+    if (S.group) out.unshift(["Family", famName(S.group)]);
     return out;
   }
   function filterText(set) { return set.length ? set.map(([l, v]) => (v ? `${l}: ${v}` : l)).join(", ") : "None (all items)"; }
