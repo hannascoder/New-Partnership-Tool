@@ -6,23 +6,23 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-12T04:28:33+00:00",
+ "retrieved_at": "2026-12-12T08:07:29+00:00",
  "date": "2026-12-12",
  "trends": [
   {
-   "topic": "8eb0b8a6d70c",
-   "display_name": "DOJ seeks to unmask Bluesky critics",
+   "topic": "c0340487a00e",
+   "display_name": "Russia's war in Ukraine",
    "rank": 1,
-   "post_count": 751,
+   "post_count": 118,
    "category": "politics",
-   "started": "2026-12-11",
+   "started": "2026-12-12",
    "new": true
   },
   {
    "topic": "1f03f9fcc6fa",
-   "display_name": "Milwaukee mosque shooting",
+   "display_name": "Milwaukee mosque shooting suspect's outfit",
    "rank": 2,
-   "post_count": 2229,
+   "post_count": 2517,
    "category": "politics",
    "started": "2026-12-11",
    "new": true
@@ -31,207 +31,207 @@
    "topic": "ae6627d529e3",
    "display_name": "Make a band edible",
    "rank": 3,
-   "post_count": 2514,
+   "post_count": 2753,
    "category": "entertainment",
    "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "8bba545ba412",
-   "display_name": "Spurs vs. Celtics",
-   "rank": 4,
-   "post_count": 104,
-   "category": "sports",
-   "started": "2026-12-12",
-   "new": true
-  },
-  {
-   "topic": "fdee610aaefb",
-   "display_name": "New Ace Attorney game announced",
-   "rank": 5,
-   "post_count": 324,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "be9db9b3a5ad",
-   "display_name": "Embarrassing work holiday party stories",
-   "rank": 6,
-   "post_count": 965,
-   "category": "culture",
-   "started": "2026-12-04",
-   "new": false
-  },
-  {
-   "topic": "d370279ff48f",
-   "display_name": "OpenAI launches GPT-6.3 Astra",
-   "rank": 7,
-   "post_count": 172,
-   "category": "science-tech",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "8137c7cde4bf",
-   "display_name": "J.K. Rowling skips Harry Potter premiere",
-   "rank": 8,
-   "post_count": 3531,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "df082f165253",
-   "display_name": "NSA weighs limits on AI cryptography",
-   "rank": 9,
-   "post_count": 720,
-   "category": "science-tech",
-   "started": "2026-12-06",
-   "new": false
-  },
-  {
-   "topic": "c9634d91195a",
-   "display_name": "Unseasonably warm December weather",
-   "rank": 10,
-   "post_count": 2178,
-   "category": "science-tech",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "a56eadca42c5",
-   "display_name": "Data center ballot measures",
-   "rank": 11,
-   "post_count": 13808,
-   "category": "politics",
-   "started": "2026-10-29",
-   "new": false
-  },
-  {
-   "topic": "cdeb6d5e45b2",
-   "display_name": "Federal hemp ban takes effect",
-   "rank": 12,
-   "post_count": 599,
-   "category": "politics",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "604cdda49d6e",
-   "display_name": "ICE detention and family deportations",
-   "rank": 13,
-   "post_count": 1577,
-   "category": "politics",
-   "started": "2026-12-10",
    "new": false
   },
   {
    "topic": "feb6e080e573",
    "display_name": "The Game Awards 2026",
-   "rank": 14,
-   "post_count": 221,
+   "rank": 4,
+   "post_count": 288,
    "category": "entertainment",
    "started": "2026-12-11",
    "new": true
   },
   {
-   "topic": "d072e16a3d4d",
-   "display_name": "Silksong Sea of Sorrow update",
-   "rank": 15,
-   "post_count": 151,
-   "category": "entertainment",
+   "topic": "d370279ff48f",
+   "display_name": "OpenAI launches GPT-6.3 Astra",
+   "rank": 5,
+   "post_count": 224,
+   "category": "science-tech",
    "started": "2026-12-11",
    "new": true
   },
   {
-   "topic": "d321daff7175",
-   "display_name": "Gavin Newsom's possible presidential run",
-   "rank": 16,
-   "post_count": 147,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": true
-  },
-  {
-   "topic": "500832b69b2c",
-   "display_name": "Canada's new climate plan",
-   "rank": 17,
-   "post_count": 1470,
-   "category": "politics",
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday nears release",
+   "rank": 6,
+   "post_count": 2242,
+   "category": "entertainment",
    "started": "2026-12-08",
    "new": false
   },
   {
-   "topic": "7253504ce61d",
-   "display_name": "Nicky Hilton apologizes for nanny story",
-   "rank": 18,
-   "post_count": 1227,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": true
-  },
-  {
-   "topic": "88143b379c53",
-   "display_name": "Documents missing from Epstein files",
-   "rank": 19,
-   "post_count": 2298,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": false
-  },
-  {
-   "topic": "98ed82dae965",
-   "display_name": "Lutnick blames Bessent over China chips",
-   "rank": 20,
-   "post_count": 143,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "f99b953094a8",
-   "display_name": "Merkley plan lifts payroll tax cap",
-   "rank": 21,
-   "post_count": 176,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "a4e6826dee86",
-   "display_name": "RAM in your first computer",
-   "rank": 22,
-   "post_count": 1916,
+   "topic": "cea18f73e719",
+   "display_name": "Cyberattacks hit Australia",
+   "rank": 7,
+   "post_count": 585,
    "category": "science-tech",
    "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Jensen Huang testifies before Congress",
-   "rank": 23,
-   "post_count": 7699,
-   "category": "business",
-   "started": "2026-12-06",
+   "topic": "2756b6c5e1b4",
+   "display_name": "Punch the monkey dies",
+   "rank": 8,
+   "post_count": 1544,
+   "category": "other",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "788591efb87c",
+   "display_name": "Tyson Fury vs. Anthony Joshua",
+   "rank": 9,
+   "post_count": 555,
+   "category": "sports",
+   "started": "2026-12-10",
    "new": true
   },
   {
-   "topic": "35621cc2baa0",
-   "display_name": "Rallies honor Jacky Liang",
-   "rank": 24,
-   "post_count": 2228,
-   "category": "other",
-   "started": "2026-12-04",
-   "new": true
+   "topic": "df082f165253",
+   "display_name": "NSA weighs limits on AI cryptography",
+   "rank": 10,
+   "post_count": 734,
+   "category": "science-tech",
+   "started": "2026-12-06",
+   "new": false
+  },
+  {
+   "topic": "5be02bdad3f4",
+   "display_name": "Israel's treatment of Palestinians",
+   "rank": 11,
+   "post_count": 1509,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "ff788a9ed02c",
+   "display_name": "Kash Patel names Trump FBI agent",
+   "rank": 12,
+   "post_count": 4230,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": false
   },
   {
    "topic": "e8ffe01b8c74",
    "display_name": "Meghan Markle's passport royal title",
-   "rank": 25,
-   "post_count": 110,
+   "rank": 13,
+   "post_count": 121,
    "category": "politics",
    "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "43e155ffb555",
+   "display_name": "Israel prime minister vote",
+   "rank": 14,
+   "post_count": 5739,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": true
+  },
+  {
+   "topic": "0152f9d98086",
+   "display_name": "Gotye sues Doechii over sample",
+   "rank": 15,
+   "post_count": 215,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "094794f1e235",
+   "display_name": "Burnham lists Manchester City dealings",
+   "rank": 16,
+   "post_count": 126,
+   "category": "politics",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "98b2ea98f145",
+   "display_name": "Elon Musk's latest remarks",
+   "rank": 17,
+   "post_count": 247,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": true
+  },
+  {
+   "topic": "fdee610aaefb",
+   "display_name": "New Ace Attorney game announced",
+   "rank": 18,
+   "post_count": 352,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "5180c8ca85b8",
+   "display_name": "Child First Policy Center anti-AI ads",
+   "rank": 19,
+   "post_count": 250,
+   "category": "science-tech",
+   "started": "2026-12-11",
+   "new": true
+  },
+  {
+   "topic": "500832b69b2c",
+   "display_name": "Canada's new climate plan",
+   "rank": 20,
+   "post_count": 1487,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 21,
+   "post_count": 2913,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 22,
+   "post_count": 3440,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 23,
+   "post_count": 3472,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "b878375f92a0",
+   "display_name": "Bitcoin price slides",
+   "rank": 24,
+   "post_count": 157,
+   "category": "business",
+   "started": "2026-12-10",
+   "new": true
+  },
+  {
+   "topic": "7253504ce61d",
+   "display_name": "Nicky Hilton apologizes for nanny story",
+   "rank": 25,
+   "post_count": 1244,
+   "category": "entertainment",
+   "started": "2026-12-08",
    "new": true
   }
  ],
@@ -611,30 +611,47 @@
    "Universal's Harry Potter park ad"
   ],
   "2026-12-12": [
+   "Avengers: Doomsday nears release",
+   "Bitcoin price slides",
+   "Boreen daily trivia scores",
+   "Burnham lists Manchester City dealings",
    "Canada's new climate plan",
+   "Child First Policy Center anti-AI ads",
+   "Cyberattacks hit Australia",
    "DOJ seeks to unmask Bluesky critics",
    "Data center ballot measures",
    "Documents missing from Epstein files",
+   "Elon Musk's latest remarks",
    "Embarrassing work holiday party stories",
    "Federal hemp ban takes effect",
    "Gavin Newsom's possible presidential run",
+   "Gotye sues Doechii over sample",
+   "Home Christmas tree decorating",
    "ICE detention and family deportations",
+   "Israel prime minister vote",
+   "Israel's treatment of Palestinians",
    "J.K. Rowling skips Harry Potter premiere",
    "Jensen Huang testifies before Congress",
+   "Kash Patel names Trump FBI agent",
    "Lutnick blames Bessent over China chips",
    "Make a band edible",
    "Meghan Markle's passport royal title",
    "Merkley plan lifts payroll tax cap",
    "Milwaukee mosque shooting",
+   "Milwaukee mosque shooting suspect's outfit",
    "NSA weighs limits on AI cryptography",
    "New Ace Attorney game announced",
    "Nicky Hilton apologizes for nanny story",
    "OpenAI launches GPT-6.3 Astra",
+   "Punch the monkey dies",
    "RAM in your first computer",
    "Rallies honor Jacky Liang",
+   "Rick Scott criticizes Canadian healthcare",
+   "Russia's war in Ukraine",
    "Silksong Sea of Sorrow update",
    "Spurs vs. Celtics",
    "The Game Awards 2026",
+   "Tyson Fury vs. Anthony Joshua",
    "Unseasonably warm December weather"
   ]
  }
