@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-12T20:24:47Z  |  items in the site data: 11215
+Fetched: 2026-12-13T19:49:21Z  |  items in the site data: 11329
 
 ## Google Fact Check Tools API
-- {'items': 312, 'requests': 1999, 'errors': [], 'max_age_days': 14}
+- {'items': 297, 'requests': 1800, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -33,7 +33,7 @@ Fetched: 2026-12-12T20:24:47Z  |  items in the site data: 11215
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-12T20:30:23Z | UN articles in the last 12 months: 2931
+Fetched: 2026-12-13T19:54:59Z | UN articles in the last 12 months: 2932
 
 | Source | Works | Items | Note |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Fetched: 2026-12-12T20:30:23Z | UN articles in the last 12 months: 2931
 | FAO (en) | NO | 0 | failed after 2 tries: https://www.fao.org/newsroom/rss-feed/en/ (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
 | WFP (en) | NO | 0 | failed after 2 tries: https://www.wfp.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
 | UNEP (en) | NO | 0 | failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
-| UNESCO (en) | NO | 0 | failed after 2 tries: https://www.unesco.org/en/rss.xml (HTTP Error 404: Not Found) (searched on 2026-11-18, next search later) |
+| UNESCO (en) | NO | 0 | failed after 2 tries: https://www.unesco.org/en/rss.xml (Remote end closed connection without response) (searched on 2026-11-18, next search later) |
 | OHCHR (en) | yes | 10 |  |
 | UNDP (en) | NO | 0 | failed after 2 tries: https://www.undp.org/rss.xml (HTTP Error 403: Forbidden) (searched on 2026-11-18, next search later) |
 | UN Women (en) | NO | 0 | failed after 2 tries: https://www.unwomen.org/en/rss-feeds/news (HTTP Error 403: Forbidden) (searched on 2026-11-18, next search later) |

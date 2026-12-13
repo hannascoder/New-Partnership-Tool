@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **83 of 195**. Items without a country: 1075. Topics with items: 175 of 183.
+Countries with at least one fact-check: **83 of 195**. Items without a country: 1078. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -9,46 +9,46 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 ## Items per country
 
 - Spain: 1347
-- India: 1021
-- United States of America: 921
-- Ireland: 887
-- Brazil: 572
-- Czechia: 505
-- Bangladesh: 358
+- India: 1019
+- United States of America: 918
+- Ireland: 916
+- Brazil: 571
+- Czechia: 523
+- Bangladesh: 374
 - France: 331
-- Israel: 281
-- Austria: 258
-- Tunisia: 238
-- Philippines: 224
-- United Kingdom of Great Britain and Northern Ireland: 200
-- Nigeria: 178
-- Bolivia (Plurinational State of): 166
-- Ukraine: 147
-- Ecuador: 141
-- Australia: 136
-- Colombia: 134
-- Republic of Korea: 129
-- Syrian Arab Republic: 122
+- Israel: 289
+- Austria: 260
+- Tunisia: 248
+- Philippines: 231
+- United Kingdom of Great Britain and Northern Ireland: 199
+- Nigeria: 180
+- Bolivia (Plurinational State of): 165
+- Ukraine: 148
+- Ecuador: 142
+- Australia: 137
+- Colombia: 135
+- Republic of Korea: 130
+- Syrian Arab Republic: 123
 - Thailand: 118
 - Venezuela (Bolivarian Republic of): 114
+- Serbia: 110
 - Portugal: 110
-- Serbia: 109
-- Mexico: 103
+- Mexico: 105
+- Chile: 94
 - Greece: 92
-- Chile: 91
+- Honduras: 78
 - Sri Lanka: 77
-- Albania: 73
+- Albania: 74
 - North Macedonia: 71
-- Honduras: 70
 - Türkiye: 63
 - Democratic Republic of the Congo: 62
+- Japan: 55
 - Nepal: 54
-- Japan: 54
 - Poland: 49
-- Guatemala: 45
+- Guatemala: 47
 - Malta: 45
-- Jordan: 41
-- State of Palestine: 37
+- Jordan: 42
+- State of Palestine: 39
 - Indonesia: 36
 - Argentina: 33
 - Latvia: 28
@@ -114,4 +114,4 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Topics without any item
 
-Biodiversity loss, Blockchain, Desertification, Electronic waste, Microfinance, Ocean acidification, United Nations High Commissioner for Refugees, Universal Declaration of Human Rights
+Biodiversity loss, Blockchain, Desertification, Electronic waste, Ocean acidification, United Nations High Commissioner for Refugees, Universal Declaration of Human Rights
