@@ -6,230 +6,230 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-13T03:11:23+00:00",
+ "retrieved_at": "2026-12-13T06:20:26+00:00",
  "date": "2026-12-13",
  "trends": [
   {
    "topic": "de0e39710173",
    "display_name": "Male characters who aren't toxic",
    "rank": 1,
-   "post_count": 277,
+   "post_count": 503,
    "category": "entertainment",
+   "started": "2026-12-12",
+   "new": true
+  },
+  {
+   "topic": "fb1171a1d1e4",
+   "display_name": "Putin agrees to holiday ceasefire",
+   "rank": 2,
+   "post_count": 1559,
+   "category": "politics",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "0225e9928375",
+   "display_name": "Describe your accent prompt",
+   "rank": 3,
+   "post_count": 3339,
+   "category": "culture",
+   "started": "2026-12-12",
+   "new": false
+  },
+  {
+   "topic": "d370279ff48f",
+   "display_name": "OpenAI launches GPT-6.3 Astra",
+   "rank": 4,
+   "post_count": 481,
+   "category": "science-tech",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "713a8141eaf7",
+   "display_name": "Death of Olivia Kim Quinn",
+   "rank": 5,
+   "post_count": 165,
+   "category": "politics",
+   "started": "2026-12-12",
+   "new": true
+  },
+  {
+   "topic": "d072e16a3d4d",
+   "display_name": "Silksong Sea of Sorrow update",
+   "rank": 6,
+   "post_count": 299,
+   "category": "entertainment",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 7,
+   "post_count": 3617,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar day 12",
+   "rank": 8,
+   "post_count": 6691,
+   "category": "culture",
+   "started": "2026-12-01",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 9,
+   "post_count": 4080,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "c3fa929fc8a0",
+   "display_name": "Whitecaps vs. St. Louis City",
+   "rank": 10,
+   "post_count": 130,
+   "category": "sports",
+   "started": "2026-12-13",
+   "new": true
+  },
+  {
+   "topic": "604cdda49d6e",
+   "display_name": "ICE detention and family deportations",
+   "rank": 11,
+   "post_count": 2417,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": false
+  },
+  {
+   "topic": "16f7beef6b23",
+   "display_name": "Jake Lang chased out of Milwaukee",
+   "rank": 12,
+   "post_count": 1007,
+   "category": "politics",
+   "started": "2026-12-12",
+   "new": true
+  },
+  {
+   "topic": "b1a7d46a7792",
+   "display_name": "Don McLean dies",
+   "rank": 13,
+   "post_count": 3356,
+   "category": "entertainment",
+   "started": "2026-12-10",
+   "new": false
+  },
+  {
+   "topic": "be9db9b3a5ad",
+   "display_name": "Embarrassing work holiday party stories",
+   "rank": 14,
+   "post_count": 1150,
+   "category": "culture",
+   "started": "2026-12-04",
+   "new": false
+  },
+  {
+   "topic": "0fb68ed4fe24",
+   "display_name": "Andy Burnham previews 10-year plan",
+   "rank": 15,
+   "post_count": 116,
+   "category": "politics",
+   "started": "2026-12-12",
+   "new": true
+  },
+  {
+   "topic": "cb1825ab233c",
+   "display_name": "Trump hosts G20 at Doral resort",
+   "rank": 16,
+   "post_count": 105,
+   "category": "politics",
    "started": "2026-12-12",
    "new": true
   },
   {
    "topic": "39830444bbcd",
    "display_name": "Louisiana votes in congressional runoffs",
-   "rank": 2,
-   "post_count": 186,
+   "rank": 17,
+   "post_count": 327,
    "category": "politics",
    "started": "2026-12-12",
    "new": true
   },
   {
-   "topic": "ddafbe955bcd",
-   "display_name": "Russ Vought threatens Minnesota actions",
-   "rank": 3,
-   "post_count": 214,
+   "topic": "1f03f9fcc6fa",
+   "display_name": "Mosque shooting",
+   "rank": 18,
+   "post_count": 4602,
    "category": "politics",
-   "started": "2026-12-13",
+   "started": "2026-12-11",
    "new": true
-  },
-  {
-   "topic": "0225e9928375",
-   "display_name": "Describe your accent prompt",
-   "rank": 4,
-   "post_count": 3073,
-   "category": "culture",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 5,
-   "post_count": 4037,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "be9db9b3a5ad",
-   "display_name": "Embarrassing work holiday party stories",
-   "rank": 6,
-   "post_count": 1120,
-   "category": "culture",
-   "started": "2026-12-04",
-   "new": false
   },
   {
    "topic": "1387088d44db",
    "display_name": "Heisman Trophy ceremony",
-   "rank": 7,
-   "post_count": 221,
+   "rank": 19,
+   "post_count": 241,
    "category": "sports",
    "started": "2026-12-13",
    "new": true
   },
   {
-   "topic": "ae6627d529e3",
-   "display_name": "Make a band edible",
-   "rank": 8,
-   "post_count": 3015,
-   "category": "entertainment",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "b418223cb060",
-   "display_name": "Al Leong dies at 74",
-   "rank": 9,
-   "post_count": 842,
-   "category": "entertainment",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "16fc289dcad3",
-   "display_name": "TIME names Dario Amodei Person of the Year",
-   "rank": 10,
-   "post_count": 1772,
-   "category": "science-tech",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "1f03f9fcc6fa",
-   "display_name": "Mosque shooting",
-   "rank": 11,
-   "post_count": 4489,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "16f7beef6b23",
-   "display_name": "Jake Lang chased out of Milwaukee",
-   "rank": 12,
-   "post_count": 921,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": true
-  },
-  {
-   "topic": "551437ad817d",
-   "display_name": "Rick Scott criticizes Canadian healthcare",
-   "rank": 13,
-   "post_count": 3338,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": false
-  },
-  {
-   "topic": "fb1171a1d1e4",
-   "display_name": "Putin agrees to holiday ceasefire",
-   "rank": 14,
-   "post_count": 1405,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "604cdda49d6e",
-   "display_name": "ICE detention and family deportations",
-   "rank": 15,
-   "post_count": 2330,
-   "category": "politics",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "43e155ffb555",
-   "display_name": "Israel's government formation",
-   "rank": 16,
-   "post_count": 6074,
-   "category": "politics",
-   "started": "2026-12-05",
-   "new": true
-  },
-  {
-   "topic": "5be02bdad3f4",
-   "display_name": "Israel's treatment of Palestinians",
-   "rank": 17,
-   "post_count": 1870,
-   "category": "politics",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "8137c7cde4bf",
-   "display_name": "J.K. Rowling skips Harry Potter premiere",
-   "rank": 18,
-   "post_count": 3658,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "7253504ce61d",
-   "display_name": "Nicky Hilton apologizes for nanny story",
-   "rank": 19,
-   "post_count": 1360,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "d072e16a3d4d",
-   "display_name": "Silksong Sea of Sorrow update",
+   "topic": "9d17103d8a9c",
+   "display_name": "Microsoft issues emergency IIS fix",
    "rank": 20,
-   "post_count": 284,
-   "category": "entertainment",
+   "post_count": 237,
+   "category": "science-tech",
    "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "711a19a7a242",
-   "display_name": "Advent calendar day 12",
-   "rank": 21,
-   "post_count": 6665,
-   "category": "culture",
-   "started": "2026-12-01",
    "new": true
   },
   {
-   "topic": "c0340487a00e",
-   "display_name": "Russia's war in Ukraine",
-   "rank": 22,
-   "post_count": 1049,
+   "topic": "575332149397",
+   "display_name": "Explosion at Serbian explosives factory",
+   "rank": 21,
+   "post_count": 1038,
    "category": "politics",
    "started": "2026-12-12",
+   "new": false
+  },
+  {
+   "topic": "68f936bf3589",
+   "display_name": "NASA releases Roman telescope's first images",
+   "rank": 22,
+   "post_count": 2280,
+   "category": "science-tech",
+   "started": "2026-12-07",
    "new": false
   },
   {
    "topic": "cea18f73e719",
    "display_name": "Cyberattacks hit Australia",
    "rank": 23,
-   "post_count": 749,
+   "post_count": 766,
    "category": "science-tech",
    "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "7707f6e335ab",
-   "display_name": "Avengers: Doomsday nears release",
+   "topic": "4daf0d20d48f",
+   "display_name": "Trump approval poll results",
    "rank": 24,
-   "post_count": 2429,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
+   "post_count": 112,
+   "category": "politics",
+   "started": "2026-12-11",
+   "new": true
   },
   {
-   "topic": "fdee610aaefb",
-   "display_name": "New Ace Attorney game announced",
+   "topic": "ae6627d529e3",
+   "display_name": "Make a band edible",
    "rank": 25,
-   "post_count": 436,
+   "post_count": 3019,
    "category": "entertainment",
    "started": "2026-12-11",
    "new": false
@@ -613,10 +613,15 @@
   "2026-12-13": [
    "Advent calendar day 12",
    "Al Leong dies at 74",
+   "Andy Burnham previews 10-year plan",
    "Avengers: Doomsday nears release",
+   "Boreen daily trivia scores",
    "Cyberattacks hit Australia",
+   "Death of Olivia Kim Quinn",
    "Describe your accent prompt",
+   "Don McLean dies",
    "Embarrassing work holiday party stories",
+   "Explosion at Serbian explosives factory",
    "Heisman Trophy ceremony",
    "Home Christmas tree decorating",
    "ICE detention and family deportations",
@@ -627,15 +632,21 @@
    "Louisiana votes in congressional runoffs",
    "Make a band edible",
    "Male characters who aren't toxic",
+   "Microsoft issues emergency IIS fix",
    "Mosque shooting",
+   "NASA releases Roman telescope's first images",
    "New Ace Attorney game announced",
    "Nicky Hilton apologizes for nanny story",
+   "OpenAI launches GPT-6.3 Astra",
    "Putin agrees to holiday ceasefire",
    "Rick Scott criticizes Canadian healthcare",
    "Russ Vought threatens Minnesota actions",
    "Russia's war in Ukraine",
    "Silksong Sea of Sorrow update",
-   "TIME names Dario Amodei Person of the Year"
+   "TIME names Dario Amodei Person of the Year",
+   "Trump approval poll results",
+   "Trump hosts G20 at Doral resort",
+   "Whitecaps vs. St. Louis City"
   ]
  }
 }
