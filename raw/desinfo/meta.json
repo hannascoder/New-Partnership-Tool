@@ -1,16 +1,19 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-13T19:49:21Z",
-  "records": 1442,
+  "fetched_at": "2026-12-14T21:55:44Z",
+  "records": 1452,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 297,
-      "requests": 1800,
-      "errors": [],
+      "items": 287,
+      "requests": 1952,
+      "errors": [
+        "HTTP 503 for 'Salario mínimo'",
+        "HTTP 503 for 'Misinformation'"
+      ],
       "max_age_days": 14
     },
     "feeds": {
@@ -46,7 +49,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 3,
+        "items": 2,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -121,9 +124,9 @@
       }
     },
     "discovered_feeds": {
-      "ok": 60,
-      "failed": 2,
-      "known": 177
+      "ok": 62,
+      "failed": 0,
+      "known": 179
     }
   }
 }

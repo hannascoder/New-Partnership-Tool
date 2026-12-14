@@ -1,65 +1,45 @@
 {
- "from": "2026-12-01",
- "to": "2026-12-07",
- "week": 1306,
- "prev_avg": 923.0,
+ "from": "2026-12-08",
+ "to": "2026-12-14",
+ "week": 1294,
+ "prev_avg": 1188.0,
  "rising": [
   [
-   "Cryptocurrency",
-   7,
-   5.004647560030984
+   "International Criminal Court",
+   31,
+   4.992104103832729
   ],
   [
-   "HIV/AIDS",
+   "Ceasefire",
+   7,
+   4.321122369446609
+  ],
+  [
+   "Diabetes",
    6,
-   4.289697908597986
+   2.777864380358535
   ],
   [
-   "Human trafficking",
-   5,
-   3.574748257164989
+   "Renewable energy",
+   9,
+   2.2222915042868276
   ],
   [
-   "Extreme weather",
-   7,
-   3.336431706687322
-  ],
-  [
-   "Higher education",
-   15,
-   3.2997676219984506
-  ],
-  [
-   "COVID-19",
+   "Freedom of religion",
    17,
-   2.859798605731991
-  ],
-  [
-   "Earthquake",
-   11,
-   2.2469846187894214
+   2.1712043432687396
   ]
  ],
  "gaps": [
   [
    "Misinformation",
-   34,
+   22,
    0
   ],
   [
    "Fake news",
-   9,
-   1
-  ],
-  [
-   "Cryptocurrency",
    7,
    1
-  ],
-  [
-   "ChatGPT",
-   5,
-   0
   ]
  ],
  "warnings": []

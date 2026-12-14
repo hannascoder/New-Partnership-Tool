@@ -206,7 +206,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 2
+"fails": 0
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -1095,6 +1095,18 @@
 "fails": 0,
 "retry_after": "2026-12-18"
 },
+"lapsha.media": {
+"name": "Лапша Медиа",
+"site": "https://lapsha.media/",
+"country": "",
+"checked": "2026-12-14",
+"origin": "google",
+"feed": "",
+"lang": "ru",
+"status": "no_feed",
+"fails": 0,
+"retry_after": "2027-01-13"
+},
 "lighthousejournalism.com": {
 "name": "Lighthousejournalism.com",
 "site": "https://www.lighthousejournalism.com",
@@ -1676,6 +1688,18 @@
 "status": "ok",
 "fails": 0
 },
+"si-economie-sauvait-ecologie.com": {
+"name": "Et si l'économie sauvait l'écologie ?",
+"site": "https://si-economie-sauvait-ecologie.com/",
+"country": "",
+"checked": "2026-12-14",
+"origin": "google",
+"feed": "",
+"lang": "fr",
+"status": "not_factcheck_feed",
+"fails": 0,
+"retry_after": "2027-03-14"
+},
 "sochfactcheck.com": {
 "name": "Soch Videos",
 "site": "https://www.sochfactcheck.com/",
@@ -1732,7 +1756,7 @@
 "feed": "https://www.stopfake.org/ru/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 6
+"fails": 0
 },
 "stopfals.md": {
 "name": "Stopfals.md",
