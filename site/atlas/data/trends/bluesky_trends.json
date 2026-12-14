@@ -6,41 +6,50 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-14T02:40:16+00:00",
+ "retrieved_at": "2026-12-14T06:15:03+00:00",
  "date": "2026-12-14",
  "trends": [
   {
-   "topic": "409823c0be2a",
-   "display_name": "MultiPail bucket redesign",
+   "topic": "58552c93051f",
+   "display_name": "MultiPail bucket account goes viral",
    "rank": 1,
-   "post_count": 721,
-   "category": "science-tech",
+   "post_count": 480,
+   "category": "culture",
    "started": "2026-12-14",
    "new": true
   },
   {
-   "topic": "90e1874cf063",
-   "display_name": "Calls to restrict online sports betting",
+   "topic": "409823c0be2a",
+   "display_name": "Viral bucket meme",
    "rank": 2,
-   "post_count": 180,
-   "category": "politics",
-   "started": "2026-12-13",
+   "post_count": 1743,
+   "category": "culture",
+   "started": "2026-12-14",
    "new": true
   },
   {
-   "topic": "604cdda49d6e",
-   "display_name": "ICE detention and family deportations",
+   "topic": "fb1171a1d1e4",
+   "display_name": "Trump's tense call with Zelensky",
    "rank": 3,
-   "post_count": 3076,
+   "post_count": 2679,
    "category": "politics",
-   "started": "2026-12-10",
+   "started": "2026-12-11",
    "new": false
+  },
+  {
+   "topic": "10094c3a47de",
+   "display_name": "Tiffani Amber Thiessen's viral TikTok",
+   "rank": 4,
+   "post_count": 295,
+   "category": "entertainment",
+   "started": "2026-12-14",
+   "new": true
   },
   {
    "topic": "ddcf69f30a22",
    "display_name": "Paul Martin dies at 88",
-   "rank": 4,
-   "post_count": 390,
+   "rank": 5,
+   "post_count": 464,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
@@ -48,8 +57,8 @@
   {
    "topic": "69ed285119cf",
    "display_name": "Lee Majors dies",
-   "rank": 5,
-   "post_count": 1876,
+   "rank": 6,
+   "post_count": 1934,
    "category": "entertainment",
    "started": "2026-12-13",
    "new": false
@@ -57,62 +66,44 @@
   {
    "topic": "1f03f9fcc6fa",
    "display_name": "Gun groups reject Muslim gun rights",
-   "rank": 6,
-   "post_count": 5955,
+   "rank": 7,
+   "post_count": 6005,
    "category": "politics",
    "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 7,
-   "post_count": 4624,
-   "category": "culture",
-   "started": "2026-12-03",
    "new": false
   },
   {
    "topic": "544e25cedad1",
    "display_name": "Influencers and vitamin K shot refusals",
    "rank": 8,
-   "post_count": 511,
+   "post_count": 514,
    "category": "science-tech",
    "started": "2026-12-12",
    "new": false
   },
   {
+   "topic": "3932cc297d02",
+   "display_name": "Times investigates Epstein's elite network",
+   "rank": 9,
+   "post_count": 401,
+   "category": "politics",
+   "started": "2026-12-13",
+   "new": false
+  },
+  {
    "topic": "de0e39710173",
    "display_name": "Male characters who aren't toxic",
-   "rank": 9,
-   "post_count": 825,
+   "rank": 10,
+   "post_count": 834,
    "category": "entertainment",
    "started": "2026-12-12",
    "new": false
   },
   {
-   "topic": "5a00d396e6c8",
-   "display_name": "Dick Van Dyke turns 101",
-   "rank": 10,
-   "post_count": 610,
-   "category": "entertainment",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "fb1171a1d1e4",
-   "display_name": "Trump's tense call with Zelensky",
-   "rank": 11,
-   "post_count": 2564,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
    "topic": "cb1825ab233c",
    "display_name": "Russian flags greet Lavrov in Miami",
-   "rank": 12,
-   "post_count": 572,
+   "rank": 11,
+   "post_count": 741,
    "category": "politics",
    "started": "2026-12-12",
    "new": true
@@ -120,26 +111,17 @@
   {
    "topic": "164753e43b58",
    "display_name": "Philadelphia hosts 2028 Democratic convention",
-   "rank": 13,
-   "post_count": 314,
+   "rank": 12,
+   "post_count": 338,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
   },
   {
-   "topic": "3932cc297d02",
-   "display_name": "Times investigates Epstein's elite network",
-   "rank": 14,
-   "post_count": 389,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
    "topic": "cb47410c1454",
    "display_name": "Crenshaw backs strikes on Cuba",
-   "rank": 15,
-   "post_count": 454,
+   "rank": 13,
+   "post_count": 464,
    "category": "politics",
    "started": "2026-12-13",
    "new": false
@@ -147,89 +129,107 @@
   {
    "topic": "16f7beef6b23",
    "display_name": "Jake Lang chased out of Milwaukee",
-   "rank": 16,
-   "post_count": 1317,
+   "rank": 14,
+   "post_count": 1327,
    "category": "politics",
    "started": "2026-12-12",
    "new": false
   },
   {
-   "topic": "ddafbe955bcd",
-   "display_name": "Russ Vought threatens Minnesota actions",
-   "rank": 17,
-   "post_count": 442,
+   "topic": "9f8d2b39c59f",
+   "display_name": "Trump hosts G20 summit",
+   "rank": 15,
+   "post_count": 157,
    "category": "politics",
-   "started": "2026-12-13",
-   "new": false
+   "started": "2026-12-14",
+   "new": true
   },
   {
-   "topic": "fc87a1667033",
-   "display_name": "Retro technology checklist quiz",
-   "rank": 18,
-   "post_count": 262,
-   "category": "culture",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "1f41bff2754f",
-   "display_name": "Tucker Carlson's Christmas party",
-   "rank": 19,
-   "post_count": 114,
+   "topic": "90e1874cf063",
+   "display_name": "Calls to restrict online sports betting",
+   "rank": 16,
+   "post_count": 286,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
+  },
+  {
+   "topic": "bcc070129176",
+   "display_name": "Trump eyes family for UN",
+   "rank": 17,
+   "post_count": 125,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "ddafbe955bcd",
+   "display_name": "Russ Vought threatens Minnesota actions",
+   "rank": 18,
+   "post_count": 452,
+   "category": "politics",
+   "started": "2026-12-13",
+   "new": false
+  },
+  {
+   "topic": "c0340487a00e",
+   "display_name": "Russia's war in Ukraine",
+   "rank": 19,
+   "post_count": 2120,
+   "category": "politics",
+   "started": "2026-12-12",
+   "new": false
   },
   {
    "topic": "2756b6c5e1b4",
    "display_name": "Punch the monkey dies",
    "rank": 20,
-   "post_count": 1673,
+   "post_count": 1677,
    "category": "other",
    "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "6e86ff2f7307",
-   "display_name": "Trump booed at Army-Navy game",
+   "topic": "5a00d396e6c8",
+   "display_name": "Dick Van Dyke turns 101",
    "rank": 21,
-   "post_count": 548,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": true
-  },
-  {
-   "topic": "c0340487a00e",
-   "display_name": "Russia's war in Ukraine",
-   "rank": 22,
-   "post_count": 2050,
-   "category": "politics",
-   "started": "2026-12-12",
+   "post_count": 635,
+   "category": "entertainment",
+   "started": "2026-12-13",
    "new": false
   },
   {
    "topic": "575332149397",
    "display_name": "Explosion at Serbian explosives factory",
-   "rank": 23,
-   "post_count": 1277,
+   "rank": 22,
+   "post_count": 1291,
    "category": "politics",
    "started": "2026-12-12",
    "new": false
   },
   {
+   "topic": "1f41bff2754f",
+   "display_name": "Tucker Carlson's Christmas party",
+   "rank": 23,
+   "post_count": 126,
+   "category": "politics",
+   "started": "2026-12-13",
+   "new": true
+  },
+  {
    "topic": "713a8141eaf7",
    "display_name": "Death of Olivia Kim Quinn",
    "rank": 24,
-   "post_count": 264,
+   "post_count": 272,
    "category": "politics",
    "started": "2026-12-12",
    "new": false
   },
   {
    "topic": "0ef8c894ad39",
-   "display_name": "Trump's DC golf course lawsuit",
+   "display_name": "East Potomac closure court case",
    "rank": 25,
-   "post_count": 312,
+   "post_count": 320,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
@@ -631,6 +631,7 @@
    "Crenshaw backs strikes on Cuba",
    "Death of Olivia Kim Quinn",
    "Dick Van Dyke turns 101",
+   "East Potomac closure court case",
    "Explosion at Serbian explosives factory",
    "Gun groups reject Muslim gun rights",
    "Home Christmas tree decorating",
@@ -639,6 +640,7 @@
    "Jake Lang chased out of Milwaukee",
    "Lee Majors dies",
    "Male characters who aren't toxic",
+   "MultiPail bucket account goes viral",
    "MultiPail bucket redesign",
    "Paul Martin dies at 88",
    "Philadelphia hosts 2028 Democratic convention",
@@ -647,11 +649,15 @@
    "Russ Vought threatens Minnesota actions",
    "Russia's war in Ukraine",
    "Russian flags greet Lavrov in Miami",
+   "Tiffani Amber Thiessen's viral TikTok",
    "Times investigates Epstein's elite network",
    "Trump booed at Army-Navy game",
+   "Trump eyes family for UN",
+   "Trump hosts G20 summit",
    "Trump's DC golf course lawsuit",
    "Trump's tense call with Zelensky",
-   "Tucker Carlson's Christmas party"
+   "Tucker Carlson's Christmas party",
+   "Viral bucket meme"
   ]
  }
 }
