@@ -6,50 +6,194 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-14T10:12:26+00:00",
+ "retrieved_at": "2026-12-14T23:14:54+00:00",
  "date": "2026-12-14",
  "trends": [
   {
-   "topic": "10094c3a47de",
-   "display_name": "Tiffani Amber Thiessen's viral TikTok",
+   "topic": "ddcd45154941",
+   "display_name": "ChatGPT ad about child's allergy",
    "rank": 1,
-   "post_count": 378,
+   "post_count": 447,
+   "category": "science-tech",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "1101dfcd105e",
+   "display_name": "Trump appears to fall asleep at events",
+   "rank": 2,
+   "post_count": 572,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "6c54d878ac8c",
+   "display_name": "Terminator 7 to retcon sequels",
+   "rank": 3,
+   "post_count": 110,
    "category": "entertainment",
    "started": "2026-12-14",
    "new": true
   },
   {
-   "topic": "58552c93051f",
-   "display_name": "MultiPail bucket account goes viral",
-   "rank": 2,
-   "post_count": 832,
-   "category": "culture",
+   "topic": "a00e1f103bf6",
+   "display_name": "Trump sells branded water at G20",
+   "rank": 4,
+   "post_count": 636,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "115d7f5f81da",
+   "display_name": "Melania standing in the middle of nowhere",
+   "rank": 5,
+   "post_count": 446,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "8b1c08784926",
+   "display_name": "Vance's kitchen staff Miller joke",
+   "rank": 6,
+   "post_count": 697,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "61442a227c44",
+   "display_name": "Meta's Project Vellum book scanning",
+   "rank": 7,
+   "post_count": 901,
+   "category": "science-tech",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "b467465f72d8",
+   "display_name": "Alex Kurtzman leaves Star Trek",
+   "rank": 8,
+   "post_count": 101,
+   "category": "entertainment",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "c29d4401358a",
+   "display_name": "The Hunt for Gollum teaser trailer",
+   "rank": 9,
+   "post_count": 652,
+   "category": "entertainment",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "14a8f4ce8c22",
+   "display_name": "ECB unveils bird-themed euro banknotes",
+   "rank": 10,
+   "post_count": 507,
+   "category": "business",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "0bcd41107bb0",
+   "display_name": "Comey leak case ruling",
+   "rank": 11,
+   "post_count": 245,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "19bc8c3c370f",
+   "display_name": "Supreme Court Ten Commandments case",
+   "rank": 12,
+   "post_count": 999,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "c80eb5ff7a65",
+   "display_name": "Golden Trump statue greets G20 leaders",
+   "rank": 13,
+   "post_count": 142,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "8e31a1928feb",
+   "display_name": "Trump on selling chips to China",
+   "rank": 14,
+   "post_count": 182,
+   "category": "politics",
    "started": "2026-12-14",
    "new": true
   },
   {
    "topic": "fb1171a1d1e4",
-   "display_name": "Trump's tense call with Zelensky",
-   "rank": 3,
-   "post_count": 2811,
+   "display_name": "Trump urges respect for Putin",
+   "rank": 15,
+   "post_count": 4939,
    "category": "politics",
    "started": "2026-12-11",
-   "new": false
+   "new": true
   },
   {
-   "topic": "c0340487a00e",
-   "display_name": "Russia's war in Ukraine",
-   "rank": 4,
-   "post_count": 2355,
+   "topic": "73c738e72a95",
+   "display_name": "Virginia Foxx's farewell speech",
+   "rank": 16,
+   "post_count": 256,
    "category": "politics",
-   "started": "2026-12-12",
-   "new": false
+   "started": "2026-12-14",
+   "new": true
   },
   {
-   "topic": "409823c0be2a",
-   "display_name": "Viral bucket meme",
-   "rank": 5,
-   "post_count": 1851,
+   "topic": "094088da1aa1",
+   "display_name": "Badenoch criticizes Burnham's Putin pledge",
+   "rank": 17,
+   "post_count": 427,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "d8d5237e4503",
+   "display_name": "NYT story on online instructor",
+   "rank": 18,
+   "post_count": 513,
+   "category": "culture",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "d70114a4d18c",
+   "display_name": "Carney cites UN Charter to Putin",
+   "rank": 19,
+   "post_count": 137,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "97049ac2f132",
+   "display_name": "Merz confronts Lavrov at G20",
+   "rank": 20,
+   "post_count": 156,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "4a75b9bb-f737-4a36-bcea-3ce3aa77f6b1",
+   "display_name": "MultiPail bucket account goes viral",
+   "rank": 21,
+   "post_count": 3688,
    "category": "culture",
    "started": "2026-12-14",
    "new": true
@@ -57,179 +201,35 @@
   {
    "topic": "ddcf69f30a22",
    "display_name": "Paul Martin dies at 88",
-   "rank": 6,
-   "post_count": 484,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": true
-  },
-  {
-   "topic": "3932cc297d02",
-   "display_name": "Times investigates Epstein's elite network",
-   "rank": 7,
-   "post_count": 415,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "a57c93684cbf",
-   "display_name": "Meta apps hit by outage",
-   "rank": 8,
-   "post_count": 218,
-   "category": "science-tech",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "69ed285119cf",
-   "display_name": "Lee Majors dies",
-   "rank": 9,
-   "post_count": 1974,
-   "category": "entertainment",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "544e25cedad1",
-   "display_name": "Influencers and vitamin K shot refusals",
-   "rank": 10,
-   "post_count": 516,
-   "category": "science-tech",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "1f03f9fcc6fa",
-   "display_name": "Gun groups reject Muslim gun rights",
-   "rank": 11,
-   "post_count": 6027,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "16f7beef6b23",
-   "display_name": "Jake Lang chased out of Milwaukee",
-   "rank": 12,
-   "post_count": 1339,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "164753e43b58",
-   "display_name": "Philadelphia hosts 2028 Democratic convention",
-   "rank": 13,
-   "post_count": 343,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": true
-  },
-  {
-   "topic": "cb47410c1454",
-   "display_name": "Crenshaw backs strikes on Cuba",
-   "rank": 14,
-   "post_count": 469,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "9f8d2b39c59f",
-   "display_name": "Trump hosts G20 summit",
-   "rank": 15,
-   "post_count": 232,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "ddafbe955bcd",
-   "display_name": "Russ Vought threatens Minnesota actions",
-   "rank": 16,
-   "post_count": 456,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "de0e39710173",
-   "display_name": "Male characters who aren't toxic",
-   "rank": 17,
-   "post_count": 850,
-   "category": "entertainment",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "2756b6c5e1b4",
-   "display_name": "Punch the monkey dies",
-   "rank": 18,
-   "post_count": 1682,
-   "category": "other",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "90e1874cf063",
-   "display_name": "Calls to restrict online sports betting",
-   "rank": 19,
-   "post_count": 330,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": true
-  },
-  {
-   "topic": "cb1825ab233c",
-   "display_name": "Russian flags greet Lavrov in Miami",
-   "rank": 20,
-   "post_count": 758,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": true
-  },
-  {
-   "topic": "575332149397",
-   "display_name": "Explosion at Serbian explosives factory",
-   "rank": 21,
-   "post_count": 1319,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "bcc070129176",
-   "display_name": "Trump eyes family for UN",
    "rank": 22,
-   "post_count": 149,
+   "post_count": 611,
+   "category": "politics",
+   "started": "2026-12-13",
+   "new": true
+  },
+  {
+   "topic": "00d674b488cf",
+   "display_name": "White House plans to stall Democratic probes",
+   "rank": 23,
+   "post_count": 196,
    "category": "politics",
    "started": "2026-12-14",
    "new": true
   },
   {
-   "topic": "713a8141eaf7",
-   "display_name": "Death of Olivia Kim Quinn",
-   "rank": 23,
-   "post_count": 288,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "39830444bbcd",
-   "display_name": "Louisiana votes in congressional runoffs",
+   "topic": "2759a07edb72",
+   "display_name": "Tony Blair urges data center push",
    "rank": 24,
-   "post_count": 469,
+   "post_count": 248,
    "category": "politics",
-   "started": "2026-12-12",
-   "new": false
+   "started": "2026-12-14",
+   "new": true
   },
   {
-   "topic": "1f41bff2754f",
-   "display_name": "Tucker Carlson's Christmas party",
+   "topic": "6e4a1b999087",
+   "display_name": "Howe, Oklahoma police department resigns",
    "rank": 25,
-   "post_count": 135,
+   "post_count": 412,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
@@ -627,23 +627,35 @@
    "Whitecaps vs. St. Louis City"
   ],
   "2026-12-14": [
+   "Alex Kurtzman leaves Star Trek",
+   "Badenoch criticizes Burnham's Putin pledge",
    "Calls to restrict online sports betting",
+   "Carney cites UN Charter to Putin",
+   "ChatGPT ad about child's allergy",
+   "Comey leak case ruling",
    "Crenshaw backs strikes on Cuba",
    "Death of Olivia Kim Quinn",
    "Dick Van Dyke turns 101",
+   "ECB unveils bird-themed euro banknotes",
    "East Potomac closure court case",
    "Explosion at Serbian explosives factory",
+   "Golden Trump statue greets G20 leaders",
    "Gun groups reject Muslim gun rights",
    "Home Christmas tree decorating",
+   "Howe, Oklahoma police department resigns",
    "ICE detention and family deportations",
    "Influencers and vitamin K shot refusals",
    "Jake Lang chased out of Milwaukee",
    "Lee Majors dies",
    "Louisiana votes in congressional runoffs",
    "Male characters who aren't toxic",
+   "Melania standing in the middle of nowhere",
+   "Merz confronts Lavrov at G20",
    "Meta apps hit by outage",
+   "Meta's Project Vellum book scanning",
    "MultiPail bucket account goes viral",
    "MultiPail bucket redesign",
+   "NYT story on online instructor",
    "Paul Martin dies at 88",
    "Philadelphia hosts 2028 Democratic convention",
    "Punch the monkey dies",
@@ -651,15 +663,26 @@
    "Russ Vought threatens Minnesota actions",
    "Russia's war in Ukraine",
    "Russian flags greet Lavrov in Miami",
+   "Supreme Court Ten Commandments case",
+   "Terminator 7 to retcon sequels",
+   "The Hunt for Gollum teaser trailer",
    "Tiffani Amber Thiessen's viral TikTok",
    "Times investigates Epstein's elite network",
+   "Tony Blair urges data center push",
+   "Trump appears to fall asleep at events",
    "Trump booed at Army-Navy game",
    "Trump eyes family for UN",
    "Trump hosts G20 summit",
+   "Trump on selling chips to China",
+   "Trump sells branded water at G20",
+   "Trump urges respect for Putin",
    "Trump's DC golf course lawsuit",
    "Trump's tense call with Zelensky",
    "Tucker Carlson's Christmas party",
-   "Viral bucket meme"
+   "Vance's kitchen staff Miller joke",
+   "Viral bucket meme",
+   "Virginia Foxx's farewell speech",
+   "White House plans to stall Democratic probes"
   ]
  }
 }
