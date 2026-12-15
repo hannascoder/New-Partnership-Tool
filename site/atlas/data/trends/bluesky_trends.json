@@ -6,42 +6,42 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-15T12:33:23+00:00",
+ "retrieved_at": "2026-12-15T16:14:27+00:00",
  "date": "2026-12-15",
  "trends": [
   {
-   "topic": "52e3ad7fcc01",
-   "display_name": "Burnham and Johnson clash over Ukraine",
+   "topic": "4cf2b2433e29",
+   "display_name": "BBC apologizes for trans toilet debate",
    "rank": 1,
-   "post_count": 398,
+   "post_count": 223,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "1101dfcd105e",
-   "display_name": "Trump appears to fall asleep at events",
+   "topic": "9c5fba51323d",
+   "display_name": "Epic exec's AI claim about GTA 6",
    "rank": 2,
-   "post_count": 1826,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
+   "post_count": 111,
+   "category": "science-tech",
+   "started": "2026-12-15",
+   "new": true
   },
   {
    "topic": "fb1171a1d1e4",
    "display_name": "Trump urges respect for Putin",
    "rank": 3,
-   "post_count": 6810,
+   "post_count": 7746,
    "category": "politics",
    "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "46c0bf5af30f",
-   "display_name": "NYT's favorite children's bedrooms",
+   "topic": "67f960eaf46d",
+   "display_name": "Justice Department defends Trump's arch",
    "rank": 4,
-   "post_count": 122,
-   "category": "culture",
+   "post_count": 307,
+   "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
@@ -49,25 +49,124 @@
    "topic": "7707f6e335ab",
    "display_name": "Avengers: Doomsday world premiere",
    "rank": 5,
-   "post_count": 3607,
+   "post_count": 3925,
    "category": "entertainment",
    "started": "2026-12-08",
    "new": true
   },
   {
+   "topic": "1101dfcd105e",
+   "display_name": "Trump appears to fall asleep at events",
+   "rank": 6,
+   "post_count": 2273,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": false
+  },
+  {
+   "topic": "a93172074442",
+   "display_name": "Narnia: The Magician's Nephew trailer",
+   "rank": 7,
+   "post_count": 106,
+   "category": "entertainment",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "46c0bf5af30f",
+   "display_name": "NYT's favorite children's bedrooms",
+   "rank": 8,
+   "post_count": 414,
+   "category": "culture",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
    "topic": "c9634d91195a",
    "display_name": "Unseasonably warm December weather",
-   "rank": 6,
-   "post_count": 3234,
+   "rank": 9,
+   "post_count": 3519,
    "category": "science-tech",
    "started": "2026-12-05",
    "new": false
   },
   {
+   "topic": "dbb7c0a7ce79",
+   "display_name": "Dow falls below 50,000",
+   "rank": 10,
+   "post_count": 1351,
+   "category": "business",
+   "started": "2026-12-10",
+   "new": false
+  },
+  {
+   "topic": "52e3ad7fcc01",
+   "display_name": "Burnham and Johnson clash over Ukraine",
+   "rank": 11,
+   "post_count": 678,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "9d5788088d8a",
+   "display_name": "FEMA halts disaster aid to Minnesota",
+   "rank": 12,
+   "post_count": 962,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "604cdda49d6e",
+   "display_name": "Native American woman's ICE arrest",
+   "rank": 13,
+   "post_count": 4184,
+   "category": "politics",
+   "started": "2026-12-10",
+   "new": true
+  },
+  {
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 14,
+   "post_count": 4233,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "f0fd0ee34bda",
+   "display_name": "NFL Week 14 recap",
+   "rank": 15,
+   "post_count": 650,
+   "category": "sports",
+   "started": "2026-12-12",
+   "new": true
+  },
+  {
+   "topic": "fbbae05db2b9",
+   "display_name": "Vaseline \"goon cave\" in dorm",
+   "rank": 16,
+   "post_count": 203,
+   "category": "other",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "10094c3a47de",
+   "display_name": "Tiffani Amber Thiessen's viral TikTok",
+   "rank": 17,
+   "post_count": 586,
+   "category": "entertainment",
+   "started": "2026-12-14",
+   "new": false
+  },
+  {
    "topic": "d9cd8bfe8a77",
    "display_name": "Trump says he dislikes some world leaders",
-   "rank": 7,
-   "post_count": 249,
+   "rank": 18,
+   "post_count": 295,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -75,71 +174,17 @@
   {
    "topic": "ddcd45154941",
    "display_name": "ChatGPT ad about child's allergy",
-   "rank": 8,
-   "post_count": 879,
+   "rank": 19,
+   "post_count": 920,
    "category": "science-tech",
    "started": "2026-12-14",
    "new": false
   },
   {
-   "topic": "10094c3a47de",
-   "display_name": "Tiffani Amber Thiessen's viral TikTok",
-   "rank": 9,
-   "post_count": 580,
-   "category": "entertainment",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "fbbae05db2b9",
-   "display_name": "Vaseline \"goon cave\" in dorm",
-   "rank": 10,
-   "post_count": 117,
-   "category": "other",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "9d5788088d8a",
-   "display_name": "FEMA halts disaster aid to Minnesota",
-   "rank": 11,
-   "post_count": 655,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "4435f78f3fa4",
-   "display_name": "Andy Burnham recounts AI boss warning",
-   "rank": 12,
-   "post_count": 346,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
    "topic": "a00e1f103bf6",
    "display_name": "Trump sells branded water at G20",
-   "rank": 13,
-   "post_count": 926,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "8b1c08784926",
-   "display_name": "Vance's kitchen staff Miller joke",
-   "rank": 14,
-   "post_count": 783,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "115d7f5f81da",
-   "display_name": "Melania standing in the middle of nowhere",
-   "rank": 15,
-   "post_count": 493,
+   "rank": 20,
+   "post_count": 1039,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -147,92 +192,47 @@
   {
    "topic": "ddcf69f30a22",
    "display_name": "Paul Martin dies at 88",
-   "rank": 16,
-   "post_count": 649,
-   "category": "politics",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "19bc8c3c370f",
-   "display_name": "Supreme Court Ten Commandments case",
-   "rank": 17,
-   "post_count": 1207,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "0bcd41107bb0",
-   "display_name": "Comey leak case ruling",
-   "rank": 18,
-   "post_count": 359,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "c80eb5ff7a65",
-   "display_name": "Golden Trump statue greets G20 leaders",
-   "rank": 19,
-   "post_count": 248,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "16f7beef6b23",
-   "display_name": "Jake Lang chased out of Milwaukee",
-   "rank": 20,
-   "post_count": 1399,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": false
-  },
-  {
-   "topic": "1f03f9fcc6fa",
-   "display_name": "Gun groups reject Muslim gun rights",
    "rank": 21,
-   "post_count": 6539,
+   "post_count": 655,
    "category": "politics",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "69ed285119cf",
-   "display_name": "Lee Majors dies",
-   "rank": 22,
-   "post_count": 2110,
-   "category": "entertainment",
    "started": "2026-12-13",
    "new": false
   },
   {
    "topic": "23b45f9d902f",
    "display_name": "James Talarico's Christmas sermon",
-   "rank": 23,
-   "post_count": 353,
+   "rank": 22,
+   "post_count": 447,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
   },
   {
-   "topic": "a190d7bad457",
-   "display_name": "UK blames Russia for energy cyberattack",
-   "rank": 24,
-   "post_count": 221,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "73c738e72a95",
-   "display_name": "Virginia Foxx's farewell speech",
-   "rank": 25,
-   "post_count": 369,
+   "topic": "8b1c08784926",
+   "display_name": "Vance's kitchen staff Miller joke",
+   "rank": 23,
+   "post_count": 786,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
+  },
+  {
+   "topic": "115d7f5f81da",
+   "display_name": "Melania standing in the middle of nowhere",
+   "rank": 24,
+   "post_count": 503,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": false
+  },
+  {
+   "topic": "f89c1529337c",
+   "display_name": "Russian drone attacks on Ukraine",
+   "rank": 25,
+   "post_count": 170,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": true
   }
  ],
  "history": {
@@ -613,21 +613,30 @@
   "2026-12-15": [
    "Andy Burnham recounts AI boss warning",
    "Avengers: Doomsday world premiere",
+   "BBC apologizes for trans toilet debate",
    "Boreen daily trivia scores",
    "Burnham and Johnson clash over Ukraine",
    "ChatGPT ad about child's allergy",
    "Comey leak case ruling",
+   "Dow falls below 50,000",
+   "Epic exec's AI claim about GTA 6",
    "FEMA halts disaster aid to Minnesota",
    "Golden Trump statue greets G20 leaders",
    "Gun groups reject Muslim gun rights",
    "HBO develops new Star Trek series",
    "Jake Lang chased out of Milwaukee",
    "James Talarico's Christmas sermon",
+   "Justice Department defends Trump's arch",
    "Lee Majors dies",
    "Melania standing in the middle of nowhere",
    "MultiPail bucket account goes viral",
+   "NFL Week 14 recap",
    "NYT's favorite children's bedrooms",
+   "Narnia: The Magician's Nephew trailer",
+   "Native American woman's ICE arrest",
    "Paul Martin dies at 88",
+   "Rick Scott criticizes Canadian healthcare",
+   "Russian drone attacks on Ukraine",
    "Supreme Court Ten Commandments case",
    "Tiffani Amber Thiessen's viral TikTok",
    "Times investigates Epstein's elite network",
