@@ -6,59 +6,77 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-15T08:53:50+00:00",
+ "retrieved_at": "2026-12-15T12:33:23+00:00",
  "date": "2026-12-15",
  "trends": [
   {
-   "topic": "4435f78f3fa4",
-   "display_name": "Andy Burnham recounts AI boss warning",
-   "rank": 1,
-   "post_count": 191,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
    "topic": "52e3ad7fcc01",
    "display_name": "Burnham and Johnson clash over Ukraine",
-   "rank": 2,
-   "post_count": 131,
+   "rank": 1,
+   "post_count": 398,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "fb1171a1d1e4",
-   "display_name": "Trump urges respect for Putin",
-   "rank": 3,
-   "post_count": 6146,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": false
-  },
-  {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 4,
-   "post_count": 4136,
-   "category": "entertainment",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
    "topic": "1101dfcd105e",
    "display_name": "Trump appears to fall asleep at events",
-   "rank": 5,
-   "post_count": 1684,
+   "rank": 2,
+   "post_count": 1826,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
   },
   {
+   "topic": "fb1171a1d1e4",
+   "display_name": "Trump urges respect for Putin",
+   "rank": 3,
+   "post_count": 6810,
+   "category": "politics",
+   "started": "2026-12-11",
+   "new": false
+  },
+  {
+   "topic": "46c0bf5af30f",
+   "display_name": "NYT's favorite children's bedrooms",
+   "rank": 4,
+   "post_count": 122,
+   "category": "culture",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday world premiere",
+   "rank": 5,
+   "post_count": 3607,
+   "category": "entertainment",
+   "started": "2026-12-08",
+   "new": true
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Unseasonably warm December weather",
+   "rank": 6,
+   "post_count": 3234,
+   "category": "science-tech",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "d9cd8bfe8a77",
+   "display_name": "Trump says he dislikes some world leaders",
+   "rank": 7,
+   "post_count": 249,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
    "topic": "ddcd45154941",
    "display_name": "ChatGPT ad about child's allergy",
-   "rank": 6,
-   "post_count": 822,
+   "rank": 8,
+   "post_count": 879,
    "category": "science-tech",
    "started": "2026-12-14",
    "new": false
@@ -66,53 +84,35 @@
   {
    "topic": "10094c3a47de",
    "display_name": "Tiffani Amber Thiessen's viral TikTok",
-   "rank": 7,
-   "post_count": 577,
-   "category": "entertainment",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "4a75b9bb-f737-4a36-bcea-3ce3aa77f6b1",
-   "display_name": "MultiPail bucket account goes viral",
-   "rank": 8,
-   "post_count": 3846,
-   "category": "culture",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
-   "topic": "8f14043d726d",
-   "display_name": "HBO develops new Star Trek series",
    "rank": 9,
-   "post_count": 105,
+   "post_count": 580,
    "category": "entertainment",
    "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "69ed285119cf",
-   "display_name": "Lee Majors dies",
-   "rank": 10,
-   "post_count": 2103,
-   "category": "entertainment",
-   "started": "2026-12-13",
    "new": false
   },
   {
-   "topic": "d9cd8bfe8a77",
-   "display_name": "Trump says he dislikes some world leaders",
-   "rank": 11,
-   "post_count": 239,
-   "category": "politics",
+   "topic": "fbbae05db2b9",
+   "display_name": "Vaseline \"goon cave\" in dorm",
+   "rank": 10,
+   "post_count": 117,
+   "category": "other",
    "started": "2026-12-15",
    "new": true
   },
   {
    "topic": "9d5788088d8a",
    "display_name": "FEMA halts disaster aid to Minnesota",
+   "rank": 11,
+   "post_count": 655,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "4435f78f3fa4",
+   "display_name": "Andy Burnham recounts AI boss warning",
    "rank": 12,
-   "post_count": 626,
+   "post_count": 346,
    "category": "politics",
    "started": "2026-12-14",
    "new": true
@@ -121,7 +121,7 @@
    "topic": "a00e1f103bf6",
    "display_name": "Trump sells branded water at G20",
    "rank": 13,
-   "post_count": 917,
+   "post_count": 926,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -130,7 +130,7 @@
    "topic": "8b1c08784926",
    "display_name": "Vance's kitchen staff Miller joke",
    "rank": 14,
-   "post_count": 768,
+   "post_count": 783,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -139,7 +139,7 @@
    "topic": "115d7f5f81da",
    "display_name": "Melania standing in the middle of nowhere",
    "rank": 15,
-   "post_count": 490,
+   "post_count": 493,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -148,25 +148,16 @@
    "topic": "ddcf69f30a22",
    "display_name": "Paul Martin dies at 88",
    "rank": 16,
-   "post_count": 644,
+   "post_count": 649,
    "category": "politics",
    "started": "2026-12-13",
    "new": false
   },
   {
-   "topic": "c80eb5ff7a65",
-   "display_name": "Golden Trump statue greets G20 leaders",
-   "rank": 17,
-   "post_count": 246,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
    "topic": "19bc8c3c370f",
    "display_name": "Supreme Court Ten Commandments case",
-   "rank": 18,
-   "post_count": 1176,
+   "rank": 17,
+   "post_count": 1207,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -174,8 +165,17 @@
   {
    "topic": "0bcd41107bb0",
    "display_name": "Comey leak case ruling",
+   "rank": 18,
+   "post_count": 359,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": false
+  },
+  {
+   "topic": "c80eb5ff7a65",
+   "display_name": "Golden Trump statue greets G20 leaders",
    "rank": 19,
-   "post_count": 346,
+   "post_count": 248,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
@@ -184,55 +184,55 @@
    "topic": "16f7beef6b23",
    "display_name": "Jake Lang chased out of Milwaukee",
    "rank": 20,
-   "post_count": 1396,
+   "post_count": 1399,
    "category": "politics",
    "started": "2026-12-12",
    "new": false
   },
   {
-   "topic": "3932cc297d02",
-   "display_name": "Times investigates Epstein's elite network",
+   "topic": "1f03f9fcc6fa",
+   "display_name": "Gun groups reject Muslim gun rights",
    "rank": 21,
-   "post_count": 538,
+   "post_count": 6539,
    "category": "politics",
-   "started": "2026-12-13",
+   "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "1f03f9fcc6fa",
-   "display_name": "Gun groups reject Muslim gun rights",
+   "topic": "69ed285119cf",
+   "display_name": "Lee Majors dies",
    "rank": 22,
-   "post_count": 6523,
-   "category": "politics",
-   "started": "2026-12-11",
+   "post_count": 2110,
+   "category": "entertainment",
+   "started": "2026-12-13",
    "new": false
   },
   {
    "topic": "23b45f9d902f",
    "display_name": "James Talarico's Christmas sermon",
    "rank": 23,
-   "post_count": 347,
+   "post_count": 353,
    "category": "politics",
    "started": "2026-12-13",
    "new": true
   },
   {
-   "topic": "73c738e72a95",
-   "display_name": "Virginia Foxx's farewell speech",
-   "rank": 24,
-   "post_count": 356,
-   "category": "politics",
-   "started": "2026-12-14",
-   "new": false
-  },
-  {
    "topic": "a190d7bad457",
    "display_name": "UK blames Russia for energy cyberattack",
-   "rank": 25,
-   "post_count": 212,
+   "rank": 24,
+   "post_count": 221,
    "category": "politics",
    "started": "2026-12-14",
    "new": true
+  },
+  {
+   "topic": "73c738e72a95",
+   "display_name": "Virginia Foxx's farewell speech",
+   "rank": 25,
+   "post_count": 369,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": false
   }
  ],
  "history": {
@@ -612,6 +612,7 @@
   ],
   "2026-12-15": [
    "Andy Burnham recounts AI boss warning",
+   "Avengers: Doomsday world premiere",
    "Boreen daily trivia scores",
    "Burnham and Johnson clash over Ukraine",
    "ChatGPT ad about child's allergy",
@@ -625,6 +626,7 @@
    "Lee Majors dies",
    "Melania standing in the middle of nowhere",
    "MultiPail bucket account goes viral",
+   "NYT's favorite children's bedrooms",
    "Paul Martin dies at 88",
    "Supreme Court Ten Commandments case",
    "Tiffani Amber Thiessen's viral TikTok",
@@ -634,7 +636,9 @@
    "Trump sells branded water at G20",
    "Trump urges respect for Putin",
    "UK blames Russia for energy cyberattack",
+   "Unseasonably warm December weather",
    "Vance's kitchen staff Miller joke",
+   "Vaseline \"goon cave\" in dorm",
    "Virginia Foxx's farewell speech"
   ]
  }
