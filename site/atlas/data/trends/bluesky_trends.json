@@ -6,140 +6,104 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-16T01:30:22+00:00",
+ "retrieved_at": "2026-12-16T05:12:10+00:00",
  "date": "2026-12-16",
  "trends": [
   {
    "topic": "2b28ecc42d7d",
    "display_name": "Scott gives Feeding America $1B",
    "rank": 1,
-   "post_count": 384,
+   "post_count": 603,
    "category": "business",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "0a8fd9c5acb2",
-   "display_name": "Trump calls Kaitlan Collins corrupt",
-   "rank": 2,
-   "post_count": 477,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "a7fcc7269bd7",
-   "display_name": "Arrest warrant for Border Patrol agent",
-   "rank": 3,
-   "post_count": 2337,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "0d2190e27300",
-   "display_name": "Putin sets terms for Ukraine peace",
-   "rank": 4,
-   "post_count": 152,
-   "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
    "topic": "6432f154b888",
    "display_name": "Jensen Huang discloses more affairs",
-   "rank": 5,
-   "post_count": 434,
+   "rank": 2,
+   "post_count": 990,
    "category": "business",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "67f960eaf46d",
-   "display_name": "Justice Department defends Trump's arch",
-   "rank": 6,
-   "post_count": 1034,
+   "topic": "a7fcc7269bd7",
+   "display_name": "Arrest warrant for Border Patrol agent",
+   "rank": 3,
+   "post_count": 2850,
    "category": "politics",
-   "started": "2026-12-15",
-   "new": false
-  },
-  {
-   "topic": "7707f6e335ab",
-   "display_name": "Avengers: Doomsday world premiere",
-   "rank": 7,
-   "post_count": 5304,
-   "category": "entertainment",
-   "started": "2026-12-08",
-   "new": false
-  },
-  {
-   "topic": "dbb7c0a7ce79",
-   "display_name": "Dow falls below 50,000",
-   "rank": 8,
-   "post_count": 1942,
-   "category": "business",
-   "started": "2026-12-10",
-   "new": false
-  },
-  {
-   "topic": "751b390d9951",
-   "display_name": "Bluesky launches post editing beta",
-   "rank": 9,
-   "post_count": 1641,
-   "category": "science-tech",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "86fa01d810c3",
-   "display_name": "HBO's Harry Potter series",
-   "rank": 10,
-   "post_count": 238,
-   "category": "entertainment",
-   "started": "2026-12-15",
+   "topic": "0b2329e77139",
+   "display_name": "Cynthia Lummis farewell speech",
+   "rank": 4,
+   "post_count": 194,
+   "category": "politics",
+   "started": "2026-12-16",
    "new": true
   },
   {
    "topic": "fb1171a1d1e4",
    "display_name": "Trump says he dislikes some world leaders",
-   "rank": 11,
-   "post_count": 9827,
+   "rank": 5,
+   "post_count": 10372,
    "category": "politics",
    "started": "2026-12-11",
    "new": false
   },
   {
-   "topic": "c0340487a00e",
-   "display_name": "Carney cites UN Charter to Putin",
-   "rank": 12,
-   "post_count": 3762,
-   "category": "politics",
-   "started": "2026-12-12",
-   "new": false
+   "topic": "7707f6e335ab",
+   "display_name": "Avengers: Doomsday critic reviews",
+   "rank": 6,
+   "post_count": 5764,
+   "category": "entertainment",
+   "started": "2026-12-08",
+   "new": true
   },
   {
-   "topic": "00c6308b5409",
-   "display_name": "Trump claims Greenland is \"ours\"",
-   "rank": 13,
-   "post_count": 172,
+   "topic": "0a8fd9c5acb2",
+   "display_name": "Trump calls Kaitlan Collins corrupt",
+   "rank": 7,
+   "post_count": 689,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "546a0c4cd557",
-   "display_name": "Shapiro opts Pennsylvania into vouchers",
-   "rank": 14,
-   "post_count": 368,
-   "category": "politics",
+   "topic": "2c119c84e51e",
+   "display_name": "Doomsday post-credits scene exclusivity",
+   "rank": 8,
+   "post_count": 339,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "751b390d9951",
+   "display_name": "Bluesky launches post editing beta",
+   "rank": 9,
+   "post_count": 1733,
+   "category": "science-tech",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "2fc5ffaa6a12",
-   "display_name": "Trump's trade deficit remarks in Miami",
-   "rank": 15,
-   "post_count": 225,
+   "topic": "15ed68694e8c",
+   "display_name": "The Last Jedi turns nine",
+   "rank": 10,
+   "post_count": 454,
+   "category": "entertainment",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "0d2190e27300",
+   "display_name": "Putin sets terms for Ukraine peace",
+   "rank": 11,
+   "post_count": 271,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -147,17 +111,62 @@
   {
    "topic": "e7bad2760108",
    "display_name": "Rubio and Vance party with Lavrov",
-   "rank": 16,
-   "post_count": 640,
+   "rank": 12,
+   "post_count": 734,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "6bccf325c071",
-   "display_name": "Trump's \"balls of their ass\" Iran remark",
+   "topic": "67f960eaf46d",
+   "display_name": "Justice Department defends Trump's arch",
+   "rank": 13,
+   "post_count": 1093,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": false
+  },
+  {
+   "topic": "b6b12c2dedea",
+   "display_name": "Abuse claims in Doug Wilson's church",
+   "rank": 14,
+   "post_count": 173,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
+  },
+  {
+   "topic": "dbb7c0a7ce79",
+   "display_name": "Dow falls below 50,000",
+   "rank": 15,
+   "post_count": 2022,
+   "category": "business",
+   "started": "2026-12-10",
+   "new": false
+  },
+  {
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 16,
+   "post_count": 4598,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "2fc5ffaa6a12",
+   "display_name": "Trump's trade deficit remarks in Miami",
    "rank": 17,
-   "post_count": 115,
+   "post_count": 234,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "546a0c4cd557",
+   "display_name": "Shapiro opts Pennsylvania into vouchers",
+   "rank": 18,
+   "post_count": 395,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -165,8 +174,8 @@
   {
    "topic": "71f1a17a9fdc",
    "display_name": "Trump to sit for BBC deposition",
-   "rank": 18,
-   "post_count": 486,
+   "rank": 19,
+   "post_count": 488,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -174,8 +183,8 @@
   {
    "topic": "8b4b58faf08a",
    "display_name": "Trump says US doesn't need Canada",
-   "rank": 19,
-   "post_count": 182,
+   "rank": 20,
+   "post_count": 208,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -183,8 +192,8 @@
   {
    "topic": "52e3ad7fcc01",
    "display_name": "Burnham and Johnson clash over Ukraine",
-   "rank": 20,
-   "post_count": 1101,
+   "rank": 21,
+   "post_count": 1104,
    "category": "politics",
    "started": "2026-12-15",
    "new": false
@@ -192,17 +201,17 @@
   {
    "topic": "c1f7fb641c5c",
    "display_name": "BBC funding debate",
-   "rank": 21,
-   "post_count": 195,
+   "rank": 22,
+   "post_count": 213,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "c7d74f8a42d0",
-   "display_name": "Kushner, Witkoff dodge invasion question",
-   "rank": 22,
-   "post_count": 403,
+   "topic": "308778afafaf",
+   "display_name": "Trump muses on canceling elections",
+   "rank": 23,
+   "post_count": 111,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -210,28 +219,19 @@
   {
    "topic": "9d5788088d8a",
    "display_name": "FEMA halts disaster aid to Minnesota",
-   "rank": 23,
-   "post_count": 1359,
+   "rank": 24,
+   "post_count": 1400,
    "category": "politics",
    "started": "2026-12-14",
    "new": false
   },
   {
-   "topic": "15ed68694e8c",
-   "display_name": "The Last Jedi turns nine",
-   "rank": 24,
-   "post_count": 394,
-   "category": "entertainment",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "115d7f5f81da",
-   "display_name": "Borowitz satire on Doral reviews",
+   "topic": "c7d74f8a42d0",
+   "display_name": "Kushner, Witkoff dodge invasion question",
    "rank": 25,
-   "post_count": 1896,
+   "post_count": 419,
    "category": "politics",
-   "started": "2026-12-14",
+   "started": "2026-12-15",
    "new": true
   }
  ],
@@ -589,13 +589,17 @@
    "Virginia Foxx's farewell speech"
   ],
   "2026-12-16": [
+   "Abuse claims in Doug Wilson's church",
    "Arrest warrant for Border Patrol agent",
+   "Avengers: Doomsday critic reviews",
    "Avengers: Doomsday world premiere",
    "BBC funding debate",
    "Bluesky launches post editing beta",
    "Borowitz satire on Doral reviews",
    "Burnham and Johnson clash over Ukraine",
    "Carney cites UN Charter to Putin",
+   "Cynthia Lummis farewell speech",
+   "Doomsday post-credits scene exclusivity",
    "Dow falls below 50,000",
    "FEMA halts disaster aid to Minnesota",
    "HBO's Harry Potter series",
@@ -603,12 +607,14 @@
    "Justice Department defends Trump's arch",
    "Kushner, Witkoff dodge invasion question",
    "Putin sets terms for Ukraine peace",
+   "Rick Scott criticizes Canadian healthcare",
    "Rubio and Vance party with Lavrov",
    "Scott gives Feeding America $1B",
    "Shapiro opts Pennsylvania into vouchers",
    "The Last Jedi turns nine",
    "Trump calls Kaitlan Collins corrupt",
    "Trump claims Greenland is \"ours\"",
+   "Trump muses on canceling elections",
    "Trump says US doesn't need Canada",
    "Trump says he dislikes some world leaders",
    "Trump to sit for BBC deposition",
