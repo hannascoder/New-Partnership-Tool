@@ -1,6 +1,6 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-16T01:06:08Z",
+  "fetched_at": "2026-12-16T16:04:16Z",
   "records": 1415,
   "status": {
     "atlas": {
@@ -8,11 +8,9 @@
       "country_searches": true
     },
     "google": {
-      "items": 257,
+      "items": 277,
       "requests": 2021,
-      "errors": [
-        "HTTP 503 for '人口遷徙'"
-      ],
+      "errors": [],
       "max_age_days": 14
     },
     "feeds": {
@@ -42,8 +40,8 @@
         "url": "https://www.newtral.es/feed/"
       },
       "Aos Fatos": {
-        "ok": false,
-        "error": "failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found)",
+        "ok": true,
+        "items": 20,
         "url": "https://www.aosfatos.org/noticias/feed/"
       },
       "BOOM": {
@@ -53,7 +51,7 @@
       },
       "Vera Files": {
         "ok": false,
-        "error": "failed after 2 tries: https://verafiles.org/feed (HTTP Error 429: Too Many Requests)",
+        "error": "syntax error: line 1, column 0",
         "url": "https://verafiles.org/feed"
       },
       "Teyit": {
@@ -123,8 +121,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 61,
-      "failed": 1,
+      "ok": 59,
+      "failed": 3,
       "known": 179
     }
   }

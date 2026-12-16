@@ -206,7 +206,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -322,7 +322,7 @@
 "feed": "https://demagog.org.pl/feed/",
 "lang": "pl",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "demagog.sk": {
 "name": "Demagog.sk",
@@ -1628,7 +1628,7 @@
 "feed": "https://rumorscanner.com/feed",
 "lang": "bn",
 "status": "ok",
-"fails": 1
+"fails": 2
 },
 "saristorynetwork.com": {
 "name": "Paraluman News",
