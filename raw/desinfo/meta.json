@@ -1,18 +1,17 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-14T21:55:44Z",
-  "records": 1452,
+  "fetched_at": "2026-12-16T01:06:08Z",
+  "records": 1415,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 287,
-      "requests": 1952,
+      "items": 257,
+      "requests": 2021,
       "errors": [
-        "HTTP 503 for 'Salario mínimo'",
-        "HTTP 503 for 'Misinformation'"
+        "HTTP 503 for '人口遷徙'"
       ],
       "max_age_days": 14
     },
@@ -49,12 +48,12 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 2,
+        "items": 3,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
         "ok": false,
-        "error": "syntax error: line 1, column 0",
+        "error": "failed after 2 tries: https://verafiles.org/feed (HTTP Error 429: Too Many Requests)",
         "url": "https://verafiles.org/feed"
       },
       "Teyit": {
@@ -124,8 +123,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 62,
-      "failed": 0,
+      "ok": 61,
+      "failed": 1,
       "known": 179
     }
   }

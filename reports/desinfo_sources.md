@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-14T21:55:44Z  |  items in the site data: 11568
+Fetched: 2026-12-16T01:06:08Z  |  items in the site data: 11778
 
 ## Google Fact Check Tools API
-- {'items': 287, 'requests': 1952, 'errors': ["HTTP 503 for 'Salario mínimo'", "HTTP 503 for 'Misinformation'"], 'max_age_days': 14}
+- {'items': 257, 'requests': 2021, 'errors': ["HTTP 503 for '人口遷徙'"], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -14,8 +14,8 @@ Fetched: 2026-12-14T21:55:44Z  |  items in the site data: 11568
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
 | Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
-| BOOM | yes | 2 |  |
-| Vera Files | NO |  | syntax error: line 1, column 0 |
+| BOOM | yes | 3 |  |
+| Vera Files | NO |  | failed after 2 tries: https://verafiles.org/feed (HTTP Error 429: Too Many Requests) |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
 | FactCheck.org | yes | 10 |  |
@@ -33,7 +33,7 @@ Fetched: 2026-12-14T21:55:44Z  |  items in the site data: 11568
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-14T22:01:23Z | UN articles in the last 12 months: 2970
+Fetched: 2026-12-16T01:11:49Z | UN articles in the last 12 months: 3041
 
 | Source | Works | Items | Note |
 |---|---|---|---|
