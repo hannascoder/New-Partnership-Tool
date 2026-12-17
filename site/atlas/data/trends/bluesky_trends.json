@@ -6,14 +6,32 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-16T20:25:32+00:00",
+ "retrieved_at": "2026-12-16T22:59:26+00:00",
  "date": "2026-12-16",
  "trends": [
   {
-   "topic": "fc689fc8ac42",
-   "display_name": "Altman pitches AI basic income",
+   "topic": "7d790ab36722",
+   "display_name": "Anna's Archive announces likely shutdown",
    "rank": 1,
-   "post_count": 296,
+   "post_count": 351,
+   "category": "science-tech",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "13aff805f7e2",
+   "display_name": "Randall Munroe's \"Internet Friends\" comic",
+   "rank": 2,
+   "post_count": 302,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "fc689fc8ac42",
+   "display_name": "Sam Altman proposes AI token income",
+   "rank": 3,
+   "post_count": 1659,
    "category": "science-tech",
    "started": "2026-12-16",
    "new": true
@@ -21,89 +39,26 @@
   {
    "topic": "a8a6278df600",
    "display_name": "Trump bans visas for trans rights supporters",
-   "rank": 2,
-   "post_count": 261,
+   "rank": 4,
+   "post_count": 816,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "0d2190e27300",
-   "display_name": "Putin sets terms for Ukraine peace",
-   "rank": 3,
-   "post_count": 749,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "362d631550ee",
-   "display_name": "Israeli artillery hits UN outpost",
-   "rank": 4,
-   "post_count": 412,
-   "category": "politics",
+   "topic": "5d6b897beef7",
+   "display_name": "Mega Man anniversary special",
+   "rank": 5,
+   "post_count": 198,
+   "category": "entertainment",
    "started": "2026-12-16",
    "new": true
   },
   {
    "topic": "cb2a03a7a56b",
    "display_name": "Supreme Court weighs Carroll defamation appeal",
-   "rank": 5,
-   "post_count": 1544,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "3e17c12cecd3",
-   "display_name": "Google FTC AI mode case",
    "rank": 6,
-   "post_count": 416,
-   "category": "science-tech",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "e9b70ebdfda8",
-   "display_name": "Jensen Huang congressional hearing testimony",
-   "rank": 7,
-   "post_count": 10181,
-   "category": "business",
-   "started": "2026-12-06",
-   "new": true
-  },
-  {
-   "topic": "7720e93eac1d",
-   "display_name": "Nvidia chips recovered in Fontana",
-   "rank": 8,
-   "post_count": 342,
-   "category": "business",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "71fa776f0567",
-   "display_name": "Keighley asked Saber to pay for trailer slot",
-   "rank": 9,
-   "post_count": 234,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "947c44e3cfc7",
-   "display_name": "Dune: Part Three screenings",
-   "rank": 10,
-   "post_count": 136,
-   "category": "entertainment",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "ca875e29e3aa",
-   "display_name": "Trump offers Xi more chip exports",
-   "rank": 11,
-   "post_count": 355,
+   "post_count": 1746,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
@@ -111,8 +66,53 @@
   {
    "topic": "fc724f937317",
    "display_name": "Media blackout of Trump's naps",
+   "rank": 7,
+   "post_count": 455,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "9eba9c2e316a",
+   "display_name": "Senate Democrats name committee chairs",
+   "rank": 8,
+   "post_count": 177,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "7720e93eac1d",
+   "display_name": "Nvidia chips recovered in Fontana",
+   "rank": 9,
+   "post_count": 367,
+   "category": "business",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "3e17c12cecd3",
+   "display_name": "Google FTC AI mode case",
+   "rank": 10,
+   "post_count": 564,
+   "category": "science-tech",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "0d2190e27300",
+   "display_name": "Trump says Putin wants deal",
+   "rank": 11,
+   "post_count": 943,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": true
+  },
+  {
+   "topic": "a4170943d5ab",
+   "display_name": "Kushner dodges Ukraine invasion question",
    "rank": 12,
-   "post_count": 295,
+   "post_count": 151,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
@@ -121,7 +121,7 @@
    "topic": "a7fcc7269bd7",
    "display_name": "Arrest warrant for Border Patrol agent",
    "rank": 13,
-   "post_count": 4173,
+   "post_count": 4340,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -130,17 +130,17 @@
    "topic": "f7e6f222f9b4",
    "display_name": "BBC bias and licence fee",
    "rank": 14,
-   "post_count": 658,
+   "post_count": 751,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "058b3b8999a8",
-   "display_name": "Ukraine and Russia exchange prisoners",
+   "topic": "5dce00942668",
+   "display_name": "NBA Las Vegas, Seattle expansion",
    "rank": 15,
-   "post_count": 102,
-   "category": "politics",
+   "post_count": 123,
+   "category": "sports",
    "started": "2026-12-16",
    "new": true
   },
@@ -148,25 +148,79 @@
    "topic": "9185f274d1c2",
    "display_name": "ICE immigration detentions",
    "rank": 16,
-   "post_count": 568,
+   "post_count": 677,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
+   "topic": "c9634d91195a",
+   "display_name": "Temperatures plunge after record warmth",
+   "rank": 17,
+   "post_count": 4166,
+   "category": "other",
+   "started": "2026-12-05",
+   "new": true
+  },
+  {
+   "topic": "500832b69b2c",
+   "display_name": "Canada's new climate plan",
+   "rank": 18,
+   "post_count": 2496,
+   "category": "politics",
+   "started": "2026-12-08",
+   "new": false
+  },
+  {
    "topic": "88143b379c53",
    "display_name": "Trump delays signing second Epstein bill",
-   "rank": 17,
-   "post_count": 3771,
+   "rank": 19,
+   "post_count": 3911,
    "category": "politics",
    "started": "2026-12-09",
    "new": true
   },
   {
+   "topic": "362d631550ee",
+   "display_name": "Israeli artillery hits UN outpost",
+   "rank": 20,
+   "post_count": 477,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "984be815c5a3",
+   "display_name": "Senate vote on Bill C-39",
+   "rank": 21,
+   "post_count": 145,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "ca875e29e3aa",
+   "display_name": "Trump offers Xi more chip exports",
+   "rank": 22,
+   "post_count": 407,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
    "topic": "bd8415955451",
    "display_name": "Howard Lutnick faces Senate scrutiny",
-   "rank": 18,
-   "post_count": 162,
+   "rank": 23,
+   "post_count": 209,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "89b1b142bdbb",
+   "display_name": "Mitch McConnell's Senate legacy",
+   "rank": 24,
+   "post_count": 179,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
@@ -174,64 +228,10 @@
   {
    "topic": "a312cc392e8e",
    "display_name": "Calls for Medicare for All",
-   "rank": 19,
-   "post_count": 137,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "896a3c4bba8d",
-   "display_name": "Tommy Robinson harassment case",
-   "rank": 20,
-   "post_count": 396,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "e7bad2760108",
-   "display_name": "Sheinbaum's ballerina reply to Trump",
-   "rank": 21,
-   "post_count": 1180,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": true
-  },
-  {
-   "topic": "ba77f5f17f19",
-   "display_name": "Andy Burnham's policies",
-   "rank": 22,
-   "post_count": 385,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "fb1171a1d1e4",
-   "display_name": "Ceiling collapses at Trump's Doral",
-   "rank": 23,
-   "post_count": 12220,
-   "category": "politics",
-   "started": "2026-12-11",
-   "new": true
-  },
-  {
-   "topic": "67571e748d4b",
-   "display_name": "EA merges with Savvy Games Group",
-   "rank": 24,
-   "post_count": 189,
-   "category": "business",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "f89c1529337c",
-   "display_name": "Russian missiles strike Kyiv",
    "rank": 25,
-   "post_count": 725,
+   "post_count": 172,
    "category": "politics",
-   "started": "2026-12-15",
+   "started": "2026-12-16",
    "new": true
   }
  ],
@@ -592,6 +592,7 @@
    "Abuse claims in Doug Wilson's church",
    "Altman pitches AI basic income",
    "Andy Burnham's policies",
+   "Anna's Archive announces likely shutdown",
    "Arrest warrant for Border Patrol agent",
    "Avengers: Doomsday critic reviews",
    "Avengers: Doomsday world premiere",
@@ -604,6 +605,7 @@
    "Burnham and Johnson clash over Ukraine",
    "Calls for Medicare for All",
    "Canada urges emergency cash amid cyberattacks",
+   "Canada's new climate plan",
    "Carney cites UN Charter to Putin",
    "Ceiling collapses at Trump's Doral",
    "Cynthia Lummis farewell speech",
@@ -622,21 +624,30 @@
    "Jensen Huang discloses more affairs",
    "Justice Department defends Trump's arch",
    "Keighley asked Saber to pay for trailer slot",
+   "Kushner dodges Ukraine invasion question",
    "Kushner, Witkoff dodge invasion question",
    "Lisa Nandy defends BBC household levy",
    "Media blackout of Trump's naps",
+   "Mega Man anniversary special",
+   "Mitch McConnell's Senate legacy",
+   "NBA Las Vegas, Seattle expansion",
    "Nvidia Megaspeed chip diversion allegations",
    "Nvidia chips recovered in Fontana",
    "Putin sets terms for Ukraine peace",
    "RFK Jr.'s measles outbreak response",
+   "Randall Munroe's \"Internet Friends\" comic",
    "Rick Scott criticizes Canadian healthcare",
    "Rubio and Vance party with Lavrov",
    "Russian missiles strike Kyiv",
+   "Sam Altman proposes AI token income",
    "Scott gives Feeding America $1B",
+   "Senate Democrats name committee chairs",
+   "Senate vote on Bill C-39",
    "Shapiro opts Pennsylvania into vouchers",
    "Sheinbaum's ballerina reply to Trump",
    "Steam Replay 2026 recaps",
    "Supreme Court weighs Carroll defamation appeal",
+   "Temperatures plunge after record warmth",
    "The Last Jedi turns nine",
    "Tommy Robinson harassment case",
    "Trump approval poll results",
@@ -646,6 +657,7 @@
    "Trump delays signing second Epstein bill",
    "Trump muses on canceling elections",
    "Trump offers Xi more chip exports",
+   "Trump says Putin wants deal",
    "Trump says US doesn't need Canada",
    "Trump says he dislikes some world leaders",
    "Trump to sit for BBC deposition",
