@@ -6,232 +6,232 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-17T11:54:21+00:00",
+ "retrieved_at": "2026-12-17T17:19:13+00:00",
  "date": "2026-12-17",
  "trends": [
   {
-   "topic": "ba77f5f17f19",
-   "display_name": "Burnham unveils 10-year plan",
+   "topic": "01222edc9c98",
+   "display_name": "Epstein files release",
    "rank": 1,
-   "post_count": 885,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "c155432ae639",
-   "display_name": "Sara Duterte impeachment trial verdict",
-   "rank": 2,
-   "post_count": 191,
+   "post_count": 223,
    "category": "politics",
    "started": "2026-12-17",
    "new": true
   },
   {
-   "topic": "13aff805f7e2",
-   "display_name": "xkcd's \"Internet Friends\" comic",
+   "topic": "d5e1bd1e1bf7",
+   "display_name": "US population growth hits record low",
+   "rank": 2,
+   "post_count": 161,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "7d790ab36722",
+   "display_name": "Anna's Archive announces likely shutdown",
    "rank": 3,
-   "post_count": 3798,
+   "post_count": 842,
+   "category": "science-tech",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "9ec6637a967f",
+   "display_name": "Burnham's House of Lords plan",
+   "rank": 4,
+   "post_count": 904,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "9a7aa15218ee",
+   "display_name": "EU TikTok addictive design case",
+   "rank": 5,
+   "post_count": 222,
+   "category": "science-tech",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "13aff805f7e2",
+   "display_name": "\"Internet Friends\" webcomic",
+   "rank": 6,
+   "post_count": 4540,
    "category": "culture",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "0d2190e27300",
-   "display_name": "Trump says Putin wants deal",
-   "rank": 4,
-   "post_count": 1693,
+   "topic": "929bdb51ef06",
+   "display_name": "Burnham's council housing plan",
+   "rank": 7,
+   "post_count": 318,
    "category": "politics",
-   "started": "2026-12-15",
-   "new": false
-  },
-  {
-   "topic": "bd8415955451",
-   "display_name": "Howard Lutnick faces Senate scrutiny",
-   "rank": 5,
-   "post_count": 583,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": false
+   "started": "2026-12-17",
+   "new": true
   },
   {
    "topic": "d97df5adec52",
    "display_name": "Avengers: Doomsday anticipation",
-   "rank": 6,
-   "post_count": 1103,
+   "rank": 8,
+   "post_count": 1757,
    "category": "entertainment",
    "started": "2026-12-16",
    "new": true
   },
   {
+   "topic": "e9b70ebdfda8",
+   "display_name": "Jensen Huang congressional hearing testimony",
+   "rank": 9,
+   "post_count": 10567,
+   "category": "business",
+   "started": "2026-12-06",
+   "new": false
+  },
+  {
    "topic": "fc689fc8ac42",
    "display_name": "Sam Altman proposes AI token income",
-   "rank": 7,
-   "post_count": 2663,
-   "category": "science-tech",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "3e17c12cecd3",
-   "display_name": "Google FTC AI mode case",
-   "rank": 8,
-   "post_count": 810,
-   "category": "science-tech",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 9,
-   "post_count": 4610,
-   "category": "entertainment",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
-   "topic": "7d790ab36722",
-   "display_name": "Anna's Archive announces likely shutdown",
    "rank": 10,
-   "post_count": 681,
+   "post_count": 2737,
    "category": "science-tech",
    "started": "2026-12-16",
    "new": false
+  },
+  {
+   "topic": "0d2190e27300",
+   "display_name": "Trump says Putin wants deal",
+   "rank": 11,
+   "post_count": 2048,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": false
+  },
+  {
+   "topic": "a7fcc7269bd7",
+   "display_name": "Arrest warrant for Border Patrol agent",
+   "rank": 12,
+   "post_count": 4824,
+   "category": "politics",
+   "started": "2026-12-15",
+   "new": false
+  },
+  {
+   "topic": "909aa5205439",
+   "display_name": "House defense bill vote",
+   "rank": 13,
+   "post_count": 800,
+   "category": "politics",
+   "started": "2026-12-14",
+   "new": true
   },
   {
    "topic": "f7e6f222f9b4",
    "display_name": "Nandy announces £150 BBC levy",
-   "rank": 11,
-   "post_count": 1003,
+   "rank": 14,
+   "post_count": 1240,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
    "topic": "88143b379c53",
-   "display_name": "Trump delays signing second Epstein bill",
-   "rank": 12,
-   "post_count": 8484,
+   "display_name": "House veto override vote",
+   "rank": 15,
+   "post_count": 13385,
    "category": "politics",
    "started": "2026-12-09",
+   "new": true
+  },
+  {
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 16,
+   "post_count": 5250,
+   "category": "politics",
+   "started": "2026-12-05",
    "new": false
   },
   {
-   "topic": "896a3c4bba8d",
-   "display_name": "Tommy Robinson sentencing hearing",
-   "rank": 13,
-   "post_count": 465,
+   "topic": "c155432ae639",
+   "display_name": "Sara Duterte impeachment trial verdict",
+   "rank": 17,
+   "post_count": 362,
    "category": "politics",
-   "started": "2026-12-16",
+   "started": "2026-12-17",
    "new": true
   },
   {
    "topic": "fc724f937317",
    "display_name": "Media blackout of Trump's naps",
-   "rank": 14,
-   "post_count": 856,
+   "rank": 18,
+   "post_count": 957,
    "category": "politics",
    "started": "2026-12-16",
    "new": false
   },
   {
-   "topic": "cb2a03a7a56b",
-   "display_name": "Supreme Court weighs Carroll defamation appeal",
-   "rank": 15,
-   "post_count": 1936,
+   "topic": "49dec721b9c9",
+   "display_name": "Amazon opposes Mamdani delivery bill",
+   "rank": 19,
+   "post_count": 398,
    "category": "politics",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "a7fcc7269bd7",
-   "display_name": "Arrest warrant for Border Patrol agent",
-   "rank": 16,
-   "post_count": 4682,
-   "category": "politics",
-   "started": "2026-12-15",
-   "new": false
-  },
-  {
-   "topic": "42d52b60bb0e",
-   "display_name": "Harris 2028 poll results",
-   "rank": 17,
-   "post_count": 968,
-   "category": "politics",
-   "started": "2026-12-14",
+   "started": "2026-12-13",
    "new": true
   },
   {
    "topic": "9185f274d1c2",
    "display_name": "ICE testimony in federal courts",
-   "rank": 18,
-   "post_count": 842,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "13a245288fe7",
-   "display_name": "Falcom announces two Trails remakes",
-   "rank": 19,
-   "post_count": 135,
-   "category": "entertainment",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "e00caf680fbe",
-   "display_name": "Favorite opening credits sequences",
    "rank": 20,
-   "post_count": 166,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "909aa5205439",
-   "display_name": "House defense bill vote",
-   "rank": 21,
-   "post_count": 436,
+   "post_count": 909,
    "category": "politics",
-   "started": "2026-12-14",
-   "new": true
-  },
-  {
-   "topic": "12adcafa4b8d",
-   "display_name": "Survivor 51 finale",
-   "rank": 22,
-   "post_count": 168,
-   "category": "entertainment",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "5d6b897beef7",
-   "display_name": "Mega Man anniversary special",
-   "rank": 23,
-   "post_count": 594,
-   "category": "entertainment",
    "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Temperatures plunge after record warmth",
+   "rank": 21,
+   "post_count": 4369,
+   "category": "other",
+   "started": "2026-12-05",
    "new": false
   },
   {
-   "topic": "7720e93eac1d",
-   "display_name": "Nvidia chips recovered in Fontana",
-   "rank": 24,
-   "post_count": 481,
+   "topic": "6ea1ef9f140c",
+   "display_name": "Trump family crypto wealth drops",
+   "rank": 22,
+   "post_count": 172,
    "category": "business",
    "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 23,
+   "post_count": 6139,
+   "category": "culture",
+   "started": "2026-12-03",
    "new": false
   },
   {
-   "topic": "f7d911c85823",
-   "display_name": "Nuggets trade Aaron Gordon",
+   "topic": "a56eadca42c5",
+   "display_name": "Data center ballot measures",
+   "rank": 24,
+   "post_count": 15121,
+   "category": "politics",
+   "started": "2026-10-29",
+   "new": false
+  },
+  {
+   "topic": "896a3c4bba8d",
+   "display_name": "Tommy Robinson sentencing hearing",
    "rank": 25,
-   "post_count": 177,
-   "category": "sports",
-   "started": "2026-12-17",
+   "post_count": 473,
+   "category": "politics",
+   "started": "2026-12-16",
    "new": true
   }
  ],
@@ -601,14 +601,21 @@
    "Ukraine and Russia exchange prisoners"
   ],
   "2026-12-17": [
+   "\"Internet Friends\" webcomic",
+   "Amazon opposes Mamdani delivery bill",
    "Anna's Archive announces likely shutdown",
    "Arrest warrant for Border Patrol agent",
    "Avengers: Doomsday anticipation",
    "Booker, Padilla urge ICE training",
    "Boreen daily trivia scores",
    "Burnham unveils 10-year plan",
+   "Burnham's House of Lords plan",
+   "Burnham's council housing plan",
    "Calls for Medicare for All",
+   "Data center ballot measures",
+   "EU TikTok addictive design case",
    "Early internet communities",
+   "Epstein files release",
    "Falcom announces two Trails remakes",
    "Favorite opening credits sequences",
    "Google FTC AI mode case",
@@ -616,8 +623,10 @@
    "Harris 2028 poll results",
    "Home Christmas tree decorating",
    "House defense bill vote",
+   "House veto override vote",
    "Howard Lutnick faces Senate scrutiny",
    "ICE testimony in federal courts",
+   "Jensen Huang congressional hearing testimony",
    "Media blackout of Trump's naps",
    "Mega Man anniversary special",
    "NBA Las Vegas, Seattle expansion",
@@ -630,11 +639,14 @@
    "Sara Duterte impeachment trial verdict",
    "Supreme Court weighs Carroll defamation appeal",
    "Survivor 51 finale",
+   "Temperatures plunge after record warmth",
    "Tommy Robinson sentencing hearing",
    "Trump bans visas for trans rights supporters",
    "Trump delays signing second Epstein bill",
+   "Trump family crypto wealth drops",
    "Trump offers Xi more chip exports",
    "Trump says Putin wants deal",
+   "US population growth hits record low",
    "xkcd's \"Internet Friends\" comic"
   ]
  }
