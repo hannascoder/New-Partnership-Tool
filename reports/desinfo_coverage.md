@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **83 of 195**. Items without a country: 1094. Topics with items: 176 of 183.
+Countries with at least one fact-check: **83 of 195**. Items without a country: 1091. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,55 +8,55 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1407
-- India: 1045
-- Ireland: 1015
-- United States of America: 958
-- Brazil: 590
-- Czechia: 583
-- Bangladesh: 395
-- Israel: 334
-- France: 334
-- Austria: 287
-- Tunisia: 278
+- Spain: 1411
+- India: 1046
+- Ireland: 1043
+- United States of America: 973
+- Czechia: 603
+- Brazil: 594
+- Bangladesh: 397
+- Israel: 346
+- France: 333
+- Austria: 289
+- Tunisia: 288
 - Philippines: 239
 - United Kingdom of Great Britain and Northern Ireland: 206
-- Nigeria: 199
+- Nigeria: 201
 - Bolivia (Plurinational State of): 171
-- Ukraine: 158
+- Ukraine: 160
+- Colombia: 153
 - Republic of Korea: 145
 - Ecuador: 142
-- Australia: 139
-- Colombia: 135
-- Serbia: 130
-- Syrian Arab Republic: 124
+- Australia: 137
+- Serbia: 131
+- Syrian Arab Republic: 123
 - Thailand: 121
 - Venezuela (Bolivarian Republic of): 118
 - Portugal: 109
-- Mexico: 106
-- Greece: 98
-- Chile: 98
-- Honduras: 95
-- Albania: 87
-- North Macedonia: 80
+- Mexico: 105
+- Honduras: 104
+- Greece: 101
+- Chile: 100
+- Albania: 88
+- North Macedonia: 82
 - Sri Lanka: 80
-- Türkiye: 68
+- Türkiye: 69
 - Democratic Republic of the Congo: 65
-- Japan: 59
+- Japan: 60
 - Nepal: 55
 - Guatemala: 52
-- Poland: 49
+- Poland: 48
 - Malta: 45
 - Jordan: 43
 - State of Palestine: 42
 - Indonesia: 36
 - Argentina: 33
-- Latvia: 31
+- Latvia: 32
 - Ghana: 28
 - Slovenia: 28
 - Sweden: 26
-- Germany: 26
 - Togo: 25
+- Germany: 25
 - Cyprus: 21
 - Peru: 20
 - Iran (Islamic Republic of): 15
@@ -100,7 +100,7 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 | Americas | 35 | 18 | 25 | 10 |
 | Asia | 48 | 26 | 42 | 5 |
 | Europe | 44 | 19 | 36 | 8 |
-| Oceania | 14 | 5 | 6 | 8 |
+| Oceania | 14 | 5 | 7 | 7 |
 
 **Africa: countries with no data at all:** Angola, Botswana, Burundi, Cabo Verde, Central African Republic, Chad, Comoros, Djibouti, Equatorial Guinea, Eswatini, Gabon, Guinea-Bissau, Lesotho, Malawi, Mauritius, Namibia, Sao Tome and Principe, Seychelles, United Republic of Tanzania, Zimbabwe
 
@@ -110,7 +110,7 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 **Europe: countries with no data at all:** Bosnia and Herzegovina, Iceland, Liechtenstein, Lithuania, Luxembourg, Monaco, San Marino, Slovakia
 
-**Oceania: countries with no data at all:** Kiribati, Marshall Islands, Micronesia, Palau, Samoa, Tonga, Tuvalu, Vanuatu
+**Oceania: countries with no data at all:** Kiribati, Marshall Islands, Micronesia, Samoa, Tonga, Tuvalu, Vanuatu
 
 ## Topics without any item
 

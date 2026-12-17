@@ -183,7 +183,7 @@
 "feed": "https://balobakicheck.com/feed/",
 "lang": "fr",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "bhasha.ptinews.com": {
 "name": "Press Trust of India - PTI",
@@ -206,7 +206,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -322,7 +322,7 @@
 "feed": "https://demagog.org.pl/feed/",
 "lang": "pl",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "demagog.sk": {
 "name": "Demagog.sk",
@@ -564,7 +564,7 @@
 "feed": "https://www.fact-watch.org/feed/",
 "lang": "bn",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "facta.news": {
 "name": "Facta",
@@ -657,7 +657,7 @@
 "feed": "https://factcheckcyprus.org/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "factchecker.gr": {
 "name": "Greece Fact Check",
@@ -737,7 +737,7 @@
 "feed": "https://factico.org/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "factly.in": {
 "name": "FACTLY",
@@ -954,7 +954,7 @@
 "feed": "https://ghanafact.com/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "globes.co.il": {
 "name": "The Whistle",
@@ -976,7 +976,7 @@
 "feed": "https://greenefact.sapo.pt/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "grupoanimal.mx": {
 "name": "Animal Político",
@@ -1058,7 +1058,7 @@
 "feed": "https://kallkritikbyran.se/feed/",
 "lang": "sv",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "kashif.ps": {
 "name": "Palestinian platform for Fact-checking and Media Literacy \"Kashif\"",
@@ -1361,7 +1361,7 @@
 "feed": "https://observers.france24.com/fr/rss",
 "lang": "fr",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "ohmynews.com": {
 "name": "오마이뉴스",
@@ -1384,7 +1384,7 @@
 "feed": "https://ostro.si/feed/",
 "lang": "sl",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "pagellapolitica.it": {
 "name": "Pagella Politica",
@@ -1628,7 +1628,7 @@
 "feed": "https://rumorscanner.com/feed",
 "lang": "bn",
 "status": "ok",
-"fails": 2
+"fails": 3
 },
 "saristorynetwork.com": {
 "name": "Paraluman News",
