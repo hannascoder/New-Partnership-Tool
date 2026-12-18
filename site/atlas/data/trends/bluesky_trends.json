@@ -6,122 +6,203 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-18T11:35:23+00:00",
+ "retrieved_at": "2026-12-18T16:55:16+00:00",
  "date": "2026-12-18",
  "trends": [
   {
-   "topic": "01222edc9c98",
-   "display_name": "Epstein files release",
+   "topic": "fd8697d42486",
+   "display_name": "Senate farm bill vote",
    "rank": 1,
-   "post_count": 5280,
+   "post_count": 176,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "01222edc9c98",
+   "display_name": "Trump's Epstein files veto vote",
+   "rank": 2,
+   "post_count": 6503,
    "category": "politics",
    "started": "2026-12-17",
-   "new": false
+   "new": true
+  },
+  {
+   "topic": "d91495132584",
+   "display_name": "Rubio leans against 2028 run",
+   "rank": 3,
+   "post_count": 166,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": true
   },
   {
    "topic": "d97df5adec52",
    "display_name": "Avengers: Doomsday reviews",
-   "rank": 2,
-   "post_count": 4758,
+   "rank": 4,
+   "post_count": 5482,
    "category": "entertainment",
    "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "1adf8c1917e7",
-   "display_name": "Senators question Howard Lutnick",
-   "rank": 3,
-   "post_count": 563,
-   "category": "politics",
-   "started": "2026-12-17",
    "new": true
   },
   {
    "topic": "0d2190e27300",
    "display_name": "Zelensky calls Trump claim nonsense",
-   "rank": 4,
-   "post_count": 2635,
+   "rank": 5,
+   "post_count": 2925,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
   },
   {
-   "topic": "929bdb51ef06",
-   "display_name": "Burnham's House of Lords plan",
-   "rank": 5,
-   "post_count": 2591,
-   "category": "politics",
+   "topic": "9accd663b67c",
+   "display_name": "Roberto Martínez to coach USMNT",
+   "rank": 6,
+   "post_count": 209,
+   "category": "sports",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "f65fc1f5d1f8",
+   "display_name": "Last sky photo in camera roll",
+   "rank": 7,
+   "post_count": 142,
+   "category": "culture",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "1105fb9fea75",
+   "display_name": "Dune: Part Three hits theaters",
+   "rank": 8,
+   "post_count": 622,
+   "category": "entertainment",
    "started": "2026-12-17",
-   "new": false
+   "new": true
   },
   {
    "topic": "751b390d9951",
    "display_name": "Bluesky launches post editing beta",
-   "rank": 6,
-   "post_count": 5254,
+   "rank": 9,
+   "post_count": 5422,
    "category": "science-tech",
    "started": "2026-12-15",
    "new": false
   },
   {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 7,
-   "post_count": 4845,
-   "category": "entertainment",
-   "started": "2026-11-24",
+   "topic": "19e2f1de0dd3",
+   "display_name": "2026 year in review",
+   "rank": 10,
+   "post_count": 207,
+   "category": "other",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "1adf8c1917e7",
+   "display_name": "Senators question Howard Lutnick",
+   "rank": 11,
+   "post_count": 743,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "929bdb51ef06",
+   "display_name": "Burnham's House of Lords plan",
+   "rank": 12,
+   "post_count": 2840,
+   "category": "politics",
+   "started": "2026-12-17",
    "new": false
   },
   {
-   "topic": "63e7baf5793b",
-   "display_name": "Elder millennials meme",
-   "rank": 8,
-   "post_count": 437,
-   "category": "culture",
+   "topic": "90799d4a9463",
+   "display_name": "Congress Chinese car ban bill",
+   "rank": 13,
+   "post_count": 761,
+   "category": "politics",
    "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "f3c7664f34ac",
+   "display_name": "Possible US military Cuba operation",
+   "rank": 14,
+   "post_count": 282,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 15,
+   "post_count": 6706,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "5be02bdad3f4",
+   "display_name": "Israel strikes Gaza and Lebanon",
+   "rank": 16,
+   "post_count": 3579,
+   "category": "politics",
+   "started": "2026-12-08",
    "new": true
   },
   {
    "topic": "0095dde5d04a",
    "display_name": "Tom Holland's \"Umbrella\" lip sync",
-   "rank": 9,
-   "post_count": 122,
+   "rank": 17,
+   "post_count": 247,
    "category": "entertainment",
    "started": "2026-12-18",
    "new": true
   },
   {
-   "topic": "adddeadb8d19",
-   "display_name": "Daniela Amodei richest self-made woman",
-   "rank": 10,
-   "post_count": 230,
-   "category": "business",
-   "started": "2026-12-17",
+   "topic": "0d349a9f812e",
+   "display_name": "Nintendo announces Zelda Movie Direct",
+   "rank": 18,
+   "post_count": 240,
+   "category": "entertainment",
+   "started": "2026-12-18",
    "new": true
-  },
-  {
-   "topic": "f7e6f222f9b4",
-   "display_name": "Nandy announces £150 BBC levy",
-   "rank": 11,
-   "post_count": 1490,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": false
   },
   {
    "topic": "e33e4be6f71a",
    "display_name": "Ted Cruz blocks Valkyries resolution",
-   "rank": 12,
-   "post_count": 270,
+   "rank": 19,
+   "post_count": 337,
    "category": "politics",
    "started": "2026-12-17",
    "new": true
   },
   {
-   "topic": "91e27a8ce95a",
-   "display_name": "Antisemitism royal commission report tabled",
-   "rank": 13,
-   "post_count": 226,
+   "topic": "c11702f61bea",
+   "display_name": "Iran war disrupts global energy",
+   "rank": 20,
+   "post_count": 274,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "e661ca76287c",
+   "display_name": "007 First Light sequel announced",
+   "rank": 21,
+   "post_count": 136,
+   "category": "entertainment",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "99abbd19ee05",
+   "display_name": "Calls to impeach Trump",
+   "rank": 22,
+   "post_count": 372,
    "category": "politics",
    "started": "2026-12-17",
    "new": true
@@ -129,108 +210,27 @@
   {
    "topic": "a7fcc7269bd7",
    "display_name": "Arrest warrant for Border Patrol agent",
-   "rank": 14,
-   "post_count": 5125,
+   "rank": 23,
+   "post_count": 5218,
    "category": "politics",
    "started": "2026-12-15",
    "new": false
   },
   {
-   "topic": "1105fb9fea75",
-   "display_name": "Dune: Part Three hits theaters",
-   "rank": 15,
-   "post_count": 425,
-   "category": "entertainment",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "88143b379c53",
-   "display_name": "Six Republicans cast no votes",
-   "rank": 16,
-   "post_count": 17449,
-   "category": "politics",
-   "started": "2026-12-09",
-   "new": true
-  },
-  {
-   "topic": "b2d3f4250b1b",
-   "display_name": "49ers vs. Chargers",
-   "rank": 17,
-   "post_count": 179,
-   "category": "sports",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 18,
-   "post_count": 6540,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "d78179f884ed",
-   "display_name": "Logos better than Oreo's new logo",
-   "rank": 19,
-   "post_count": 805,
-   "category": "culture",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "60f87c09f5cc",
-   "display_name": "Trump claims big-city crime wave",
-   "rank": 20,
-   "post_count": 291,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "d5e1bd1e1bf7",
-   "display_name": "US population growth hits record low",
-   "rank": 21,
-   "post_count": 546,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "ffeba18521d1",
-   "display_name": "Warren questions Lutnick on trade role",
-   "rank": 22,
-   "post_count": 391,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "90799d4a9463",
-   "display_name": "Chinese car ban Senate vote",
-   "rank": 23,
-   "post_count": 672,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "c155432ae639",
-   "display_name": "Sara Duterte impeachment trial verdict",
+   "topic": "adddeadb8d19",
+   "display_name": "Daniela Amodei richest self-made woman",
    "rank": 24,
-   "post_count": 439,
-   "category": "politics",
+   "post_count": 275,
+   "category": "business",
    "started": "2026-12-17",
-   "new": false
+   "new": true
   },
   {
-   "topic": "3e0785292793",
-   "display_name": "Happiest moments leaving a movie theater",
+   "topic": "c3f46c86eea1",
+   "display_name": "Alberta government data breach",
    "rank": 25,
-   "post_count": 1305,
-   "category": "entertainment",
+   "post_count": 267,
+   "category": "politics",
    "started": "2026-12-17",
    "new": true
   }
@@ -593,7 +593,10 @@
    "xkcd's \"Internet Friends\" comic"
   ],
   "2026-12-18": [
+   "007 First Light sequel announced",
+   "2026 year in review",
    "49ers vs. Chargers",
+   "Alberta government data breach",
    "Andy Ogles House ethics case",
    "Antisemitism royal commission report tabled",
    "Arrest warrant for Border Patrol agent",
@@ -604,6 +607,7 @@
    "Burnham's council housing plan",
    "Calls to impeach Trump",
    "Chinese car ban Senate vote",
+   "Congress Chinese car ban bill",
    "Daniela Amodei richest self-made woman",
    "Dune: Part Three hits theaters",
    "Elder millennials meme",
@@ -611,17 +615,26 @@
    "Franchises users are done with",
    "Happiest moments leaving a movie theater",
    "Home Christmas tree decorating",
+   "Iran war disrupts global energy",
+   "Israel strikes Gaza and Lebanon",
+   "Last sky photo in camera roll",
    "Logos better than Oreo's new logo",
    "NYC Amazon delivery bill vote",
    "Nandy announces £150 BBC levy",
+   "Nintendo announces Zelda Movie Direct",
    "Paradox makes AI use mandatory",
+   "Possible US military Cuba operation",
    "Rick Scott criticizes Canadian healthcare",
+   "Roberto Martínez to coach USMNT",
+   "Rubio leans against 2028 run",
    "Sara Duterte impeachment trial verdict",
+   "Senate farm bill vote",
    "Senators question Howard Lutnick",
    "Six Republicans cast no votes",
    "Ted Cruz blocks Valkyries resolution",
    "Tom Holland's \"Umbrella\" lip sync",
    "Trump claims big-city crime wave",
+   "Trump's Epstein files veto vote",
    "US population growth hits record low",
    "Warren questions Lutnick on trade role",
    "Zelensky calls Trump claim nonsense"
