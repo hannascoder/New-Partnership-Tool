@@ -6,32 +6,95 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-19T01:37:01+00:00",
+ "retrieved_at": "2026-12-19T10:59:17+00:00",
  "date": "2026-12-19",
  "trends": [
   {
    "topic": "668fa4c26afa",
    "display_name": "Epstein files",
    "rank": 1,
-   "post_count": 524,
+   "post_count": 1068,
    "category": "politics",
    "started": "2026-12-18",
    "new": true
   },
   {
-   "topic": "2fa45867e5d1",
-   "display_name": "Rubio clears way to deport Somalis",
+   "topic": "d97df5adec52",
+   "display_name": "Avengers: Doomsday reviews",
    "rank": 2,
-   "post_count": 149,
+   "post_count": 7680,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 3,
+   "post_count": 5115,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
+  },
+  {
+   "topic": "d999d1a239e5",
+   "display_name": "AI avatars of dead loved ones",
+   "rank": 4,
+   "post_count": 1142,
+   "category": "science-tech",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "e7c277cc37c5",
+   "display_name": "Hegseth misspeaks at Turning Point",
+   "rank": 5,
+   "post_count": 1367,
    "category": "politics",
-   "started": "2026-12-19",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "f65fc1f5d1f8",
+   "display_name": "Last sky photo in camera roll",
+   "rank": 6,
+   "post_count": 1166,
+   "category": "culture",
+   "started": "2026-12-18",
+   "new": false
+  },
+  {
+   "topic": "929bdb51ef06",
+   "display_name": "Burnham's House of Lords plan",
+   "rank": 7,
+   "post_count": 3158,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "19e2f1de0dd3",
+   "display_name": "2026 year in review",
+   "rank": 8,
+   "post_count": 889,
+   "category": "other",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "711a19a7a242",
+   "display_name": "Advent calendar days 18 and 19",
+   "rank": 9,
+   "post_count": 8313,
+   "category": "culture",
+   "started": "2026-12-01",
    "new": true
   },
   {
    "topic": "2df879c8288a",
    "display_name": "John Travolta's GQ photoshoot",
-   "rank": 3,
-   "post_count": 217,
+   "rank": 10,
+   "post_count": 487,
    "category": "entertainment",
    "started": "2026-12-18",
    "new": true
@@ -39,170 +102,62 @@
   {
    "topic": "b8e8486013ff",
    "display_name": "MLB bans Pride Night uniforms",
-   "rank": 4,
-   "post_count": 526,
+   "rank": 11,
+   "post_count": 740,
    "category": "sports",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "d999d1a239e5",
-   "display_name": "AI avatars of dead loved ones",
-   "rank": 5,
-   "post_count": 829,
-   "category": "science-tech",
    "started": "2026-12-18",
    "new": true
   },
   {
    "topic": "5d4e64a649b5",
    "display_name": "Hegseth's \"four Bs\" speech",
-   "rank": 6,
-   "post_count": 763,
+   "rank": 12,
+   "post_count": 846,
    "category": "politics",
    "started": "2026-12-18",
    "new": false
+  },
+  {
+   "topic": "2fa45867e5d1",
+   "display_name": "Trump administration moves to deport Somali refugees",
+   "rank": 13,
+   "post_count": 801,
+   "category": "politics",
+   "started": "2026-12-19",
+   "new": true
   },
   {
    "topic": "fc29a3d1d3ed",
    "display_name": "Schumer outlines Senate Democratic agenda",
-   "rank": 7,
-   "post_count": 743,
+   "rank": 14,
+   "post_count": 838,
    "category": "politics",
    "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "d97df5adec52",
-   "display_name": "Avengers: Doomsday reviews",
-   "rank": 8,
-   "post_count": 6939,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "f65fc1f5d1f8",
-   "display_name": "Last sky photo in camera roll",
-   "rank": 9,
-   "post_count": 833,
-   "category": "culture",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "1105fb9fea75",
-   "display_name": "Dune: Part Three hits theaters",
-   "rank": 10,
-   "post_count": 1033,
-   "category": "entertainment",
-   "started": "2026-12-17",
    "new": false
   },
   {
    "topic": "de022e90c13e",
    "display_name": "Thompson family at Mangione hearing",
-   "rank": 11,
-   "post_count": 768,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "e7c277cc37c5",
-   "display_name": "Hegseth misspeaks at Turning Point",
-   "rank": 12,
-   "post_count": 937,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "19e2f1de0dd3",
-   "display_name": "2026 year in review",
-   "rank": 13,
-   "post_count": 702,
-   "category": "other",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "c3f46c86eea1",
-   "display_name": "Alberta government data breach",
-   "rank": 14,
-   "post_count": 366,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "f3c7664f34ac",
-   "display_name": "Possible US military Cuba operation",
    "rank": 15,
-   "post_count": 644,
+   "post_count": 930,
    "category": "politics",
-   "started": "2026-12-17",
-   "new": false
+   "started": "2026-12-18",
+   "new": true
   },
   {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
+   "topic": "85b0e113ed3c",
+   "display_name": "FAA pushes AI for air traffic control",
    "rank": 16,
-   "post_count": 7052,
-   "category": "culture",
-   "started": "2026-12-03",
-   "new": false
-  },
-  {
-   "topic": "af310bf98436",
-   "display_name": "Geneviève Bujold dies at 84",
-   "rank": 17,
-   "post_count": 234,
-   "category": "entertainment",
-   "started": "2026-12-18",
+   "post_count": 223,
+   "category": "science-tech",
+   "started": "2026-12-19",
    "new": true
-  },
-  {
-   "topic": "8b09ab9a883f",
-   "display_name": "Dave Bautista criticizes Trump",
-   "rank": 18,
-   "post_count": 394,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "53035779ab33",
-   "display_name": "Trump claims record Republican popularity",
-   "rank": 19,
-   "post_count": 177,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "e1ff981853e1",
-   "display_name": "Hegseth calls social studies fake",
-   "rank": 20,
-   "post_count": 345,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "fd8697d42486",
-   "display_name": "Senate farm bill vote",
-   "rank": 21,
-   "post_count": 614,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": false
   },
   {
    "topic": "7afe2d62d582",
    "display_name": "Trump praises Kim Jong Un ties",
-   "rank": 22,
-   "post_count": 265,
+   "rank": 17,
+   "post_count": 342,
    "category": "politics",
    "started": "2026-12-18",
    "new": true
@@ -210,8 +165,8 @@
   {
    "topic": "1fb036405d89",
    "display_name": "Trump conflates Taiwan and China",
-   "rank": 23,
-   "post_count": 256,
+   "rank": 18,
+   "post_count": 351,
    "category": "politics",
    "started": "2026-12-18",
    "new": true
@@ -219,8 +174,8 @@
   {
    "topic": "0d2190e27300",
    "display_name": "Zelensky gives up on Trump",
-   "rank": 24,
-   "post_count": 3199,
+   "rank": 19,
+   "post_count": 3328,
    "category": "politics",
    "started": "2026-12-15",
    "new": true
@@ -228,11 +183,56 @@
   {
    "topic": "99abbd19ee05",
    "display_name": "Calls to impeach Trump",
-   "rank": 25,
-   "post_count": 543,
+   "rank": 20,
+   "post_count": 660,
    "category": "politics",
    "started": "2026-12-17",
    "new": false
+  },
+  {
+   "topic": "1105fb9fea75",
+   "display_name": "Dune: Part Three hits theaters",
+   "rank": 21,
+   "post_count": 1205,
+   "category": "entertainment",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "f3c7664f34ac",
+   "display_name": "Possible US military Cuba operation",
+   "rank": 22,
+   "post_count": 784,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "ee9f5bee6919",
+   "display_name": "Age and number of homes lived in",
+   "rank": 23,
+   "post_count": 248,
+   "category": "culture",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "95c3a3fdaf76",
+   "display_name": "BYU coach Kalani Sitake",
+   "rank": 24,
+   "post_count": 212,
+   "category": "sports",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "daf0a2eda45b",
+   "display_name": "Matt Turner's performance against Vancouver",
+   "rank": 25,
+   "post_count": 601,
+   "category": "sports",
+   "started": "2026-12-18",
+   "new": true
   }
  ],
  "history": {
@@ -588,12 +588,18 @@
   "2026-12-19": [
    "2026 year in review",
    "AI avatars of dead loved ones",
+   "Advent calendar days 18 and 19",
+   "Age and number of homes lived in",
    "Alberta government data breach",
    "Avengers: Doomsday reviews",
+   "BYU coach Kalani Sitake",
+   "Boreen daily trivia scores",
+   "Burnham's House of Lords plan",
    "Calls to impeach Trump",
    "Dave Bautista criticizes Trump",
    "Dune: Part Three hits theaters",
    "Epstein files",
+   "FAA pushes AI for air traffic control",
    "Geneviève Bujold dies at 84",
    "Hegseth calls social studies fake",
    "Hegseth misspeaks at Turning Point",
@@ -602,11 +608,13 @@
    "John Travolta's GQ photoshoot",
    "Last sky photo in camera roll",
    "MLB bans Pride Night uniforms",
+   "Matt Turner's performance against Vancouver",
    "Possible US military Cuba operation",
    "Rubio clears way to deport Somalis",
    "Schumer outlines Senate Democratic agenda",
    "Senate farm bill vote",
    "Thompson family at Mangione hearing",
+   "Trump administration moves to deport Somali refugees",
    "Trump claims record Republican popularity",
    "Trump conflates Taiwan and China",
    "Trump praises Kim Jong Un ties",
