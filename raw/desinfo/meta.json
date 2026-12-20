@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-19T10:51:09Z",
-  "records": 1276,
+  "fetched_at": "2026-12-20T10:41:13Z",
+  "records": 1372,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 220,
-      "requests": 1954,
+      "items": 235,
+      "requests": 2014,
       "errors": [],
       "max_age_days": 14
     },
@@ -40,13 +40,13 @@
         "url": "https://www.newtral.es/feed/"
       },
       "Aos Fatos": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found)",
         "url": "https://www.aosfatos.org/noticias/feed/"
       },
       "BOOM": {
         "ok": true,
-        "items": 4,
+        "items": 2,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -65,13 +65,13 @@
         "url": "https://www.politifact.com/rss/factchecks/"
       },
       "FactCheck.org": {
-        "ok": false,
-        "error": "failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden)",
+        "ok": true,
+        "items": 10,
         "url": "https://www.factcheck.org/feed/"
       },
       "Snopes": {
-        "ok": false,
-        "error": "failed after 2 tries: https://www.snopes.com/feed/ (HTTP Error 502: Bad Gateway)",
+        "ok": true,
+        "items": 20,
         "url": "https://www.snopes.com/feed/"
       },
       "Lead Stories": {
@@ -95,8 +95,8 @@
         "url": "https://pesacheck.org/feed"
       },
       "Dubawa": {
-        "ok": false,
-        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
+        "ok": true,
+        "items": 10,
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -105,8 +105,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -116,13 +116,13 @@
       },
       "Cekfakta / Mafindo": {
         "ok": false,
-        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden)",
+        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 502: Bad Gateway)",
         "url": "https://turnbackhoax.id/feed/"
       }
     },
     "discovered_feeds": {
-      "ok": 52,
-      "failed": 10,
+      "ok": 60,
+      "failed": 2,
       "known": 179
     }
   }
