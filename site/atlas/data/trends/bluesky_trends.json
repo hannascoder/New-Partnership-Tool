@@ -6,95 +6,131 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-20T11:05:13+00:00",
+ "retrieved_at": "2026-12-20T16:19:13+00:00",
  "date": "2026-12-20",
  "trends": [
   {
+   "topic": "5d2b25333f33",
+   "display_name": "Johnson on Trump profiteering claims",
+   "rank": 1,
+   "post_count": 175,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
    "topic": "d0bc07fa4f1b",
    "display_name": "Russia's war in Ukraine",
-   "rank": 1,
-   "post_count": 502,
+   "rank": 2,
+   "post_count": 845,
    "category": "politics",
    "started": "2026-12-19",
    "new": false
   },
   {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 3,
+   "post_count": 7979,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "655f2654355e",
+   "display_name": "FDA approves bleach cancer trial",
+   "rank": 4,
+   "post_count": 312,
+   "category": "science-tech",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
+   "topic": "71a9158e177c",
+   "display_name": "Trump disrupts cancer research funding",
+   "rank": 5,
+   "post_count": 140,
+   "category": "science-tech",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
+   "topic": "dfcf3616aff3",
+   "display_name": "Hbomberguy releases \"Adobe Must Die\"",
+   "rank": 6,
+   "post_count": 693,
+   "category": "entertainment",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
    "topic": "2a605a68a46d",
    "display_name": "Netanyahu supporters' Knesset protests",
-   "rank": 2,
-   "post_count": 1068,
+   "rank": 7,
+   "post_count": 1604,
    "category": "politics",
    "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "38c1ccd5f604",
+   "display_name": "Senate college athlete bill vote",
+   "rank": 8,
+   "post_count": 732,
+   "category": "politics",
+   "started": "2026-12-20",
    "new": true
   },
   {
    "topic": "d97df5adec52",
    "display_name": "Avengers: Doomsday reviews",
-   "rank": 3,
-   "post_count": 9904,
+   "rank": 9,
+   "post_count": 10171,
    "category": "entertainment",
    "started": "2026-12-16",
    "new": false
   },
   {
-   "topic": "ca26e81debf8",
-   "display_name": "JD Vance urges more babies",
-   "rank": 4,
-   "post_count": 2315,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
    "topic": "8b17a313ecbd",
    "display_name": "'How did y'all show up on Bluesky' meme",
-   "rank": 5,
-   "post_count": 453,
+   "rank": 10,
+   "post_count": 632,
    "category": "culture",
    "started": "2026-12-20",
    "new": true
   },
   {
+   "topic": "fc29a3d1d3ed",
+   "display_name": "Jeffries unveils first 100 hours agenda",
+   "rank": 11,
+   "post_count": 994,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
+   "topic": "ca26e81debf8",
+   "display_name": "JD Vance heckled at Turning Point",
+   "rank": 12,
+   "post_count": 2778,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": true
+  },
+  {
    "topic": "19e2f1de0dd3",
    "display_name": "2026 year in review",
-   "rank": 6,
-   "post_count": 1485,
+   "rank": 13,
+   "post_count": 1660,
    "category": "other",
    "started": "2026-12-17",
    "new": false
   },
   {
-   "topic": "6d6ef12d751f",
-   "display_name": "Boreen daily trivia scores",
-   "rank": 7,
-   "post_count": 5384,
-   "category": "entertainment",
-   "started": "2026-11-24",
-   "new": false
-  },
-  {
-   "topic": "dfcf3616aff3",
-   "display_name": "Hbomberguy releases \"Adobe Must Die\"",
-   "rank": 8,
-   "post_count": 556,
-   "category": "entertainment",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "38c1ccd5f604",
-   "display_name": "Senate college sports bill vote",
-   "rank": 9,
-   "post_count": 155,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
    "topic": "df196540d768",
    "display_name": "TV characters to the rescue",
-   "rank": 10,
-   "post_count": 2019,
+   "rank": 14,
+   "post_count": 2231,
    "category": "entertainment",
    "started": "2026-12-19",
    "new": false
@@ -102,17 +138,26 @@
   {
    "topic": "929bdb51ef06",
    "display_name": "Burnham condemns briefings against King",
-   "rank": 11,
-   "post_count": 3380,
+   "rank": 15,
+   "post_count": 3530,
    "category": "politics",
    "started": "2026-12-17",
    "new": true
   },
   {
+   "topic": "1105fb9fea75",
+   "display_name": "Dune: Part Three hits theaters",
+   "rank": 16,
+   "post_count": 1849,
+   "category": "entertainment",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
    "topic": "bf6feb3b6c79",
    "display_name": "Vance's 1945 communism claim",
-   "rank": 12,
-   "post_count": 1128,
+   "rank": 17,
+   "post_count": 1222,
    "category": "politics",
    "started": "2026-12-19",
    "new": true
@@ -120,44 +165,26 @@
   {
    "topic": "668fa4c26afa",
    "display_name": "Melania Trump responds to Massie",
-   "rank": 13,
-   "post_count": 2751,
+   "rank": 18,
+   "post_count": 2820,
    "category": "politics",
    "started": "2026-12-18",
    "new": true
   },
   {
-   "topic": "0ecddd95034e",
-   "display_name": "Vance's \"three steps forward\" remark",
-   "rank": 14,
-   "post_count": 474,
-   "category": "politics",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
    "topic": "2fa45867e5d1",
    "display_name": "DHS moves to deport Somali refugees",
-   "rank": 15,
-   "post_count": 1913,
+   "rank": 19,
+   "post_count": 2025,
    "category": "politics",
    "started": "2026-12-19",
    "new": false
   },
   {
-   "topic": "6741dc4e7665",
-   "display_name": "ICE plans arrests of Somali refugees",
-   "rank": 16,
-   "post_count": 816,
-   "category": "politics",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
    "topic": "99abbd19ee05",
    "display_name": "Calls to impeach Trump",
-   "rank": 17,
-   "post_count": 1215,
+   "rank": 20,
+   "post_count": 1298,
    "category": "politics",
    "started": "2026-12-17",
    "new": false
@@ -165,74 +192,47 @@
   {
    "topic": "65e96c0e9744",
    "display_name": "Timothée Chalamet urges AI guardrails on SNL",
-   "rank": 18,
-   "post_count": 127,
-   "category": "entertainment",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "85774c767bb6",
-   "display_name": "Costco tariff refunds cut prices",
-   "rank": 19,
-   "post_count": 449,
-   "category": "business",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
-   "topic": "3d72d50ef34f",
-   "display_name": "Josh Allen taunting without penalty",
-   "rank": 20,
-   "post_count": 236,
-   "category": "sports",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
-   "topic": "93297214db2f",
-   "display_name": "Miami fans locked out after leaving early",
    "rank": 21,
-   "post_count": 308,
-   "category": "sports",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "1105fb9fea75",
-   "display_name": "Dune: Part Three hits theaters",
-   "rank": 22,
-   "post_count": 1779,
+   "post_count": 187,
    "category": "entertainment",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "8bc204225c75",
-   "display_name": "Gen Z drives physical media comeback",
-   "rank": 23,
-   "post_count": 478,
-   "category": "culture",
-   "started": "2026-12-19",
-   "new": false
-  },
-  {
-   "topic": "419a2a1729f7",
-   "display_name": "Bucks' Gary Trent Jr. contract",
-   "rank": 24,
-   "post_count": 170,
-   "category": "sports",
    "started": "2026-12-20",
    "new": true
   },
   {
-   "topic": "a2fa9d2a75c1",
-   "display_name": "Thunder Rosa at AEW Worlds End",
-   "rank": 25,
-   "post_count": 231,
-   "category": "sports",
-   "started": "2026-12-19",
+   "topic": "f3c7664f34ac",
+   "display_name": "Tim Scott on Cuba military action",
+   "rank": 22,
+   "post_count": 1121,
+   "category": "politics",
+   "started": "2026-12-17",
    "new": true
+  },
+  {
+   "topic": "c9634d91195a",
+   "display_name": "Temperatures plunge after record warmth",
+   "rank": 23,
+   "post_count": 4757,
+   "category": "other",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "551437ad817d",
+   "display_name": "Rick Scott criticizes Canadian healthcare",
+   "rank": 24,
+   "post_count": 6410,
+   "category": "politics",
+   "started": "2026-12-05",
+   "new": false
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 25,
+   "post_count": 5448,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
   }
  ],
  "history": {
@@ -586,13 +586,17 @@
    "Costco tariff refunds cut prices",
    "DHS moves to deport Somali refugees",
    "Dune: Part Three hits theaters",
+   "FDA approves bleach cancer trial",
    "Gen Z drives physical media comeback",
    "Hbomberguy releases \"Adobe Must Die\"",
    "Hegseth calls social studies fake",
    "Home Christmas tree decorating",
    "ICE plans arrests of Somali refugees",
+   "JD Vance heckled at Turning Point",
    "JD Vance urges more babies",
    "Jeffries opposes Israel, UAE arms sales",
+   "Jeffries unveils first 100 hours agenda",
+   "Johnson on Trump profiteering claims",
    "Josh Allen taunting without penalty",
    "Katie Miller's White House influence",
    "Last sky photo in camera roll",
@@ -602,12 +606,16 @@
    "Protests against ICE operations",
    "Rick Scott criticizes Canadian healthcare",
    "Russia's war in Ukraine",
+   "Senate college athlete bill vote",
    "Senate college sports bill vote",
    "Serbia Prva Iskra plant explosions",
    "Supreme Court memo on Dobbs leak inquiry",
    "TV characters to the rescue",
+   "Temperatures plunge after record warmth",
    "Thunder Rosa at AEW Worlds End",
+   "Tim Scott on Cuba military action",
    "Timothée Chalamet urges AI guardrails on SNL",
+   "Trump disrupts cancer research funding",
    "UK PM proposes daily school PE",
    "Vance's \"three steps forward\" remark",
    "Vance's 1945 communism claim"
