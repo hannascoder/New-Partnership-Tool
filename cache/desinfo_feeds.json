@@ -3,13 +3,13 @@
 "name": "Patikrinta 15min",
 "site": "https://www.15min.lt/projektas/patikrinta-15min",
 "country": "LT",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "lt",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "20minutes.fr": {
 "name": "20 Minutes",
@@ -50,13 +50,13 @@
 "name": "AAP",
 "site": "https://aap.com.au/",
 "country": "AU",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
-"lang": "en",
-"status": "no_feed",
+"lang": "",
+"status": "blocked",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-03-21"
 },
 "agenciaocote.com": {
 "name": "Agencia Ocote",
@@ -73,25 +73,25 @@
 "name": "AkhbarMeter",
 "site": "https://akhbarmeter.org/",
 "country": "EG",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "aletheiafact.org": {
 "name": "AletheiaFact.org",
 "site": "https://aletheiafact.org/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "pt",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "almushahid.net": {
 "name": "المشاهد نت",
@@ -132,36 +132,37 @@
 "name": "Annir",
 "site": "https://annir.ly/",
 "country": "LY",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "ar",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "apa.at": {
 "name": "APA-factchecking",
 "site": "https://apa.at/service/faktencheck-2/",
 "country": "AT",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "de",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "arij.net": {
-"name": "\"إعلاميون من أجل صحافة استقصائية عربية (أريج)\"",
-"site": "https://arij.net/",
-"country": "",
-"checked": "2026-11-17",
-"origin": "google",
+"name": "ARIJ",
+"site": "https://www.arij.net",
+"country": "JO",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
 "feed": "",
 "lang": "ar",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "atonibai.net": {
 "name": "Paraluman News",
@@ -183,19 +184,19 @@
 "feed": "https://balobakicheck.com/feed/",
 "lang": "fr",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "bhasha.ptinews.com": {
 "name": "Press Trust of India - PTI",
 "site": "https://bhasha.ptinews.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "boliviaverifica.bo": {
 "name": "Bolivia Verifica",
@@ -206,7 +207,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -223,12 +224,13 @@
 "name": "Cazadores de Fake News",
 "site": "https://www.cazadoresdefakenews.info/",
 "country": "VE",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "es",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "checamos.afp.com": {
 "name": "AFP Checamos",
@@ -281,13 +283,13 @@
 "name": "DataCheckOrg",
 "site": "https://www.data-check.org",
 "country": "CM",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "en",
-"status": "no_feed",
+"lang": "",
+"status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "defacto-observatoire.fr": {
 "name": "defacto-observatoire.fr",
@@ -305,13 +307,13 @@
 "name": "Demagog.cz",
 "site": "http://demagog.cz",
 "country": "CZ",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "cs",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "demagog.org.pl": {
 "name": "Demagog Association",
@@ -328,13 +330,13 @@
 "name": "Demagog.sk",
 "site": "https://demagog.sk/",
 "country": "SK",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "digital.undp.org": {
 "name": "iVerify Zambia",
@@ -363,60 +365,61 @@
 "name": "Doble Check",
 "site": "https://doblecheck.cr",
 "country": "CR",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "es",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "dogrula.org": {
 "name": "Doğrula",
 "site": "https://www.dogrula.org/",
 "country": "TR",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "tr",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "dogrulukpayi.com": {
 "name": "Doğruluk Payı",
 "site": "http://www.dogrulukpayi.com",
 "country": "TR",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "tr",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "dpa-factchecking.com": {
 "name": "dpa-factchecking",
 "site": "http://dpa-factchecking.com",
 "country": "DE",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "dw.com": {
-"name": "DW News",
+"name": "DW.com",
 "site": "https://dw.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "e-farsas.com": {
 "name": "E-farsas",
@@ -430,27 +433,27 @@
 },
 "ecuadorchequea.com": {
 "name": "Ecuador Chequea",
-"site": "https://ecuadorchequea.com/",
-"country": "",
-"checked": "2026-11-17",
-"origin": "google",
-"feed": "",
-"lang": "es",
-"status": "no_feed",
-"fails": 0,
-"retry_after": "2026-12-17"
-},
-"efe.com": {
-"name": "EFE Verifica",
-"site": "https://www.efe.com/efe/espana/efeverifica/50001435",
-"country": "ES",
-"checked": "2026-11-18",
+"site": "http://www.ecuadorchequea.com/",
+"country": "EC",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "es",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
+},
+"efe.com": {
+"name": "EFE Verifica",
+"site": "https://www.efe.com/efe/espana/efeverifica/50001435",
+"country": "ES",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
+"feed": "",
+"lang": "es",
+"status": "no_feed",
+"fails": 0,
+"retry_after": "2027-01-20"
 },
 "elezafact.cd": {
 "name": "Eleza Fact",
@@ -489,13 +492,13 @@
 "name": "YouTurn",
 "site": "https://en.youturn.in/",
 "country": "IN",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "english.factcrescendo.com": {
 "name": "Fact Crescendo",
@@ -512,13 +515,13 @@
 "name": "Delfi Faktikontroll",
 "site": "https://epl.delfi.ee/faktikontrollid/",
 "country": "EE",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "et",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "espanol.leadstories.com": {
 "name": "Lead Stories",
@@ -564,55 +567,55 @@
 "feed": "https://www.fact-watch.org/feed/",
 "lang": "bn",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "facta.news": {
 "name": "Facta",
 "site": "https://facta.news/",
 "country": "IT",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "it",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "factcheck.kz": {
 "name": "Factcheck.kz",
 "site": "http://factcheck.kz",
 "country": "KZ",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "ru",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "factcheck.thecable.ng": {
 "name": "CableCheck",
 "site": "https://factcheck.thecable.ng/",
 "country": "NG",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "factcheck.vlaanderen": {
 "name": "factcheck.vlaanderen",
 "site": "https://factcheck.vlaanderen/",
 "country": "BE",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "en",
+"lang": "nl",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "factcheckafrica.net": {
 "name": "FactCheckAfrica",
@@ -657,7 +660,7 @@
 "feed": "https://factcheckcyprus.org/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "factchecker.gr": {
 "name": "Greece Fact Check",
@@ -697,13 +700,13 @@
 "name": "FactCheckNI",
 "site": "http://factcheckni.org",
 "country": "GB",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "factchequeado.com": {
 "name": "Factchequeado",
@@ -737,7 +740,7 @@
 "feed": "https://factico.org/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "factly.in": {
 "name": "FACTLY",
@@ -857,35 +860,37 @@
 "name": "Faktisk.no",
 "site": "https://www.faktisk.no",
 "country": "NO",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "nb",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "faktistfakt.com": {
 "name": "Fakt ist Fakt",
 "site": "https://www.faktistfakt.com",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "faktograf.hr": {
 "name": "Faktograf",
 "site": "http://faktograf.hr",
 "country": "HR",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "faktoje.al": {
 "name": "Faktoje.al",
@@ -937,13 +942,13 @@
 "name": "franceinfo",
 "site": "https://franceinfo.fr/",
 "country": "FR",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "fr",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "ghanafact.com": {
 "name": "Ghana Fact",
@@ -954,7 +959,7 @@
 "feed": "https://ghanafact.com/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "globes.co.il": {
 "name": "The Whistle",
@@ -976,31 +981,31 @@
 "feed": "https://greenefact.sapo.pt/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "grupoanimal.mx": {
 "name": "Animal Político",
 "site": "https://grupoanimal.mx/",
 "country": "MX",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "es",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "gwaramedia.com": {
 "name": "GWARA MEDIA",
 "site": "https://gwaramedia.com/",
 "country": "UA",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "uk",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "hindi.boomlive.in": {
 "name": "Boom Live",
@@ -1018,13 +1023,13 @@
 "name": "India Today",
 "site": "https://indiatoday.in/",
 "country": "IN",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "investigatebel.org": {
 "name": "Belarusian Investigative Center",
@@ -1058,7 +1063,7 @@
 "feed": "https://kallkritikbyran.se/feed/",
 "lang": "sv",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "kashif.ps": {
 "name": "Palestinian platform for Fact-checking and Media Literacy \"Kashif\"",
@@ -1069,31 +1074,31 @@
 "feed": "https://kashif.ps/feed/",
 "lang": "ar",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "knack.be": {
 "name": "Knack Magazine, Roularta Media Group",
 "site": "https://www.knack.be/nieuws/factchecker/",
 "country": "BE",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "",
 "status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "lakmusz.hu": {
 "name": "Lakmusz.hu - Magyar Jeti Zrt.",
 "site": "https://www.lakmusz.hu/",
 "country": "HU",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "hu",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "lapsha.media": {
 "name": "Лапша Медиа",
@@ -1111,25 +1116,25 @@
 "name": "Lighthousejournalism.com",
 "site": "https://www.lighthousejournalism.com",
 "country": "IN",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "litmus-factcheck.jp": {
 "name": "Litmus",
 "site": "https://litmus-factcheck.jp/",
 "country": "JP",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "ja",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "localvoicesliberia.com": {
 "name": "Local Voices Media Network",
@@ -1168,25 +1173,25 @@
 "name": "Maharat-news Fact-o-meter",
 "site": "http://maharat-news.com/",
 "country": "LB",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "malawi.i-verify.org": {
 "name": "iVerify Malawi",
 "site": "https://malawi.i-verify.org/",
 "country": "MW",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "iverify",
 "feed": "",
 "lang": "",
 "status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "medicaldialogues.in": {
 "name": "Medical Dialogues",
@@ -1216,13 +1221,13 @@
 "name": "Nest center for Journalism Innovation and Development NGO",
 "site": "http://www.mfcc.mn/",
 "country": "MN",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "",
+"lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "mimikama.org": {
 "name": "Mimikama",
@@ -1238,13 +1243,13 @@
 "name": "موقع مسبار",
 "site": "https://misbar.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "ar",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "myparaluman.ph": {
 "name": "Paraluman News",
@@ -1261,13 +1266,13 @@
 "name": "Myth Detector",
 "site": "https://mythdetector.com/",
 "country": "GE",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "ka",
+"lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "nepalfactcheck.org": {
 "name": "NepalFactCheck.org",
@@ -1296,13 +1301,13 @@
 "name": "Newschecker",
 "site": "http://www.newschecker.in",
 "country": "IN",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "newsmeter.in": {
 "name": "NewsMeter",
@@ -1318,15 +1323,15 @@
 },
 "newsmobile.in": {
 "name": "NewsMobile",
-"site": "https://newsmobile.in/",
+"site": "http://www.newsmobile.in/",
 "country": "IN",
-"checked": "2026-11-17",
-"origin": "google",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
 "feed": "",
 "lang": "",
-"status": "no_feed",
+"status": "blocked",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-03-21"
 },
 "noticias.uol.com.br": {
 "name": "UOL Notícias",
@@ -1384,19 +1389,19 @@
 "feed": "https://ostro.si/feed/",
 "lang": "sl",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "pagellapolitica.it": {
 "name": "Pagella Politica",
 "site": "https://pagellapolitica.it/",
 "country": "IT",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "it",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "periksafakta.afp.com": {
 "name": "Periksa Fakta",
@@ -1425,13 +1430,13 @@
 "name": "Piga Firimbi",
 "site": "https://pigafirimbi.africauncensored.net",
 "country": "KE",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "",
 "status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "poligrafo.sapo.pt": {
 "name": "Polígrafo",
@@ -1472,49 +1477,49 @@
 "name": "MediaWise",
 "site": "https://www.poynter.org/mediawise/",
 "country": "US",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "pravda.org.pl": {
 "name": "Pravda",
 "site": "https://www.pravda.org.pl",
 "country": "PL",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "",
 "status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "pressone.ph": {
 "name": "PressOne.PH",
 "site": "https://pressone.ph/",
 "country": "PH",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "prod-ss.aap.com.au": {
 "name": "AAP",
 "site": "https://prod-ss.aap.com.au/",
 "country": "AU",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
-"lang": "en",
-"status": "no_feed",
+"lang": "",
+"status": "blocked",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-03-21"
 },
 "profil.at": {
 "name": "faktiv",
@@ -1530,13 +1535,13 @@
 "name": "Projeto Comprova",
 "site": "https://projetocomprova.com.br/",
 "country": "BR",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
-"lang": "",
-"status": "error",
+"lang": "pt",
+"status": "not_factcheck_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-03-21"
 },
 "provereno.media": {
 "name": "Проверено.Медиа",
@@ -1554,25 +1559,25 @@
 "name": "PTI",
 "site": "https://ptinews.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "puma.taipei": {
 "name": "沈伯洋",
 "site": "https://puma.taipei/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "zh",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "rappler.com": {
 "name": "Rappler",
@@ -1601,13 +1606,13 @@
 "name": "Raskrinkavanje.me",
 "site": "https://www.raskrinkavanje.me/",
 "country": "ME",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "rebaltica.lv": {
 "name": "Re:Baltica",
@@ -1628,7 +1633,7 @@
 "feed": "https://rumorscanner.com/feed",
 "lang": "bn",
 "status": "ok",
-"fails": 6
+"fails": 7
 },
 "saristorynetwork.com": {
 "name": "Paraluman News",
@@ -1645,13 +1650,13 @@
 "name": "Sawab",
 "site": "https://www.sawablb.com",
 "country": "LB",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "ar",
-"status": "no_feed",
+"lang": "",
+"status": "error",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "science.feedback.org": {
 "name": "Science Feedback",
@@ -1666,16 +1671,16 @@
 "retry_after": "2027-02-15"
 },
 "sciencepresse.qc.ca": {
-"name": "Agence Science-Presse",
-"site": "https://sciencepresse.qc.ca/",
+"name": "Détecteur de rumeurs",
+"site": "http://www.sciencepresse.qc.ca",
 "country": "CA",
-"checked": "2026-11-17",
-"origin": "google",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
 "feed": "",
-"lang": "",
-"status": "error",
+"lang": "fr",
+"status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "shechecks.net": {
 "name": "Heya tatahaqaq",
@@ -1704,25 +1709,25 @@
 "name": "Soch Videos",
 "site": "https://www.sochfactcheck.com/",
 "country": "PK",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "spunt.mt": {
 "name": "Spunt.mt",
 "site": "https://spunt.mt/",
 "country": "MT",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "srilanka.factcrescendo.com": {
 "name": "Fact Crescendo Sri Lanka",
@@ -1762,25 +1767,25 @@
 "name": "Stopfals.md",
 "site": "https://stopfals.md/",
 "country": "MD",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "ro",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "t4p.co": {
-"name": "التقنية من اجل السلام",
-"site": "https://t4p.co/",
-"country": "CO",
-"checked": "2026-11-17",
-"origin": "google",
+"name": "Tech4Peace",
+"site": "http://t4p.co/",
+"country": "IQ",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
 "feed": "",
 "lang": "ar",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "telugupost.com": {
 "name": "Telugu Post",
@@ -1810,25 +1815,25 @@
 "name": "Thai PBS",
 "site": "https://thaipbs.or.th/",
 "country": "TH",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "th",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "thedispatch.com": {
 "name": "The Dispatch Fact Check",
 "site": "https://thedispatch.com/",
 "country": "US",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "thejournal.ie": {
 "name": "The Journal FactCheck",
@@ -1842,28 +1847,28 @@
 "fails": 0
 },
 "thelallantop.com": {
-"name": "The Lallantop",
-"site": "https://thelallantop.com/",
-"country": "",
-"checked": "2026-11-17",
-"origin": "google",
+"name": "TV Today Network Limited - The Lallantop",
+"site": "https://www.thelallantop.com/",
+"country": "IN",
+"checked": "2026-12-21",
+"origin": "partnerfinder",
 "feed": "",
 "lang": "hi",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "thequint.com": {
 "name": "The Quint",
 "site": "https://thequint.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "thip.media": {
 "name": "THIP Media",
@@ -1892,24 +1897,25 @@
 "name": "TruthOrFiction.com",
 "site": "http://www.truthorfiction.org",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "tsmliberia.com": {
 "name": "The Stage Media -Liberia",
 "site": "https://tsmliberia.com/",
 "country": "LR",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "univision.com": {
 "name": "El Detector / Univision Noticias",
@@ -1974,24 +1980,25 @@
 "name": "Verrit",
 "site": "https://verrit.com",
 "country": "US",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
+"origin": "wikidata",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "viralcheck.pt": {
 "name": "Viral Check",
 "site": "https://viralcheck.pt/",
 "country": "PT",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
-"lang": "pt",
+"lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "vishvasnews.com": {
 "name": "विश्वास न्यूज",
@@ -2019,13 +2026,13 @@
 "name": "Vox Ukraine",
 "site": "https://voxukraine.org/uk/voxcheck/",
 "country": "UA",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "uk",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 },
 "wojownicyklawiatury.pl": {
 "name": "Wojownicy Klawiatury",
@@ -2053,24 +2060,24 @@
 "name": "يوب يوب",
 "site": "https://yoopyup.com/",
 "country": "",
-"checked": "2026-11-17",
+"checked": "2026-12-21",
 "origin": "google",
 "feed": "",
 "lang": "ar",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-17"
+"retry_after": "2027-01-20"
 },
 "youturn.in": {
 "name": "Youturn",
 "site": "https://youturn.in/",
 "country": "IN",
-"checked": "2026-11-18",
+"checked": "2026-12-21",
 "origin": "partnerfinder",
 "feed": "",
 "lang": "en",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-18"
+"retry_after": "2027-01-20"
 }
 }

@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-20T10:41:13Z",
-  "records": 1372,
+  "fetched_at": "2026-12-21T12:57:32Z",
+  "records": 1265,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 235,
-      "requests": 2014,
+      "items": 211,
+      "requests": 2008,
       "errors": [],
       "max_age_days": 14
     },
@@ -65,8 +65,8 @@
         "url": "https://www.politifact.com/rss/factchecks/"
       },
       "FactCheck.org": {
-        "ok": true,
-        "items": 10,
+        "ok": false,
+        "error": "failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden)",
         "url": "https://www.factcheck.org/feed/"
       },
       "Snopes": {
@@ -95,8 +95,8 @@
         "url": "https://pesacheck.org/feed"
       },
       "Dubawa": {
-        "ok": true,
-        "items": 10,
+        "ok": false,
+        "error": "failed after 2 tries: https://dubawa.org/feed/ (<urlopen error timed out>)",
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -105,8 +105,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": false,
-        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
+        "ok": true,
+        "items": 20,
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -116,13 +116,13 @@
       },
       "Cekfakta / Mafindo": {
         "ok": false,
-        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 502: Bad Gateway)",
+        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden)",
         "url": "https://turnbackhoax.id/feed/"
       }
     },
     "discovered_feeds": {
-      "ok": 60,
-      "failed": 2,
+      "ok": 52,
+      "failed": 10,
       "known": 179
     }
   }

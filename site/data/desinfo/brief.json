@@ -1,45 +1,25 @@
 {
- "from": "2026-12-08",
- "to": "2026-12-14",
- "week": 1294,
- "prev_avg": 1188.0,
+ "from": "2026-12-15",
+ "to": "2026-12-21",
+ "week": 1183,
+ "prev_avg": 1415.2,
  "rising": [
   [
-   "International Criminal Court",
-   31,
-   4.992104103832729
-  ],
-  [
-   "Ceasefire",
+   "United Nations Security Council",
    7,
-   4.321122369446609
-  ],
-  [
-   "Diabetes",
-   6,
-   2.777864380358535
+   8.409804753820033
   ],
   [
    "Renewable energy",
-   9,
-   2.2222915042868276
-  ],
-  [
-   "Freedom of religion",
-   17,
-   2.1712043432687396
+   10,
+   2.184364871122087
   ]
  ],
  "gaps": [
   [
    "Misinformation",
-   22,
+   24,
    0
-  ],
-  [
-   "Fake news",
-   7,
-   1
   ]
  ],
  "warnings": []

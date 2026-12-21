@@ -8,44 +8,44 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1438
-- Ireland: 1149
-- India: 1059
-- United States of America: 1010
-- Czechia: 663
+- Spain: 1452
+- Ireland: 1185
+- India: 1065
+- United States of America: 1013
+- Czechia: 683
 - Brazil: 598
-- Bangladesh: 401
-- Israel: 366
+- Bangladesh: 405
+- Israel: 380
 - France: 334
-- Tunisia: 318
-- Austria: 318
+- Austria: 332
+- Tunisia: 328
 - Philippines: 240
-- Nigeria: 224
+- Nigeria: 226
 - United Kingdom of Great Britain and Northern Ireland: 207
-- Bolivia (Plurinational State of): 173
-- Ukraine: 163
-- Colombia: 161
-- Republic of Korea: 146
+- Bolivia (Plurinational State of): 175
+- Ukraine: 167
+- Colombia: 162
+- Republic of Korea: 147
 - Ecuador: 142
+- Serbia: 138
 - Australia: 138
-- Serbia: 137
+- Honduras: 124
 - Thailand: 123
 - Venezuela (Bolivarian Republic of): 121
 - Syrian Arab Republic: 121
-- Honduras: 117
 - Portugal: 109
+- Greece: 107
 - Mexico: 106
-- Greece: 104
 - Chile: 103
 - Albania: 92
-- North Macedonia: 88
-- Poland: 81
+- North Macedonia: 89
+- Poland: 84
 - Sri Lanka: 81
-- Türkiye: 74
+- Türkiye: 76
+- Japan: 66
 - Democratic Republic of the Congo: 66
-- Japan: 62
-- Guatemala: 56
-- Nepal: 55
+- Guatemala: 58
+- Nepal: 56
 - Malta: 45
 - State of Palestine: 44
 - Jordan: 43
