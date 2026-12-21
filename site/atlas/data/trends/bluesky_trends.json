@@ -6,122 +6,203 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-21T01:36:13+00:00",
+ "retrieved_at": "2026-12-21T13:29:31+00:00",
  "date": "2026-12-21",
  "trends": [
   {
-   "topic": "f49ae3ad5fdf",
-   "display_name": "X to hide engagement metrics",
+   "topic": "b17da9ee3499",
+   "display_name": "OpenAI halts experimental EIM1 model",
    "rank": 1,
-   "post_count": 444,
+   "post_count": 743,
    "category": "science-tech",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "8a81a393e8ea",
+   "display_name": "Ruin a movie with \"fart\"",
+   "rank": 2,
+   "post_count": 360,
+   "category": "entertainment",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "8cb8f9c0087d",
+   "display_name": "Lance Henriksen dies at 86",
+   "rank": 3,
+   "post_count": 1693,
+   "category": "entertainment",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "39080e997408",
+   "display_name": "Frankie Valli dies",
+   "rank": 4,
+   "post_count": 1436,
+   "category": "entertainment",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "50b07cd3ea75",
+   "display_name": "MAGA boycott of New York City",
+   "rank": 5,
+   "post_count": 524,
+   "category": "politics",
    "started": "2026-12-20",
    "new": true
   },
   {
-   "topic": "655f2654355e",
-   "display_name": "FDA approves bleach cancer trial",
-   "rank": 2,
-   "post_count": 1176,
-   "category": "science-tech",
-   "started": "2026-12-20",
+   "topic": "d0bc07fa4f1b",
+   "display_name": "Russia's war in Ukraine",
+   "rank": 6,
+   "post_count": 1943,
+   "category": "politics",
+   "started": "2026-12-19",
    "new": false
+  },
+  {
+   "topic": "ca26e81debf8",
+   "display_name": "JD Vance heckled at Turning Point",
+   "rank": 7,
+   "post_count": 3884,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": false
+  },
+  {
+   "topic": "d97df5adec52",
+   "display_name": "Avengers: Doomsday opening weekend",
+   "rank": 8,
+   "post_count": 11607,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "19e2f1de0dd3",
+   "display_name": "2026 year in review",
+   "rank": 9,
+   "post_count": 2343,
+   "category": "other",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "929bdb51ef06",
+   "display_name": "Burnham condemns briefings against King",
+   "rank": 10,
+   "post_count": 3950,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "f3c7664f34ac",
+   "display_name": "Possible US military action Cuba",
+   "rank": 11,
+   "post_count": 1462,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
   },
   {
    "topic": "e9132e700a53",
    "display_name": "Epstein files disclosure",
-   "rank": 3,
-   "post_count": 307,
+   "rank": 12,
+   "post_count": 547,
    "category": "politics",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
+   "topic": "f49ae3ad5fdf",
+   "display_name": "X to hide engagement metrics",
+   "rank": 13,
+   "post_count": 845,
+   "category": "science-tech",
    "started": "2026-12-20",
    "new": true
   },
   {
    "topic": "99abbd19ee05",
    "display_name": "Calls to impeach Trump",
-   "rank": 4,
-   "post_count": 1648,
+   "rank": 14,
+   "post_count": 1835,
    "category": "politics",
    "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "d97df5adec52",
-   "display_name": "Avengers: Doomsday opening weekend",
-   "rank": 5,
-   "post_count": 11153,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "ca26e81debf8",
-   "display_name": "JD Vance heckled at Turning Point",
-   "rank": 6,
-   "post_count": 3611,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "4ecb54387384",
-   "display_name": "Pangram AI detection in publishing",
-   "rank": 7,
-   "post_count": 235,
-   "category": "culture",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "f3c7664f34ac",
-   "display_name": "Possible US military action Cuba",
-   "rank": 8,
-   "post_count": 1352,
-   "category": "politics",
-   "started": "2026-12-17",
-   "new": true
-  },
-  {
-   "topic": "bb38da16a219",
-   "display_name": "Home Christmas tree decorating",
-   "rank": 9,
-   "post_count": 8460,
-   "category": "culture",
-   "started": "2026-12-03",
    "new": false
   },
   {
    "topic": "dfcf3616aff3",
    "display_name": "Hbomberguy releases \"Adobe Must Die\"",
-   "rank": 10,
-   "post_count": 1127,
+   "rank": 15,
+   "post_count": 1369,
    "category": "entertainment",
    "started": "2026-12-20",
    "new": false
   },
   {
-   "topic": "e4ae4cfae88d",
-   "display_name": "Trump's classified election interference report",
-   "rank": 11,
-   "post_count": 245,
-   "category": "politics",
-   "started": "2026-12-20",
+   "topic": "77b10d4babe7",
+   "display_name": "AI clone of indie racing game",
+   "rank": 16,
+   "post_count": 356,
+   "category": "science-tech",
+   "started": "2026-12-21",
    "new": true
+  },
+  {
+   "topic": "bb38da16a219",
+   "display_name": "Home Christmas tree decorating",
+   "rank": 17,
+   "post_count": 8700,
+   "category": "culture",
+   "started": "2026-12-03",
+   "new": false
+  },
+  {
+   "topic": "655f2654355e",
+   "display_name": "FDA approves bleach cancer trial",
+   "rank": 18,
+   "post_count": 1350,
+   "category": "science-tech",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "4aee82c7c862",
+   "display_name": "Storm causes Seattle-area power outages",
+   "rank": 19,
+   "post_count": 534,
+   "category": "other",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "c04f8250f9f4",
+   "display_name": "Vikings vs. Lions",
+   "rank": 20,
+   "post_count": 165,
+   "category": "sports",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "6d6ef12d751f",
+   "display_name": "Boreen daily trivia scores",
+   "rank": 21,
+   "post_count": 5646,
+   "category": "entertainment",
+   "started": "2026-11-24",
+   "new": false
   },
   {
    "topic": "2a605a68a46d",
    "display_name": "Netanyahu calls to topple Eisenkot",
-   "rank": 12,
-   "post_count": 2032,
-   "category": "politics",
-   "started": "2026-12-19",
-   "new": false
-  },
-  {
-   "topic": "d0bc07fa4f1b",
-   "display_name": "Russia's war in Ukraine",
-   "rank": 13,
-   "post_count": 1439,
+   "rank": 22,
+   "post_count": 2094,
    "category": "politics",
    "started": "2026-12-19",
    "new": false
@@ -129,109 +210,28 @@
   {
    "topic": "bb0c0f3fc91f",
    "display_name": "Senate defense bill vote",
-   "rank": 14,
-   "post_count": 195,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "38c1ccd5f604",
-   "display_name": "Senate vote on college athlete unions",
-   "rank": 15,
-   "post_count": 1037,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "8bfea972fa87",
-   "display_name": "Fernando Mendoza's touchdown run",
-   "rank": 16,
-   "post_count": 119,
-   "category": "sports",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "2fa45867e5d1",
-   "display_name": "DHS moves to deport Somali refugees",
-   "rank": 17,
-   "post_count": 2303,
-   "category": "politics",
-   "started": "2026-12-19",
-   "new": false
-  },
-  {
-   "topic": "19e2f1de0dd3",
-   "display_name": "2026 year in review",
-   "rank": 18,
-   "post_count": 1929,
-   "category": "other",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "1105fb9fea75",
-   "display_name": "Dune: Part Three hits theaters",
-   "rank": 19,
-   "post_count": 2135,
-   "category": "entertainment",
-   "started": "2026-12-17",
-   "new": false
-  },
-  {
-   "topic": "b9597ef1bc3f",
-   "display_name": "Pitt vs. Louisville volleyball final",
-   "rank": 20,
-   "post_count": 120,
-   "category": "sports",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "aef090f44b93",
-   "display_name": "Grand Theft Auto VI",
-   "rank": 21,
-   "post_count": 684,
-   "category": "entertainment",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "668fa4c26afa",
-   "display_name": "Massie won't apologize to Melania",
-   "rank": 22,
-   "post_count": 2957,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "71a9158e177c",
-   "display_name": "Grant cuts shrink cancer lab",
    "rank": 23,
-   "post_count": 280,
-   "category": "science-tech",
+   "post_count": 303,
+   "category": "politics",
    "started": "2026-12-20",
-   "new": false
+   "new": true
   },
   {
-   "topic": "df196540d768",
-   "display_name": "TV characters to the rescue",
+   "topic": "edead4ed18fd",
+   "display_name": "Melbourne rally to defend Treaty",
    "rank": 24,
-   "post_count": 2306,
-   "category": "entertainment",
-   "started": "2026-12-19",
-   "new": false
+   "post_count": 209,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": true
   },
   {
-   "topic": "65e96c0e9744",
-   "display_name": "Timothée Chalamet urges AI guardrails on SNL",
+   "topic": "bf6feb3b6c79",
+   "display_name": "Vance's 1945 communism claim",
    "rank": 25,
-   "post_count": 314,
-   "category": "entertainment",
-   "started": "2026-12-20",
+   "post_count": 1265,
+   "category": "politics",
+   "started": "2026-12-19",
    "new": false
   }
  ],
@@ -570,29 +570,41 @@
   ],
   "2026-12-21": [
    "2026 year in review",
+   "AI clone of indie racing game",
    "Avengers: Doomsday opening weekend",
+   "Boreen daily trivia scores",
+   "Burnham condemns briefings against King",
    "Calls to impeach Trump",
    "DHS moves to deport Somali refugees",
    "Dune: Part Three hits theaters",
    "Epstein files disclosure",
    "FDA approves bleach cancer trial",
    "Fernando Mendoza's touchdown run",
+   "Frankie Valli dies",
    "Grand Theft Auto VI",
    "Grant cuts shrink cancer lab",
    "Hbomberguy releases \"Adobe Must Die\"",
    "Home Christmas tree decorating",
    "JD Vance heckled at Turning Point",
+   "Lance Henriksen dies at 86",
+   "MAGA boycott of New York City",
    "Massie won't apologize to Melania",
+   "Melbourne rally to defend Treaty",
    "Netanyahu calls to topple Eisenkot",
+   "OpenAI halts experimental EIM1 model",
    "Pangram AI detection in publishing",
    "Pitt vs. Louisville volleyball final",
    "Possible US military action Cuba",
+   "Ruin a movie with \"fart\"",
    "Russia's war in Ukraine",
    "Senate defense bill vote",
    "Senate vote on college athlete unions",
+   "Storm causes Seattle-area power outages",
    "TV characters to the rescue",
    "Timothée Chalamet urges AI guardrails on SNL",
    "Trump's classified election interference report",
+   "Vance's 1945 communism claim",
+   "Vikings vs. Lions",
    "X to hide engagement metrics"
   ]
  }
