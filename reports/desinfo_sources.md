@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-21T12:57:32Z  |  items in the site data: 12721
+Fetched: 2026-12-22T12:19:24Z  |  items in the site data: 12939
 
 ## Google Fact Check Tools API
-- {'items': 211, 'requests': 2008, 'errors': [], 'max_age_days': 14}
+- {'items': 192, 'requests': 1742, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,27 +13,27 @@ Fetched: 2026-12-21T12:57:32Z  |  items in the site data: 12721
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
-| BOOM | yes | 2 |  |
+| Aos Fatos | yes | 20 |  |
+| BOOM | yes | 1 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
-| FactCheck.org | NO |  | failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden) |
+| FactCheck.org | yes | 10 |  |
 | Snopes | yes | 20 |  |
 | Lead Stories | yes | 15 |  |
 | Correctiv | yes | 1 |  |
 | Les Surligneurs / AFP Factuel | NO |  | failed after 2 tries: https://factuel.afp.com/rss.xml (HTTP Error 403: Forbidden) |
 | PesaCheck | NO |  | failed after 2 tries: https://pesacheck.org/feed (HTTP Error 403: Forbidden) |
-| Dubawa | NO |  | failed after 2 tries: https://dubawa.org/feed/ (<urlopen error timed out>) |
+| Dubawa | yes | 10 |  |
 | Fatabyyano | yes | 10 |  |
-| Colombiacheck | yes | 20 |  |
+| Colombiacheck | NO |  | failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden) |
 | Chequeado | yes | 50 |  |
-| Cekfakta / Mafindo | NO |  | failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden) |
+| Cekfakta / Mafindo | yes | 10 |  |
 
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-21T13:03:02Z | UN articles in the last 12 months: 3241
+Fetched: 2026-12-22T12:26:18Z | UN articles in the last 12 months: 3298
 
 | Source | Works | Items | Note |
 |---|---|---|---|
@@ -55,12 +55,12 @@ Fetched: 2026-12-21T13:03:02Z | UN articles in the last 12 months: 3241
 | UNHCR (en) | NO | 0 | failed after 2 tries: https://www.unhcr.org/rss/news.xml (HTTP Error 403: Forbidden) (searched on 2026-12-17, next search later) |
 | FAO (en) | NO | 0 | failed after 2 tries: https://www.fao.org/newsroom/rss-feed/en/ (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
 | WFP (en) | NO | 0 | failed after 2 tries: https://www.wfp.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
-| UNEP (en) | NO | 0 | failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 403: Forbidden) (searched on 2026-12-18, next search later) |
+| UNEP (en) | NO | 0 | failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
 | UNESCO (en) | NO | 0 | failed after 2 tries: https://www.unesco.org/en/rss.xml (Remote end closed connection without response) (searched on 2026-12-19, next search later) |
 | OHCHR (en) | yes | 10 |  |
 | UNDP (en) | NO | 0 | failed after 2 tries: https://www.undp.org/rss.xml (HTTP Error 403: Forbidden) (searched on 2026-12-20, next search later) |
-| UN Women (en) | yes | 50 |  |
-| IOM (en) | NO | 0 | failed after 2 tries: https://www.iom.int/rss (HTTP Error 404: Not Found) |
+| UN Women (en) | NO | 0 | failed after 2 tries: https://www.unwomen.org/rss (HTTP Error 403: Forbidden) |
+| IOM (en) | NO | 0 | failed after 2 tries: https://www.iom.int/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-21, next search later) |
 | UNFPA (en) | yes | 10 |  |
 | UN News: climate-change (en) | yes | 30 |  |
 | UN News: health (en) | yes | 30 |  |

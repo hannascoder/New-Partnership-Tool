@@ -184,7 +184,7 @@
 "feed": "https://balobakicheck.com/feed/",
 "lang": "fr",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "bhasha.ptinews.com": {
 "name": "Press Trust of India - PTI",
@@ -567,7 +567,7 @@
 "feed": "https://www.fact-watch.org/feed/",
 "lang": "bn",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "facta.news": {
 "name": "Facta",
@@ -660,7 +660,7 @@
 "feed": "https://factcheckcyprus.org/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "factchecker.gr": {
 "name": "Greece Fact Check",
@@ -740,7 +740,7 @@
 "feed": "https://factico.org/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "factly.in": {
 "name": "FACTLY",
@@ -959,7 +959,7 @@
 "feed": "https://ghanafact.com/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "globes.co.il": {
 "name": "The Whistle",
@@ -981,7 +981,7 @@
 "feed": "https://greenefact.sapo.pt/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "grupoanimal.mx": {
 "name": "Animal Político",
@@ -1063,7 +1063,7 @@
 "feed": "https://kallkritikbyran.se/feed/",
 "lang": "sv",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "kashif.ps": {
 "name": "Palestinian platform for Fact-checking and Media Literacy \"Kashif\"",
@@ -1074,7 +1074,7 @@
 "feed": "https://kashif.ps/feed/",
 "lang": "ar",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "knack.be": {
 "name": "Knack Magazine, Roularta Media Group",
@@ -1389,7 +1389,7 @@
 "feed": "https://ostro.si/feed/",
 "lang": "sl",
 "status": "ok",
-"fails": 1
+"fails": 0
 },
 "pagellapolitica.it": {
 "name": "Pagella Politica",
@@ -1633,7 +1633,7 @@
 "feed": "https://rumorscanner.com/feed",
 "lang": "bn",
 "status": "ok",
-"fails": 7
+"fails": 8
 },
 "saristorynetwork.com": {
 "name": "Paraluman News",

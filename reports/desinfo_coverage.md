@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **83 of 195**. Items without a country: 1104. Topics with items: 176 of 183.
+Countries with at least one fact-check: **83 of 195**. Items without a country: 1107. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,28 +8,28 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1452
-- Ireland: 1185
-- India: 1065
-- United States of America: 1013
-- Czechia: 683
-- Brazil: 598
-- Bangladesh: 405
-- Israel: 380
-- France: 334
-- Austria: 332
-- Tunisia: 328
+- Spain: 1491
+- Ireland: 1223
+- India: 1078
+- United States of America: 1027
+- Czechia: 703
+- Brazil: 601
+- Bangladesh: 412
+- Israel: 393
+- Tunisia: 338
+- France: 336
+- Austria: 336
 - Philippines: 240
-- Nigeria: 226
-- United Kingdom of Great Britain and Northern Ireland: 207
-- Bolivia (Plurinational State of): 175
-- Ukraine: 167
+- Nigeria: 236
+- United Kingdom of Great Britain and Northern Ireland: 210
+- Bolivia (Plurinational State of): 176
+- Ukraine: 170
 - Colombia: 162
-- Republic of Korea: 147
+- Republic of Korea: 148
 - Ecuador: 142
-- Serbia: 138
-- Australia: 138
-- Honduras: 124
+- Serbia: 140
+- Australia: 139
+- Honduras: 127
 - Thailand: 123
 - Venezuela (Bolivarian Republic of): 121
 - Syrian Arab Republic: 121
@@ -37,27 +37,27 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 - Greece: 107
 - Mexico: 106
 - Chile: 103
-- Albania: 92
-- North Macedonia: 89
-- Poland: 84
-- Sri Lanka: 81
-- Türkiye: 76
-- Japan: 66
-- Democratic Republic of the Congo: 66
-- Guatemala: 58
+- North Macedonia: 98
+- Albania: 97
+- Poland: 86
+- Sri Lanka: 82
+- Türkiye: 78
+- Japan: 68
+- Democratic Republic of the Congo: 67
+- Guatemala: 60
 - Nepal: 56
+- State of Palestine: 45
 - Malta: 45
-- State of Palestine: 44
 - Jordan: 43
 - Indonesia: 36
 - Latvia: 34
-- Argentina: 32
-- Slovenia: 31
+- Argentina: 33
+- Slovenia: 32
 - Ghana: 30
 - Togo: 27
 - Sweden: 26
 - Germany: 25
-- Cyprus: 21
+- Cyprus: 22
 - Peru: 20
 - Iran (Islamic Republic of): 15
 - Libya: 13
@@ -96,13 +96,13 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 | Region | Countries | With fact-checks by a fact-checker of the country | Named in fact-checks | No data at all |
 |---|---|---|---|---|
-| Africa | 54 | 15 | 33 | 21 |
+| Africa | 54 | 15 | 34 | 20 |
 | Americas | 35 | 18 | 25 | 10 |
 | Asia | 48 | 26 | 42 | 5 |
 | Europe | 44 | 19 | 37 | 7 |
 | Oceania | 14 | 5 | 7 | 7 |
 
-**Africa: countries with no data at all:** Angola, Botswana, Burundi, Cabo Verde, Central African Republic, Chad, Comoros, Djibouti, Equatorial Guinea, Eswatini, Gabon, Guinea-Bissau, Lesotho, Malawi, Mauritius, Namibia, Sao Tome and Principe, Seychelles, Sudan, United Republic of Tanzania, Zimbabwe
+**Africa: countries with no data at all:** Angola, Botswana, Cabo Verde, Central African Republic, Chad, Comoros, Djibouti, Equatorial Guinea, Eswatini, Gabon, Guinea-Bissau, Lesotho, Malawi, Mauritius, Namibia, Sao Tome and Principe, Seychelles, Sudan, United Republic of Tanzania, Zimbabwe
 
 **Americas: countries with no data at all:** Antigua and Barbuda, Belize, Dominica, Guyana, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Trinidad and Tobago
 
