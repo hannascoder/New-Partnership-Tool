@@ -6,122 +6,122 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-22T03:30:21+00:00",
+ "retrieved_at": "2026-12-22T12:57:15+00:00",
  "date": "2026-12-22",
  "trends": [
   {
-   "topic": "925f47362996",
-   "display_name": "YouTube blocks Verge AI video promotion",
-   "rank": 1,
-   "post_count": 530,
-   "category": "science-tech",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
    "topic": "00a0b9052a76",
    "display_name": "Kushner gives Europe Russia ultimatum",
-   "rank": 2,
-   "post_count": 746,
+   "rank": 1,
+   "post_count": 1585,
    "category": "politics",
    "started": "2026-12-21",
    "new": true
   },
   {
-   "topic": "c3889e3d012b",
-   "display_name": "Lauren Boebert resigns from Congress",
-   "rank": 3,
-   "post_count": 883,
-   "category": "politics",
+   "topic": "925f47362996",
+   "display_name": "YouTube blocks Verge AI video promotion",
+   "rank": 2,
+   "post_count": 767,
+   "category": "science-tech",
    "started": "2026-12-21",
    "new": false
   },
   {
    "topic": "58c4c8c65754",
    "display_name": "Trump humanitarian headquarters sale",
-   "rank": 4,
-   "post_count": 1583,
+   "rank": 3,
+   "post_count": 2831,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
   },
   {
-   "topic": "5578d429e564",
-   "display_name": "Nike ends Kevin Durant partnership",
-   "rank": 5,
-   "post_count": 324,
-   "category": "sports",
+   "topic": "218ea6ec52e9",
+   "display_name": "OpenAI and Anthropic sell early model access",
+   "rank": 4,
+   "post_count": 284,
+   "category": "science-tech",
    "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "e0098cb89146",
-   "display_name": "\"How churchy are you\" quiz",
-   "rank": 6,
-   "post_count": 1084,
-   "category": "culture",
-   "started": "2026-12-21",
-   "new": false
+   "new": true
   },
   {
    "topic": "0c78a4450b32",
    "display_name": "House AI chip export vote",
-   "rank": 7,
-   "post_count": 640,
+   "rank": 5,
+   "post_count": 877,
    "category": "politics",
    "started": "2026-12-20",
    "new": true
   },
   {
+   "topic": "8f9ceb9b74da",
+   "display_name": "Winter storms threaten holiday travel",
+   "rank": 6,
+   "post_count": 351,
+   "category": "other",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "5333a6d72ec4",
+   "display_name": "Best films of 2026 lists",
+   "rank": 7,
+   "post_count": 1703,
+   "category": "entertainment",
+   "started": "2026-12-19",
+   "new": false
+  },
+  {
    "topic": "4487d3c5d37e",
    "display_name": "Musk donates to Trump accounts",
    "rank": 8,
-   "post_count": 2577,
+   "post_count": 2801,
    "category": "business",
    "started": "2026-12-13",
    "new": false
   },
   {
-   "topic": "1411090ab5d9",
-   "display_name": "Pangram AI writing detector",
+   "topic": "1c696f315dd7",
+   "display_name": "Republicans eye Rubio for 2028",
    "rank": 9,
-   "post_count": 410,
-   "category": "science-tech",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "46f049eb128b",
-   "display_name": "Taika Waititi to direct Dungeon Crawler Carl movie",
-   "rank": 10,
-   "post_count": 819,
-   "category": "entertainment",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "b22c479bd0e1",
-   "display_name": "Trump plans stay-at-home parent pay",
-   "rank": 11,
-   "post_count": 969,
+   "post_count": 541,
    "category": "politics",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "d06cbcef5b4c",
-   "display_name": "US strike reported on vehicle in Iraq",
-   "rank": 12,
-   "post_count": 184,
-   "category": "politics",
-   "started": "2026-12-21",
+   "started": "2026-12-20",
    "new": true
   },
   {
-   "topic": "867fa5742f71",
-   "display_name": "Melania Trump demands Massie apology",
+   "topic": "70e0b852b1cd",
+   "display_name": "Boreen daily trivia game scores",
+   "rank": 10,
+   "post_count": 1638,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "4b73c7918fd0",
+   "display_name": "Kerch Bridge overnight attack",
+   "rank": 11,
+   "post_count": 1843,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
+  },
+  {
+   "topic": "de7c90bc8f12",
+   "display_name": "Burnham proposes Senate to replace Lords",
+   "rank": 12,
+   "post_count": 8078,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "c3889e3d012b",
+   "display_name": "Lauren Boebert resigns from Congress",
    "rank": 13,
-   "post_count": 243,
+   "post_count": 988,
    "category": "politics",
    "started": "2026-12-21",
    "new": false
@@ -130,7 +130,7 @@
    "topic": "2cfd42087f1d",
    "display_name": "OpenAI misalignment report on AI agents",
    "rank": 14,
-   "post_count": 2871,
+   "post_count": 2936,
    "category": "science-tech",
    "started": "2026-12-20",
    "new": false
@@ -139,100 +139,100 @@
    "topic": "982fdcf765dc",
    "display_name": "ICE detention and deaths",
    "rank": 15,
-   "post_count": 852,
+   "post_count": 952,
    "category": "politics",
    "started": "2026-12-20",
    "new": false
   },
   {
-   "topic": "f7e7a114addc",
-   "display_name": "FDA approves bleach cancer trial",
+   "topic": "fbdce6ecae0c",
+   "display_name": "Mike Vrabel's sideline anger at refs",
    "rank": 16,
-   "post_count": 1665,
-   "category": "science-tech",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "5eeeca1878b1",
-   "display_name": "Lance Henriksen dies",
-   "rank": 17,
-   "post_count": 2457,
-   "category": "entertainment",
+   "post_count": 175,
+   "category": "sports",
    "started": "2026-12-21",
    "new": true
-  },
-  {
-   "topic": "1a982283946d",
-   "display_name": "Calls for Epstein trials",
-   "rank": 18,
-   "post_count": 933,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "8f9ceb9b74da",
-   "display_name": "Winter storms threaten holiday travel",
-   "rank": 19,
-   "post_count": 278,
-   "category": "other",
-   "started": "2026-12-21",
-   "new": true
-  },
-  {
-   "topic": "0fbe39ac1ca0",
-   "display_name": "Frankie Valli dies at 92",
-   "rank": 20,
-   "post_count": 1867,
-   "category": "entertainment",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "5333a6d72ec4",
-   "display_name": "Best films of 2026 lists",
-   "rank": 21,
-   "post_count": 1503,
-   "category": "entertainment",
-   "started": "2026-12-19",
-   "new": false
   },
   {
    "topic": "6434cd461d97",
    "display_name": "US reportedly plans Cuba operation",
-   "rank": 22,
-   "post_count": 2433,
+   "rank": 17,
+   "post_count": 2517,
    "category": "politics",
    "started": "2026-12-16",
    "new": false
   },
   {
-   "topic": "f44d024da568",
-   "display_name": "Winter solstice at Newgrange",
-   "rank": 23,
-   "post_count": 1759,
-   "category": "culture",
-   "started": "2026-12-19",
+   "topic": "5578d429e564",
+   "display_name": "Nike ends Kevin Durant partnership",
+   "rank": 18,
+   "post_count": 366,
+   "category": "sports",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "b22c479bd0e1",
+   "display_name": "Trump plans stay-at-home parent pay",
+   "rank": 19,
+   "post_count": 1015,
+   "category": "politics",
+   "started": "2026-12-21",
    "new": false
   },
   {
    "topic": "2791bf8d5040",
    "display_name": "Trump blames Democrats on Iran",
-   "rank": 24,
-   "post_count": 351,
+   "rank": 20,
+   "post_count": 381,
    "category": "politics",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "867fa5742f71",
+   "display_name": "Melania Trump demands Massie apology",
+   "rank": 21,
+   "post_count": 282,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "1411090ab5d9",
+   "display_name": "Pangram AI writing detector",
+   "rank": 22,
+   "post_count": 471,
+   "category": "science-tech",
    "started": "2026-12-21",
    "new": false
   },
   {
    "topic": "fd7ab64029ca",
    "display_name": "Hegseth's religious culture war in military",
-   "rank": 25,
-   "post_count": 199,
+   "rank": 23,
+   "post_count": 231,
    "category": "politics",
    "started": "2026-12-21",
    "new": false
+  },
+  {
+   "topic": "d376751165c0",
+   "display_name": "Greenland feared US leader abduction",
+   "rank": 24,
+   "post_count": 197,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "d06cbcef5b4c",
+   "display_name": "US strike reported on vehicle in Iraq",
+   "rank": 25,
+   "post_count": 254,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": true
   }
  ],
  "history": {
@@ -608,20 +608,27 @@
   "2026-12-22": [
    "\"How churchy are you\" quiz",
    "Best films of 2026 lists",
+   "Boreen daily trivia game scores",
+   "Burnham proposes Senate to replace Lords",
    "Calls for Epstein trials",
    "FDA approves bleach cancer trial",
    "Frankie Valli dies at 92",
+   "Greenland feared US leader abduction",
    "Hegseth's religious culture war in military",
    "House AI chip export vote",
    "ICE detention and deaths",
+   "Kerch Bridge overnight attack",
    "Kushner gives Europe Russia ultimatum",
    "Lance Henriksen dies",
    "Lauren Boebert resigns from Congress",
    "Melania Trump demands Massie apology",
+   "Mike Vrabel's sideline anger at refs",
    "Musk donates to Trump accounts",
    "Nike ends Kevin Durant partnership",
+   "OpenAI and Anthropic sell early model access",
    "OpenAI misalignment report on AI agents",
    "Pangram AI writing detector",
+   "Republicans eye Rubio for 2028",
    "Taika Waititi to direct Dungeon Crawler Carl movie",
    "Trump blames Democrats on Iran",
    "Trump humanitarian headquarters sale",
