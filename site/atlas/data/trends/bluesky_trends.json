@@ -6,14 +6,59 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-22T18:10:21+00:00",
+ "retrieved_at": "2026-12-22T21:19:30+00:00",
  "date": "2026-12-22",
  "trends": [
   {
+   "topic": "b2a7456ca096",
+   "display_name": "Hegseth summoned over Iran war",
+   "rank": 1,
+   "post_count": 350,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "621c501f56a1",
+   "display_name": "SpaceX catches both Starship stages",
+   "rank": 2,
+   "post_count": 224,
+   "category": "science-tech",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "US reportedly plans Cuba operation",
+   "rank": 3,
+   "post_count": 2883,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Calls to impeach Trump",
+   "rank": 4,
+   "post_count": 273,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "b8871cd89e0d",
+   "display_name": "Trump attacks New York Times",
+   "rank": 5,
+   "post_count": 259,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
    "topic": "1411090ab5d9",
    "display_name": "Pangram's list of AI words",
-   "rank": 1,
-   "post_count": 1002,
+   "rank": 6,
+   "post_count": 1352,
    "category": "science-tech",
    "started": "2026-12-21",
    "new": true
@@ -21,62 +66,17 @@
   {
    "topic": "925f47362996",
    "display_name": "YouTube blocks Verge AI video promotion",
-   "rank": 2,
-   "post_count": 1081,
+   "rank": 7,
+   "post_count": 1281,
    "category": "science-tech",
    "started": "2026-12-21",
    "new": false
   },
   {
-   "topic": "00a0b9052a76",
-   "display_name": "Kushner gives Europe Russia ultimatum",
-   "rank": 3,
-   "post_count": 2314,
-   "category": "politics",
-   "started": "2026-12-21",
-   "new": true
-  },
-  {
-   "topic": "c6c23af2f258",
-   "display_name": "Non-religious holy pictures",
-   "rank": 4,
-   "post_count": 437,
-   "category": "culture",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "b2a7456ca096",
-   "display_name": "Hegseth summoned over Iran war",
-   "rank": 5,
-   "post_count": 120,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "58c4c8c65754",
-   "display_name": "Trump humanitarian headquarters sale",
-   "rank": 6,
-   "post_count": 4469,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "49dea0b44d96",
-   "display_name": "Chicago aldermen's budget cuts libraries",
-   "rank": 7,
-   "post_count": 134,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
    "topic": "8f9ceb9b74da",
    "display_name": "Winter storms threaten holiday travel",
    "rank": 8,
-   "post_count": 551,
+   "post_count": 727,
    "category": "other",
    "started": "2026-12-21",
    "new": true
@@ -85,7 +85,7 @@
    "topic": "5333a6d72ec4",
    "display_name": "Best films of 2026 lists",
    "rank": 9,
-   "post_count": 2187,
+   "post_count": 2529,
    "category": "entertainment",
    "started": "2026-12-19",
    "new": false
@@ -94,52 +94,61 @@
    "topic": "96f04c3d30eb",
    "display_name": "Zelda movie reveals new cast",
    "rank": 10,
-   "post_count": 4062,
+   "post_count": 5248,
    "category": "entertainment",
    "started": "2026-12-19",
    "new": true
   },
   {
-   "topic": "982fdcf765dc",
-   "display_name": "ICE detention and deaths",
+   "topic": "5bf8244a3488",
+   "display_name": "Chick-fil-A food truck at Dilley",
    "rank": 11,
-   "post_count": 1178,
+   "post_count": 298,
    "category": "politics",
-   "started": "2026-12-20",
-   "new": false
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "00a0b9052a76",
+   "display_name": "Kushner gives Europe Russia ultimatum",
+   "rank": 12,
+   "post_count": 2616,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "58c4c8c65754",
+   "display_name": "Trump eyes Red Cross headquarters",
+   "rank": 13,
+   "post_count": 5739,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": true
   },
   {
    "topic": "1a982283946d",
    "display_name": "Calls for Epstein trials",
-   "rank": 12,
-   "post_count": 1201,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "1c696f315dd7",
-   "display_name": "Republicans eye Rubio for 2028",
-   "rank": 13,
-   "post_count": 645,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
-  },
-  {
-   "topic": "2b67c99dab46",
-   "display_name": "Opposition to data centers",
    "rank": 14,
-   "post_count": 3782,
+   "post_count": 1306,
    "category": "politics",
-   "started": "2026-12-12",
+   "started": "2026-12-20",
    "new": true
   },
   {
-   "topic": "beba06504501",
-   "display_name": "Marco Rubio's State Department agenda",
+   "topic": "c6c23af2f258",
+   "display_name": "Non-religious holy pictures",
    "rank": 15,
-   "post_count": 263,
+   "post_count": 656,
+   "category": "culture",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "306653adfd37",
+   "display_name": "US measles cases surge under RFK Jr.",
+   "rank": 16,
+   "post_count": 220,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
@@ -147,92 +156,83 @@
   {
    "topic": "e7b0973a6b0b",
    "display_name": "Eisenkot and Israel's premiership",
-   "rank": 16,
-   "post_count": 234,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "c3889e3d012b",
-   "display_name": "Lauren Boebert resigns from Congress",
    "rank": 17,
-   "post_count": 1049,
+   "post_count": 267,
    "category": "politics",
-   "started": "2026-12-21",
-   "new": false
+   "started": "2026-12-22",
+   "new": true
   },
   {
-   "topic": "0e384e779c4a",
-   "display_name": "NYT deportation flight article",
+   "topic": "49dea0b44d96",
+   "display_name": "Chicago aldermen's budget cuts libraries",
    "rank": 18,
-   "post_count": 121,
+   "post_count": 221,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
   },
   {
-   "topic": "4011432af0ee",
-   "display_name": "Daily Mail's London Tube article",
+   "topic": "1c696f315dd7",
+   "display_name": "Republicans eye Rubio for 2028",
    "rank": 19,
-   "post_count": 196,
-   "category": "culture",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "4503e2f00ab5",
-   "display_name": "MrBeast and James Patterson book AI claims",
-   "rank": 20,
-   "post_count": 100,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "a799937a1a25",
-   "display_name": "Lauren Boebert joins Cameo",
-   "rank": 21,
-   "post_count": 232,
+   "post_count": 790,
    "category": "politics",
-   "started": "2026-12-21",
-   "new": true
-  },
-  {
-   "topic": "867fa5742f71",
-   "display_name": "Melania Trump demands Massie apology",
-   "rank": 22,
-   "post_count": 309,
-   "category": "politics",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "d06cbcef5b4c",
-   "display_name": "US strike reported on vehicle in Iraq",
-   "rank": 23,
-   "post_count": 330,
-   "category": "politics",
-   "started": "2026-12-21",
+   "started": "2026-12-20",
    "new": true
   },
   {
    "topic": "5578d429e564",
    "display_name": "Nike ends Kevin Durant partnership",
-   "rank": 24,
-   "post_count": 423,
+   "rank": 20,
+   "post_count": 475,
    "category": "sports",
    "started": "2026-12-21",
    "new": false
   },
   {
+   "topic": "982fdcf765dc",
+   "display_name": "ICE arrests of US citizens",
+   "rank": 21,
+   "post_count": 1258,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": true
+  },
+  {
    "topic": "2cfd42087f1d",
    "display_name": "OpenAI misalignment report on AI agents",
-   "rank": 25,
-   "post_count": 3004,
+   "rank": 22,
+   "post_count": 3025,
    "category": "science-tech",
    "started": "2026-12-20",
    "new": false
+  },
+  {
+   "topic": "f5528a849c76",
+   "display_name": "Realistic AI videos blur reality",
+   "rank": 23,
+   "post_count": 148,
+   "category": "science-tech",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "a7fb11746ba6",
+   "display_name": "Slotkin proposes Supreme Court term limits",
+   "rank": 24,
+   "post_count": 199,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": true
+  },
+  {
+   "topic": "4b73c7918fd0",
+   "display_name": "Kerch Bridge overnight attack",
+   "rank": 25,
+   "post_count": 1998,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": true
   }
  ],
  "history": {
@@ -611,7 +611,9 @@
    "Boreen daily trivia game scores",
    "Burnham proposes Senate to replace Lords",
    "Calls for Epstein trials",
+   "Calls to impeach Trump",
    "Chicago aldermen's budget cuts libraries",
+   "Chick-fil-A food truck at Dilley",
    "Daily Mail's London Tube article",
    "Eisenkot and Israel's premiership",
    "FDA approves bleach cancer trial",
@@ -620,6 +622,7 @@
    "Hegseth summoned over Iran war",
    "Hegseth's religious culture war in military",
    "House AI chip export vote",
+   "ICE arrests of US citizens",
    "ICE detention and deaths",
    "Kerch Bridge overnight attack",
    "Kushner gives Europe Russia ultimatum",
@@ -639,11 +642,17 @@
    "Opposition to data centers",
    "Pangram AI writing detector",
    "Pangram's list of AI words",
+   "Realistic AI videos blur reality",
    "Republicans eye Rubio for 2028",
+   "Slotkin proposes Supreme Court term limits",
+   "SpaceX catches both Starship stages",
    "Taika Waititi to direct Dungeon Crawler Carl movie",
+   "Trump attacks New York Times",
    "Trump blames Democrats on Iran",
+   "Trump eyes Red Cross headquarters",
    "Trump humanitarian headquarters sale",
    "Trump plans stay-at-home parent pay",
+   "US measles cases surge under RFK Jr.",
    "US reportedly plans Cuba operation",
    "US strike reported on vehicle in Iraq",
    "Winter solstice at Newgrange",
