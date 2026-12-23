@@ -6,32 +6,14 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-23T02:51:57+00:00",
+ "retrieved_at": "2026-12-23T12:38:37+00:00",
  "date": "2026-12-23",
  "trends": [
   {
-   "topic": "4ae9c49da01d",
-   "display_name": "Proudest accomplishments of the year",
-   "rank": 1,
-   "post_count": 623,
-   "category": "culture",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "2eb1f5a5f837",
-   "display_name": "Charlie the Unicorn's message to trans youth",
-   "rank": 2,
-   "post_count": 632,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
    "topic": "b6b9a0226712",
-   "display_name": "Clint Eastwood dies at 96",
-   "rank": 3,
-   "post_count": 3659,
+   "display_name": "Clint Eastwood's Play Misty for Me",
+   "rank": 1,
+   "post_count": 7643,
    "category": "entertainment",
    "started": "2026-12-23",
    "new": true
@@ -39,98 +21,170 @@
   {
    "topic": "577aeab175b1",
    "display_name": "Report traces Trump crypto wallets",
-   "rank": 4,
-   "post_count": 537,
+   "rank": 2,
+   "post_count": 956,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
   },
   {
-   "topic": "41817ee4541e",
-   "display_name": "Calls to impeach Trump",
-   "rank": 5,
-   "post_count": 481,
+   "topic": "00a0b9052a76",
+   "display_name": "Kushner gives Europe Russia ultimatum",
+   "rank": 3,
+   "post_count": 3074,
    "category": "politics",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "925f47362996",
-   "display_name": "YouTube blocks Verge AI video promotion",
-   "rank": 6,
-   "post_count": 1525,
-   "category": "science-tech",
    "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "83c40fc2375d",
-   "display_name": "Nvidia chips in Iranian drones",
-   "rank": 7,
-   "post_count": 335,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "e7b0973a6b0b",
-   "display_name": "Eisenkot and Israel's premiership",
-   "rank": 8,
-   "post_count": 532,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "96f04c3d30eb",
-   "display_name": "Uli Latukefu cast as Ganondorf",
-   "rank": 9,
-   "post_count": 6192,
-   "category": "entertainment",
-   "started": "2026-12-19",
-   "new": true
-  },
-  {
-   "topic": "5333a6d72ec4",
-   "display_name": "Best films of 2026 lists",
-   "rank": 10,
-   "post_count": 2819,
-   "category": "entertainment",
-   "started": "2026-12-19",
    "new": false
   },
   {
    "topic": "58c4c8c65754",
    "display_name": "Trump announces Red Cross sale",
-   "rank": 11,
-   "post_count": 7236,
+   "rank": 4,
+   "post_count": 7941,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
   },
   {
-   "topic": "8542004b8c27",
-   "display_name": "DHS orders Somali refugees to self-deport",
-   "rank": 12,
-   "post_count": 119,
-   "category": "politics",
+   "topic": "c6c23af2f258",
+   "display_name": "Non-religious holy pictures",
+   "rank": 5,
+   "post_count": 1211,
+   "category": "culture",
    "started": "2026-12-22",
-   "new": true
+   "new": false
+  },
+  {
+   "topic": "4b73c7918fd0",
+   "display_name": "Kerch Bridge overnight attack",
+   "rank": 6,
+   "post_count": 2294,
+   "category": "politics",
+   "started": "2026-12-17",
+   "new": false
+  },
+  {
+   "topic": "5333a6d72ec4",
+   "display_name": "Best films of 2026 lists",
+   "rank": 7,
+   "post_count": 3100,
+   "category": "entertainment",
+   "started": "2026-12-19",
+   "new": false
   },
   {
    "topic": "4487d3c5d37e",
    "display_name": "Musk donates to Trump accounts",
-   "rank": 13,
-   "post_count": 3179,
+   "rank": 8,
+   "post_count": 3257,
    "category": "business",
    "started": "2026-12-13",
    "new": false
   },
   {
+   "topic": "c6ea6a228b0a",
+   "display_name": "Tornado warnings in Oklahoma",
+   "rank": 9,
+   "post_count": 709,
+   "category": "other",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "4ae9c49da01d",
+   "display_name": "Proudest accomplishments of the year",
+   "rank": 10,
+   "post_count": 783,
+   "category": "culture",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "444dd277f243",
+   "display_name": "House AI chip export vote",
+   "rank": 11,
+   "post_count": 2110,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": false
+  },
+  {
+   "topic": "de7c90bc8f12",
+   "display_name": "Burnham proposes Senate to replace Lords",
+   "rank": 12,
+   "post_count": 8340,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "70e0b852b1cd",
+   "display_name": "Boreen daily trivia game scores",
+   "rank": 13,
+   "post_count": 1882,
+   "category": "entertainment",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "925f47362996",
+   "display_name": "YouTube blocks Verge AI video promotion",
+   "rank": 14,
+   "post_count": 1721,
+   "category": "science-tech",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Calls to impeach Trump",
+   "rank": 15,
+   "post_count": 622,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "2eb1f5a5f837",
+   "display_name": "Charlie the Unicorn's message to trans youth",
+   "rank": 16,
+   "post_count": 767,
+   "category": "entertainment",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "441995c54b9b",
+   "display_name": "Team Cherry reveals Silksong Steelslayer",
+   "rank": 17,
+   "post_count": 165,
+   "category": "entertainment",
+   "started": "2026-12-23",
+   "new": true
+  },
+  {
+   "topic": "96f04c3d30eb",
+   "display_name": "Legend of Zelda movie trailer",
+   "rank": 18,
+   "post_count": 6337,
+   "category": "entertainment",
+   "started": "2026-12-19",
+   "new": true
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "US reportedly plans Cuba operation",
+   "rank": 19,
+   "post_count": 3283,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
    "topic": "43d8394cf549",
    "display_name": "Lewandowski DHS badge video",
-   "rank": 14,
-   "post_count": 275,
+   "rank": 20,
+   "post_count": 311,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
@@ -138,8 +192,8 @@
   {
    "topic": "b2a7456ca096",
    "display_name": "Hegseth summoned over Iran war",
-   "rank": 15,
-   "post_count": 505,
+   "rank": 21,
+   "post_count": 551,
    "category": "politics",
    "started": "2026-12-22",
    "new": false
@@ -147,91 +201,37 @@
   {
    "topic": "5bf8244a3488",
    "display_name": "Chick-fil-A food truck at Dilley",
-   "rank": 16,
-   "post_count": 500,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "00a0b9052a76",
-   "display_name": "Kushner gives Europe Russia ultimatum",
-   "rank": 17,
-   "post_count": 2830,
-   "category": "politics",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "c6ea6a228b0a",
-   "display_name": "Tornado warnings in Oklahoma",
-   "rank": 18,
-   "post_count": 277,
-   "category": "other",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "c6c23af2f258",
-   "display_name": "Non-religious holy pictures",
-   "rank": 19,
-   "post_count": 887,
-   "category": "culture",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "1411090ab5d9",
-   "display_name": "Pangram's list of AI words",
-   "rank": 20,
-   "post_count": 1495,
-   "category": "science-tech",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "1a982283946d",
-   "display_name": "Calls for Epstein trials",
-   "rank": 21,
-   "post_count": 1483,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "982fdcf765dc",
-   "display_name": "ICE arrests of US citizens",
    "rank": 22,
-   "post_count": 1441,
+   "post_count": 561,
    "category": "politics",
-   "started": "2026-12-20",
+   "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "b4c670bb5b0d",
-   "display_name": "NBA Las Vegas expansion vote",
+   "topic": "83c40fc2375d",
+   "display_name": "Nvidia chips in Iranian drones",
    "rank": 23,
-   "post_count": 192,
-   "category": "sports",
+   "post_count": 414,
+   "category": "politics",
    "started": "2026-12-22",
    "new": true
   },
   {
-   "topic": "6434cd461d97",
-   "display_name": "US reportedly plans Cuba operation",
+   "topic": "e7b0973a6b0b",
+   "display_name": "Eisenkot and Israel's premiership",
    "rank": 24,
-   "post_count": 3166,
+   "post_count": 687,
    "category": "politics",
-   "started": "2026-12-16",
+   "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "2b67c99dab46",
-   "display_name": "Opposition to data centers",
+   "topic": "b22c479bd0e1",
+   "display_name": "Trump plans stay-at-home parent pay",
    "rank": 25,
-   "post_count": 3938,
+   "post_count": 1125,
    "category": "politics",
-   "started": "2026-12-12",
+   "started": "2026-12-21",
    "new": false
   }
  ],
@@ -585,16 +585,22 @@
   ],
   "2026-12-23": [
    "Best films of 2026 lists",
+   "Boreen daily trivia game scores",
+   "Burnham proposes Senate to replace Lords",
    "Calls for Epstein trials",
    "Calls to impeach Trump",
    "Charlie the Unicorn's message to trans youth",
    "Chick-fil-A food truck at Dilley",
    "Clint Eastwood dies at 96",
+   "Clint Eastwood's Play Misty for Me",
    "DHS orders Somali refugees to self-deport",
    "Eisenkot and Israel's premiership",
    "Hegseth summoned over Iran war",
+   "House AI chip export vote",
    "ICE arrests of US citizens",
+   "Kerch Bridge overnight attack",
    "Kushner gives Europe Russia ultimatum",
+   "Legend of Zelda movie trailer",
    "Lewandowski DHS badge video",
    "Musk donates to Trump accounts",
    "NBA Las Vegas expansion vote",
@@ -604,8 +610,10 @@
    "Pangram's list of AI words",
    "Proudest accomplishments of the year",
    "Report traces Trump crypto wallets",
+   "Team Cherry reveals Silksong Steelslayer",
    "Tornado warnings in Oklahoma",
    "Trump announces Red Cross sale",
+   "Trump plans stay-at-home parent pay",
    "US reportedly plans Cuba operation",
    "Uli Latukefu cast as Ganondorf",
    "YouTube blocks Verge AI video promotion"
