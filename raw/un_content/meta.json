@@ -1,7 +1,7 @@
 {
   "source": "un_content",
-  "fetched_at": "2026-12-22T12:26:18Z",
-  "records": 1873,
+  "fetched_at": "2026-12-23T12:13:43Z",
+  "records": 1790,
   "status": {
     "UN News (en)": {
       "ok": true,
@@ -70,10 +70,10 @@
       "error": ""
     },
     "WHO (en)": {
-      "ok": true,
-      "items": 83,
+      "ok": false,
+      "items": 0,
       "url": "https://www.who.int/rss-feeds/news-english.xml",
-      "error": ""
+      "error": "not well-formed (invalid token): line 3, column 347 (searched on 2026-12-04, next search later)"
     },
     "WHO (es)": {
       "ok": true,
@@ -121,7 +121,7 @@
       "ok": false,
       "items": 0,
       "url": "https://www.unesco.org/en/rss.xml",
-      "error": "failed after 2 tries: https://www.unesco.org/en/rss.xml (Remote end closed connection without response) (searched on 2026-12-19, next search later)"
+      "error": "failed after 2 tries: https://www.unesco.org/en/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-19, next search later)"
     },
     "OHCHR (en)": {
       "ok": true,
@@ -139,7 +139,7 @@
       "ok": false,
       "items": 0,
       "url": "https://www.unwomen.org/en/rss-feeds/news",
-      "error": "failed after 2 tries: https://www.unwomen.org/rss (HTTP Error 403: Forbidden)"
+      "error": "failed after 2 tries: https://www.unwomen.org/en/rss-feeds/news (HTTP Error 403: Forbidden) (searched on 2026-12-22, next search later)"
     },
     "IOM (en)": {
       "ok": false,

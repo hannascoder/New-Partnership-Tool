@@ -1,59 +1,59 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **83 of 195**. Items without a country: 1107. Topics with items: 176 of 183.
+Countries with at least one fact-check: **84 of 195**. Items without a country: 1112. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
-Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, Comoros, Congo, Croatia, Cuba, Côte d'Ivoire, Democratic People's Republic of Korea, Denmark, Djibouti, Dominica, Equatorial Guinea, Eritrea, Estonia, Eswatini, Finland, Gabon, Georgia, Grenada, Guinea, Guinea-Bissau, Guyana, Haiti, Holy See, Hungary, Iceland, Italy, Jamaica, Kazakhstan, Kiribati, Kyrgyzstan, Lao People's Democratic Republic, Lesotho, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Maldives, Mali, Marshall Islands, Mauritania, Mauritius, Micronesia (Federated States of), Monaco, Mongolia, Montenegro, Morocco, Mozambique, Namibia, Nauru, Netherlands (Kingdom of the), Nicaragua, Niger, Norway, Palau, Paraguay, Qatar, Republic of Moldova, Romania, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Singapore, Slovakia, Somalia, South Sudan, Sudan, Suriname, Switzerland, Tajikistan, Timor-Leste, Tonga, Trinidad and Tobago, Turkmenistan, Tuvalu, United Arab Emirates, United Republic of Tanzania, Uzbekistan, Vanuatu, Yemen, Zimbabwe
+Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas, Bahrain, Barbados, Belarus, Belgium, Belize, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, Comoros, Congo, Croatia, Cuba, Côte d'Ivoire, Democratic People's Republic of Korea, Denmark, Djibouti, Dominica, Equatorial Guinea, Eritrea, Estonia, Eswatini, Finland, Gabon, Georgia, Grenada, Guinea, Guinea-Bissau, Guyana, Haiti, Holy See, Hungary, Iceland, Italy, Jamaica, Kazakhstan, Kiribati, Kyrgyzstan, Lao People's Democratic Republic, Lesotho, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Maldives, Mali, Marshall Islands, Mauritania, Mauritius, Micronesia (Federated States of), Monaco, Mongolia, Montenegro, Morocco, Mozambique, Namibia, Nauru, Netherlands (Kingdom of the), Nicaragua, Niger, Norway, Palau, Qatar, Republic of Moldova, Romania, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Senegal, Seychelles, Sierra Leone, Singapore, Slovakia, Somalia, South Sudan, Sudan, Suriname, Switzerland, Tajikistan, Timor-Leste, Tonga, Trinidad and Tobago, Turkmenistan, Tuvalu, United Arab Emirates, United Republic of Tanzania, Uzbekistan, Vanuatu, Yemen, Zimbabwe
 
 ## Items per country
 
-- Spain: 1491
-- Ireland: 1223
-- India: 1078
-- United States of America: 1027
-- Czechia: 703
-- Brazil: 601
+- Spain: 1511
+- Ireland: 1262
+- India: 1084
+- United States of America: 1043
+- Czechia: 723
+- Brazil: 603
 - Bangladesh: 412
-- Israel: 393
-- Tunisia: 338
-- France: 336
-- Austria: 336
+- Israel: 405
+- Tunisia: 348
+- Austria: 345
+- France: 339
+- Nigeria: 240
 - Philippines: 240
-- Nigeria: 236
-- United Kingdom of Great Britain and Northern Ireland: 210
+- United Kingdom of Great Britain and Northern Ireland: 213
 - Bolivia (Plurinational State of): 176
-- Ukraine: 170
+- Ukraine: 173
 - Colombia: 162
-- Republic of Korea: 148
+- Republic of Korea: 149
+- Serbia: 144
 - Ecuador: 142
-- Serbia: 140
-- Australia: 139
-- Honduras: 127
+- Australia: 141
+- Honduras: 132
 - Thailand: 123
 - Venezuela (Bolivarian Republic of): 121
-- Syrian Arab Republic: 121
+- Syrian Arab Republic: 120
 - Portugal: 109
-- Greece: 107
-- Mexico: 106
+- Greece: 108
+- Mexico: 104
 - Chile: 103
-- North Macedonia: 98
-- Albania: 97
-- Poland: 86
+- Albania: 101
+- North Macedonia: 100
+- Poland: 90
 - Sri Lanka: 82
-- Türkiye: 78
-- Japan: 68
-- Democratic Republic of the Congo: 67
-- Guatemala: 60
+- Türkiye: 81
+- Japan: 69
+- Democratic Republic of the Congo: 68
+- Guatemala: 61
 - Nepal: 56
-- State of Palestine: 45
+- State of Palestine: 46
 - Malta: 45
 - Jordan: 43
 - Indonesia: 36
 - Latvia: 34
+- Slovenia: 33
 - Argentina: 33
-- Slovenia: 32
-- Ghana: 30
+- Ghana: 31
 - Togo: 27
 - Sweden: 26
 - Germany: 25
@@ -72,6 +72,7 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 - Costa Rica: 3
 - Russian Federation: 2
 - Uganda: 2
+- Paraguay: 1
 - Papua New Guinea: 1
 - Gambia: 1
 - Dominican Republic: 1
@@ -97,7 +98,7 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 | Region | Countries | With fact-checks by a fact-checker of the country | Named in fact-checks | No data at all |
 |---|---|---|---|---|
 | Africa | 54 | 15 | 34 | 20 |
-| Americas | 35 | 18 | 25 | 10 |
+| Americas | 35 | 19 | 25 | 10 |
 | Asia | 48 | 26 | 42 | 5 |
 | Europe | 44 | 19 | 37 | 7 |
 | Oceania | 14 | 5 | 7 | 7 |
