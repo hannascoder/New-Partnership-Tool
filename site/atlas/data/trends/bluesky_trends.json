@@ -6,221 +6,176 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-23T21:10:52+00:00",
- "date": "2026-12-23",
+ "retrieved_at": "2026-12-24T02:56:12+00:00",
+ "date": "2026-12-24",
  "trends": [
+  {
+   "topic": "368373a82060",
+   "display_name": "Ancient demon head at Heathrow",
+   "rank": 1,
+   "post_count": 239,
+   "category": "other",
+   "started": "2026-12-23",
+   "new": true
+  },
+  {
+   "topic": "7052e637005d",
+   "display_name": "Grumpiest comics opinions",
+   "rank": 2,
+   "post_count": 265,
+   "category": "culture",
+   "started": "2026-12-23",
+   "new": true
+  },
   {
    "topic": "d58ebc0cf018",
    "display_name": "Hegseth leads troops in Christian prayer",
-   "rank": 1,
-   "post_count": 337,
-   "category": "politics",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "c41b5b47a455",
-   "display_name": "SpaceX restricted Starlink in Ukraine",
-   "rank": 2,
-   "post_count": 353,
-   "category": "politics",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "306653adfd37",
-   "display_name": "CDC unveils measles elimination plan",
    "rank": 3,
-   "post_count": 451,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "b6b9a0226712",
-   "display_name": "Trump's Clint Eastwood tribute",
-   "rank": 4,
-   "post_count": 9828,
+   "post_count": 768,
    "category": "politics",
    "started": "2026-12-23",
-   "new": true
+   "new": false
   },
   {
    "topic": "f5528a849c76",
    "display_name": "Realistic AI videos blur reality",
-   "rank": 5,
-   "post_count": 566,
+   "rank": 4,
+   "post_count": 977,
    "category": "science-tech",
    "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "c1737bbacc1a",
-   "display_name": "Russo brothers on Avengers: Doomsday",
-   "rank": 6,
-   "post_count": 1999,
-   "category": "entertainment",
+   "topic": "c41b5b47a455",
+   "display_name": "SpaceX restricted Starlink in Ukraine",
+   "rank": 5,
+   "post_count": 891,
+   "category": "politics",
    "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "c6ea6a228b0a",
-   "display_name": "Tornado warnings in Oklahoma",
-   "rank": 7,
-   "post_count": 1037,
-   "category": "other",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "c6c23af2f258",
-   "display_name": "Non-religious holy pictures",
-   "rank": 8,
-   "post_count": 1728,
-   "category": "culture",
-   "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "f658fb64abfd",
-   "display_name": "MLB claims losses in letter to Congress",
-   "rank": 9,
-   "post_count": 125,
-   "category": "sports",
+   "topic": "b6b9a0226712",
+   "display_name": "Clint Eastwood dies at 96",
+   "rank": 6,
+   "post_count": 10659,
+   "category": "entertainment",
    "started": "2026-12-23",
-   "new": true
+   "new": false
   },
   {
    "topic": "9a1347db0acf",
    "display_name": "Joke \"Pan\" tool announcements",
-   "rank": 10,
-   "post_count": 141,
+   "rank": 7,
+   "post_count": 681,
    "category": "culture",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "577aeab175b1",
+   "display_name": "Investigation into Trump's crypto funds",
+   "rank": 8,
+   "post_count": 2140,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "58c4c8c65754",
+   "display_name": "Trump doubts Red Cross sale",
+   "rank": 9,
+   "post_count": 9430,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "f658fb64abfd",
+   "display_name": "MLB claims losses in letter to Congress",
+   "rank": 10,
+   "post_count": 260,
+   "category": "sports",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "982fdcf765dc",
+   "display_name": "ICE arrests of US citizens",
+   "rank": 11,
+   "post_count": 2373,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "US weighs strikes on Cuba",
+   "rank": 12,
+   "post_count": 3730,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "4cc4ac08ccb6",
+   "display_name": "Farm bill and SNAP cuts",
+   "rank": 13,
+   "post_count": 423,
+   "category": "politics",
    "started": "2026-12-23",
    "new": true
   },
   {
    "topic": "41817ee4541e",
    "display_name": "Calls to impeach Trump",
-   "rank": 11,
-   "post_count": 916,
+   "rank": 14,
+   "post_count": 1070,
    "category": "politics",
    "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "577aeab175b1",
-   "display_name": "Investigation into Trump's crypto funds",
-   "rank": 12,
-   "post_count": 1770,
+   "topic": "c1737bbacc1a",
+   "display_name": "Russo brothers on Avengers: Doomsday",
+   "rank": 15,
+   "post_count": 2676,
+   "category": "entertainment",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "cad54c31a4be",
+   "display_name": "Schumer on Trump SCOTUS picks",
+   "rank": 16,
+   "post_count": 116,
    "category": "politics",
+   "started": "2026-12-23",
+   "new": true
+  },
+  {
+   "topic": "c6c23af2f258",
+   "display_name": "Non-religious holy pictures",
+   "rank": 17,
+   "post_count": 1863,
+   "category": "culture",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "c6ea6a228b0a",
+   "display_name": "Tornado warnings in south Georgia",
+   "rank": 18,
+   "post_count": 1116,
+   "category": "other",
    "started": "2026-12-22",
    "new": true
   },
   {
    "topic": "8542004b8c27",
-   "display_name": "DHS orders Somali refugees to self-deport",
-   "rank": 13,
-   "post_count": 608,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "982fdcf765dc",
-   "display_name": "ICE arrests of US citizens",
-   "rank": 14,
-   "post_count": 2170,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "58c4c8c65754",
-   "display_name": "Trump announces Red Cross sale",
-   "rank": 15,
-   "post_count": 9153,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": true
-  },
-  {
-   "topic": "4487d3c5d37e",
-   "display_name": "Musk donates to Trump accounts",
-   "rank": 16,
-   "post_count": 3619,
-   "category": "business",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "444dd277f243",
-   "display_name": "Trump's late-night text on chip bill",
-   "rank": 17,
-   "post_count": 2461,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "b2a7456ca096",
-   "display_name": "Hegseth summoned over Iran war",
-   "rank": 18,
-   "post_count": 695,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "00a0b9052a76",
-   "display_name": "Kushner gives Europe Russia ultimatum",
+   "display_name": "Somali refugee removal court case",
    "rank": 19,
-   "post_count": 3440,
-   "category": "politics",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "ccc5fc0cd6c7",
-   "display_name": "Werwulf reviews arrive",
-   "rank": 20,
-   "post_count": 217,
-   "category": "entertainment",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "0b1809a3cdd5",
-   "display_name": "Horror Writers Chat animal prompt",
-   "rank": 21,
-   "post_count": 106,
-   "category": "culture",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "9f216ead8fc3",
-   "display_name": "Trump says Israel no longer needs aid",
-   "rank": 22,
-   "post_count": 461,
-   "category": "politics",
-   "started": "2026-12-21",
-   "new": true
-  },
-  {
-   "topic": "3b9893bd38e2",
-   "display_name": "Festivus",
-   "rank": 23,
-   "post_count": 185,
-   "category": "culture",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "83c40fc2375d",
-   "display_name": "Nvidia chips in Iranian drones",
-   "rank": 24,
-   "post_count": 489,
+   "post_count": 827,
    "category": "politics",
    "started": "2026-12-22",
    "new": true
@@ -228,72 +183,59 @@
   {
    "topic": "8f9ceb9b74da",
    "display_name": "Christmas storm disrupts holiday travel",
-   "rank": 25,
-   "post_count": 1127,
+   "rank": 20,
+   "post_count": 1303,
    "category": "other",
    "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "ed3d3242e6db",
+   "display_name": "Holiday baking",
+   "rank": 21,
+   "post_count": 132,
+   "category": "culture",
+   "started": "2026-12-23",
    "new": true
+  },
+  {
+   "topic": "9f216ead8fc3",
+   "display_name": "Eisenkot and Israel's premiership",
+   "rank": 22,
+   "post_count": 1318,
+   "category": "politics",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "68290b9f975f",
+   "display_name": "Christmas Eve cold supermoon",
+   "rank": 23,
+   "post_count": 214,
+   "category": "science-tech",
+   "started": "2026-12-23",
+   "new": true
+  },
+  {
+   "topic": "3b9893bd38e2",
+   "display_name": "Festivus",
+   "rank": 24,
+   "post_count": 242,
+   "category": "culture",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "444dd277f243",
+   "display_name": "Trump's late-night text on chip bill",
+   "rank": 25,
+   "post_count": 2565,
+   "category": "politics",
+   "started": "2026-12-18",
+   "new": false
   }
  ],
  "history": {
-  "2026-12-17": [
-   "\"Internet Friends\" webcomic",
-   "Amazon opposes Mamdani delivery bill",
-   "Anna's Archive announces likely shutdown",
-   "Arrest warrant for Border Patrol agent",
-   "Avengers: Doomsday anticipation",
-   "Bluesky launches post editing beta",
-   "Booker, Padilla urge ICE training",
-   "Boreen daily trivia scores",
-   "Burnham unveils 10-year plan",
-   "Burnham's House of Lords plan",
-   "Burnham's council housing plan",
-   "Calls for Medicare for All",
-   "Chinese car ban Senate vote",
-   "Data center ballot measures",
-   "EU TikTok addictive design case",
-   "Early internet communities",
-   "Epstein files release",
-   "Falcom announces two Trails remakes",
-   "Favorite opening credits sequences",
-   "Five Republicans' Epstein-related vote",
-   "Google FTC AI mode case",
-   "HBO: Skip Potter premiere",
-   "Harris 2028 poll results",
-   "Home Christmas tree decorating",
-   "House Epstein veto override vote",
-   "House defense bill vote",
-   "House veto override vote",
-   "Howard Lutnick faces Senate scrutiny",
-   "ICE testimony in federal courts",
-   "Jensen Huang congressional hearing testimony",
-   "Like a Dragon head's remarks on women fans",
-   "Lutnick open to Jensen Huang probe",
-   "Media blackout of Trump's naps",
-   "Mega Man anniversary special",
-   "NBA Las Vegas, Seattle expansion",
-   "Nandy announces £150 BBC levy",
-   "National parks allow guns in visitor centers",
-   "Nuggets trade Aaron Gordon",
-   "Nvidia chips recovered in Fontana",
-   "Oreo updates its logo",
-   "Paradox makes AI use mandatory",
-   "Rick Scott criticizes Canadian healthcare",
-   "Sam Altman proposes AI token income",
-   "Sara Duterte impeachment trial verdict",
-   "Supreme Court weighs Carroll defamation appeal",
-   "Survivor 51 finale",
-   "Temperatures plunge after record warmth",
-   "Tommy Robinson sentencing hearing",
-   "Trump bans visas for trans rights supporters",
-   "Trump delays signing second Epstein bill",
-   "Trump family crypto wealth drops",
-   "Trump offers Xi more chip exports",
-   "Trump says Putin wants deal",
-   "US population growth hits record low",
-   "Warren questions Lutnick on trade role",
-   "xkcd's \"Internet Friends\" comic"
-  ],
   "2026-12-18": [
    "007 First Light sequel announced",
    "2026 year in review",
@@ -635,6 +577,33 @@
    "Uli Latukefu cast as Ganondorf",
    "Werwulf reviews arrive",
    "YouTube blocks Verge AI video promotion"
+  ],
+  "2026-12-24": [
+   "Ancient demon head at Heathrow",
+   "Calls to impeach Trump",
+   "Christmas Eve cold supermoon",
+   "Christmas storm disrupts holiday travel",
+   "Clint Eastwood dies at 96",
+   "Eisenkot and Israel's premiership",
+   "Farm bill and SNAP cuts",
+   "Festivus",
+   "Grumpiest comics opinions",
+   "Hegseth leads troops in Christian prayer",
+   "Holiday baking",
+   "ICE arrests of US citizens",
+   "Investigation into Trump's crypto funds",
+   "Joke \"Pan\" tool announcements",
+   "MLB claims losses in letter to Congress",
+   "Non-religious holy pictures",
+   "Realistic AI videos blur reality",
+   "Russo brothers on Avengers: Doomsday",
+   "Schumer on Trump SCOTUS picks",
+   "Somali refugee removal court case",
+   "SpaceX restricted Starlink in Ukraine",
+   "Tornado warnings in south Georgia",
+   "Trump doubts Red Cross sale",
+   "Trump's late-night text on chip bill",
+   "US weighs strikes on Cuba"
   ]
  }
 }
