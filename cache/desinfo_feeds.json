@@ -207,7 +207,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 1
+"fails": 2
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -1633,7 +1633,8 @@
 "feed": "https://rumorscanner.com/feed",
 "lang": "bn",
 "status": "ok",
-"fails": 9
+"fails": 0,
+"rest_until": "2027-01-23"
 },
 "saristorynetwork.com": {
 "name": "Paraluman News",

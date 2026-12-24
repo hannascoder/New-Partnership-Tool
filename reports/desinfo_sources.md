@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-23T12:08:07Z  |  items in the site data: 13121
+Fetched: 2026-12-24T12:14:43Z  |  items in the site data: 13337
 
 ## Google Fact Check Tools API
-- {'items': 193, 'requests': 1995, 'errors': [], 'max_age_days': 14}
+- {'items': 192, 'requests': 1980, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,8 +13,8 @@ Fetched: 2026-12-23T12:08:07Z  |  items in the site data: 13121
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | yes | 20 |  |
-| BOOM | yes | 3 |  |
+| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
+| BOOM | yes | 5 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
@@ -24,7 +24,7 @@ Fetched: 2026-12-23T12:08:07Z  |  items in the site data: 13121
 | Correctiv | yes | 1 |  |
 | Les Surligneurs / AFP Factuel | NO |  | failed after 2 tries: https://factuel.afp.com/rss.xml (HTTP Error 403: Forbidden) |
 | PesaCheck | NO |  | failed after 2 tries: https://pesacheck.org/feed (HTTP Error 403: Forbidden) |
-| Dubawa | yes | 10 |  |
+| Dubawa | NO |  | failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 403: Forbidden) |
 | Fatabyyano | yes | 10 |  |
 | Colombiacheck | NO |  | failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden) |
 | Chequeado | yes | 50 |  |
@@ -33,7 +33,7 @@ Fetched: 2026-12-23T12:08:07Z  |  items in the site data: 13121
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-23T12:13:43Z | UN articles in the last 12 months: 3350
+Fetched: 2026-12-24T12:20:14Z | UN articles in the last 12 months: 3405
 
 | Source | Works | Items | Note |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Fetched: 2026-12-23T12:13:43Z | UN articles in the last 12 months: 3350
 | UN News (sw) | yes | 30 |  |
 | UN Verified (en) | NO | 0 | failed after 2 tries: https://shareverified.org/feed/ (<urlopen error [Errno -2] Name or service not known>) (searched on 2026-12-17, next search later) |
 | UN Press (en) | yes | 10 |  |
-| WHO (en) | NO | 0 | not well-formed (invalid token): line 3, column 347 (searched on 2026-12-04, next search later) |
+| WHO (en) | yes | 83 |  |
 | WHO (es) | yes | 25 |  |
 | WHO (fr) | yes | 25 |  |
 | UNICEF (en) | NO | 0 | failed after 2 tries: https://www.unicef.org/press-releases/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-17, next search later) |
