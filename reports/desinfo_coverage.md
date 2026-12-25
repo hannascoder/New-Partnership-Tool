@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **84 of 195**. Items without a country: 1116. Topics with items: 176 of 183.
+Countries with at least one fact-check: **84 of 195**. Items without a country: 1125. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,45 +8,45 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1541
-- Ireland: 1298
-- India: 1097
-- United States of America: 1066
-- Czechia: 743
-- Brazil: 605
-- Israel: 418
-- Bangladesh: 415
-- Tunisia: 358
-- Austria: 350
-- France: 340
-- Nigeria: 241
-- Philippines: 239
+- Spain: 1547
+- Ireland: 1322
+- India: 1100
+- United States of America: 1079
+- Czechia: 763
+- Brazil: 609
+- Israel: 429
+- Bangladesh: 416
+- Tunisia: 368
+- Austria: 351
+- France: 342
+- Nigeria: 242
+- Philippines: 240
 - United Kingdom of Great Britain and Northern Ireland: 221
-- Bolivia (Plurinational State of): 176
+- Bolivia (Plurinational State of): 180
 - Ukraine: 175
-- Republic of Korea: 165
-- Colombia: 162
-- Serbia: 144
-- Ecuador: 142
-- Australia: 141
-- Honduras: 134
-- Thailand: 126
+- Colombia: 169
+- Republic of Korea: 166
+- Serbia: 146
+- Ecuador: 143
+- Australia: 140
+- Honduras: 138
+- Thailand: 127
+- Syrian Arab Republic: 121
 - Venezuela (Bolivarian Republic of): 121
-- Syrian Arab Republic: 120
 - Greece: 112
 - Portugal: 109
-- Albania: 104
+- Albania: 108
+- North Macedonia: 104
 - Chile: 104
-- Mexico: 104
-- North Macedonia: 102
+- Mexico: 103
 - Poland: 93
-- Türkiye: 83
-- Sri Lanka: 82
-- Japan: 72
+- Türkiye: 86
+- Sri Lanka: 85
+- Japan: 73
 - Democratic Republic of the Congo: 70
 - Guatemala: 61
 - Nepal: 57
-- State of Palestine: 47
+- State of Palestine: 46
 - Malta: 45
 - Jordan: 43
 - Indonesia: 36
@@ -64,8 +64,8 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 - Liberia: 10
 - Malaysia: 9
 - Canada: 9
+- China: 7
 - Saudi Arabia: 6
-- China: 6
 - Egypt: 4
 - South Africa: 3
 - Pakistan: 3
