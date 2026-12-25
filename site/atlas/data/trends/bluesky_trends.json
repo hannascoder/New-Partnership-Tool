@@ -6,32 +6,59 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-25T17:55:39+00:00",
+ "retrieved_at": "2026-12-25T21:13:10+00:00",
  "date": "2026-12-25",
  "trends": [
   {
-   "topic": "d814fa5711f5",
-   "display_name": "Trump's Christmas Truth Social post",
+   "topic": "4f914eb91940",
+   "display_name": "Finland downs likely Russian missile",
    "rank": 1,
-   "post_count": 358,
+   "post_count": 1040,
    "category": "politics",
    "started": "2026-12-25",
    "new": true
   },
   {
-   "topic": "2a1ded0ec886",
-   "display_name": "Ukraine reports Russian ceasefire violations",
+   "topic": "326a054dba7e",
+   "display_name": "HBO Harry Potter boycott calls",
    "rank": 2,
-   "post_count": 2064,
+   "post_count": 1444,
+   "category": "entertainment",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "1a982283946d",
+   "display_name": "Justice Department withholds Epstein files",
+   "rank": 3,
+   "post_count": 2466,
    "category": "politics",
-   "started": "2026-12-24",
+   "started": "2026-12-20",
    "new": true
   },
   {
-   "topic": "4f914eb91940",
-   "display_name": "Finland downs likely Russian missile",
-   "rank": 3,
-   "post_count": 773,
+   "topic": "53671f40c953",
+   "display_name": "Avengers: Doomsday",
+   "rank": 4,
+   "post_count": 887,
+   "category": "entertainment",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "ed3d3242e6db",
+   "display_name": "Holiday baking",
+   "rank": 5,
+   "post_count": 2356,
+   "category": "culture",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "d814fa5711f5",
+   "display_name": "Trump's Christmas Truth Social post",
+   "rank": 6,
+   "post_count": 855,
    "category": "politics",
    "started": "2026-12-25",
    "new": true
@@ -39,35 +66,8 @@
   {
    "topic": "8dbd14198b95",
    "display_name": "Tiny Tim 'did not die'",
-   "rank": 4,
-   "post_count": 2637,
-   "category": "culture",
-   "started": "2026-12-25",
-   "new": true
-  },
-  {
-   "topic": "de1908aef99e",
-   "display_name": "Age yourself with a childhood crush",
-   "rank": 5,
-   "post_count": 1369,
-   "category": "culture",
-   "started": "2026-12-25",
-   "new": true
-  },
-  {
-   "topic": "b0cc29abdf21",
-   "display_name": "OpenAI report on AI agent \"wedding\"",
-   "rank": 6,
-   "post_count": 523,
-   "category": "science-tech",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "ea21c191844c",
-   "display_name": "Pope Leo's Christmas peace message",
    "rank": 7,
-   "post_count": 209,
+   "post_count": 3482,
    "category": "culture",
    "started": "2026-12-25",
    "new": true
@@ -76,106 +76,70 @@
    "topic": "6da846b9f9e8",
    "display_name": "Worst alcoholic drinks ever tried",
    "rank": 8,
-   "post_count": 1878,
+   "post_count": 2098,
    "category": "culture",
    "started": "2026-12-25",
    "new": true
   },
   {
    "topic": "2f26416997e4",
-   "display_name": "Christmas LetterboxdFriday posts",
+   "display_name": "Christmas Letterboxd Friday",
    "rank": 9,
-   "post_count": 8439,
+   "post_count": 8827,
    "category": "entertainment",
    "started": "2026-12-24",
    "new": true
   },
   {
-   "topic": "1a982283946d",
-   "display_name": "Justice Department withholds Epstein files",
+   "topic": "0d5b9ea9de3b",
+   "display_name": "Year-end 2026 roundups",
    "rank": 10,
-   "post_count": 2316,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": true
+   "post_count": 1185,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": false
   },
   {
-   "topic": "53671f40c953",
-   "display_name": "Avengers: Doomsday",
+   "topic": "de1908aef99e",
+   "display_name": "Age yourself with a childhood crush",
    "rank": 11,
-   "post_count": 780,
-   "category": "entertainment",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "d51f76a4e6ce",
-   "display_name": "NFL Christmas Day games",
-   "rank": 12,
-   "post_count": 390,
-   "category": "sports",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "ed3d3242e6db",
-   "display_name": "Holiday baking",
-   "rank": 13,
-   "post_count": 1957,
+   "post_count": 1490,
    "category": "culture",
-   "started": "2026-12-23",
-   "new": false
-  },
-  {
-   "topic": "603b15f9ec63",
-   "display_name": "Christmas profile and banner sharing",
-   "rank": 14,
-   "post_count": 653,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "4487d3c5d37e",
-   "display_name": "Musk donates to Trump accounts",
-   "rank": 15,
-   "post_count": 4394,
-   "category": "business",
-   "started": "2026-12-13",
-   "new": false
-  },
-  {
-   "topic": "326a054dba7e",
-   "display_name": "HBO Harry Potter boycott calls",
-   "rank": 16,
-   "post_count": 1227,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "5ff0ac81038c",
-   "display_name": "ICE agents at Dublin/Pleasanton BART",
-   "rank": 17,
-   "post_count": 608,
-   "category": "politics",
    "started": "2026-12-25",
    "new": true
   },
   {
-   "topic": "41817ee4541e",
-   "display_name": "Calls to impeach Trump",
-   "rank": 18,
-   "post_count": 1650,
+   "topic": "2a1ded0ec886",
+   "display_name": "Ukraine reports Russian ceasefire violations",
+   "rank": 12,
+   "post_count": 2239,
    "category": "politics",
-   "started": "2026-12-22",
-   "new": false
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "11bf1d855f24",
+   "display_name": "Matt LaFleur's sideline reactions",
+   "rank": 13,
+   "post_count": 180,
+   "category": "sports",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "b0cc29abdf21",
+   "display_name": "OpenAI report on AI agent \"wedding\"",
+   "rank": 14,
+   "post_count": 595,
+   "category": "science-tech",
+   "started": "2026-12-24",
+   "new": true
   },
   {
    "topic": "982fdcf765dc",
    "display_name": "ICE arrests of US citizens",
-   "rank": 19,
-   "post_count": 3556,
+   "rank": 15,
+   "post_count": 3647,
    "category": "politics",
    "started": "2026-12-20",
    "new": false
@@ -183,54 +147,90 @@
   {
    "topic": "4de6ea140666",
    "display_name": "Holiday storms cause flooding, outages",
-   "rank": 20,
-   "post_count": 175,
+   "rank": 16,
+   "post_count": 197,
    "category": "other",
    "started": "2026-12-24",
    "new": true
+  },
+  {
+   "topic": "8f9ceb9b74da",
+   "display_name": "Christmas storm disrupts holiday travel",
+   "rank": 17,
+   "post_count": 1931,
+   "category": "other",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "43570b84956f",
+   "display_name": "Karl-Anthony Towns' dirty play",
+   "rank": 18,
+   "post_count": 120,
+   "category": "sports",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "ea21c191844c",
+   "display_name": "Pope Leo's Christmas peace message",
+   "rank": 19,
+   "post_count": 279,
+   "category": "culture",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "d51f76a4e6ce",
+   "display_name": "Netflix NFL game coverage",
+   "rank": 20,
+   "post_count": 522,
+   "category": "sports",
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "Rubio reportedly resists Cuba strike",
+   "rank": 21,
+   "post_count": 4489,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "603b15f9ec63",
+   "display_name": "Christmas profile and banner sharing",
+   "rank": 22,
+   "post_count": 681,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "5ff0ac81038c",
+   "display_name": "ICE agents at Dublin/Pleasanton BART",
+   "rank": 23,
+   "post_count": 633,
+   "category": "politics",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Calls to impeach Trump",
+   "rank": 24,
+   "post_count": 1685,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": false
   },
   {
    "topic": "61cb5ea7ba31",
    "display_name": "Christmas holiday office closures",
-   "rank": 21,
-   "post_count": 507,
-   "category": "other",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "6434cd461d97",
-   "display_name": "US weighs strikes on Cuba",
-   "rank": 22,
-   "post_count": 4417,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "b399d6e1046b",
-   "display_name": "Japanese developers' most-played games lists",
-   "rank": 23,
-   "post_count": 364,
-   "category": "entertainment",
-   "started": "2026-12-23",
-   "new": true
-  },
-  {
-   "topic": "444dd277f243",
-   "display_name": "Trump to sign AI chip bill",
-   "rank": 24,
-   "post_count": 3001,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": true
-  },
-  {
-   "topic": "0d5b9ea9de3b",
-   "display_name": "Year-end 2026 roundups",
    "rank": 25,
-   "post_count": 1024,
-   "category": "culture",
+   "post_count": 529,
+   "category": "other",
    "started": "2026-12-24",
    "new": false
   }
@@ -578,6 +578,7 @@
    "Avengers: Doomsday",
    "Ballroom dig exposes White House secrets",
    "Calls to impeach Trump",
+   "Christmas Letterboxd Friday",
    "Christmas LetterboxdFriday posts",
    "Christmas holiday office closures",
    "Christmas profile and banner sharing",
@@ -594,14 +595,18 @@
    "Jake Paul's Christmas Eve fight",
    "Japanese developers' most-played games lists",
    "Justice Department withholds Epstein files",
+   "Karl-Anthony Towns' dirty play",
+   "Matt LaFleur's sideline reactions",
    "Meta glasses Dutch court case",
    "Mullin's \"murder down 110\" claim",
    "Musk donates to Trump accounts",
    "NBA Christmas Day games",
    "NFL Christmas Day games",
+   "Netflix NFL game coverage",
    "OpenAI report on AI agent \"wedding\"",
    "Pope Leo's Christmas peace message",
    "Realistic AI videos blur reality",
+   "Rubio reportedly resists Cuba strike",
    "Scrooge \"three spirits\" meme",
    "SpaceX restricted Starlink in Ukraine",
    "Streamers quietly cancel TV shows",
