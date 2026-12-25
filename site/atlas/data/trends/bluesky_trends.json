@@ -6,232 +6,232 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-25T02:46:30+00:00",
+ "retrieved_at": "2026-12-25T12:33:56+00:00",
  "date": "2026-12-25",
  "trends": [
   {
-   "topic": "aaffb234d782",
-   "display_name": "UK's favorite Christmas adverts",
+   "topic": "4f914eb91940",
+   "display_name": "Finland downs likely Russian missile",
    "rank": 1,
-   "post_count": 1281,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "47ef6ef2fe1f",
-   "display_name": "Jake Paul's Christmas Eve fight",
-   "rank": 2,
-   "post_count": 804,
-   "category": "sports",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "8da12396c339",
-   "display_name": "Trump imposes tariff on coal imports",
-   "rank": 3,
-   "post_count": 149,
+   "post_count": 201,
    "category": "politics",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "8dbd14198b95",
+   "display_name": "Tiny Tim 'did not die'",
+   "rank": 2,
+   "post_count": 1213,
+   "category": "culture",
    "started": "2026-12-25",
    "new": true
   },
   {
    "topic": "de1908aef99e",
    "display_name": "Age yourself with a childhood crush",
-   "rank": 4,
-   "post_count": 258,
+   "rank": 3,
+   "post_count": 1060,
    "category": "culture",
    "started": "2026-12-25",
    "new": true
   },
   {
-   "topic": "f5528a849c76",
-   "display_name": "Realistic AI videos blur reality",
-   "rank": 5,
-   "post_count": 2502,
-   "category": "science-tech",
-   "started": "2026-12-22",
-   "new": false
+   "topic": "2a1ded0ec886",
+   "display_name": "Ukraine reports Russian ceasefire violations",
+   "rank": 4,
+   "post_count": 1621,
+   "category": "politics",
+   "started": "2026-12-24",
+   "new": true
   },
   {
-   "topic": "603b15f9ec63",
-   "display_name": "Christmas profile and banner sharing",
+   "topic": "6da846b9f9e8",
+   "display_name": "Worst alcoholic drinks ever tried",
+   "rank": 5,
+   "post_count": 1476,
+   "category": "culture",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "aaffb234d782",
+   "display_name": "UK's favorite Christmas adverts",
    "rank": 6,
-   "post_count": 296,
+   "post_count": 3946,
    "category": "culture",
    "started": "2026-12-24",
    "new": true
   },
   {
-   "topic": "2f26416997e4",
-   "display_name": "Holiday quote prompt game",
+   "topic": "332f0132f99a",
+   "display_name": "UK forecast for mild Christmas",
    "rank": 7,
-   "post_count": 659,
-   "category": "entertainment",
+   "post_count": 339,
+   "category": "science-tech",
    "started": "2026-12-24",
    "new": true
   },
   {
-   "topic": "d58ebc0cf018",
-   "display_name": "Hegseth leads troops in Christian prayer",
+   "topic": "47ef6ef2fe1f",
+   "display_name": "Jake Paul's Christmas Eve fight",
    "rank": 8,
-   "post_count": 983,
-   "category": "politics",
-   "started": "2026-12-23",
-   "new": false
-  },
-  {
-   "topic": "2a1ded0ec886",
-   "display_name": "Ukraine-Russia Christmas ceasefire begins",
-   "rank": 9,
-   "post_count": 1210,
-   "category": "politics",
+   "post_count": 1179,
+   "category": "sports",
    "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "326a054dba7e",
+   "display_name": "HBO Harry Potter boycott calls",
+   "rank": 9,
+   "post_count": 1033,
+   "category": "entertainment",
+   "started": "2026-12-22",
    "new": false
   },
   {
-   "topic": "982fdcf765dc",
-   "display_name": "ICE arrests of US citizens",
+   "topic": "b0cc29abdf21",
+   "display_name": "OpenAI report on AI agent \"wedding\"",
    "rank": 10,
-   "post_count": 3244,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
+   "post_count": 328,
+   "category": "science-tech",
+   "started": "2026-12-24",
+   "new": true
   },
   {
    "topic": "ed3d3242e6db",
    "display_name": "Holiday baking",
    "rank": 11,
-   "post_count": 1349,
+   "post_count": 1515,
    "category": "culture",
    "started": "2026-12-23",
    "new": false
   },
   {
-   "topic": "527b385b26b3",
-   "display_name": "DHS issues Santa immigration statement",
+   "topic": "0d5b9ea9de3b",
+   "display_name": "Year-end 2026 roundups",
    "rank": 12,
-   "post_count": 188,
-   "category": "politics",
+   "post_count": 842,
+   "category": "culture",
    "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "5ff0ac81038c",
+   "display_name": "ICE agents at Dublin/Pleasanton BART",
+   "rank": 13,
+   "post_count": 528,
+   "category": "politics",
+   "started": "2026-12-25",
    "new": true
   },
   {
-   "topic": "1252aef383fa",
-   "display_name": "Mullin's \"murder down 110\" claim",
-   "rank": 13,
-   "post_count": 848,
-   "category": "politics",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "326a054dba7e",
-   "display_name": "HBO Harry Potter boycott calls",
+   "topic": "8da12396c339",
+   "display_name": "Trump imposes tariff on coal imports",
    "rank": 14,
-   "post_count": 873,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "13a8a53c4548",
-   "display_name": "Meta glasses Dutch court case",
-   "rank": 15,
-   "post_count": 1013,
-   "category": "science-tech",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "c41b5b47a455",
-   "display_name": "SpaceX restricted Starlink in Ukraine",
-   "rank": 16,
-   "post_count": 1808,
+   "post_count": 223,
    "category": "politics",
-   "started": "2026-12-23",
+   "started": "2026-12-25",
+   "new": true
+  },
+  {
+   "topic": "982fdcf765dc",
+   "display_name": "ICE arrests of US citizens",
+   "rank": 15,
+   "post_count": 3400,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "8f9ceb9b74da",
+   "display_name": "Christmas storm disrupts holiday travel",
+   "rank": 16,
+   "post_count": 1852,
+   "category": "other",
+   "started": "2026-12-21",
    "new": false
   },
   {
    "topic": "53671f40c953",
    "display_name": "Avengers: Doomsday",
    "rank": 17,
-   "post_count": 559,
+   "post_count": 681,
    "category": "entertainment",
    "started": "2026-12-24",
    "new": false
   },
   {
-   "topic": "8f9ceb9b74da",
-   "display_name": "Christmas storm disrupts holiday travel",
+   "topic": "2f26416997e4",
+   "display_name": "Scrooge \"three spirits\" meme",
    "rank": 18,
-   "post_count": 1803,
-   "category": "other",
-   "started": "2026-12-21",
-   "new": false
-  },
-  {
-   "topic": "b0cc29abdf21",
-   "display_name": "OpenAI report on AI agent \"wedding\"",
-   "rank": 19,
-   "post_count": 160,
-   "category": "science-tech",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "6434cd461d97",
-   "display_name": "US weighs strikes on Cuba",
-   "rank": 20,
-   "post_count": 4272,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "332f0132f99a",
-   "display_name": "UK forecast for mild Christmas",
-   "rank": 21,
-   "post_count": 186,
-   "category": "science-tech",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "0d5b9ea9de3b",
-   "display_name": "Year-end 2026 roundups",
-   "rank": 22,
-   "post_count": 713,
+   "post_count": 733,
    "category": "culture",
    "started": "2026-12-24",
-   "new": false
+   "new": true
   },
   {
-   "topic": "444dd277f243",
-   "display_name": "Trump weighs veto of chip bill",
-   "rank": 23,
-   "post_count": 2873,
-   "category": "politics",
-   "started": "2026-12-18",
-   "new": false
-  },
-  {
-   "topic": "d51f76a4e6ce",
-   "display_name": "NBA Christmas Day games",
-   "rank": 24,
-   "post_count": 211,
-   "category": "sports",
+   "topic": "603b15f9ec63",
+   "display_name": "Christmas profile and banner sharing",
+   "rank": 19,
+   "post_count": 502,
+   "category": "culture",
    "started": "2026-12-24",
    "new": true
   },
   {
-   "topic": "c5b00d67bfa0",
-   "display_name": "Streamers quietly cancel TV shows",
-   "rank": 25,
-   "post_count": 236,
-   "category": "entertainment",
+   "topic": "4487d3c5d37e",
+   "display_name": "Musk donates to Trump accounts",
+   "rank": 20,
+   "post_count": 4273,
+   "category": "business",
+   "started": "2026-12-13",
+   "new": false
+  },
+  {
+   "topic": "1252aef383fa",
+   "display_name": "Mullin's \"murder down 110\" claim",
+   "rank": 21,
+   "post_count": 867,
+   "category": "politics",
    "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "d58ebc0cf018",
+   "display_name": "Hegseth leads troops in Christian prayer",
+   "rank": 22,
+   "post_count": 1052,
+   "category": "politics",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "c41b5b47a455",
+   "display_name": "SpaceX restricted Starlink in Ukraine",
+   "rank": 23,
+   "post_count": 1861,
+   "category": "politics",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "564ec1c75de4",
+   "display_name": "Ballroom dig exposes White House secrets",
+   "rank": 24,
+   "post_count": 188,
+   "category": "politics",
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Calls to impeach Trump",
+   "rank": 25,
+   "post_count": 1557,
+   "category": "politics",
+   "started": "2026-12-22",
    "new": false
   }
  ],
@@ -576,28 +576,37 @@
   "2026-12-25": [
    "Age yourself with a childhood crush",
    "Avengers: Doomsday",
+   "Ballroom dig exposes White House secrets",
+   "Calls to impeach Trump",
    "Christmas profile and banner sharing",
    "Christmas storm disrupts holiday travel",
    "DHS issues Santa immigration statement",
+   "Finland downs likely Russian missile",
    "HBO Harry Potter boycott calls",
    "Hegseth leads troops in Christian prayer",
    "Holiday baking",
    "Holiday quote prompt game",
+   "ICE agents at Dublin/Pleasanton BART",
    "ICE arrests of US citizens",
    "Jake Paul's Christmas Eve fight",
    "Meta glasses Dutch court case",
    "Mullin's \"murder down 110\" claim",
+   "Musk donates to Trump accounts",
    "NBA Christmas Day games",
    "OpenAI report on AI agent \"wedding\"",
    "Realistic AI videos blur reality",
+   "Scrooge \"three spirits\" meme",
    "SpaceX restricted Starlink in Ukraine",
    "Streamers quietly cancel TV shows",
+   "Tiny Tim 'did not die'",
    "Trump imposes tariff on coal imports",
    "Trump weighs veto of chip bill",
    "UK forecast for mild Christmas",
    "UK's favorite Christmas adverts",
    "US weighs strikes on Cuba",
+   "Ukraine reports Russian ceasefire violations",
    "Ukraine-Russia Christmas ceasefire begins",
+   "Worst alcoholic drinks ever tried",
    "Year-end 2026 roundups"
   ]
  }
