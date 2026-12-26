@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **84 of 195**. Items without a country: 1125. Topics with items: 176 of 183.
+Countries with at least one fact-check: **84 of 195**. Items without a country: 1127. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,39 +8,39 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1547
-- Ireland: 1322
-- India: 1100
-- United States of America: 1079
-- Czechia: 763
+- Spain: 1550
+- Ireland: 1349
+- India: 1105
+- United States of America: 1081
+- Czechia: 783
 - Brazil: 609
 - Israel: 429
 - Bangladesh: 416
-- Tunisia: 368
-- Austria: 351
+- Tunisia: 378
+- Austria: 352
 - France: 342
-- Nigeria: 242
+- Nigeria: 244
 - Philippines: 240
 - United Kingdom of Great Britain and Northern Ireland: 221
+- Republic of Korea: 202
 - Bolivia (Plurinational State of): 180
-- Ukraine: 175
+- Ukraine: 176
 - Colombia: 169
-- Republic of Korea: 166
-- Serbia: 146
+- Serbia: 147
+- Honduras: 143
 - Ecuador: 143
 - Australia: 140
-- Honduras: 138
 - Thailand: 127
 - Syrian Arab Republic: 121
 - Venezuela (Bolivarian Republic of): 121
 - Greece: 112
-- Portugal: 109
-- Albania: 108
-- North Macedonia: 104
+- Portugal: 110
+- Albania: 109
+- Mexico: 105
+- North Macedonia: 105
 - Chile: 104
-- Mexico: 103
 - Poland: 93
-- Türkiye: 86
+- Türkiye: 89
 - Sri Lanka: 85
 - Japan: 73
 - Democratic Republic of the Congo: 70
@@ -49,11 +49,11 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 - State of Palestine: 46
 - Malta: 45
 - Jordan: 43
-- Indonesia: 36
+- Indonesia: 39
 - Slovenia: 34
 - Argentina: 34
 - Latvia: 34
-- Ghana: 31
+- Ghana: 32
 - Togo: 27
 - Sweden: 26
 - Germany: 25

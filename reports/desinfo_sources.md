@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-25T12:11:37Z  |  items in the site data: 13475
+Fetched: 2026-12-26T11:32:13Z  |  items in the site data: 13602
 
 ## Google Fact Check Tools API
-- {'items': 194, 'requests': 1999, 'errors': [], 'max_age_days': 14}
+- {'items': 197, 'requests': 1800, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,32 +13,32 @@ Fetched: 2026-12-25T12:11:37Z  |  items in the site data: 13475
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | yes | 20 |  |
+| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
 | BOOM | yes | 5 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
 | PolitiFact | yes | 20 |  |
-| FactCheck.org | NO |  | failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden) |
+| FactCheck.org | yes | 10 |  |
 | Snopes | yes | 20 |  |
 | Lead Stories | yes | 15 |  |
 | Correctiv | yes | 1 |  |
 | Les Surligneurs / AFP Factuel | NO |  | failed after 2 tries: https://factuel.afp.com/rss.xml (HTTP Error 403: Forbidden) |
 | PesaCheck | NO |  | failed after 2 tries: https://pesacheck.org/feed (HTTP Error 403: Forbidden) |
-| Dubawa | NO |  | failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type) |
+| Dubawa | NO |  | mismatched tag: line 46, column 2 |
 | Fatabyyano | yes | 10 |  |
-| Colombiacheck | yes | 20 |  |
+| Colombiacheck | NO |  | failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden) |
 | Chequeado | yes | 50 |  |
-| Cekfakta / Mafindo | NO |  | failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden) |
+| Cekfakta / Mafindo | yes | 10 |  |
 
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-25T12:17:13Z | UN articles in the last 12 months: 3433
+Fetched: 2026-12-26T11:37:53Z | UN articles in the last 12 months: 3444
 
 | Source | Works | Items | Note |
 |---|---|---|---|
 | UN News (en) | yes | 30 |  |
-| UN News (fr) | NO | 0 | no items (searched on 2026-12-04, next search later) |
+| UN News (fr) | yes | 30 |  |
 | UN News (es) | yes | 30 |  |
 | UN News (ar) | yes | 30 |  |
 | UN News (ru) | yes | 30 |  |
@@ -52,7 +52,7 @@ Fetched: 2026-12-25T12:17:13Z | UN articles in the last 12 months: 3433
 | WHO (es) | yes | 25 |  |
 | WHO (fr) | yes | 25 |  |
 | UNICEF (en) | NO | 0 | failed after 2 tries: https://www.unicef.org/press-releases/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-17, next search later) |
-| UNHCR (en) | NO | 0 | failed after 2 tries: https://www.unhcr.org/rss/news.xml (HTTP Error 404: Not Found) (searched on 2026-12-17, next search later) |
+| UNHCR (en) | NO | 0 | failed after 2 tries: https://www.unhcr.org/rss/news.xml (HTTP Error 403: Forbidden) (searched on 2026-12-17, next search later) |
 | FAO (en) | NO | 0 | failed after 2 tries: https://www.fao.org/newsroom/rss-feed/en/ (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
 | WFP (en) | NO | 0 | failed after 2 tries: https://www.wfp.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
 | UNEP (en) | NO | 0 | failed after 2 tries: https://www.unep.org/rss.xml (HTTP Error 404: Not Found) (searched on 2026-12-18, next search later) |
@@ -96,7 +96,7 @@ Fetched: 2026-12-25T12:17:13Z | UN articles in the last 12 months: 3433
 | UN News: economic-development (fr) | yes | 30 |  |
 | UN News: law-and-crime-prevention (fr) | yes | 30 |  |
 | UN News: culture-and-education (fr) | yes | 30 |  |
-| UN News: un-affairs (fr) | NO | 0 | no items (searched on -, next search later) |
+| UN News: un-affairs (fr) | yes | 30 |  |
 | UN News: sdgs (fr) | yes | 30 |  |
 | UN News: climate-change (pt) | yes | 30 |  |
 | UN News: health (pt) | yes | 30 |  |
