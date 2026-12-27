@@ -6,68 +6,41 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-27T12:01:07+00:00",
+ "retrieved_at": "2026-12-27T17:30:40+00:00",
  "date": "2026-12-27",
  "trends": [
   {
-   "topic": "7cd4c4e3d45c",
-   "display_name": "Netanyahu calls antigovernment rally",
+   "topic": "c51a0de2b0da",
+   "display_name": "Report finds Air Force unprepared for Iran war",
    "rank": 1,
-   "post_count": 427,
+   "post_count": 192,
    "category": "politics",
-   "started": "2026-12-26",
+   "started": "2026-12-27",
    "new": true
   },
   {
-   "topic": "6434cd461d97",
-   "display_name": "China warns US over Cuba threats",
+   "topic": "33447c2cfcc7",
+   "display_name": "First video game you remember",
    "rank": 2,
-   "post_count": 11246,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "f88af548d538",
-   "display_name": "Boreen daily trivia game",
-   "rank": 3,
-   "post_count": 581,
-   "category": "entertainment",
-   "started": "2026-12-25",
-   "new": false
-  },
-  {
-   "topic": "2f26416997e4",
-   "display_name": "Boxing Day activities",
-   "rank": 4,
-   "post_count": 13264,
+   "post_count": 443,
    "category": "culture",
-   "started": "2026-12-24",
-   "new": false
+   "started": "2026-12-27",
+   "new": true
   },
   {
    "topic": "0d5b9ea9de3b",
    "display_name": "Year-end 2026 roundups",
-   "rank": 5,
-   "post_count": 2724,
+   "rank": 3,
+   "post_count": 3275,
    "category": "culture",
    "started": "2026-12-24",
    "new": false
   },
   {
-   "topic": "2a1ded0ec886",
-   "display_name": "Russia strikes Kyiv after truce",
-   "rank": 6,
-   "post_count": 4317,
-   "category": "politics",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "a7a260ee16bc",
-   "display_name": "Israeli strike targets Hezbollah commander",
-   "rank": 7,
-   "post_count": 165,
+   "topic": "7cd4c4e3d45c",
+   "display_name": "Pro-Netanyahu rally turns violent",
+   "rank": 4,
+   "post_count": 765,
    "category": "politics",
    "started": "2026-12-26",
    "new": true
@@ -75,17 +48,134 @@
   {
    "topic": "326a054dba7e",
    "display_name": "HBO Harry Potter boycott calls",
-   "rank": 8,
-   "post_count": 3038,
+   "rank": 5,
+   "post_count": 3191,
    "category": "entertainment",
    "started": "2026-12-22",
    "new": false
   },
   {
+   "topic": "1a982283946d",
+   "display_name": "Justice Department withholds Epstein files",
+   "rank": 6,
+   "post_count": 4165,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "China warns US over Cuba threats",
+   "rank": 7,
+   "post_count": 12169,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "53671f40c953",
+   "display_name": "Avengers: Doomsday",
+   "rank": 8,
+   "post_count": 1839,
+   "category": "entertainment",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "2f26416997e4",
+   "display_name": "Boxing Day activities",
+   "rank": 9,
+   "post_count": 13604,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
    "topic": "be992ad021a7",
    "display_name": "Robert Eggers' Werwulf",
-   "rank": 9,
-   "post_count": 777,
+   "rank": 10,
+   "post_count": 851,
+   "category": "entertainment",
+   "started": "2026-12-25",
+   "new": false
+  },
+  {
+   "topic": "2a1ded0ec886",
+   "display_name": "Russia strikes Kyiv after truce",
+   "rank": 11,
+   "post_count": 4595,
+   "category": "politics",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "982fdcf765dc",
+   "display_name": "ICE arrests of US citizens",
+   "rank": 12,
+   "post_count": 4499,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "8f9ceb9b74da",
+   "display_name": "Possible bomb cyclone threatens East Coast",
+   "rank": 13,
+   "post_count": 2392,
+   "category": "other",
+   "started": "2026-12-21",
+   "new": false
+  },
+  {
+   "topic": "d58ebc0cf018",
+   "display_name": "Hegseth names religious affairs director",
+   "rank": 14,
+   "post_count": 1532,
+   "category": "politics",
+   "started": "2026-12-23",
+   "new": false
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Calls to impeach Trump",
+   "rank": 15,
+   "post_count": 2341,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": false
+  },
+  {
+   "topic": "de1908aef99e",
+   "display_name": "Age yourself with a childhood crush",
+   "rank": 16,
+   "post_count": 1776,
+   "category": "culture",
+   "started": "2026-12-25",
+   "new": false
+  },
+  {
+   "topic": "4487d3c5d37e",
+   "display_name": "Musk's reported Kremlin contacts",
+   "rank": 17,
+   "post_count": 4778,
+   "category": "politics",
+   "started": "2026-12-13",
+   "new": true
+  },
+  {
+   "topic": "a7a260ee16bc",
+   "display_name": "Israeli strike targets Hezbollah commander",
+   "rank": 18,
+   "post_count": 227,
+   "category": "politics",
+   "started": "2026-12-26",
+   "new": true
+  },
+  {
+   "topic": "f88af548d538",
+   "display_name": "Boreen daily trivia game",
+   "rank": 19,
+   "post_count": 648,
    "category": "entertainment",
    "started": "2026-12-25",
    "new": false
@@ -93,146 +183,56 @@
   {
    "topic": "4483ef211c99",
    "display_name": "Boxing Day football matches",
-   "rank": 10,
-   "post_count": 1145,
+   "rank": 20,
+   "post_count": 1203,
    "category": "sports",
    "started": "2026-12-26",
    "new": false
   },
   {
-   "topic": "1a982283946d",
-   "display_name": "Justice Department withholds Epstein files",
-   "rank": 11,
-   "post_count": 3915,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "41817ee4541e",
-   "display_name": "Calls to impeach Trump",
-   "rank": 12,
-   "post_count": 2241,
-   "category": "politics",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
    "topic": "c5f930e7614c",
    "display_name": "Russian drone enters Polish airspace",
-   "rank": 13,
-   "post_count": 136,
+   "rank": 21,
+   "post_count": 154,
    "category": "politics",
    "started": "2026-12-26",
-   "new": true
-  },
-  {
-   "topic": "4f914eb91940",
-   "display_name": "Finland downs likely Russian missile",
-   "rank": 14,
-   "post_count": 1631,
-   "category": "politics",
-   "started": "2026-12-25",
-   "new": false
-  },
-  {
-   "topic": "c946321e18a1",
-   "display_name": "Carney on Canada's greatest ally",
-   "rank": 15,
-   "post_count": 212,
-   "category": "politics",
-   "started": "2026-12-24",
    "new": true
   },
   {
    "topic": "875c9a16c8cd",
    "display_name": "TV shows with only one season",
-   "rank": 16,
-   "post_count": 1103,
+   "rank": 22,
+   "post_count": 1113,
    "category": "entertainment",
    "started": "2026-12-25",
    "new": false
   },
   {
-   "topic": "bf2663f593e9",
-   "display_name": "UK \"New York deli\" pastrami toastie",
-   "rank": 17,
-   "post_count": 714,
-   "category": "culture",
+   "topic": "8402d59cd937",
+   "display_name": "Calls for Medicare for All",
+   "rank": 23,
+   "post_count": 150,
+   "category": "politics",
    "started": "2026-12-26",
-   "new": false
+   "new": true
+  },
+  {
+   "topic": "c946321e18a1",
+   "display_name": "Carney on Canada's greatest ally",
+   "rank": 24,
+   "post_count": 235,
+   "category": "politics",
+   "started": "2026-12-24",
+   "new": true
   },
   {
    "topic": "252fc57582e5",
    "display_name": "Films and shows with a bunny",
-   "rank": 18,
-   "post_count": 149,
+   "rank": 25,
+   "post_count": 163,
    "category": "entertainment",
    "started": "2026-12-27",
    "new": true
-  },
-  {
-   "topic": "53671f40c953",
-   "display_name": "Avengers: Doomsday",
-   "rank": 19,
-   "post_count": 1712,
-   "category": "entertainment",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "d58ebc0cf018",
-   "display_name": "Hegseth names religious affairs director",
-   "rank": 20,
-   "post_count": 1432,
-   "category": "politics",
-   "started": "2026-12-23",
-   "new": false
-  },
-  {
-   "topic": "57e8a3da2325",
-   "display_name": "Reagan tax cuts and billionaires",
-   "rank": 21,
-   "post_count": 219,
-   "category": "politics",
-   "started": "2026-12-26",
-   "new": false
-  },
-  {
-   "topic": "982fdcf765dc",
-   "display_name": "ICE arrests of US citizens",
-   "rank": 22,
-   "post_count": 4332,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "13a8a53c4548",
-   "display_name": "Dutch Meta glasses court case",
-   "rank": 23,
-   "post_count": 1302,
-   "category": "science-tech",
-   "started": "2026-12-24",
-   "new": true
-  },
-  {
-   "topic": "de1908aef99e",
-   "display_name": "Age yourself with a childhood crush",
-   "rank": 24,
-   "post_count": 1724,
-   "category": "culture",
-   "started": "2026-12-25",
-   "new": false
-  },
-  {
-   "topic": "8f9ceb9b74da",
-   "display_name": "Possible bomb cyclone threatens East Coast",
-   "rank": 25,
-   "post_count": 2275,
-   "category": "other",
-   "started": "2026-12-21",
-   "new": false
   }
  ],
  "history": {
@@ -580,6 +580,7 @@
    "Boreen daily trivia game",
    "Boxing Day activities",
    "Boxing Day football matches",
+   "Calls for Medicare for All",
    "Calls to impeach Trump",
    "Carney on Canada's greatest ally",
    "China warns US over Cuba threats",
@@ -587,6 +588,7 @@
    "Dutch Meta glasses court case",
    "Films and shows with a bunny",
    "Finland downs likely Russian missile",
+   "First video game you remember",
    "HBO Harry Potter boycott calls",
    "Harry Potter writing quality",
    "Hegseth names religious affairs director",
@@ -596,10 +598,13 @@
    "Justice Department withholds Epstein files",
    "Kwanzaa celebrations begin",
    "Movies to remake with the Muppets",
+   "Musk's reported Kremlin contacts",
    "NYT essay on youth socialism",
    "Netanyahu calls antigovernment rally",
    "Possible bomb cyclone threatens East Coast",
+   "Pro-Netanyahu rally turns violent",
    "Reagan tax cuts and billionaires",
+   "Report finds Air Force unprepared for Iran war",
    "Robert Eggers' Werwulf",
    "Russia strikes Kyiv after truce",
    "Russian drone enters Polish airspace",
