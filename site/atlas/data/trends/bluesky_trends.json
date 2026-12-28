@@ -6,233 +6,233 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-28T02:24:11+00:00",
+ "retrieved_at": "2026-12-28T14:46:42+00:00",
  "date": "2026-12-28",
  "trends": [
   {
-   "topic": "752121f09251",
-   "display_name": "Films you'll never watch again",
+   "topic": "b11e964b081d",
+   "display_name": "Rubio calls Cuban drones a threat",
    "rank": 1,
-   "post_count": 709,
-   "category": "entertainment",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "d7fa3481f057",
-   "display_name": "Pope Leo XIV has a dog",
-   "rank": 2,
-   "post_count": 289,
-   "category": "culture",
-   "started": "2026-12-27",
+   "post_count": 183,
+   "category": "politics",
+   "started": "2026-12-28",
    "new": true
   },
   {
    "topic": "615483ef936e",
    "display_name": "Canada issues statement on Cuba",
+   "rank": 2,
+   "post_count": 339,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": true
+  },
+  {
+   "topic": "c34a34374d3c",
+   "display_name": "Protests against war on Cuba",
    "rank": 3,
-   "post_count": 142,
+   "post_count": 575,
    "category": "politics",
    "started": "2026-12-27",
    "new": true
   },
   {
-   "topic": "28547b9a0f16",
-   "display_name": "Least glamorous celebrity sightings",
+   "topic": "13b6478efd75",
+   "display_name": "Rubio's blueprint for US imperialism",
    "rank": 4,
-   "post_count": 1821,
-   "category": "culture",
+   "post_count": 431,
+   "category": "politics",
    "started": "2026-12-27",
-   "new": false
+   "new": true
   },
   {
-   "topic": "1ea21f8fa117",
-   "display_name": "White House warns chip bill risks Taiwan",
+   "topic": "f45102c1f8d8",
+   "display_name": "Dream video game remakes",
    "rank": 5,
-   "post_count": 852,
-   "category": "politics",
-   "started": "2026-12-27",
+   "post_count": 200,
+   "category": "entertainment",
+   "started": "2026-12-28",
    "new": true
   },
   {
-   "topic": "38cfeb429929",
-   "display_name": "Whitmer seeks kidnap case meeting",
+   "topic": "752121f09251",
+   "display_name": "Films you'll never watch again",
    "rank": 6,
-   "post_count": 331,
-   "category": "politics",
+   "post_count": 1460,
+   "category": "entertainment",
    "started": "2026-12-27",
    "new": true
   },
   {
-   "topic": "b584955a701e",
-   "display_name": "China's threat to Taiwan",
+   "topic": "326a054dba7e",
+   "display_name": "HBO Harry Potter boycott calls",
    "rank": 7,
-   "post_count": 351,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": true
+   "post_count": 4064,
+   "category": "entertainment",
+   "started": "2026-12-22",
+   "new": false
   },
   {
    "topic": "33447c2cfcc7",
    "display_name": "First video game you remember",
    "rank": 8,
-   "post_count": 1836,
+   "post_count": 2670,
    "category": "culture",
    "started": "2026-12-27",
    "new": false
-  },
-  {
-   "topic": "326a054dba7e",
-   "display_name": "HBO Harry Potter boycott calls",
-   "rank": 9,
-   "post_count": 3445,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": false
-  },
-  {
-   "topic": "0d5b9ea9de3b",
-   "display_name": "Year-end 2026 roundups",
-   "rank": 10,
-   "post_count": 4173,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "7cd4c4e3d45c",
-   "display_name": "Pro-Netanyahu rally turns violent",
-   "rank": 11,
-   "post_count": 1064,
-   "category": "politics",
-   "started": "2026-12-26",
-   "new": false
-  },
-  {
-   "topic": "6434cd461d97",
-   "display_name": "Trump says chance to \"free Cuba\"",
-   "rank": 12,
-   "post_count": 14065,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "c51a0de2b0da",
-   "display_name": "Report finds Air Force unprepared for Iran war",
-   "rank": 13,
-   "post_count": 764,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "5e309d8229e7",
-   "display_name": "Travis Kelce's gesture at Nick Bosa",
-   "rank": 14,
-   "post_count": 157,
-   "category": "sports",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "6f343241f3a2",
-   "display_name": "Putin claims chemistry with Trump",
-   "rank": 15,
-   "post_count": 285,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "48f1c69cad27",
-   "display_name": "ICE detention and deportations",
-   "rank": 16,
-   "post_count": 124,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "1a982283946d",
-   "display_name": "Justice Department withholds Epstein files",
-   "rank": 17,
-   "post_count": 4571,
-   "category": "politics",
-   "started": "2026-12-20",
-   "new": false
-  },
-  {
-   "topic": "be992ad021a7",
-   "display_name": "Robert Eggers' Werwulf",
-   "rank": 18,
-   "post_count": 1087,
-   "category": "entertainment",
-   "started": "2026-12-25",
-   "new": false
-  },
-  {
-   "topic": "2a1ded0ec886",
-   "display_name": "Russia strikes Kyiv after truce",
-   "rank": 19,
-   "post_count": 4934,
-   "category": "politics",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "53671f40c953",
-   "display_name": "Avengers: Doomsday",
-   "rank": 20,
-   "post_count": 2207,
-   "category": "entertainment",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "de1908aef99e",
-   "display_name": "Age yourself with a childhood crush",
-   "rank": 21,
-   "post_count": 2034,
-   "category": "culture",
-   "started": "2026-12-25",
-   "new": false
-  },
-  {
-   "topic": "697c97546e82",
-   "display_name": "Original character year-end prompts",
-   "rank": 22,
-   "post_count": 256,
-   "category": "culture",
-   "started": "2026-12-27",
-   "new": true
   },
   {
    "topic": "8f9ceb9b74da",
    "display_name": "Possible bomb cyclone threatens East Coast",
-   "rank": 23,
-   "post_count": 2577,
+   "rank": 9,
+   "post_count": 2783,
    "category": "other",
    "started": "2026-12-21",
    "new": false
   },
   {
-   "topic": "41817ee4541e",
-   "display_name": "Calls to impeach Trump",
-   "rank": 24,
-   "post_count": 2541,
-   "category": "politics",
-   "started": "2026-12-22",
+   "topic": "2f26416997e4",
+   "display_name": "Boxing Day activities",
+   "rank": 10,
+   "post_count": 14291,
+   "category": "culture",
+   "started": "2026-12-24",
    "new": false
   },
   {
-   "topic": "f9e0e66081d4",
-   "display_name": "Patriots vs. Jets",
-   "rank": 25,
-   "post_count": 246,
-   "category": "sports",
+   "topic": "6dcfc2d8eaff",
+   "display_name": "Trump's FIFA Peace Prize",
+   "rank": 11,
+   "post_count": 228,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
+   "topic": "1a982283946d",
+   "display_name": "Justice Department withholds Epstein files",
+   "rank": 12,
+   "post_count": 5309,
+   "category": "politics",
+   "started": "2026-12-20",
+   "new": false
+  },
+  {
+   "topic": "41817ee4541e",
+   "display_name": "Schumer and Jeffries' response to Trump",
+   "rank": 13,
+   "post_count": 3798,
+   "category": "politics",
+   "started": "2026-12-22",
+   "new": true
+  },
+  {
+   "topic": "2fad30e30145",
+   "display_name": "Trump \"sensed\" Cuba threat",
+   "rank": 14,
+   "post_count": 107,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
+   "topic": "1ea21f8fa117",
+   "display_name": "White House warns chip bill risks Taiwan",
+   "rank": 15,
+   "post_count": 1308,
+   "category": "politics",
    "started": "2026-12-27",
    "new": true
+  },
+  {
+   "topic": "2a1ded0ec886",
+   "display_name": "Ukrainian missiles hit Bryansk plant",
+   "rank": 16,
+   "post_count": 5208,
+   "category": "politics",
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "6ccd367f0029",
+   "display_name": "Trump family ties to Cuban cobalt",
+   "rank": 17,
+   "post_count": 305,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": true
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "Europe's role in confronting Trump",
+   "rank": 18,
+   "post_count": 23189,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "b584955a701e",
+   "display_name": "China's threat to Taiwan",
+   "rank": 19,
+   "post_count": 548,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": true
+  },
+  {
+   "topic": "d991613384ee",
+   "display_name": "Word search omens for the year",
+   "rank": 20,
+   "post_count": 744,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
+   "topic": "53671f40c953",
+   "display_name": "Avengers: Doomsday",
+   "rank": 21,
+   "post_count": 2386,
+   "category": "entertainment",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "0d5b9ea9de3b",
+   "display_name": "Art vs. Artist 2026",
+   "rank": 22,
+   "post_count": 4581,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": true
+  },
+  {
+   "topic": "64235a48657d",
+   "display_name": "Shooting reported at California Sikh temple",
+   "rank": 23,
+   "post_count": 265,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
+   "topic": "28547b9a0f16",
+   "display_name": "Least glamorous celebrity sightings",
+   "rank": 24,
+   "post_count": 2135,
+   "category": "culture",
+   "started": "2026-12-27",
+   "new": false
+  },
+  {
+   "topic": "f88af548d538",
+   "display_name": "Boreen daily trivia game",
+   "rank": 25,
+   "post_count": 848,
+   "category": "entertainment",
+   "started": "2026-12-25",
+   "new": false
   }
  ],
  "history": {
@@ -547,10 +547,15 @@
   ],
   "2026-12-28": [
    "Age yourself with a childhood crush",
+   "Art vs. Artist 2026",
    "Avengers: Doomsday",
+   "Boreen daily trivia game",
+   "Boxing Day activities",
    "Calls to impeach Trump",
    "Canada issues statement on Cuba",
    "China's threat to Taiwan",
+   "Dream video game remakes",
+   "Europe's role in confronting Trump",
    "Films you'll never watch again",
    "First video game you remember",
    "HBO Harry Potter boycott calls",
@@ -562,14 +567,24 @@
    "Pope Leo XIV has a dog",
    "Possible bomb cyclone threatens East Coast",
    "Pro-Netanyahu rally turns violent",
+   "Protests against war on Cuba",
    "Putin claims chemistry with Trump",
    "Report finds Air Force unprepared for Iran war",
    "Robert Eggers' Werwulf",
+   "Rubio calls Cuban drones a threat",
+   "Rubio's blueprint for US imperialism",
    "Russia strikes Kyiv after truce",
+   "Schumer and Jeffries' response to Trump",
+   "Shooting reported at California Sikh temple",
    "Travis Kelce's gesture at Nick Bosa",
+   "Trump \"sensed\" Cuba threat",
+   "Trump family ties to Cuban cobalt",
    "Trump says chance to \"free Cuba\"",
+   "Trump's FIFA Peace Prize",
+   "Ukrainian missiles hit Bryansk plant",
    "White House warns chip bill risks Taiwan",
    "Whitmer seeks kidnap case meeting",
+   "Word search omens for the year",
    "Year-end 2026 roundups"
   ]
  }
