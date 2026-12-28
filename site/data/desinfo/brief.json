@@ -1,24 +1,29 @@
 {
- "from": "2026-12-15",
- "to": "2026-12-21",
- "week": 1183,
- "prev_avg": 1415.2,
+ "from": "2026-12-22",
+ "to": "2026-12-28",
+ "week": 1102,
+ "prev_avg": 1401.2,
  "rising": [
   [
-   "United Nations Security Council",
-   7,
-   8.409804753820033
+   "Nuclear power",
+   8,
+   10.190909090909091
   ],
   [
-   "Renewable energy",
-   10,
-   2.184364871122087
+   "Ceasefire",
+   7,
+   2.7437062937062935
+  ],
+  [
+   "Pandemic",
+   5,
+   2.3161157024793386
   ]
  ],
  "gaps": [
   [
    "Misinformation",
-   24,
+   19,
    0
   ]
  ],

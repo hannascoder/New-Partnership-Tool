@@ -198,6 +198,18 @@
 "fails": 0,
 "retry_after": "2027-01-20"
 },
+"bol.uol.com.br": {
+"name": "BOL - UOL",
+"site": "https://bol.uol.com.br/",
+"country": "BR",
+"checked": "2026-12-28",
+"origin": "google",
+"feed": "",
+"lang": "",
+"status": "blocked",
+"fails": 0,
+"retry_after": "2027-03-28"
+},
 "boliviaverifica.bo": {
 "name": "Bolivia Verifica",
 "site": "https://boliviaverifica.bo/",
@@ -1372,13 +1384,13 @@
 "name": "오마이뉴스",
 "site": "https://ohmynews.com/",
 "country": "",
-"checked": "2026-11-23",
+"checked": "2026-12-28",
 "origin": "google",
 "feed": "",
 "lang": "ko",
 "status": "no_feed",
 "fails": 0,
-"retry_after": "2026-12-23"
+"retry_after": "2027-01-27"
 },
 "ostro.si": {
 "name": "Oštro, center for investigative journalism in the Adriatic region",
@@ -1520,6 +1532,18 @@
 "status": "blocked",
 "fails": 0,
 "retry_after": "2027-03-21"
+},
+"produktwarnung.eu": {
+"name": "Produktwarnung.eu",
+"site": "https://produktwarnung.eu/",
+"country": "",
+"checked": "2026-12-28",
+"origin": "google",
+"feed": "",
+"lang": "de",
+"status": "no_feed",
+"fails": 0,
+"retry_after": "2027-01-27"
 },
 "profil.at": {
 "name": "faktiv",
@@ -1882,6 +1906,18 @@
 "status": "blocked",
 "fails": 0,
 "retry_after": "2027-02-15"
+},
+"tirto.id": {
+"name": "Tirto.id",
+"site": "https://tirto.id/",
+"country": "ID",
+"checked": "2026-12-28",
+"origin": "google",
+"feed": "",
+"lang": "id",
+"status": "not_factcheck_feed",
+"fails": 0,
+"retry_after": "2027-03-28"
 },
 "togocheck.com": {
 "name": "TOGOCHECK",
