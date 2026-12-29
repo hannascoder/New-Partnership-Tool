@@ -1,15 +1,15 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-28T14:00:01Z",
-  "records": 1390,
+  "fetched_at": "2026-12-29T13:20:10Z",
+  "records": 1345,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 172,
-      "requests": 1969,
+      "items": 169,
+      "requests": 2021,
       "errors": [],
       "max_age_days": 14
     },
@@ -46,7 +46,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 3,
+        "items": 4,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -65,8 +65,8 @@
         "url": "https://www.politifact.com/rss/factchecks/"
       },
       "FactCheck.org": {
-        "ok": true,
-        "items": 10,
+        "ok": false,
+        "error": "failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden)",
         "url": "https://www.factcheck.org/feed/"
       },
       "Snopes": {
@@ -96,7 +96,7 @@
       },
       "Dubawa": {
         "ok": false,
-        "error": "mismatched tag: line 46, column 2",
+        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -105,8 +105,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": false,
-        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
+        "ok": true,
+        "items": 20,
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -115,14 +115,14 @@
         "url": "https://chequeado.com/feed/"
       },
       "Cekfakta / Mafindo": {
-        "ok": true,
-        "items": 10,
+        "ok": false,
+        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden)",
         "url": "https://turnbackhoax.id/feed/"
       }
     },
     "discovered_feeds": {
-      "ok": 62,
-      "failed": 0,
+      "ok": 58,
+      "failed": 4,
       "known": 182
     }
   }
