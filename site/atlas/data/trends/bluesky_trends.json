@@ -6,32 +6,31 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-28T21:41:03+00:00",
- "date": "2026-12-28",
+ "retrieved_at": "2026-12-29T00:35:22+00:00",
+ "date": "2026-12-29",
  "trends": [
+  {
+   "topic": "ef95a761-a56e-45fa-b9be-6c4cb46a9d38",
+   "display_name": "The Onion Holiday Bowl",
+   "rank": 1,
+   "post_count": 698,
+   "started": "2026-12-28",
+   "new": false
+  },
   {
    "topic": "9f7fdbf00503",
    "display_name": "Rubio family's Cuba exile story",
-   "rank": 1,
-   "post_count": 128,
+   "rank": 2,
+   "post_count": 408,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
-   "topic": "f45102c1f8d8",
-   "display_name": "Dream video game remakes",
-   "rank": 2,
-   "post_count": 732,
-   "category": "entertainment",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "a550a8833fa0",
-   "display_name": "Putin calls Stubb about missile",
+   "topic": "3feefda277dd",
+   "display_name": "Jake Tapper's Cuba drone report",
    "rank": 3,
-   "post_count": 111,
+   "post_count": 1097,
    "category": "politics",
    "started": "2026-12-28",
    "new": true
@@ -40,257 +39,202 @@
    "topic": "9b283b0f3636",
    "display_name": "Kit Harington on J.K. Rowling",
    "rank": 4,
-   "post_count": 325,
+   "post_count": 493,
    "category": "entertainment",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
-   "topic": "16e4e2c47e47",
-   "display_name": "Fox guest blames Cuba",
+   "topic": "466420ca6777",
+   "display_name": "Ossoff seeks Rubio, Hegseth subpoenas",
    "rank": 5,
-   "post_count": 354,
+   "post_count": 387,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
-   "topic": "5fcb27b26b7a",
-   "display_name": "Op-ed says Hillary Clinton was right",
+   "topic": "9d5f55aa1d31",
+   "display_name": "Onion Holiday Bowl seat upgrade bit",
    "rank": 6,
-   "post_count": 449,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "1a400d20cc5c",
-   "display_name": "The Onion Holiday Bowl",
-   "rank": 7,
-   "post_count": 286,
+   "post_count": 598,
    "category": "sports",
    "started": "2026-12-28",
    "new": true
   },
   {
-   "topic": "53671f40c953",
-   "display_name": "Avengers: Doomsday",
+   "topic": "615483ef936e",
+   "display_name": "Mark Warner's statement on Cuba",
+   "rank": 7,
+   "post_count": 850,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": true
+  },
+  {
+   "topic": "f45102c1f8d8",
+   "display_name": "Dream video game remakes",
    "rank": 8,
-   "post_count": 2659,
+   "post_count": 1094,
    "category": "entertainment",
-   "started": "2026-12-24",
+   "started": "2026-12-28",
    "new": false
+  },
+  {
+   "topic": "752121f09251",
+   "display_name": "Films you'll never watch again",
+   "rank": 9,
+   "post_count": 1559,
+   "category": "entertainment",
+   "started": "2026-12-27",
+   "new": false
+  },
+  {
+   "topic": "e1b820048dde",
+   "display_name": "Star Trek fandom",
+   "rank": 10,
+   "post_count": 105,
+   "category": "entertainment",
+   "started": "2026-12-28",
+   "new": true
   },
   {
    "topic": "33447c2cfcc7",
    "display_name": "First video game you remember",
-   "rank": 9,
-   "post_count": 2962,
+   "rank": 11,
+   "post_count": 3084,
    "category": "culture",
    "started": "2026-12-27",
    "new": false
   },
   {
-   "topic": "a9aa481a353f",
-   "display_name": "New Year's Eve welcomes 2027",
-   "rank": 10,
-   "post_count": 807,
-   "category": "culture",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "466420ca6777",
-   "display_name": "Ossoff seeks Rubio, Hegseth subpoenas",
-   "rank": 11,
-   "post_count": 280,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "f63030cd5ce3",
-   "display_name": "Weakness of the US Constitution",
+   "topic": "abaf07a6a0ae",
+   "display_name": "New Polymarket accounts win Cuba bets",
    "rank": 12,
-   "post_count": 218,
+   "post_count": 604,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
    "topic": "6ccd367f0029",
    "display_name": "Trump family ties to Cuban cobalt",
    "rank": 13,
-   "post_count": 951,
+   "post_count": 1045,
    "category": "politics",
    "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "ea38598a41bb",
-   "display_name": "Carlos Gimenez's post-regime Cuba investment post",
-   "rank": 14,
-   "post_count": 120,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
    "topic": "c22165976cda",
    "display_name": "Trump says US \"hanging around\" Iran",
-   "rank": 15,
-   "post_count": 749,
+   "rank": 14,
+   "post_count": 910,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
    "topic": "1a982283946d",
    "display_name": "Justice Department withholds Epstein files",
-   "rank": 16,
-   "post_count": 6521,
+   "rank": 15,
+   "post_count": 6877,
    "category": "politics",
    "started": "2026-12-20",
    "new": false
   },
   {
-   "topic": "41817ee4541e",
-   "display_name": "\"No War on Cuba\" rallies nationwide",
+   "topic": "53671f40c953",
+   "display_name": "Avengers: Doomsday",
+   "rank": 16,
+   "post_count": 2760,
+   "category": "entertainment",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "a9aa481a353f",
+   "display_name": "New Year's Eve welcomes 2027",
    "rank": 17,
-   "post_count": 15059,
-   "category": "politics",
+   "post_count": 1016,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "326a054dba7e",
+   "display_name": "Donations to offset Harry Potter",
+   "rank": 18,
+   "post_count": 4213,
+   "category": "entertainment",
    "started": "2026-12-22",
-   "new": true
+   "new": false
   },
   {
    "topic": "6434cd461d97",
-   "display_name": "Protests over reported Cuba strike",
-   "rank": 18,
-   "post_count": 23606,
+   "display_name": "Protesters burn American flags in Paris",
+   "rank": 19,
+   "post_count": 40574,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
+   "topic": "6b1e0b4ea4c4",
+   "display_name": "Lions vs. Giants",
+   "rank": 20,
+   "post_count": 107,
+   "category": "sports",
+   "started": "2026-12-28",
+   "new": true
+  },
+  {
    "topic": "2f26416997e4",
    "display_name": "Week between the holidays",
-   "rank": 19,
-   "post_count": 14838,
+   "rank": 21,
+   "post_count": 15064,
    "category": "culture",
    "started": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
-   "topic": "615483ef936e",
-   "display_name": "Canada issues statement on Cuba",
-   "rank": 20,
-   "post_count": 750,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "abaf07a6a0ae",
-   "display_name": "New Polymarket accounts win Cuba bets",
-   "rank": 21,
-   "post_count": 512,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "f44205dfee89",
-   "display_name": "Calls to impeach Pete Hegseth",
+   "topic": "16e4e2c47e47",
+   "display_name": "Fox guest blames Cuba",
    "rank": 22,
-   "post_count": 262,
+   "post_count": 394,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
-   "topic": "4a03c42046c0",
-   "display_name": "Hegseth credits God for overnight operation",
+   "topic": "5fcb27b26b7a",
+   "display_name": "Op-ed says Hillary Clinton was right",
    "rank": 23,
-   "post_count": 176,
+   "post_count": 503,
    "category": "politics",
    "started": "2026-12-28",
-   "new": true
+   "new": false
   },
   {
-   "topic": "6d75722decff",
-   "display_name": "The 120th Congress prepares to start",
+   "topic": "f63030cd5ce3",
+   "display_name": "Weakness of the US Constitution",
    "rank": 24,
-   "post_count": 108,
+   "post_count": 240,
    "category": "politics",
-   "started": "2026-12-27",
-   "new": true
+   "started": "2026-12-28",
+   "new": false
   },
   {
-   "topic": "326a054dba7e",
-   "display_name": "Donations to offset Harry Potter",
+   "topic": "a550a8833fa0",
+   "display_name": "Putin calls Stubb about missile",
    "rank": 25,
-   "post_count": 4175,
-   "category": "entertainment",
-   "started": "2026-12-22",
-   "new": true
+   "post_count": 136,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": false
   }
  ],
  "history": {
-  "2026-12-22": [
-   "\"How churchy are you\" quiz",
-   "Best films of 2026 lists",
-   "Boreen daily trivia game scores",
-   "Burnham proposes Senate to replace Lords",
-   "Calls for Epstein trials",
-   "Calls to impeach Trump",
-   "Chicago aldermen's budget cuts libraries",
-   "Chick-fil-A food truck at Dilley",
-   "Daily Mail's London Tube article",
-   "Eisenkot and Israel's premiership",
-   "FDA approves bleach cancer trial",
-   "Frankie Valli dies at 92",
-   "Greenland feared US leader abduction",
-   "Hegseth summoned over Iran war",
-   "Hegseth's religious culture war in military",
-   "House AI chip export vote",
-   "ICE arrests of US citizens",
-   "ICE detention and deaths",
-   "Kerch Bridge overnight attack",
-   "Kushner gives Europe Russia ultimatum",
-   "Lance Henriksen dies",
-   "Lauren Boebert joins Cameo",
-   "Lauren Boebert resigns from Congress",
-   "Marco Rubio's State Department agenda",
-   "Melania Trump demands Massie apology",
-   "Mike Vrabel's sideline anger at refs",
-   "MrBeast and James Patterson book AI claims",
-   "Musk donates to Trump accounts",
-   "NYT deportation flight article",
-   "Nike ends Kevin Durant partnership",
-   "Non-religious holy pictures",
-   "OpenAI and Anthropic sell early model access",
-   "OpenAI misalignment report on AI agents",
-   "Opposition to data centers",
-   "Pangram AI writing detector",
-   "Pangram's list of AI words",
-   "Realistic AI videos blur reality",
-   "Republicans eye Rubio for 2028",
-   "Slotkin proposes Supreme Court term limits",
-   "SpaceX catches both Starship stages",
-   "Taika Waititi to direct Dungeon Crawler Carl movie",
-   "Trump attacks New York Times",
-   "Trump blames Democrats on Iran",
-   "Trump eyes Red Cross headquarters",
-   "Trump humanitarian headquarters sale",
-   "Trump plans stay-at-home parent pay",
-   "US measles cases surge under RFK Jr.",
-   "US reportedly plans Cuba operation",
-   "US strike reported on vehicle in Iraq",
-   "Winter solstice at Newgrange",
-   "Winter storms threaten holiday travel",
-   "YouTube blocks Verge AI video promotion",
-   "Zelda movie reveals new cast"
-  ],
   "2026-12-23": [
    "Best films of 2026 lists",
    "Boreen daily trivia game scores",
@@ -605,6 +549,33 @@
    "Whitmer seeks kidnap case meeting",
    "Word search omens for the year",
    "Year-end 2026 roundups"
+  ],
+  "2026-12-29": [
+   "Avengers: Doomsday",
+   "Donations to offset Harry Potter",
+   "Dream video game remakes",
+   "Films you'll never watch again",
+   "First video game you remember",
+   "Fox guest blames Cuba",
+   "Jake Tapper's Cuba drone report",
+   "Justice Department withholds Epstein files",
+   "Kit Harington on J.K. Rowling",
+   "Lions vs. Giants",
+   "Mark Warner's statement on Cuba",
+   "New Polymarket accounts win Cuba bets",
+   "New Year's Eve welcomes 2027",
+   "Onion Holiday Bowl seat upgrade bit",
+   "Op-ed says Hillary Clinton was right",
+   "Ossoff seeks Rubio, Hegseth subpoenas",
+   "Protesters burn American flags in Paris",
+   "Putin calls Stubb about missile",
+   "Rubio family's Cuba exile story",
+   "Star Trek fandom",
+   "The Onion Holiday Bowl",
+   "Trump family ties to Cuban cobalt",
+   "Trump says US \"hanging around\" Iran",
+   "Weakness of the US Constitution",
+   "Week between the holidays"
   ]
  }
 }
