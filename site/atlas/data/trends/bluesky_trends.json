@@ -6,131 +6,122 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-30T02:58:49+00:00",
+ "retrieved_at": "2026-12-30T13:06:39+00:00",
  "date": "2026-12-30",
  "trends": [
   {
-   "topic": "f5374217957c",
-   "display_name": "One TV show for four days",
+   "topic": "db66e9a1eaac",
+   "display_name": "Russia strikes Ukraine before truce",
    "rank": 1,
-   "post_count": 258,
-   "category": "entertainment",
-   "started": "2026-12-29",
-   "new": true
-  },
-  {
-   "topic": "9f7fdbf00503",
-   "display_name": "Rubio family's Cuba exile story",
-   "rank": 2,
-   "post_count": 1692,
+   "post_count": 174,
    "category": "politics",
-   "started": "2026-12-28",
-   "new": false
+   "started": "2026-12-30",
+   "new": true
   },
   {
    "topic": "f994e1e3d22b",
    "display_name": "Meta defends Alexandr Wang's leaked remarks",
-   "rank": 3,
-   "post_count": 1876,
+   "rank": 2,
+   "post_count": 2145,
    "category": "science-tech",
    "started": "2026-12-29",
    "new": true
   },
   {
    "topic": "15d4c0e3be6e",
-   "display_name": "Schumer gives Fetterman new assignment",
+   "display_name": "Fetterman named to Foreign Relations Committee",
+   "rank": 3,
+   "post_count": 5239,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": true
+  },
+  {
+   "topic": "9f7fdbf00503",
+   "display_name": "Rubio family's Cuba exile story",
    "rank": 4,
-   "post_count": 3822,
+   "post_count": 2001,
    "category": "politics",
-   "started": "2026-12-29",
-   "new": true
+   "started": "2026-12-28",
+   "new": false
   },
   {
-   "topic": "8d5cd87e892b",
-   "display_name": "Rubio's Cuban drone photo",
+   "topic": "f5374217957c",
+   "display_name": "One TV show for four days",
    "rank": 5,
-   "post_count": 741,
-   "category": "politics",
+   "post_count": 1123,
+   "category": "entertainment",
    "started": "2026-12-29",
    "new": true
-  },
-  {
-   "topic": "37f5bce3467e",
-   "display_name": "Rubio's hostile nations weapons remark",
-   "rank": 6,
-   "post_count": 140,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "945965bb1f80",
-   "display_name": "Pacific storm hits the West",
-   "rank": 7,
-   "post_count": 752,
-   "category": "other",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "2a9f7884144c",
-   "display_name": "Neurotype test results",
-   "rank": 8,
-   "post_count": 1562,
-   "category": "culture",
-   "started": "2026-12-28",
-   "new": false
   },
   {
    "topic": "4681a2be9b02",
    "display_name": "Age yourself with a movie",
-   "rank": 9,
-   "post_count": 2413,
+   "rank": 6,
+   "post_count": 2703,
    "category": "entertainment",
    "started": "2026-12-28",
    "new": false
   },
   {
-   "topic": "88fd16e43c37",
-   "display_name": "Pop-Tart mascot attacks Grillo's pickle",
-   "rank": 10,
-   "post_count": 125,
-   "category": "sports",
-   "started": "2026-12-29",
-   "new": true
-  },
-  {
-   "topic": "6ccd367f0029",
-   "display_name": "Trump family ties to Cuban cobalt",
-   "rank": 11,
-   "post_count": 2454,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "53671f40c953",
-   "display_name": "Avengers: Doomsday",
-   "rank": 12,
-   "post_count": 3328,
-   "category": "entertainment",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
    "topic": "6434cd461d97",
-   "display_name": "Rubio outlines Cuba endgame",
-   "rank": 13,
-   "post_count": 59673,
+   "display_name": "Pope Leo urges US-Cuba talks",
+   "rank": 7,
+   "post_count": 61160,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
+   "topic": "2f26416997e4",
+   "display_name": "Week between the holidays",
+   "rank": 8,
+   "post_count": 16586,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "2b9bcd1ddd72",
+   "display_name": "Gemini model code breach",
+   "rank": 9,
+   "post_count": 538,
+   "category": "science-tech",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "945965bb1f80",
+   "display_name": "Pacific storm hits the West",
+   "rank": 10,
+   "post_count": 1051,
+   "category": "other",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "7b68e6ae13f3",
+   "display_name": "Top news stories of 2026",
+   "rank": 11,
+   "post_count": 208,
+   "category": "other",
+   "started": "2026-12-29",
+   "new": true
+  },
+  {
+   "topic": "83893ab4ce7f",
+   "display_name": "Boreen daily trivia game",
+   "rank": 12,
+   "post_count": 332,
+   "category": "entertainment",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
    "topic": "d6c69ff21357",
    "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 14,
-   "post_count": 426,
+   "rank": 13,
+   "post_count": 516,
    "category": "politics",
    "started": "2026-12-29",
    "new": false
@@ -138,99 +129,108 @@
   {
    "topic": "3b6bd11028f9",
    "display_name": "Truth Social previews court case",
-   "rank": 15,
-   "post_count": 164,
+   "rank": 14,
+   "post_count": 281,
    "category": "politics",
    "started": "2026-12-29",
    "new": true
+  },
+  {
+   "topic": "2a9f7884144c",
+   "display_name": "Neurotype test results",
+   "rank": 15,
+   "post_count": 1794,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": false
   },
   {
    "topic": "56e0bf0da874",
    "display_name": "Carney rejects US orders",
    "rank": 16,
-   "post_count": 150,
+   "post_count": 186,
    "category": "politics",
    "started": "2026-12-29",
    "new": true
   },
   {
-   "topic": "838bc5cf375a",
-   "display_name": "Report on Trump's Iran war",
-   "rank": 17,
-   "post_count": 295,
-   "category": "politics",
-   "started": "2026-12-29",
-   "new": false
-  },
-  {
    "topic": "f34ebdde70d6",
    "display_name": "Netanyahu official residence dispute",
-   "rank": 18,
-   "post_count": 794,
+   "rank": 17,
+   "post_count": 861,
    "category": "politics",
    "started": "2026-12-28",
    "new": false
   },
   {
-   "topic": "d7fa3481f057",
-   "display_name": "Vatican confirms papal puppy Max",
-   "rank": 19,
-   "post_count": 1105,
-   "category": "culture",
-   "started": "2026-12-27",
+   "topic": "838bc5cf375a",
+   "display_name": "Report on Trump's Iran war",
+   "rank": 18,
+   "post_count": 325,
+   "category": "politics",
+   "started": "2026-12-29",
    "new": false
+  },
+  {
+   "topic": "81bdf588d14d",
+   "display_name": "Fatal police shooting in Oregon",
+   "rank": 19,
+   "post_count": 284,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "b35ab6bb2315",
+   "display_name": "Favorite fictional villains",
+   "rank": 20,
+   "post_count": 133,
+   "category": "entertainment",
+   "started": "2026-12-30",
+   "new": true
   },
   {
    "topic": "c22165976cda",
    "display_name": "Trump says US \"hanging around\" Iran",
-   "rank": 20,
-   "post_count": 1557,
+   "rank": 21,
+   "post_count": 1648,
    "category": "politics",
    "started": "2026-12-28",
    "new": false
   },
   {
-   "topic": "5eda4b5c0a13",
-   "display_name": "Warriors trade for Anthony Davis",
-   "rank": 21,
-   "post_count": 676,
-   "category": "sports",
+   "topic": "2011378ae7d7",
+   "display_name": "Washington transgender sports ban case",
+   "rank": 22,
+   "post_count": 168,
+   "category": "politics",
    "started": "2026-12-29",
-   "new": false
+   "new": true
+  },
+  {
+   "topic": "04aff91225c1",
+   "display_name": "F-16 jets collide on Tucson runway",
+   "rank": 23,
+   "post_count": 178,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": true
+  },
+  {
+   "topic": "b584955a701e",
+   "display_name": "Taiwan rebuffs Trump's China claim",
+   "rank": 24,
+   "post_count": 2468,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": true
   },
   {
    "topic": "48f1c69cad27",
    "display_name": "ICE detention and deportations",
-   "rank": 22,
-   "post_count": 688,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "2a1ded0ec886",
-   "display_name": "Ukrainian missiles hit Bryansk plant",
-   "rank": 23,
-   "post_count": 5870,
-   "category": "politics",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "2f26416997e4",
-   "display_name": "Week between the holidays",
-   "rank": 24,
-   "post_count": 16310,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "697c97546e82",
-   "display_name": "Original character year-end prompts",
    "rank": 25,
-   "post_count": 578,
-   "category": "culture",
+   "post_count": 760,
+   "category": "politics",
    "started": "2026-12-27",
    "new": false
   }
@@ -566,8 +566,14 @@
   "2026-12-30": [
    "Age yourself with a movie",
    "Avengers: Doomsday",
+   "Boreen daily trivia game",
    "Carney rejects US orders",
    "Congress presses DOJ on Epstein files",
+   "F-16 jets collide on Tucson runway",
+   "Fatal police shooting in Oregon",
+   "Favorite fictional villains",
+   "Fetterman named to Foreign Relations Committee",
+   "Gemini model code breach",
    "ICE detention and deportations",
    "Meta defends Alexandr Wang's leaked remarks",
    "Netanyahu official residence dispute",
@@ -576,18 +582,23 @@
    "Original character year-end prompts",
    "Pacific storm hits the West",
    "Pop-Tart mascot attacks Grillo's pickle",
+   "Pope Leo urges US-Cuba talks",
    "Report on Trump's Iran war",
    "Rubio family's Cuba exile story",
    "Rubio outlines Cuba endgame",
    "Rubio's Cuban drone photo",
    "Rubio's hostile nations weapons remark",
+   "Russia strikes Ukraine before truce",
    "Schumer gives Fetterman new assignment",
+   "Taiwan rebuffs Trump's China claim",
+   "Top news stories of 2026",
    "Trump family ties to Cuban cobalt",
    "Trump says US \"hanging around\" Iran",
    "Truth Social previews court case",
    "Ukrainian missiles hit Bryansk plant",
    "Vatican confirms papal puppy Max",
    "Warriors trade for Anthony Davis",
+   "Washington transgender sports ban case",
    "Week between the holidays"
   ]
  }
