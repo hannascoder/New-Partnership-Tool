@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **84 of 195**. Items without a country: 1138. Topics with items: 176 of 183.
+Countries with at least one fact-check: **84 of 195**. Items without a country: 1157. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,59 +8,59 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1604
-- Ireland: 1443
-- India: 1125
-- United States of America: 1112
-- Czechia: 843
-- Brazil: 610
-- Israel: 465
-- Bangladesh: 428
-- Tunisia: 408
-- Austria: 365
-- France: 342
-- Nigeria: 246
+- Spain: 1623
+- Ireland: 1480
+- India: 1137
+- United States of America: 1125
+- Czechia: 863
+- Brazil: 611
+- Israel: 476
+- Bangladesh: 432
+- Tunisia: 418
+- Austria: 374
+- France: 348
+- Nigeria: 248
 - Philippines: 240
 - United Kingdom of Great Britain and Northern Ireland: 221
-- Republic of Korea: 206
-- Ukraine: 187
-- Portugal: 185
-- Bolivia (Plurinational State of): 184
+- Republic of Korea: 208
+- Ukraine: 191
+- Portugal: 190
+- Bolivia (Plurinational State of): 186
 - Colombia: 173
-- Serbia: 160
-- Honduras: 153
+- Serbia: 164
+- Honduras: 156
 - Ecuador: 143
-- Australia: 140
+- Australia: 141
 - Thailand: 130
 - Greece: 127
-- Syrian Arab Republic: 121
+- Syrian Arab Republic: 122
 - Venezuela (Bolivarian Republic of): 121
-- North Macedonia: 112
-- Albania: 111
-- Chile: 105
+- Albania: 116
+- North Macedonia: 114
+- Chile: 107
 - Mexico: 105
-- Poland: 96
-- Türkiye: 93
+- Poland: 99
+- Türkiye: 95
 - Sri Lanka: 86
 - Japan: 77
-- Democratic Republic of the Congo: 73
+- Democratic Republic of the Congo: 74
 - Guatemala: 61
 - Nepal: 58
-- State of Palestine: 51
+- State of Palestine: 53
+- Jordan: 45
 - Malta: 45
-- Jordan: 44
-- Indonesia: 39
+- Indonesia: 41
+- Slovenia: 37
 - Argentina: 35
-- Slovenia: 35
 - Latvia: 35
-- Ghana: 32
+- Ghana: 34
 - Sweden: 27
 - Togo: 27
-- Germany: 25
+- Germany: 26
 - Cyprus: 24
 - Peru: 20
+- Libya: 15
 - Iran (Islamic Republic of): 15
-- Libya: 14
 - Liberia: 10
 - Malaysia: 9
 - Canada: 9

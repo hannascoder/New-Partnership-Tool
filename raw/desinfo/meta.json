@@ -1,16 +1,18 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-29T13:20:10Z",
-  "records": 1345,
+  "fetched_at": "2026-12-30T12:32:00Z",
+  "records": 1409,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 169,
-      "requests": 2021,
-      "errors": [],
+      "items": 189,
+      "requests": 1927,
+      "errors": [
+        "HTTP 503 for 'Renda básica universal'"
+      ],
       "max_age_days": 14
     },
     "feeds": {
@@ -46,7 +48,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 4,
+        "items": 5,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -65,8 +67,8 @@
         "url": "https://www.politifact.com/rss/factchecks/"
       },
       "FactCheck.org": {
-        "ok": false,
-        "error": "failed after 2 tries: https://www.factcheck.org/feed/ (HTTP Error 403: Forbidden)",
+        "ok": true,
+        "items": 10,
         "url": "https://www.factcheck.org/feed/"
       },
       "Snopes": {
@@ -96,7 +98,7 @@
       },
       "Dubawa": {
         "ok": false,
-        "error": "failed after 2 tries: https://dubawa.org/feed/ (HTTP Error 415: Unsupported Media Type)",
+        "error": "mismatched tag: line 46, column 2",
         "url": "https://dubawa.org/feed/"
       },
       "Fatabyyano": {
@@ -105,8 +107,8 @@
         "url": "https://fatabyyano.net/feed/"
       },
       "Colombiacheck": {
-        "ok": true,
-        "items": 20,
+        "ok": false,
+        "error": "failed after 2 tries: https://colombiacheck.com/feed (HTTP Error 403: Forbidden)",
         "url": "https://colombiacheck.com/feed"
       },
       "Chequeado": {
@@ -115,14 +117,14 @@
         "url": "https://chequeado.com/feed/"
       },
       "Cekfakta / Mafindo": {
-        "ok": false,
-        "error": "failed after 2 tries: https://turnbackhoax.id/feed/ (HTTP Error 403: Forbidden)",
+        "ok": true,
+        "items": 10,
         "url": "https://turnbackhoax.id/feed/"
       }
     },
     "discovered_feeds": {
-      "ok": 58,
-      "failed": 4,
+      "ok": 62,
+      "failed": 0,
       "known": 182
     }
   }
