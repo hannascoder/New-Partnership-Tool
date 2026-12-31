@@ -1,18 +1,16 @@
 {
   "source": "desinfo",
-  "fetched_at": "2026-12-30T12:32:00Z",
-  "records": 1409,
+  "fetched_at": "2026-12-31T12:58:21Z",
+  "records": 1356,
   "status": {
     "atlas": {
       "topics": 183,
       "country_searches": true
     },
     "google": {
-      "items": 189,
-      "requests": 1927,
-      "errors": [
-        "HTTP 503 for 'Renda básica universal'"
-      ],
+      "items": 184,
+      "requests": 1821,
+      "errors": [],
       "max_age_days": 14
     },
     "feeds": {
@@ -48,7 +46,7 @@
       },
       "BOOM": {
         "ok": true,
-        "items": 5,
+        "items": 2,
         "url": "https://www.boomlive.in/feed"
       },
       "Vera Files": {
@@ -123,8 +121,8 @@
       }
     },
     "discovered_feeds": {
-      "ok": 62,
-      "failed": 0,
+      "ok": 58,
+      "failed": 4,
       "known": 182
     }
   }

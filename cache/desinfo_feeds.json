@@ -67,7 +67,7 @@
 "feed": "https://www.agenciaocote.com/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "akhbarmeter.org": {
 "name": "AkhbarMeter",
@@ -219,7 +219,7 @@
 "feed": "https://boliviaverifica.bo/feed/",
 "lang": "es",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "businessnews.com.tn": {
 "name": "BNCHECK",
@@ -706,7 +706,7 @@
 "feed": "https://factcheckhub.com/feed/",
 "lang": "en",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "factcheckni.org": {
 "name": "FactCheckNI",
@@ -1647,7 +1647,7 @@
 "feed": "https://rebaltica.lv/feed/",
 "lang": "lv",
 "status": "ok",
-"fails": 0
+"fails": 1
 },
 "rumorscanner.com": {
 "name": "Rumor Scanner Bangladesh",
