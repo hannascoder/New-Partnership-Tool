@@ -6,23 +6,167 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2026-12-31T03:00:19+00:00",
+ "retrieved_at": "2026-12-31T13:26:49+00:00",
  "date": "2026-12-31",
  "trends": [
   {
+   "topic": "aecde157352f",
+   "display_name": "Will Stancil leaves Bluesky",
+   "rank": 1,
+   "post_count": 316,
+   "category": "politics",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "fc23c9a6846a",
+   "display_name": "Trump signs Chinese car ban",
+   "rank": 2,
+   "post_count": 199,
+   "category": "politics",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "e0072428829a",
+   "display_name": "Cold, wet New Year's Eve weather",
+   "rank": 3,
+   "post_count": 275,
+   "category": "other",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "a9aa481a353f",
+   "display_name": "Personal 2026 year in review",
+   "rank": 4,
+   "post_count": 7763,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
    "topic": "a946edea646b",
    "display_name": "New Mexico report on Epstein ranch",
-   "rank": 1,
-   "post_count": 450,
+   "rank": 5,
+   "post_count": 707,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
   },
   {
+   "topic": "15d4c0e3be6e",
+   "display_name": "Fetterman named to Foreign Relations Committee",
+   "rank": 6,
+   "post_count": 8251,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "13fa575ae25e",
+   "display_name": "New Year Honours list announced",
+   "rank": 7,
+   "post_count": 193,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "c886fe9a635f",
+   "display_name": "Happy New Year 2027",
+   "rank": 8,
+   "post_count": 1901,
+   "category": "culture",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "2f26416997e4",
+   "display_name": "Week between the holidays",
+   "rank": 9,
+   "post_count": 18091,
+   "category": "culture",
+   "started": "2026-12-24",
+   "new": false
+  },
+  {
+   "topic": "83893ab4ce7f",
+   "display_name": "Boreen daily trivia game",
+   "rank": 10,
+   "post_count": 534,
+   "category": "entertainment",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "262e05aec442",
+   "display_name": "Trump weighs new strikes on Iran",
+   "rank": 11,
+   "post_count": 611,
+   "category": "politics",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "db66e9a1eaac",
+   "display_name": "Russia strikes Ukraine before truce",
+   "rank": 12,
+   "post_count": 1070,
+   "category": "politics",
+   "started": "2026-12-30",
+   "new": false
+  },
+  {
+   "topic": "9f7fdbf00503",
+   "display_name": "Rubio family's Cuba exile story",
+   "rank": 13,
+   "post_count": 2937,
+   "category": "politics",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "838bc5cf375a",
+   "display_name": "Report on Trump's Iran war",
+   "rank": 14,
+   "post_count": 573,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "Rising US-Cuba tensions",
+   "rank": 15,
+   "post_count": 63587,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "d6c69ff21357",
+   "display_name": "Congress presses DOJ on Epstein files",
+   "rank": 16,
+   "post_count": 1069,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "2dc3f802c9fa",
+   "display_name": "What book are you currently reading?",
+   "rank": 17,
+   "post_count": 453,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
    "topic": "680ee1fe47c6",
    "display_name": "Trump vetoes Boebert water bill",
-   "rank": 2,
-   "post_count": 295,
+   "rank": 18,
+   "post_count": 351,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
@@ -30,209 +174,65 @@
   {
    "topic": "73f16ecbc063",
    "display_name": "Car crashes through Hobby Lobby",
-   "rank": 3,
-   "post_count": 610,
+   "rank": 19,
+   "post_count": 785,
    "category": "other",
    "started": "2026-12-30",
    "new": true
   },
   {
-   "topic": "262e05aec442",
-   "display_name": "Trump weighs new strikes on Iran",
-   "rank": 4,
-   "post_count": 400,
+   "topic": "87d413d877d1",
+   "display_name": "Reform plans to sell Channel 4",
+   "rank": 20,
+   "post_count": 128,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "15d4c0e3be6e",
-   "display_name": "Fetterman named to Foreign Relations Committee",
-   "rank": 5,
-   "post_count": 7827,
+   "topic": "02f87c9e6adc",
+   "display_name": "Police warn about viral mog battles",
+   "rank": 21,
+   "post_count": 113,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "35b69339bb1c",
+   "display_name": "NSA names vulnerable encryption algorithms",
+   "rank": 22,
+   "post_count": 225,
+   "category": "science-tech",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "c22165976cda",
+   "display_name": "Trump says US \"hanging around\" Iran",
+   "rank": 23,
+   "post_count": 2179,
    "category": "politics",
-   "started": "2026-12-29",
+   "started": "2026-12-28",
    "new": false
   },
   {
    "topic": "945965bb1f80",
    "display_name": "Storm postpones Rose Parade",
-   "rank": 6,
-   "post_count": 2083,
-   "category": "culture",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "a9aa481a353f",
-   "display_name": "Personal 2026 year in review",
-   "rank": 7,
-   "post_count": 6069,
-   "category": "culture",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "2f26416997e4",
-   "display_name": "Week between the holidays",
-   "rank": 8,
-   "post_count": 17548,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "bc1203d1e1eb",
-   "display_name": "Tao Lin's AI unemployment video",
-   "rank": 9,
-   "post_count": 1404,
-   "category": "science-tech",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "0f04999b62e3",
-   "display_name": "Kering CEO compares customers to cows",
-   "rank": 10,
-   "post_count": 1063,
-   "category": "business",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "9f7fdbf00503",
-   "display_name": "Rubio family's Cuba exile story",
-   "rank": 11,
-   "post_count": 2825,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "5f994acf2612",
-   "display_name": "DSA praises Cuban government",
-   "rank": 12,
-   "post_count": 126,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "6434cd461d97",
-   "display_name": "Fallout from US strike on Cuba",
-   "rank": 13,
-   "post_count": 62827,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": true
-  },
-  {
-   "topic": "8350e2629c94",
-   "display_name": "Homan plans Cuban deportations to Africa",
-   "rank": 14,
-   "post_count": 883,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "35b69339bb1c",
-   "display_name": "NSA names vulnerable encryption algorithms",
-   "rank": 15,
-   "post_count": 112,
-   "category": "science-tech",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "3ca21804cf90",
-   "display_name": "Pentagon awards SpaceX secret contract",
-   "rank": 16,
-   "post_count": 127,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 17,
-   "post_count": 944,
-   "category": "politics",
-   "started": "2026-12-29",
-   "new": false
-  },
-  {
-   "topic": "db66e9a1eaac",
-   "display_name": "Russia strikes Ukraine before truce",
-   "rank": 18,
-   "post_count": 781,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "c22165976cda",
-   "display_name": "Trump says US \"hanging around\" Iran",
-   "rank": 19,
-   "post_count": 2029,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "48f1c69cad27",
-   "display_name": "ICE detention and deportations",
-   "rank": 20,
-   "post_count": 1356,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "739d0f748409",
-   "display_name": "College football bowl season",
-   "rank": 21,
-   "post_count": 227,
-   "category": "sports",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "0d5b9ea9de3b",
-   "display_name": "Art vs. Artist 2026",
-   "rank": 22,
-   "post_count": 5452,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "697c97546e82",
-   "display_name": "Original character year-end prompts",
-   "rank": 23,
-   "post_count": 738,
-   "category": "culture",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "0167f36ef757",
-   "display_name": "SpaceX used Anthropic AI to train Grok",
    "rank": 24,
-   "post_count": 387,
-   "category": "science-tech",
-   "started": "2026-12-30",
-   "new": false
+   "post_count": 2274,
+   "category": "culture",
+   "started": "2026-12-28",
+   "new": true
   },
   {
-   "topic": "f994e1e3d22b",
-   "display_name": "Alexandr Wang apologizes for remarks",
+   "topic": "58f81445effc",
+   "display_name": "NFL announces Pro Bowl selections",
    "rank": 25,
-   "post_count": 2699,
-   "category": "science-tech",
-   "started": "2026-12-29",
-   "new": false
+   "post_count": 215,
+   "category": "sports",
+   "started": "2026-12-31",
+   "new": true
   }
  ],
  "history": {
@@ -571,29 +571,41 @@
   "2026-12-31": [
    "Alexandr Wang apologizes for remarks",
    "Art vs. Artist 2026",
+   "Boreen daily trivia game",
    "Car crashes through Hobby Lobby",
+   "Cold, wet New Year's Eve weather",
    "College football bowl season",
    "Congress presses DOJ on Epstein files",
    "DSA praises Cuban government",
    "Fallout from US strike on Cuba",
    "Fetterman named to Foreign Relations Committee",
+   "Happy New Year 2027",
    "Homan plans Cuban deportations to Africa",
    "ICE detention and deportations",
    "Kering CEO compares customers to cows",
+   "NFL announces Pro Bowl selections",
    "NSA names vulnerable encryption algorithms",
    "New Mexico report on Epstein ranch",
+   "New Year Honours list announced",
    "Original character year-end prompts",
    "Pentagon awards SpaceX secret contract",
    "Personal 2026 year in review",
+   "Police warn about viral mog battles",
+   "Reform plans to sell Channel 4",
+   "Report on Trump's Iran war",
+   "Rising US-Cuba tensions",
    "Rubio family's Cuba exile story",
    "Russia strikes Ukraine before truce",
    "SpaceX used Anthropic AI to train Grok",
    "Storm postpones Rose Parade",
    "Tao Lin's AI unemployment video",
    "Trump says US \"hanging around\" Iran",
+   "Trump signs Chinese car ban",
    "Trump vetoes Boebert water bill",
    "Trump weighs new strikes on Iran",
-   "Week between the holidays"
+   "Week between the holidays",
+   "What book are you currently reading?",
+   "Will Stancil leaves Bluesky"
   ]
  }
 }
