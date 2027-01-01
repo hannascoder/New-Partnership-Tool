@@ -6,41 +6,59 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2027-01-01T03:08:06+00:00",
+ "retrieved_at": "2027-01-01T13:56:14+00:00",
  "date": "2027-01-01",
  "trends": [
   {
-   "topic": "2dc3f802c9fa",
-   "display_name": "2026 year in reading",
+   "topic": "7936adafb8bb",
+   "display_name": "Israeli military campaign in Gaza",
    "rank": 1,
-   "post_count": 1245,
-   "category": "culture",
-   "started": "2026-12-31",
+   "post_count": 236,
+   "category": "politics",
+   "started": "2027-01-01",
    "new": true
   },
   {
-   "topic": "697c97546e82",
-   "display_name": "Make a weird little guy in 2027",
+   "topic": "39046b9b3bb9",
+   "display_name": "UK generational tobacco ban takes effect",
    "rank": 2,
-   "post_count": 1247,
+   "post_count": 144,
+   "category": "politics",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "9678d5ad02d8",
+   "display_name": "New year promosky introductions",
+   "rank": 3,
+   "post_count": 744,
    "category": "culture",
-   "started": "2026-12-27",
+   "started": "2026-12-31",
    "new": true
   },
   {
    "topic": "1b3f1203af0c",
    "display_name": "Tesla humanoid robots video",
-   "rank": 3,
-   "post_count": 1349,
+   "rank": 4,
+   "post_count": 1663,
    "category": "science-tech",
    "started": "2026-12-31",
    "new": false
   },
   {
+   "topic": "e36112df7856",
+   "display_name": "Works from 1931 enter public domain",
+   "rank": 5,
+   "post_count": 470,
+   "category": "culture",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
    "topic": "3820934b697c",
    "display_name": "Roberts year-end report urges respect",
-   "rank": 4,
-   "post_count": 1239,
+   "rank": 6,
+   "post_count": 1906,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
@@ -48,191 +66,173 @@
   {
    "topic": "eac5d53ce972",
    "display_name": "Trump raises tariffs on Canadian cars",
-   "rank": 5,
-   "post_count": 835,
+   "rank": 7,
+   "post_count": 1240,
    "category": "politics",
    "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "e0072428829a",
+   "display_name": "Yellow ice warnings across UK",
+   "rank": 8,
+   "post_count": 1150,
+   "category": "other",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "2dc3f802c9fa",
+   "display_name": "2026 year in reading",
+   "rank": 9,
+   "post_count": 2228,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "a9aa481a353f",
+   "display_name": "Year-end personal stats for 2026",
+   "rank": 10,
+   "post_count": 19461,
+   "category": "culture",
+   "started": "2026-12-28",
    "new": true
   },
   {
    "topic": "75cac76cc285",
    "display_name": "White House eyes Communist Control Act against DSA",
-   "rank": 6,
-   "post_count": 337,
+   "rank": 11,
+   "post_count": 468,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "5ba2ab7e4437",
-   "display_name": "Newsom opts into Trump school choice program",
-   "rank": 7,
-   "post_count": 112,
+   "topic": "db66e9a1eaac",
+   "display_name": "Ukraine reports Russian truce violations",
+   "rank": 12,
+   "post_count": 1987,
    "category": "politics",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "Vance silent on Cuba bombing",
+   "rank": 13,
+   "post_count": 68588,
+   "category": "politics",
+   "started": "2026-12-16",
+   "new": true
+  },
+  {
+   "topic": "5656fa56e168",
+   "display_name": "New Year's Eve private fireworks",
+   "rank": 14,
+   "post_count": 1598,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "a391f4eaeae8",
+   "display_name": "HBO's Harry Potter series premieres",
+   "rank": 15,
+   "post_count": 445,
+   "category": "entertainment",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "83893ab4ce7f",
+   "display_name": "Boreen daily trivia game",
+   "rank": 16,
+   "post_count": 706,
+   "category": "entertainment",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "cd919eb4b7c7",
+   "display_name": "UK energy price cap rises",
+   "rank": 17,
+   "post_count": 215,
+   "category": "business",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "88b6863b714a",
+   "display_name": "Los Lobos' Louie Pérez dies",
+   "rank": 18,
+   "post_count": 189,
+   "category": "entertainment",
    "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "4c3148d1f9bb",
    "display_name": "Name a quote from a book",
-   "rank": 8,
-   "post_count": 429,
-   "category": "culture",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "5656fa56e168",
-   "display_name": "New Year's Eve private fireworks",
-   "rank": 9,
-   "post_count": 801,
-   "category": "culture",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "fa220138ecec",
-   "display_name": "Avalanche vs. Mammoth",
-   "rank": 10,
-   "post_count": 134,
-   "category": "sports",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 11,
-   "post_count": 1394,
-   "category": "politics",
-   "started": "2026-12-29",
-   "new": false
-  },
-  {
-   "topic": "a9aa481a353f",
-   "display_name": "Year-end personal stats for 2026",
-   "rank": 12,
-   "post_count": 16915,
-   "category": "culture",
-   "started": "2026-12-28",
-   "new": true
-  },
-  {
-   "topic": "6434cd461d97",
-   "display_name": "Protests against war on Cuba",
-   "rank": 13,
-   "post_count": 68255,
-   "category": "politics",
-   "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "0d5b9ea9de3b",
-   "display_name": "Art vs. Artist 2026",
-   "rank": 14,
-   "post_count": 7043,
-   "category": "culture",
-   "started": "2026-12-24",
-   "new": false
-  },
-  {
-   "topic": "f11b7c717998",
-   "display_name": "MeidasTouch video on Trump civil war remarks",
-   "rank": 15,
-   "post_count": 608,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": false
-  },
-  {
-   "topic": "a8460b5f63d0",
-   "display_name": "Panel votes on Trump's DC projects",
-   "rank": 16,
-   "post_count": 498,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": false
-  },
-  {
-   "topic": "262e05aec442",
-   "display_name": "CENTCOM denies strikes on Iran",
-   "rank": 17,
-   "post_count": 1162,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "4790f46802fd",
-   "display_name": "Trump names Zeldin acting UN ambassador",
-   "rank": 18,
-   "post_count": 255,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "0642131e84fb",
-   "display_name": "Avengers: Doomsday in theaters",
    "rank": 19,
-   "post_count": 282,
-   "category": "entertainment",
+   "post_count": 586,
+   "category": "culture",
    "started": "2026-12-31",
-   "new": false
+   "new": true
   },
   {
-   "topic": "db66e9a1eaac",
-   "display_name": "Russia strikes Ukraine before truce",
+   "topic": "697c97546e82",
+   "display_name": "New Year's Day runs",
    "rank": 20,
-   "post_count": 1728,
-   "category": "politics",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "c22165976cda",
-   "display_name": "Trump says US \"hanging around\" Iran",
-   "rank": 21,
-   "post_count": 2682,
-   "category": "politics",
-   "started": "2026-12-28",
-   "new": false
-  },
-  {
-   "topic": "6d75722decff",
-   "display_name": "The 120th Congress prepares to start",
-   "rank": 22,
-   "post_count": 599,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "739d0f748409",
-   "display_name": "College football bowl season",
-   "rank": 23,
-   "post_count": 565,
+   "post_count": 11414,
    "category": "sports",
-   "started": "2026-12-30",
-   "new": false
-  },
-  {
-   "topic": "f64f1ba0f3d3",
-   "display_name": "Spanberger declares cyber emergency",
-   "rank": 24,
-   "post_count": 169,
-   "category": "politics",
-   "started": "2026-12-31",
+   "started": "2026-12-27",
    "new": true
   },
   {
    "topic": "a946edea646b",
    "display_name": "New Mexico report on Epstein ranch",
-   "rank": 25,
-   "post_count": 1102,
+   "rank": 21,
+   "post_count": 1151,
    "category": "politics",
    "started": "2026-12-30",
    "new": false
+  },
+  {
+   "topic": "5ba2ab7e4437",
+   "display_name": "Newsom opts into Trump school choice program",
+   "rank": 22,
+   "post_count": 172,
+   "category": "politics",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "f64f1ba0f3d3",
+   "display_name": "Spanberger declares cyber emergency",
+   "rank": 23,
+   "post_count": 195,
+   "category": "politics",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "15d4c0e3be6e",
+   "display_name": "Fetterman named to Foreign Relations Committee",
+   "rank": 24,
+   "post_count": 8751,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "4790f46802fd",
+   "display_name": "Trump names Zeldin acting UN ambassador",
+   "rank": 25,
+   "post_count": 269,
+   "category": "politics",
+   "started": "2026-12-31",
+   "new": true
   }
  ],
  "history": {
@@ -579,14 +579,21 @@
    "Art vs. Artist 2026",
    "Avalanche vs. Mammoth",
    "Avengers: Doomsday in theaters",
+   "Boreen daily trivia game",
    "CENTCOM denies strikes on Iran",
    "College football bowl season",
    "Congress presses DOJ on Epstein files",
+   "Fetterman named to Foreign Relations Committee",
+   "HBO's Harry Potter series premieres",
+   "Israeli military campaign in Gaza",
+   "Los Lobos' Louie Pérez dies",
    "Make a weird little guy in 2027",
    "MeidasTouch video on Trump civil war remarks",
    "Name a quote from a book",
    "New Mexico report on Epstein ranch",
+   "New Year's Day runs",
    "New Year's Eve private fireworks",
+   "New year promosky introductions",
    "Newsom opts into Trump school choice program",
    "Panel votes on Trump's DC projects",
    "Protests against war on Cuba",
@@ -598,8 +605,14 @@
    "Trump names Zeldin acting UN ambassador",
    "Trump raises tariffs on Canadian cars",
    "Trump says US \"hanging around\" Iran",
+   "UK energy price cap rises",
+   "UK generational tobacco ban takes effect",
+   "Ukraine reports Russian truce violations",
+   "Vance silent on Cuba bombing",
    "White House eyes Communist Control Act against DSA",
-   "Year-end personal stats for 2026"
+   "Works from 1931 enter public domain",
+   "Year-end personal stats for 2026",
+   "Yellow ice warnings across UK"
   ]
  }
 }
