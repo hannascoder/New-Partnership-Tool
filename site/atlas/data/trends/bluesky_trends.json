@@ -6,68 +6,23 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2027-01-01T19:00:06+00:00",
+ "retrieved_at": "2027-01-01T22:03:32+00:00",
  "date": "2027-01-01",
  "trends": [
   {
-   "topic": "5194a7e712bd",
-   "display_name": "El Niño storms batter California",
-   "rank": 1,
-   "post_count": 502,
-   "category": "science-tech",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
    "topic": "5117c676cc41",
    "display_name": "Viral AI-generated gameplay video",
-   "rank": 2,
-   "post_count": 329,
+   "rank": 1,
+   "post_count": 519,
    "category": "science-tech",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "5c157a305d92",
-   "display_name": "Texas statewide office races",
-   "rank": 3,
-   "post_count": 107,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "9481133a568c",
-   "display_name": "Miller vows to target critics",
-   "rank": 4,
-   "post_count": 380,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "2dc3f802c9fa",
-   "display_name": "2026 year in reading",
-   "rank": 5,
-   "post_count": 4095,
-   "category": "culture",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "e36112df7856",
-   "display_name": "Works from 1931 enter public domain",
-   "rank": 6,
-   "post_count": 983,
-   "category": "culture",
    "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "1b3f1203af0c",
    "display_name": "Tesla humanoid robots video",
-   "rank": 7,
-   "post_count": 2080,
+   "rank": 2,
+   "post_count": 2228,
    "category": "science-tech",
    "started": "2026-12-31",
    "new": false
@@ -75,164 +30,209 @@
   {
    "topic": "39046b9b3bb9",
    "display_name": "UK generational tobacco ban takes effect",
-   "rank": 8,
-   "post_count": 377,
+   "rank": 3,
+   "post_count": 634,
    "category": "politics",
    "started": "2027-01-01",
    "new": true
   },
   {
-   "topic": "7936adafb8bb",
-   "display_name": "Israeli military campaign in Gaza",
-   "rank": 9,
-   "post_count": 567,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "697c97546e82",
-   "display_name": "First things of 2027 meme",
-   "rank": 10,
-   "post_count": 38622,
-   "category": "culture",
-   "started": "2026-12-27",
-   "new": true
-  },
-  {
-   "topic": "3820934b697c",
-   "display_name": "Roberts year-end report urges respect",
-   "rank": 11,
-   "post_count": 2646,
-   "category": "politics",
+   "topic": "5194a7e712bd",
+   "display_name": "El Niño storms hit California",
+   "rank": 4,
+   "post_count": 661,
+   "category": "science-tech",
    "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "e36112df7856",
+   "display_name": "Works from 1931 enter public domain",
+   "rank": 5,
+   "post_count": 1226,
+   "category": "culture",
+   "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "75cac76cc285",
    "display_name": "Trump revives McCarthy-era law",
-   "rank": 12,
-   "post_count": 627,
+   "rank": 6,
+   "post_count": 729,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "de3054d6eff9",
-   "display_name": "Medicaid work requirements take effect",
-   "rank": 13,
-   "post_count": 378,
+   "topic": "3820934b697c",
+   "display_name": "Roberts year-end report urges respect",
+   "rank": 7,
+   "post_count": 2976,
    "category": "politics",
-   "started": "2026-12-30",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "7936adafb8bb",
+   "display_name": "Israeli military campaign in Gaza",
+   "rank": 8,
+   "post_count": 714,
+   "category": "politics",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "2dc3f802c9fa",
+   "display_name": "2026 year in reading",
+   "rank": 9,
+   "post_count": 5265,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "6fdb79759429",
+   "display_name": "Kyle Fletcher's AEW Dynamite match",
+   "rank": 10,
+   "post_count": 204,
+   "category": "sports",
+   "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "eac5d53ce972",
    "display_name": "Trump raises tariffs on Canadian cars",
-   "rank": 14,
-   "post_count": 1673,
+   "rank": 11,
+   "post_count": 1841,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 15,
-   "post_count": 1678,
+   "topic": "262e05aec442",
+   "display_name": "US and Israeli jets reported over Iran",
+   "rank": 12,
+   "post_count": 1326,
    "category": "politics",
-   "started": "2026-12-29",
-   "new": false
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "697c97546e82",
+   "display_name": "First things of 2027 meme",
+   "rank": 13,
+   "post_count": 42288,
+   "category": "culture",
+   "started": "2026-12-27",
+   "new": true
   },
   {
    "topic": "6434cd461d97",
-   "display_name": "JD Vance silent on Cuba bombing",
-   "rank": 16,
-   "post_count": 69098,
+   "display_name": "Intel briefs Congress on Cuba drones",
+   "rank": 14,
+   "post_count": 69293,
    "category": "politics",
    "started": "2026-12-16",
    "new": true
   },
   {
-   "topic": "739d0f748409",
-   "display_name": "Iowa fake punt in Cotton Bowl",
-   "rank": 17,
-   "post_count": 845,
-   "category": "sports",
-   "started": "2026-12-30",
-   "new": true
-  },
-  {
-   "topic": "e0072428829a",
-   "display_name": "Yellow ice warnings across UK",
-   "rank": 18,
-   "post_count": 1233,
-   "category": "other",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "a391f4eaeae8",
-   "display_name": "HBO's Harry Potter series premieres",
-   "rank": 19,
-   "post_count": 563,
-   "category": "entertainment",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "a8460b5f63d0",
-   "display_name": "Panel votes on Trump's DC projects",
-   "rank": 20,
-   "post_count": 696,
+   "topic": "9481133a568c",
+   "display_name": "Miller vows to target critics",
+   "rank": 15,
+   "post_count": 491,
    "category": "politics",
    "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "08a0e60da532",
+   "display_name": "East Village box truck explosion",
+   "rank": 16,
+   "post_count": 113,
+   "category": "other",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "98b6732eecbb",
+   "display_name": "ICE detention and deportations",
+   "rank": 17,
+   "post_count": 173,
+   "category": "politics",
+   "started": "2027-01-01",
    "new": false
   },
   {
-   "topic": "db66e9a1eaac",
-   "display_name": "Ukraine reports Russian truce violations",
-   "rank": 21,
-   "post_count": 2185,
+   "topic": "de3054d6eff9",
+   "display_name": "Medicaid work requirements take effect",
+   "rank": 18,
+   "post_count": 440,
    "category": "politics",
    "started": "2026-12-30",
    "new": true
   },
   {
    "topic": "945965bb1f80",
-   "display_name": "Storm postpones Rose Parade",
-   "rank": 22,
-   "post_count": 2707,
-   "category": "culture",
+   "display_name": "Rose Bowl postponed",
+   "rank": 19,
+   "post_count": 3084,
+   "category": "sports",
    "started": "2026-12-28",
-   "new": false
+   "new": true
   },
   {
-   "topic": "6d75722decff",
-   "display_name": "The 120th Congress prepares to start",
-   "rank": 23,
-   "post_count": 827,
+   "topic": "d6c69ff21357",
+   "display_name": "Congress presses DOJ on Epstein files",
+   "rank": 20,
+   "post_count": 1748,
    "category": "politics",
-   "started": "2026-12-27",
+   "started": "2026-12-29",
    "new": false
   },
   {
-   "topic": "5656fa56e168",
-   "display_name": "New Year's Eve private fireworks",
+   "topic": "88b6863b714a",
+   "display_name": "Los Lobos' Louie Pérez dies",
+   "rank": 21,
+   "post_count": 338,
+   "category": "entertainment",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "db66e9a1eaac",
+   "display_name": "Ukraine reports Russian truce violations",
+   "rank": 22,
+   "post_count": 2317,
+   "category": "politics",
+   "started": "2026-12-30",
+   "new": true
+  },
+  {
+   "topic": "0642131e84fb",
+   "display_name": "Avengers: Doomsday in theaters",
+   "rank": 23,
+   "post_count": 489,
+   "category": "entertainment",
+   "started": "2026-12-31",
+   "new": false
+  },
+  {
+   "topic": "a391f4eaeae8",
+   "display_name": "HBO's Harry Potter series premieres",
    "rank": 24,
-   "post_count": 1680,
-   "category": "culture",
+   "post_count": 621,
+   "category": "entertainment",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "98b6732eecbb",
-   "display_name": "ICE detention and deportations",
+   "topic": "30c49c642990",
+   "display_name": "2027 game face meme",
    "rank": 25,
-   "post_count": 110,
-   "category": "politics",
+   "post_count": 116,
+   "category": "culture",
    "started": "2027-01-01",
-   "new": false
+   "new": true
   }
  ],
  "history": {
@@ -576,6 +576,7 @@
   ],
   "2027-01-01": [
    "2026 year in reading",
+   "2027 game face meme",
    "Art vs. Artist 2026",
    "Avalanche vs. Mammoth",
    "Avengers: Doomsday in theaters",
@@ -583,14 +584,18 @@
    "CENTCOM denies strikes on Iran",
    "College football bowl season",
    "Congress presses DOJ on Epstein files",
+   "East Village box truck explosion",
    "El Niño storms batter California",
+   "El Niño storms hit California",
    "Fetterman named to Foreign Relations Committee",
    "First things of 2027 meme",
    "HBO's Harry Potter series premieres",
    "ICE detention and deportations",
+   "Intel briefs Congress on Cuba drones",
    "Iowa fake punt in Cotton Bowl",
    "Israeli military campaign in Gaza",
    "JD Vance silent on Cuba bombing",
+   "Kyle Fletcher's AEW Dynamite match",
    "Los Lobos' Louie Pérez dies",
    "Make a weird little guy in 2027",
    "Medicaid work requirements take effect",
@@ -605,6 +610,7 @@
    "Panel votes on Trump's DC projects",
    "Protests against war on Cuba",
    "Roberts year-end report urges respect",
+   "Rose Bowl postponed",
    "Russia strikes Ukraine before truce",
    "Spanberger declares cyber emergency",
    "Storm postpones Rose Parade",
@@ -617,6 +623,7 @@
    "Trump says US \"hanging around\" Iran",
    "UK energy price cap rises",
    "UK generational tobacco ban takes effect",
+   "US and Israeli jets reported over Iran",
    "Ukraine reports Russian truce violations",
    "Vance silent on Cuba bombing",
    "Viral AI-generated gameplay video",
