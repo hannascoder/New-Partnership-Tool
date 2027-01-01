@@ -1,9 +1,9 @@
 # Disinformation monitor: sources of the last run
 
-Fetched: 2026-12-31T12:58:21Z  |  items in the site data: 14572
+Fetched: 2027-01-01T13:28:36Z  |  items in the site data: 14688
 
 ## Google Fact Check Tools API
-- {'items': 184, 'requests': 1821, 'errors': [], 'max_age_days': 14}
+- {'items': 173, 'requests': 1821, 'errors': [], 'max_age_days': 14}
 
 ## Fact-checker feeds
 | Feed | Works | Items | Note |
@@ -13,7 +13,7 @@ Fetched: 2026-12-31T12:58:21Z  |  items in the site data: 14572
 | Africa Check | NO |  | failed after 2 tries: https://africacheck.org/feed (HTTP Error 403: Forbidden) |
 | Maldita.es | yes | 50 |  |
 | Newtral | yes | 10 |  |
-| Aos Fatos | yes | 20 |  |
+| Aos Fatos | NO |  | failed after 2 tries: https://www.aosfatos.org/noticias/feed/ (HTTP Error 404: Not Found) |
 | BOOM | yes | 2 |  |
 | Vera Files | NO |  | syntax error: line 1, column 0 |
 | Teyit | yes | 10 |  |
@@ -33,7 +33,7 @@ Fetched: 2026-12-31T12:58:21Z  |  items in the site data: 14572
 Feeds marked NO: correct or remove the address in `config/factcheck_sources.yaml`.
 
 ## UN feeds (content-gap check)
-Fetched: 2026-12-31T13:04:00Z | UN articles in the last 12 months: 3603
+Fetched: 2027-01-01T13:34:11Z | UN articles in the last 12 months: 3647
 
 | Source | Works | Items | Note |
 |---|---|---|---|

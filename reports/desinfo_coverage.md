@@ -1,6 +1,6 @@
 # Disinformation monitor: country coverage
 
-Countries with at least one fact-check: **84 of 195**. Items without a country: 1163. Topics with items: 176 of 183.
+Countries with at least one fact-check: **84 of 195**. Items without a country: 1167. Topics with items: 176 of 183.
 
 ## Countries WITHOUT data (to be covered: add fact-checker feeds in `config/factcheck_sources.yaml`)
 
@@ -8,41 +8,41 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 
 ## Items per country
 
-- Spain: 1650
-- Ireland: 1518
-- India: 1144
-- United States of America: 1144
-- Czechia: 883
-- Brazil: 611
-- Israel: 491
+- Spain: 1658
+- Ireland: 1551
+- United States of America: 1151
+- India: 1147
+- Czechia: 898
+- Brazil: 608
+- Israel: 503
+- Tunisia: 438
 - Bangladesh: 437
-- Tunisia: 428
 - Austria: 375
-- France: 349
+- France: 351
 - Nigeria: 249
 - Philippines: 240
 - United Kingdom of Great Britain and Northern Ireland: 239
-- Republic of Korea: 209
-- Portugal: 201
-- Ukraine: 197
-- Bolivia (Plurinational State of): 186
-- Colombia: 174
-- Serbia: 170
-- Honduras: 161
+- Republic of Korea: 210
+- Portugal: 206
+- Ukraine: 198
+- Bolivia (Plurinational State of): 188
+- Serbia: 177
+- Colombia: 175
+- Honduras: 163
 - Ecuador: 143
 - Australia: 141
-- Greece: 132
+- Greece: 133
 - Thailand: 130
-- Syrian Arab Republic: 121
+- Syrian Arab Republic: 122
+- Albania: 121
 - Venezuela (Bolivarian Republic of): 121
-- Albania: 120
-- North Macedonia: 115
+- North Macedonia: 116
 - Chile: 107
 - Mexico: 105
-- Poland: 100
+- Poland: 101
 - Türkiye: 96
 - Sri Lanka: 86
-- Democratic Republic of the Congo: 77
+- Democratic Republic of the Congo: 78
 - Japan: 77
 - Guatemala: 61
 - Nepal: 58
@@ -57,13 +57,13 @@ Afghanistan, Andorra, Angola, Antigua and Barbuda, Armenia, Azerbaijan, Bahamas,
 - Sweden: 27
 - Togo: 27
 - Cyprus: 26
-- Germany: 25
+- Germany: 26
 - Peru: 20
 - Libya: 15
 - Iran (Islamic Republic of): 15
 - Liberia: 10
-- Malaysia: 9
 - Canada: 9
+- Malaysia: 8
 - China: 7
 - Saudi Arabia: 6
 - Pakistan: 4
