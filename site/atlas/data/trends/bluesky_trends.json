@@ -6,140 +6,221 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2027-01-02T12:36:02+00:00",
+ "retrieved_at": "2027-01-02T17:31:53+00:00",
  "date": "2027-01-02",
  "trends": [
   {
+   "topic": "05c3a3d9f308",
+   "display_name": "Merriam-Webster word of 2027 GIF",
+   "rank": 1,
+   "post_count": 593,
+   "category": "culture",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "6a6b65b82fd5",
+   "display_name": "Starry Night paint protest",
+   "rank": 2,
+   "post_count": 169,
+   "category": "culture",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "6d75722decff",
+   "display_name": "The 120th Congress prepares to start",
+   "rank": 3,
+   "post_count": 1359,
+   "category": "politics",
+   "started": "2026-12-27",
+   "new": false
+  },
+  {
+   "topic": "d6c69ff21357",
+   "display_name": "Congress presses DOJ on Epstein files",
+   "rank": 4,
+   "post_count": 2457,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "35c12b155222",
+   "display_name": "Hegseth denial of Iran escalation report",
+   "rank": 5,
+   "post_count": 1015,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "b6cdc78c7a83",
+   "display_name": "Mojtaba Khamenei reportedly killed in strike",
+   "rank": 6,
+   "post_count": 232,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "2dc3f802c9fa",
+   "display_name": "2026 year in reading",
+   "rank": 7,
+   "post_count": 7223,
+   "category": "culture",
+   "started": "2026-12-31",
+   "new": false
+  },
+  {
+   "topic": "2be2e3696067",
+   "display_name": "Wirtz, Nyoni combine for Liverpool",
+   "rank": 8,
+   "post_count": 198,
+   "category": "sports",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "945965bb1f80",
+   "display_name": "Rose Bowl postponed",
+   "rank": 9,
+   "post_count": 3255,
+   "category": "sports",
+   "started": "2026-12-28",
+   "new": false
+  },
+  {
+   "topic": "336fd03bc5d8",
+   "display_name": "Stewart Brand dies at 88",
+   "rank": 10,
+   "post_count": 264,
+   "category": "culture",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "6cb8f6596ba6",
+   "display_name": "Attack on Baghdad US embassy",
+   "rank": 11,
+   "post_count": 614,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "6bd4468b6c18",
+   "display_name": "Trump's Roman Empire remarks",
+   "rank": 12,
+   "post_count": 399,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
    "topic": "c0c956a00f7c",
    "display_name": "Miller claims Iran assassination plot",
-   "rank": 1,
-   "post_count": 1481,
+   "rank": 13,
+   "post_count": 1923,
    "category": "politics",
    "started": "2027-01-01",
    "new": true
   },
   {
-   "topic": "559811d32cc7",
-   "display_name": "Schumer vows to rein in Trump's Iran war",
-   "rank": 2,
-   "post_count": 1389,
+   "topic": "c29f1b11fc99",
+   "display_name": "Rubio calls TV experts liars",
+   "rank": 14,
+   "post_count": 174,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "ad45e9f38526",
+   "display_name": "Marco Rubio's political future",
+   "rank": 15,
+   "post_count": 151,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "997733dbc04b",
+   "display_name": "Iran's Gulf terminal tanker ban",
+   "rank": 16,
+   "post_count": 363,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "f54f2915a860",
+   "display_name": "Trump's \"aryanized fentanyl\" remark",
+   "rank": 17,
+   "post_count": 495,
    "category": "politics",
    "started": "2027-01-02",
    "new": true
   },
   {
    "topic": "262e05aec442",
-   "display_name": "Iran shuts down internet",
-   "rank": 3,
-   "post_count": 3410,
+   "display_name": "Minab memorial strike reported",
+   "rank": 18,
+   "post_count": 4904,
    "category": "politics",
    "started": "2026-12-31",
    "new": true
   },
   {
-   "topic": "6cb8f6596ba6",
-   "display_name": "Attack on Baghdad US embassy",
-   "rank": 4,
-   "post_count": 131,
+   "topic": "eac5d53ce972",
+   "display_name": "Trump raises tariffs on Canadian cars",
+   "rank": 19,
+   "post_count": 2065,
    "category": "politics",
-   "started": "2027-01-02",
-   "new": true
-  },
-  {
-   "topic": "e0072428829a",
-   "display_name": "Yellow snow and ice warnings",
-   "rank": 5,
-   "post_count": 1461,
-   "category": "other",
-   "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "040c50514158",
-   "display_name": "Ipswich appoints Rafa Benitez",
-   "rank": 6,
-   "post_count": 197,
-   "category": "sports",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "73c242acf73a",
-   "display_name": "Derek Guy's Gucci quality thread",
-   "rank": 7,
-   "post_count": 168,
-   "category": "culture",
-   "started": "2027-01-02",
-   "new": true
-  },
-  {
-   "topic": "b85243226849",
-   "display_name": "Musk's plan for automated factories",
-   "rank": 8,
-   "post_count": 774,
-   "category": "science-tech",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "5117c676cc41",
-   "display_name": "Viral AI-generated gameplay video",
-   "rank": 9,
-   "post_count": 700,
-   "category": "science-tech",
-   "started": "2027-01-01",
-   "new": false
-  },
-  {
-   "topic": "2dc3f802c9fa",
-   "display_name": "2026 year in reading",
-   "rank": 10,
-   "post_count": 6788,
-   "category": "culture",
    "started": "2026-12-31",
    "new": false
   },
   {
-   "topic": "c22165976cda",
-   "display_name": "Trump says Iran strike not imminent",
-   "rank": 11,
-   "post_count": 6063,
+   "topic": "15d4c0e3be6e",
+   "display_name": "Fetterman named to Foreign Relations Committee",
+   "rank": 20,
+   "post_count": 9059,
    "category": "politics",
-   "started": "2026-12-28",
-   "new": true
+   "started": "2026-12-29",
+   "new": false
   },
   {
    "topic": "db66e9a1eaac",
    "display_name": "Ukraine reports Russian truce violations",
-   "rank": 12,
-   "post_count": 2510,
+   "rank": 21,
+   "post_count": 2634,
    "category": "politics",
    "started": "2026-12-30",
    "new": false
   },
   {
-   "topic": "3d3127d6a8ae",
-   "display_name": "Israeli strikes in Lebanon and Syria",
-   "rank": 13,
-   "post_count": 359,
+   "topic": "c22165976cda",
+   "display_name": "Schumer vows to rein in Trump's Iran war",
+   "rank": 22,
+   "post_count": 9915,
    "category": "politics",
-   "started": "2027-01-01",
+   "started": "2026-12-28",
    "new": true
   },
   {
-   "topic": "83893ab4ce7f",
-   "display_name": "Boreen daily trivia game",
-   "rank": 14,
-   "post_count": 910,
+   "topic": "0642131e84fb",
+   "display_name": "Avengers: Doomsday in theaters",
+   "rank": 23,
+   "post_count": 783,
    "category": "entertainment",
-   "started": "2026-12-29",
+   "started": "2026-12-31",
    "new": false
   },
   {
    "topic": "697c97546e82",
    "display_name": "2027 game face meme",
-   "rank": 15,
-   "post_count": 44650,
+   "rank": 24,
+   "post_count": 45080,
    "category": "culture",
    "started": "2026-12-27",
    "new": false
@@ -147,91 +228,10 @@
   {
    "topic": "6434cd461d97",
    "display_name": "Intel briefs Congress on Cuba drones",
-   "rank": 16,
-   "post_count": 69721,
+   "rank": 25,
+   "post_count": 69893,
    "category": "politics",
    "started": "2026-12-16",
-   "new": false
-  },
-  {
-   "topic": "fca66385cf36",
-   "display_name": "Democrats plan Trump impeachment articles",
-   "rank": 17,
-   "post_count": 665,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 18,
-   "post_count": 2163,
-   "category": "politics",
-   "started": "2026-12-29",
-   "new": false
-  },
-  {
-   "topic": "bba38bce303d",
-   "display_name": "First LetterboxdFriday of 2027",
-   "rank": 19,
-   "post_count": 190,
-   "category": "entertainment",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "39046b9b3bb9",
-   "display_name": "UK generational tobacco ban takes effect",
-   "rank": 20,
-   "post_count": 806,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": false
-  },
-  {
-   "topic": "3820934b697c",
-   "display_name": "Roberts year-end report urges respect",
-   "rank": 21,
-   "post_count": 3216,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": false
-  },
-  {
-   "topic": "9481133a568c",
-   "display_name": "Miller vows to target critics",
-   "rank": 22,
-   "post_count": 579,
-   "category": "politics",
-   "started": "2026-12-31",
-   "new": false
-  },
-  {
-   "topic": "7936adafb8bb",
-   "display_name": "Israeli military campaign in Gaza",
-   "rank": 23,
-   "post_count": 818,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": false
-  },
-  {
-   "topic": "ba727c74cbcf",
-   "display_name": "Iran reports Saeed Jalili killed",
-   "rank": 24,
-   "post_count": 719,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "eac5d53ce972",
-   "display_name": "Trump raises tariffs on Canadian cars",
-   "rank": 25,
-   "post_count": 2014,
-   "category": "politics",
-   "started": "2026-12-31",
    "new": false
   }
  ],
@@ -591,27 +591,40 @@
    "Derek Guy's Gucci quality thread",
    "Fetterman named to Foreign Relations Committee",
    "First LetterboxdFriday of 2027",
+   "Hegseth denial of Iran escalation report",
    "Intel briefs Congress on Cuba drones",
    "Ipswich appoints Rafa Benitez",
    "Iran reports Saeed Jalili killed",
    "Iran shuts down internet",
+   "Iran's Gulf terminal tanker ban",
    "Israeli military campaign in Gaza",
    "Israeli strikes in Lebanon and Syria",
    "Jeffries pushes bill to end Iran war",
    "JetBlue gear collapse halts FLL",
+   "Marco Rubio's political future",
+   "Merriam-Webster word of 2027 GIF",
    "Miller claims Iran assassination plot",
    "Miller vows to target critics",
+   "Minab memorial strike reported",
+   "Mojtaba Khamenei reportedly killed in strike",
    "Musk's plan for automated factories",
    "Reported US MOAB Iran strike",
    "Roberts year-end report urges respect",
+   "Rose Bowl postponed",
+   "Rubio calls TV experts liars",
    "Schumer vows to rein in Trump's Iran war",
    "Sheep or goat new year posts",
+   "Starry Night paint protest",
+   "Stewart Brand dies at 88",
    "The 120th Congress prepares to start",
    "Trump raises tariffs on Canadian cars",
    "Trump says Iran strike not imminent",
+   "Trump's \"aryanized fentanyl\" remark",
+   "Trump's Roman Empire remarks",
    "UK generational tobacco ban takes effect",
    "Ukraine reports Russian truce violations",
    "Viral AI-generated gameplay video",
+   "Wirtz, Nyoni combine for Liverpool",
    "Works from 1931 enter public domain",
    "Yellow snow and ice warnings"
   ]
