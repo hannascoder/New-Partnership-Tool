@@ -6,68 +6,77 @@
   "method_note": "Topics trending across Bluesky network-wide at fetch time. GLOBAL only — no per-country split exists, so this must never be shown as any single country's signal. Bluesky users are not the general population. post_count is the size of that trend's feed: a magnitude, never a share. The endpoint namespace is officially 'unspecced' (unstable); the fetcher refuses to write on any shape change. The history block is this project's own rolling archive — the API keeps none.",
   "history_days_kept": 7
  },
- "retrieved_at": "2027-01-02T02:54:28+00:00",
+ "retrieved_at": "2027-01-02T12:36:02+00:00",
  "date": "2027-01-02",
  "trends": [
   {
-   "topic": "e220012a9bf9",
-   "display_name": "Reported US MOAB Iran strike",
+   "topic": "c0c956a00f7c",
+   "display_name": "Miller claims Iran assassination plot",
    "rank": 1,
-   "post_count": 474,
+   "post_count": 1481,
    "category": "politics",
-   "started": "2027-01-02",
+   "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "559811d32cc7",
    "display_name": "Schumer vows to rein in Trump's Iran war",
    "rank": 2,
-   "post_count": 524,
+   "post_count": 1389,
    "category": "politics",
    "started": "2027-01-02",
    "new": true
   },
   {
-   "topic": "c0c956a00f7c",
-   "display_name": "Miller claims Iran assassination plot",
+   "topic": "262e05aec442",
+   "display_name": "Iran shuts down internet",
    "rank": 3,
-   "post_count": 997,
+   "post_count": 3410,
    "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "fca66385cf36",
-   "display_name": "Democrats plan Trump impeachment articles",
-   "rank": 4,
-   "post_count": 283,
-   "category": "politics",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "2dc3f802c9fa",
-   "display_name": "2026 year in reading",
-   "rank": 5,
-   "post_count": 6298,
-   "category": "culture",
    "started": "2026-12-31",
-   "new": false
+   "new": true
   },
   {
-   "topic": "697c97546e82",
-   "display_name": "2027 game face meme",
+   "topic": "6cb8f6596ba6",
+   "display_name": "Attack on Baghdad US embassy",
+   "rank": 4,
+   "post_count": 131,
+   "category": "politics",
+   "started": "2027-01-02",
+   "new": true
+  },
+  {
+   "topic": "e0072428829a",
+   "display_name": "Yellow snow and ice warnings",
+   "rank": 5,
+   "post_count": 1461,
+   "category": "other",
+   "started": "2026-12-31",
+   "new": true
+  },
+  {
+   "topic": "040c50514158",
+   "display_name": "Ipswich appoints Rafa Benitez",
    "rank": 6,
-   "post_count": 43918,
+   "post_count": 197,
+   "category": "sports",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "73c242acf73a",
+   "display_name": "Derek Guy's Gucci quality thread",
+   "rank": 7,
+   "post_count": 168,
    "category": "culture",
-   "started": "2026-12-27",
-   "new": false
+   "started": "2027-01-02",
+   "new": true
   },
   {
    "topic": "b85243226849",
    "display_name": "Musk's plan for automated factories",
-   "rank": 7,
-   "post_count": 621,
+   "rank": 8,
+   "post_count": 774,
    "category": "science-tech",
    "started": "2027-01-01",
    "new": true
@@ -75,107 +84,107 @@
   {
    "topic": "5117c676cc41",
    "display_name": "Viral AI-generated gameplay video",
-   "rank": 8,
-   "post_count": 591,
+   "rank": 9,
+   "post_count": 700,
    "category": "science-tech",
    "started": "2027-01-01",
    "new": false
   },
   {
-   "topic": "d7c62c258d99",
-   "display_name": "JetBlue gear collapse halts FLL",
-   "rank": 9,
-   "post_count": 126,
-   "category": "other",
-   "started": "2027-01-01",
-   "new": true
-  },
-  {
-   "topic": "e36112df7856",
-   "display_name": "Works from 1931 enter public domain",
+   "topic": "2dc3f802c9fa",
+   "display_name": "2026 year in reading",
    "rank": 10,
-   "post_count": 1380,
+   "post_count": 6788,
    "category": "culture",
-   "started": "2027-01-01",
-   "new": false
-  },
-  {
-   "topic": "262e05aec442",
-   "display_name": "Iran shuts down internet",
-   "rank": 11,
-   "post_count": 2937,
-   "category": "politics",
    "started": "2026-12-31",
-   "new": true
-  },
-  {
-   "topic": "d6c69ff21357",
-   "display_name": "Congress presses DOJ on Epstein files",
-   "rank": 12,
-   "post_count": 1988,
-   "category": "politics",
-   "started": "2026-12-29",
-   "new": false
-  },
-  {
-   "topic": "6d75722decff",
-   "display_name": "The 120th Congress prepares to start",
-   "rank": 13,
-   "post_count": 1137,
-   "category": "politics",
-   "started": "2026-12-27",
-   "new": false
-  },
-  {
-   "topic": "15d4c0e3be6e",
-   "display_name": "Fetterman named to Foreign Relations Committee",
-   "rank": 14,
-   "post_count": 8840,
-   "category": "politics",
-   "started": "2026-12-29",
    "new": false
   },
   {
    "topic": "c22165976cda",
    "display_name": "Trump says Iran strike not imminent",
-   "rank": 15,
-   "post_count": 4817,
+   "rank": 11,
+   "post_count": 6063,
    "category": "politics",
    "started": "2026-12-28",
    "new": true
   },
   {
-   "topic": "6434cd461d97",
-   "display_name": "Intel briefs Congress on Cuba drones",
-   "rank": 16,
-   "post_count": 69627,
+   "topic": "db66e9a1eaac",
+   "display_name": "Ukraine reports Russian truce violations",
+   "rank": 12,
+   "post_count": 2510,
    "category": "politics",
-   "started": "2026-12-16",
+   "started": "2026-12-30",
    "new": false
   },
   {
-   "topic": "b42bc7306a77",
-   "display_name": "Jeffries pushes bill to end Iran war",
-   "rank": 17,
-   "post_count": 142,
+   "topic": "3d3127d6a8ae",
+   "display_name": "Israeli strikes in Lebanon and Syria",
+   "rank": 13,
+   "post_count": 359,
    "category": "politics",
    "started": "2027-01-01",
    "new": true
   },
   {
-   "topic": "3d3127d6a8ae",
-   "display_name": "Israeli strikes in Lebanon and Syria",
-   "rank": 18,
-   "post_count": 257,
+   "topic": "83893ab4ce7f",
+   "display_name": "Boreen daily trivia game",
+   "rank": 14,
+   "post_count": 910,
+   "category": "entertainment",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "697c97546e82",
+   "display_name": "2027 game face meme",
+   "rank": 15,
+   "post_count": 44650,
+   "category": "culture",
+   "started": "2026-12-27",
+   "new": false
+  },
+  {
+   "topic": "6434cd461d97",
+   "display_name": "Intel briefs Congress on Cuba drones",
+   "rank": 16,
+   "post_count": 69721,
    "category": "politics",
+   "started": "2026-12-16",
+   "new": false
+  },
+  {
+   "topic": "fca66385cf36",
+   "display_name": "Democrats plan Trump impeachment articles",
+   "rank": 17,
+   "post_count": 665,
+   "category": "politics",
+   "started": "2027-01-01",
+   "new": true
+  },
+  {
+   "topic": "d6c69ff21357",
+   "display_name": "Congress presses DOJ on Epstein files",
+   "rank": 18,
+   "post_count": 2163,
+   "category": "politics",
+   "started": "2026-12-29",
+   "new": false
+  },
+  {
+   "topic": "bba38bce303d",
+   "display_name": "First LetterboxdFriday of 2027",
+   "rank": 19,
+   "post_count": 190,
+   "category": "entertainment",
    "started": "2027-01-01",
    "new": true
   },
   {
    "topic": "39046b9b3bb9",
    "display_name": "UK generational tobacco ban takes effect",
-   "rank": 19,
-   "post_count": 746,
+   "rank": 20,
+   "post_count": 806,
    "category": "politics",
    "started": "2027-01-01",
    "new": false
@@ -183,54 +192,45 @@
   {
    "topic": "3820934b697c",
    "display_name": "Roberts year-end report urges respect",
-   "rank": 20,
-   "post_count": 3182,
+   "rank": 21,
+   "post_count": 3216,
    "category": "politics",
    "started": "2026-12-31",
    "new": false
-  },
-  {
-   "topic": "2249c3493d4d",
-   "display_name": "Sheep or goat new year posts",
-   "rank": 21,
-   "post_count": 195,
-   "category": "culture",
-   "started": "2027-01-01",
-   "new": true
   },
   {
    "topic": "9481133a568c",
    "display_name": "Miller vows to target critics",
    "rank": 22,
-   "post_count": 541,
+   "post_count": 579,
    "category": "politics",
    "started": "2026-12-31",
    "new": false
   },
   {
-   "topic": "eac5d53ce972",
-   "display_name": "Trump raises tariffs on Canadian cars",
+   "topic": "7936adafb8bb",
+   "display_name": "Israeli military campaign in Gaza",
    "rank": 23,
-   "post_count": 1973,
+   "post_count": 818,
    "category": "politics",
-   "started": "2026-12-31",
+   "started": "2027-01-01",
    "new": false
   },
   {
-   "topic": "bba38bce303d",
-   "display_name": "First LetterboxdFriday of 2027",
+   "topic": "ba727c74cbcf",
+   "display_name": "Iran reports Saeed Jalili killed",
    "rank": 24,
-   "post_count": 149,
-   "category": "entertainment",
+   "post_count": 719,
+   "category": "politics",
    "started": "2027-01-01",
    "new": true
   },
   {
-   "topic": "0642131e84fb",
-   "display_name": "Avengers: Doomsday in theaters",
+   "topic": "eac5d53ce972",
+   "display_name": "Trump raises tariffs on Canadian cars",
    "rank": 25,
-   "post_count": 586,
-   "category": "entertainment",
+   "post_count": 2014,
+   "category": "politics",
    "started": "2026-12-31",
    "new": false
   }
@@ -583,13 +583,19 @@
   "2027-01-02": [
    "2026 year in reading",
    "2027 game face meme",
+   "Attack on Baghdad US embassy",
    "Avengers: Doomsday in theaters",
+   "Boreen daily trivia game",
    "Congress presses DOJ on Epstein files",
    "Democrats plan Trump impeachment articles",
+   "Derek Guy's Gucci quality thread",
    "Fetterman named to Foreign Relations Committee",
    "First LetterboxdFriday of 2027",
    "Intel briefs Congress on Cuba drones",
+   "Ipswich appoints Rafa Benitez",
+   "Iran reports Saeed Jalili killed",
    "Iran shuts down internet",
+   "Israeli military campaign in Gaza",
    "Israeli strikes in Lebanon and Syria",
    "Jeffries pushes bill to end Iran war",
    "JetBlue gear collapse halts FLL",
@@ -604,8 +610,10 @@
    "Trump raises tariffs on Canadian cars",
    "Trump says Iran strike not imminent",
    "UK generational tobacco ban takes effect",
+   "Ukraine reports Russian truce violations",
    "Viral AI-generated gameplay video",
-   "Works from 1931 enter public domain"
+   "Works from 1931 enter public domain",
+   "Yellow snow and ice warnings"
   ]
  }
 }
